@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oszustwo lub kradzież tożsamości? Twoja pierwsza godzina i pierwszy dzień</title>
+<meta name="description" content="Oszustwo to nie twoja wina. Oszuści są sprawni i codziennie nabierają inteligentnych ludzi. Teraz liczy się szybkie działanie. Im szybciej zareagujesz, tym…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Oszustwo lub kradzież tożsamości? Twoja pierwsza godzina i pierwszy dzień">
+<meta property="og:description" content="Oszustwo to nie twoja wina. Oszuści są sprawni i codziennie nabierają inteligentnych ludzi. Teraz liczy się szybkie działanie. Im szybciej zareagujesz, tym…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Oszustwo lub kradzież tożsamości? Twoja pierwsza godzina i pierwszy dzień">
+<meta name="twitter:description" content="Oszustwo to nie twoja wina. Oszuści są sprawni i codziennie nabierają inteligentnych ludzi. Teraz liczy się szybkie działanie. Im szybciej zareagujesz, tym…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/after-a-scam-or-identity-theft.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/after-a-scam-or-identity-theft.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="oszustwo-lub-kradzie-to-samo-ci-twoja-pierwsza-godzina-i-pie">Oszustwo lub kradzież tożsamości? Twoja pierwsza godzina i pierwszy dzień</h1>
+<p>Oszustwo to nie twoja wina. Oszuści są sprawni i codziennie nabierają inteligentnych ludzi. Teraz liczy się szybkie działanie. Im szybciej zareagujesz, tym większa szansa, że zatrzymasz dalsze straty i odzyskasz pieniądze. Korzystaj z tej listy po kolei.</p>
+<h2 id="pierwsza-godzina">Pierwsza godzina</h2>
+<h3 id="1-przerwij-kontakt">1. Przerwij kontakt</h3>
+<ul><li>☐ Przestań odpowiadać oszustowi. Nie wysyłaj więcej pieniędzy, nawet jeśli ci grozi.</li><li>☐ Nie płać nikomu, kto oferuje „odzyskanie” twoich pieniędzy. To często drugie oszustwo.</li></ul>
+<h3 id="2-zadzwo-do-banku-lub-wydawcy-karty">2. Zadzwoń do banku lub wydawcy karty</h3>
+<ul><li>☐ Użyj numeru z tyłu karty lub z oficjalnej strony banku. Nie używaj numeru z wiadomości od oszusta.</li><li>☐ Powiedz „Ktoś mnie oszukał” albo „Myślę, że ktoś przejął moje konto”.</li><li>☐ Poproś o <strong>zablokowanie kart, wstrzymanie płatności i próbę cofnięcia</strong> każdego przelewu.</li><li>☐ <strong>Wielka Brytania:</strong> zadzwoń pod <strong>159</strong>, aby bezpiecznie połączyć się z większością banków. Oszuści nie mogą podrobić tego numeru.</li><li>☐ Zapisz godzinę, imię i nazwisko rozmówcy oraz numer referencyjny.</li></ul>
+<h3 id="3-zmie-has-a">3. Zmień hasła</h3>
+<ul><li>☐ Zacznij od <strong>poczty e-mail</strong>. Kto kontroluje twoją pocztę, może zresetować wszystko inne.</li><li>☐ Potem konta w banku, u operatora telefonu, w sklepach i w mediach społecznościowych.</li><li>☐ Do każdego konta użyj nowego, długiego hasła. Włącz weryfikację dwuetapową.</li><li>☐ Wyloguj się ze wszystkich urządzeń w ustawieniach bezpieczeństwa każdego konta.</li></ul>
+<h3 id="4-czy-kto-dosta-od-ciebie-dost-p-do-twojego-komputera-lub-te">4. Czy ktoś dostał od ciebie dostęp do twojego komputera lub telefonu?</h3>
+<ul><li>☐ Odłącz urządzenie od internetu.</li><li>☐ Usuń każdą aplikację do zdalnego dostępu, którą kazano ci zainstalować.</li><li>☐ Zanim znów użyjesz bankowości internetowej, oddaj urządzenie do sprawdzenia lub je zresetuj.</li></ul>
+<h2 id="pierwszy-dzie">Pierwszy dzień</h2>
+<h3 id="5-zg-o-to">5. Zgłoś to</h3>
+<p>Zgłoszenia pomagają policji łączyć sprawy. Numer referencyjny może być potrzebny dla twojego banku.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="5. Zgłoś to"><table><thead><tr><th scope="col">Gdzie</th><th scope="col">Gdzie zgłosić</th></tr></thead><tbody><tr><td>USA, oszustwa</td><td>ReportFraud.ftc.gov</td></tr><tr><td>USA, kradzież tożsamości</td><td>IdentityTheft.gov lub zadzwoń pod 1-877-438-4338. Dostajesz osobisty plan naprawczy.</td></tr><tr><td>USA, przestępstwa internetowe</td><td>IC3 (FBI)</td></tr><tr><td>Anglia, Walia, Irlandia Północna</td><td><strong>Report Fraud</strong> (zastąpił Action Fraud) lub zadzwoń pod 0300 123 2040</td></tr><tr><td>Szkocja</td><td>Police Scotland pod numerem 101</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre</td></tr><tr><td>Australia i Nowa Zelandia</td><td>IDCARE daje bezpłatne wsparcie przy kradzieży tożsamości</td></tr><tr><td>UE</td><td>Zgłoś na policję w swoim kraju. Europol podaje strony do zgłoszeń online dla każdego kraju.</td></tr><tr><td>Zakupy online za granicą</td><td>econsumer.gov</td></tr></tbody></table></div>
+<p><strong>Dodatkowo w Wielkiej Brytanii:</strong> przesyłaj SMS-y od oszustów na <strong>7726</strong> (bezpłatnie). E-maile od oszustów przesyłaj na <strong>report@phishing.gov.uk</strong>.</p>
+<h3 id="6-chro-swoj-to-samo">6. Chroń swoją tożsamość</h3>
+<p>Jeśli ktoś ma twój dokument tożsamości, dane bankowe albo numer Social Security lub National Insurance:</p>
+<ul><li>☐ <strong>USA:</strong> ustaw <strong>zamrożenie kredytowe</strong> (credit freeze) w każdym z trzech biur informacji kredytowej (Equifax, Experian, TransUnion). Jest bezpłatne. Blokuje nowe kredyty na twoje nazwisko.</li><li>☐ <strong>USA:</strong> pobierz bezpłatne raporty kredytowe na AnnualCreditReport.com i szukaj kont, których nie znasz.</li><li>☐ <strong>Wielka Brytania:</strong> rozważ <strong>Protective Registration</strong> w Cifas. Ostrzega pożyczkodawców, aby robili dodatkowe kontrole.</li><li>☐ <strong>Gdzie indziej:</strong> zapytaj biuro informacji kredytowej lub bank o alert o oszustwie (fraud alert).</li><li>☐ Zgubiony paszport lub dowód osobisty? Zgłoś to w urzędzie, który go wydał, aby został unieważniony.</li></ul>
+<h3 id="7-sprawd-czy-tw-j-e-mail-wyciek">7. Sprawdź, czy twój e-mail wyciekł</h3>
+<ul><li>☐ Wpisz swój e-mail na <strong>Have I Been Pwned</strong>. Strona pokazuje znane wycieki danych.</li><li>☐ Zmień hasła na każdej wymienionej stronie.</li></ul>
+<h3 id="8-zachowaj-dokumentacj">8. Zachowaj dokumentację</h3>
+<ul><li>☐ Zrzuty ekranu wiadomości, stron internetowych i profili</li><li>☐ Wyciągi bankowe pokazujące płatności</li><li>☐ Każdy numer referencyjny i dane osoby, z którą odbyła się rozmowa</li><li>☐ Krótka oś czasu z datami i godzinami</li></ul>
+<h2 id="kolejne-tygodnie">Kolejne tygodnie</h2>
+<ul><li>☐ Sprawdzaj wyciągi z konta i karty co kilka dni.</li><li>☐ Uważaj na pisma o kontach lub pożyczkach, które nie zostały przez ciebie założone ani zaciągnięte.</li><li>☐ <strong>Spodziewaj się kolejnych oszustw.</strong> Fałszywe telefony od „policji”, „banku” lub w sprawie „zwrotu” często ponownie biorą na cel ofiary.</li><li>☐ Zapytaj bank o odzyskanie pieniędzy. W Wielkiej Brytanii wiele ofiar oszustw z przelewem bankowym może teraz dostać zwrot. Zapytaj swój bank, jak to dotyczy ciebie.</li><li>☐ Jeśli bank odmówi, zapytaj, jak złożyć reklamację, a potem zwróć się do rzecznika finansowego (financial ombudsman) w swoim kraju.</li></ul>
+<h2 id="zadbaj-o-siebie">Zadbaj o siebie</h2>
+<p>Po oszustwie możesz czuć wstyd, złość lub niepokój. To normalne. Porozmawiaj z kimś, komu ufasz. Organizacje charytatywne wspierające ofiary mogą pomóc. Jeśli czujesz beznadzieję, znajdź bezpłatną infolinię na findahelpline.com.</p>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Kontakt z oszustem przerwany</li><li>☐ Telefon do banku pod jego oficjalny numer wykonany</li><li>☐ Hasło do poczty e-mail zmienione jako pierwsze, potem pozostałe</li><li>☐ Zgłoszenie do oficjalnej służby ds. oszustw złożone</li><li>☐ Kredyt zamrożony lub alert o oszustwie ustawiony</li><li>☐ Zrzuty ekranu i numery referencyjne zapisane</li><li>☐ Gotowość na kolejne telefony od oszustów</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>IdentityTheft.gov (US FTC): <a href="https://www.identitytheft.gov/" rel="noopener noreferrer">https://www.identitytheft.gov/</a></li><li>ReportFraud.ftc.gov (USA): <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>FBI Internet Crime Complaint Center (IC3): <a href="https://www.ic3.gov/" rel="noopener noreferrer">https://www.ic3.gov/</a></li><li>USA.gov, kradzież tożsamości: <a href="https://www.usa.gov/identity-theft" rel="noopener noreferrer">https://www.usa.gov/identity-theft</a></li><li>USA.gov, zamrożenie kredytowe: <a href="https://www.usa.gov/credit-freeze" rel="noopener noreferrer">https://www.usa.gov/credit-freeze</a></li><li>USA.gov, gdzie zgłosić oszustwo: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></li><li>AnnualCreditReport.com (USA): <a href="https://www.annualcreditreport.com/" rel="noopener noreferrer">https://www.annualcreditreport.com/</a></li><li>Report Fraud (Wielka Brytania): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a></li><li>Stop Scams UK, 159: <a href="https://stopscamsuk.org.uk/our-programmes/159-phone-number/" rel="noopener noreferrer">https://stopscamsuk.org.uk/our-programmes/159-phone-number/</a></li><li>NCSC (Wielka Brytania), zgłoś SMS od oszusta: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message</a></li><li>NCSC (Wielka Brytania), zgłoś e-mail od oszusta: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>Citizens Advice (Wielka Brytania), co zrobić po oszustwie: <a href="https://www.citizensadvice.org.uk/consumer/scams/what-to-do-if-youve-been-scammed/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/what-to-do-if-youve-been-scammed/</a></li><li>Cifas (Wielka Brytania), Protective Registration: <a href="https://www.cifas.org.uk/pr" rel="noopener noreferrer">https://www.cifas.org.uk/pr</a></li><li>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></li><li>IDCARE (Australia i Nowa Zelandia): <a href="https://www.idcare.org/" rel="noopener noreferrer">https://www.idcare.org/</a></li><li>Europol, zgłoś cyberprzestępstwo online: <a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online" rel="noopener noreferrer">https://www.europol.europa.eu/report-a-crime/report-cybercrime-online</a></li><li>econsumer.gov: <a href="https://www.econsumer.gov/" rel="noopener noreferrer">https://www.econsumer.gov/</a></li><li>Have I Been Pwned: <a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/after-a-scam-or-identity-theft.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/after-a-scam-or-identity-theft.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
