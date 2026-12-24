@@ -1,4 +1,4 @@
-var CACHE='free-help-be7c6d238d';
+var CACHE='free-help-61e408ddd3';
 var FILES=['./', 'bill-calendar.html', 'budget.html', 'cheap-meal-planner.html', 'debt.html', 'emergency-plan.html', 'index.html', 'jobs.html', 'letter-writer.html', 'medicine-tracker.html', 'scam-checker.html', 'unit-price-comparer.html'];
 self.addEventListener('install',function(e){e.waitUntil(caches.open(CACHE).then(function(c){return Promise.all(FILES.map(function(f){return c.add(f).catch(function(){});}));}).then(function(){return self.skipWaiting();}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('free-help-')===0&&k!==CACHE;}).map(function(k){return caches.delete(k);}));}).then(function(){return self.clients.claim();}));});
