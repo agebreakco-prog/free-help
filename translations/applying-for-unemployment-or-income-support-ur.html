@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">سنہری اصول</h2>
 <ul><li><strong>جتنی جلدی ہو سکے درخواست دیں۔</strong> بہت سے نظاموں میں ادائیگیاں اس دن سے شروع ہوتی ہیں جس دن آپ درخواست دیتے ہیں، اس دن سے نہیں جب آپ کی نوکری گئی۔</li><li><strong>درخواست دیں چاہے آپ کو یقین نہ ہو کہ آپ اہل ہیں۔</strong> فیصلہ متعلقہ ادارے کو کرنے دیں۔</li><li><strong>صرف سرکاری ویب سائٹس استعمال کریں۔</strong> درخواست دینا مفت ہے۔ کسی کو بھی درخواست دینے کے لیے آپ سے پیسے نہیں لینے چاہییں۔</li><li><strong>سچ بتائیں۔</strong> غلط جوابات، چاہے غلطی سے ہوں، بعد میں رقم واپس کرنے کا سبب بن سکتے ہیں۔</li></ul>
 <h2 id="1">قدم 1: صحیح سرکاری پورٹل تلاش کریں</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">آپ کہاں رہتے ہیں</th><th scope="col">کہاں سے شروع کریں</th></tr></thead><tbody><tr><td>امریکہ</td><td>ہر ریاست اپنا بے روزگاری انشورنس خود چلاتی ہے۔ اپنی ریاست کی سائٹ تک پہنچنے کے لیے CareerOneStop کا سرچ ٹول یا USA.gov استعمال کریں۔</td></tr><tr><td>برطانیہ</td><td>GOV.UK: سرکاری امداد چیک کریں، پھر Universal Credit یا New Style Jobseeker's Allowance۔</td></tr><tr><td>آئرلینڈ</td><td>Citizens Information، Jobseeker's Benefit اور Jobseeker's Allowance کی وضاحت کرتا ہے۔</td></tr><tr><td>یورپی یونین کے ممالک</td><td>Your Europe پورٹل بے روزگاری الاؤنس کی وضاحت کرتا ہے اور ہر ملک کے لنک دیتا ہے۔</td></tr><tr><td>کسی بھی اور جگہ</td><td>"[آپ کا ملک] بے روزگاری الاؤنس سرکاری" تلاش کریں۔ سرکاری ویب ایڈریس دیکھیں۔</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="قدم 1: صحیح سرکاری پورٹل تلاش کریں"><table><thead><tr><th scope="col">آپ کہاں رہتے ہیں</th><th scope="col">کہاں سے شروع کریں</th></tr></thead><tbody><tr><td>امریکہ</td><td>ہر ریاست اپنا بے روزگاری انشورنس خود چلاتی ہے۔ اپنی ریاست کی سائٹ تک پہنچنے کے لیے CareerOneStop کا سرچ ٹول یا USA.gov استعمال کریں۔</td></tr><tr><td>برطانیہ</td><td>GOV.UK: سرکاری امداد چیک کریں، پھر Universal Credit یا New Style Jobseeker's Allowance۔</td></tr><tr><td>آئرلینڈ</td><td>Citizens Information، Jobseeker's Benefit اور Jobseeker's Allowance کی وضاحت کرتا ہے۔</td></tr><tr><td>یورپی یونین کے ممالک</td><td>Your Europe پورٹل بے روزگاری الاؤنس کی وضاحت کرتا ہے اور ہر ملک کے لنک دیتا ہے۔</td></tr><tr><td>کسی بھی اور جگہ</td><td>"[آپ کا ملک] بے روزگاری الاؤنس سرکاری" تلاش کریں۔ سرکاری ویب ایڈریس دیکھیں۔</td></tr></tbody></table></div>
 <p><strong>مشورہ:</strong> برطانیہ میں GOV.UK کا مفت بینیفٹس چیکر دکھاتا ہے کہ آپ کو کیا مل سکتا ہے۔ امریکہ میں Benefits.gov (اب USA.gov کا حصہ) دوسرے پروگرام تلاش کرنے میں بھی مدد کرتا ہے۔</p>
 <p>نوٹ: اس گائیڈ میں دی گئی امریکی، برطانوی، آئرش اور یورپی سروسز صرف مثالیں ہیں۔ اپنے ملک میں ان کا سرکاری متبادل تلاش کریں (روزگار دفتر، سوشل سیکیورٹی، سرکاری امداد کا پورٹل)۔</p>
 <h2 id="2">قدم 2: اپنی دستاویزات جمع کریں</h2>

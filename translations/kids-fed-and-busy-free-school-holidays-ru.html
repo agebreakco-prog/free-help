@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5">5. Делите нагрузку с другими родителями</h2>
 <ul><li>☐ По очереди присматривайте за детьми друг друга по утрам.</li><li>☐ Организуйте совместную поездку в парк и делитесь перекусами.</li><li>☐ Обменивайтесь игрушками, книгами и играми вместо покупки новых.</li><li>☐ Вступите в местную родительскую группу в интернете, чтобы узнавать о бесплатных мероприятиях.</li></ul>
 <h2 id="6">6. Простой план на каникулярную неделю</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">День недели</th><th scope="col">Утро</th><th scope="col">После обеда</th></tr></thead><tbody><tr><td>Пн</td><td>Поход в библиотеку</td><td>Строим шалаш дома</td></tr><tr><td>Вт</td><td>Каникулярный клуб или бесплатное питание</td><td>Пикник в парке</td></tr><tr><td>Ср</td><td>Печём вместе</td><td>Scratch или рисование</td></tr><tr><td>Чт</td><td>Прогулка на природе со списком находок</td><td>Семейная викторина</td></tr><tr><td>Пт</td><td>Бесплатный музей</td><td>Кино дома</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. Простой план на каникулярную неделю"><table><thead><tr><th scope="col">День недели</th><th scope="col">Утро</th><th scope="col">После обеда</th></tr></thead><tbody><tr><td>Пн</td><td>Поход в библиотеку</td><td>Строим шалаш дома</td></tr><tr><td>Вт</td><td>Каникулярный клуб или бесплатное питание</td><td>Пикник в парке</td></tr><tr><td>Ср</td><td>Печём вместе</td><td>Scratch или рисование</td></tr><tr><td>Чт</td><td>Прогулка на природе со списком находок</td><td>Семейная викторина</td></tr><tr><td>Пт</td><td>Бесплатный музей</td><td>Кино дома</td></tr></tbody></table></div>
 <p>Измените план под возраст ваших детей и местные возможности.</p>
 <h2 id="7">7. Позаботьтесь и о себе</h2>
 <p>Каникулы могут быть напряжённым временем, особенно при скромном бюджете. Ничего страшного, если не каждый день будет увлекательным. Дети часто лучше всего запоминают простые вещи.</p>

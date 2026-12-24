@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="24">پہلے 24 گھنٹے: چیک لسٹ</h2>
 <ul><li>☐ <strong>گھبرائیں نہیں اور ابھی گھر نہ چھوڑیں۔</strong> جلدی گھر چھوڑ دینے سے بعد میں مدد حاصل کرنا مشکل ہو سکتا ہے۔</li><li>☐ <strong>نوٹس غور سے پڑھیں۔</strong> یہ دیکھیں: نوٹس کس تاریخ کو دیا گیا، آپ کو کس تاریخ تک گھر چھوڑنا ہے، اور وجہ کیا ہے۔</li><li>☐ <strong>آخری تاریخ لکھ لیں</strong> اور اسے ایسی جگہ رکھیں جہاں آپ کی نظر پڑتی رہے۔</li><li>☐ <strong>تصویریں لیں</strong> نوٹس، لفافے اور باقی تمام خطوط کی۔</li><li>☐ <strong>دیکھیں کہ یہ کس نے بھیجا ہے۔</strong> مالک مکان نے، کسی ایجنٹ نے، یا عدالت نے؟ عدالت کا کاغذ زیادہ فوری توجہ مانگتا ہے۔</li><li>☐ <strong>مفت ہاؤسنگ مشورے یا قانونی امداد سے رابطہ کریں۔</strong> آج ہی کریں، اگلے ہفتے نہیں۔</li><li>☐ <strong>اگر ممکن ہو تو کرایہ ادا کرتے رہیں۔</strong> ادائیگیاں رہ جانے سے مالک مکان کو آپ کو نکالنے کی نئی وجہ مل سکتی ہے۔</li></ul>
 <h2 id="">سمجھیں کہ آپ کے پاس کون سا کاغذ ہے</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">کاغذ</th><th scope="col">عام طور پر اس کا مطلب</th><th scope="col">کتنا فوری</th></tr></thead><tbody><tr><td>مالک مکان کا خط یا نوٹس</td><td>مالک مکان چاہتا ہے کہ آپ چلے جائیں۔ یہ پہلا قدم ہے۔</td><td>اسی ہفتے مشورہ لیں</td></tr><tr><td>عدالتی کاغذات یا سمن</td><td>مالک مکان نے عدالت سے حکم مانگا ہے</td><td>آج ہی مشورہ لیں۔ تاریخ ہرگز نہ چھوڑیں</td></tr><tr><td>عدالتی حکم یا فیصلہ</td><td>جج فیصلہ کر چکا ہے</td><td>آج ہی مشورہ لیں۔ آپ اب بھی مزید وقت مانگ سکتے ہیں</td></tr><tr><td>بیلف یا شیرف کا نوٹس</td><td>اہلکار ایک مقررہ تاریخ پر آئیں گے</td><td>انتہائی فوری۔ ابھی مشورے کی سروس اور اپنی کونسل کو کال کریں</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="سمجھیں کہ آپ کے پاس کون سا کاغذ ہے"><table><thead><tr><th scope="col">کاغذ</th><th scope="col">عام طور پر اس کا مطلب</th><th scope="col">کتنا فوری</th></tr></thead><tbody><tr><td>مالک مکان کا خط یا نوٹس</td><td>مالک مکان چاہتا ہے کہ آپ چلے جائیں۔ یہ پہلا قدم ہے۔</td><td>اسی ہفتے مشورہ لیں</td></tr><tr><td>عدالتی کاغذات یا سمن</td><td>مالک مکان نے عدالت سے حکم مانگا ہے</td><td>آج ہی مشورہ لیں۔ تاریخ ہرگز نہ چھوڑیں</td></tr><tr><td>عدالتی حکم یا فیصلہ</td><td>جج فیصلہ کر چکا ہے</td><td>آج ہی مشورہ لیں۔ آپ اب بھی مزید وقت مانگ سکتے ہیں</td></tr><tr><td>بیلف یا شیرف کا نوٹس</td><td>اہلکار ایک مقررہ تاریخ پر آئیں گے</td><td>انتہائی فوری۔ ابھی مشورے کی سروس اور اپنی کونسل کو کال کریں</td></tr></tbody></table></div>
 <p>بہت سے ملکوں میں صرف عدالت ہی آپ کو گھر چھوڑنے پر مجبور کر سکتی ہے۔ جو مالک مکان عدالتی حکم کے بغیر آپ کو نکالے، وہ قانون توڑ رہا ہو سکتا ہے۔</p>
 <h2 id="">مشیر سے پوچھنے کے سوالات</h2>
 <ul><li>کیا یہ نوٹس درست ہے؟ کیا یہ صحیح طریقے سے اور کافی مہلت کے ساتھ دیا گیا؟</li><li>کیا مالک مکان کو کوئی وجہ بتانا ضروری ہے؟ کیا وجہ سچ ہے؟</li><li>کیا میں اسے روک یا مؤخر کر سکتا/سکتی ہوں؟ مثلاً بقایا جات ادا کر کے یا ادائیگی کے منصوبے سے؟</li><li>کیا غلطی مالک مکان کی ہے؟ مثلاً مرمت یا سیکیورٹی ڈپازٹ کے معاملے میں؟</li><li>اگر مجھے جانا ہی پڑے تو کیا کونسل رہنے کی جگہ ڈھونڈنے میں میری مدد کرے گی؟</li></ul>

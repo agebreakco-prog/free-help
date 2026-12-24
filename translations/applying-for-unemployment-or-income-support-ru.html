@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">Золотые правила</h2>
 <ul><li><strong>Подайте заявку как можно скорее.</strong> Во многих системах выплаты начисляются со дня подачи заявки, а не со дня потери работы.</li><li><strong>Подайте заявку, даже если не уверены, что имеете право.</strong> Пусть решение примет ведомство.</li><li><strong>Пользуйтесь только официальными государственными сайтами.</strong> Подача заявки бесплатна. Никто не должен брать с вас деньги за оформление пособия.</li><li><strong>Говорите правду.</strong> Неверные ответы, даже по ошибке, могут привести к тому, что позже придётся возвращать деньги.</li></ul>
 <h2 id="1">Шаг 1: найдите нужный официальный портал</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Где вы живёте</th><th scope="col">С чего начать</th></tr></thead><tbody><tr><td>США</td><td>В каждом штате своя система страхования по безработице. Воспользуйтесь поиском CareerOneStop или USA.gov, чтобы попасть на сайт своего штата.</td></tr><tr><td>Великобритания</td><td>GOV.UK: проверьте, на какие пособия вы имеете право, затем Universal Credit или New Style Jobseeker's Allowance.</td></tr><tr><td>Ирландия</td><td>Citizens Information объясняет Jobseeker's Benefit и Jobseeker's Allowance.</td></tr><tr><td>Страны ЕС</td><td>Портал Your Europe объясняет пособия по безработице и даёт ссылки на каждую страну.</td></tr><tr><td>Другие страны</td><td>Ищите «[ваша страна] пособие по безработице официальный сайт». Ищите государственный веб-адрес.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Шаг 1: найдите нужный официальный портал"><table><thead><tr><th scope="col">Где вы живёте</th><th scope="col">С чего начать</th></tr></thead><tbody><tr><td>США</td><td>В каждом штате своя система страхования по безработице. Воспользуйтесь поиском CareerOneStop или USA.gov, чтобы попасть на сайт своего штата.</td></tr><tr><td>Великобритания</td><td>GOV.UK: проверьте, на какие пособия вы имеете право, затем Universal Credit или New Style Jobseeker's Allowance.</td></tr><tr><td>Ирландия</td><td>Citizens Information объясняет Jobseeker's Benefit и Jobseeker's Allowance.</td></tr><tr><td>Страны ЕС</td><td>Портал Your Europe объясняет пособия по безработице и даёт ссылки на каждую страну.</td></tr><tr><td>Другие страны</td><td>Ищите «[ваша страна] пособие по безработице официальный сайт». Ищите государственный веб-адрес.</td></tr></tbody></table></div>
 <p><strong>Совет:</strong> в Великобритании бесплатный калькулятор пособий на GOV.UK показывает, что вы можете получить. В США Benefits.gov (теперь часть USA.gov) помогает найти и другие программы.</p>
 <p>Примечание: службы США, Великобритании, Ирландии и ЕС, упомянутые здесь, — лишь примеры. Найдите официальный аналог в своей стране (государственная служба занятости, ведомство социальных пособий).</p>
 <h2 id="2">Шаг 2: соберите документы</h2>

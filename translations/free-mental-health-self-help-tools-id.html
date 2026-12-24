@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -122,7 +126,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h3 id="who-doing-what-matters-in-times-of-stress-melakukan-hal-yang">WHO "Doing What Matters in Times of Stress" (Melakukan Hal yang Penting di Saat Stres)</h3>
 <ul><li>Panduan bergambar untuk menghadapi stres, dengan latihan audio.</li><li>Tersedia dalam banyak bahasa. Gratis diunduh.</li><li>Beberapa menit sehari sudah cukup untuk melatih keterampilannya.</li></ul>
 <h2 id="kursus-cbt-online-gratis">Kursus CBT online gratis</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Alat</th><th scope="col">Apa itu</th><th scope="col">Biaya</th></tr></thead><tbody><tr><td>THIS WAY UP (Australia, bisa dipakai di seluruh dunia)</td><td>Kursus CBT online dari St Vincent's Hospital dan UNSW Sydney. Tidak perlu rujukan.</td><td>Sebagian kursus gratis. Kursus lain gratis jika diresepkan oleh tenaga kesehatan.</td></tr><tr><td>Living Life to the Full</td><td>Kursus berbasis CBT untuk stres, kecemasan, dan suasana hati yang buruk. Dipakai oleh NHS 24 di Skotlandia.</td><td>Kursus awal gratis. Beberapa tambahan berbayar.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Kursus CBT online gratis"><table><thead><tr><th scope="col">Alat</th><th scope="col">Apa itu</th><th scope="col">Biaya</th></tr></thead><tbody><tr><td>THIS WAY UP (Australia, bisa dipakai di seluruh dunia)</td><td>Kursus CBT online dari St Vincent's Hospital dan UNSW Sydney. Tidak perlu rujukan.</td><td>Sebagian kursus gratis. Kursus lain gratis jika diresepkan oleh tenaga kesehatan.</td></tr><tr><td>Living Life to the Full</td><td>Kursus berbasis CBT untuk stres, kecemasan, dan suasana hati yang buruk. Dipakai oleh NHS 24 di Skotlandia.</td><td>Kursus awal gratis. Beberapa tambahan berbayar.</td></tr></tbody></table></div>
 <h2 id="aplikasi-gratis">Aplikasi gratis</h2>
 <ul><li><strong>PTSD Coach</strong> (Departemen Urusan Veteran AS): aplikasi gratis untuk siapa saja setelah mengalami trauma, termasuk anggota keluarga. Ada alat untuk menghadapi amarah, tidur, rasa khawatir, dan kilas balik (flashback). Ada juga versi web untuk orang yang tidak punya ponsel pintar.</li></ul>
 <p><strong>Memilih aplikasi lain?</strong> Perhatikan tanda-tanda berikut:</p>

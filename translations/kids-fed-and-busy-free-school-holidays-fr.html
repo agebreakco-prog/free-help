@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5-partagez-la-charge-avec-d-autres-parents">5. Partagez la charge avec d'autres parents</h2>
 <ul><li>☐ Gardez à tour de rôle les enfants des uns et des autres pendant une matinée.</li><li>☐ Organisez une sortie au parc en groupe et partagez les goûters.</li><li>☐ Échangez jouets, livres et jeux au lieu d'en acheter des neufs.</li><li>☐ Rejoignez un groupe de parents local en ligne pour être informé des événements gratuits.</li></ul>
 <h2 id="6-un-planning-simple-pour-une-semaine-de-vacances">6. Un planning simple pour une semaine de vacances</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Jour</th><th scope="col">Matin</th><th scope="col">Après-midi</th></tr></thead><tbody><tr><td>Lun</td><td>Visite à la bibliothèque</td><td>Construction d'une cabane à la maison</td></tr><tr><td>Mar</td><td>Centre de loisirs ou dispositif de repas gratuits</td><td>Pique-nique au parc</td></tr><tr><td>Mer</td><td>Pâtisserie ensemble</td><td>Scratch ou dessin</td></tr><tr><td>Jeu</td><td>Balade nature avec liste à repérer</td><td>Quiz en famille</td></tr><tr><td>Ven</td><td>Musée gratuit</td><td>Film à la maison</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. Un planning simple pour une semaine de vacances"><table><thead><tr><th scope="col">Jour</th><th scope="col">Matin</th><th scope="col">Après-midi</th></tr></thead><tbody><tr><td>Lun</td><td>Visite à la bibliothèque</td><td>Construction d'une cabane à la maison</td></tr><tr><td>Mar</td><td>Centre de loisirs ou dispositif de repas gratuits</td><td>Pique-nique au parc</td></tr><tr><td>Mer</td><td>Pâtisserie ensemble</td><td>Scratch ou dessin</td></tr><tr><td>Jeu</td><td>Balade nature avec liste à repérer</td><td>Quiz en famille</td></tr><tr><td>Ven</td><td>Musée gratuit</td><td>Film à la maison</td></tr></tbody></table></div>
 <p>Adaptez-le à l'âge de vos enfants et à ce qui existe près de chez vous.</p>
 <h2 id="7-prenez-soin-de-vous-aussi">7. Prenez soin de vous aussi</h2>
 <p>Les vacances peuvent être stressantes, surtout avec un petit budget. Ce n'est pas grave si chaque journée n'est pas passionnante. Les enfants se souviennent souvent surtout des choses simples.</p>
