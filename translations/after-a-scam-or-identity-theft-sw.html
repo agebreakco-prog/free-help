@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -124,7 +128,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="siku-ya-kwanza">Siku ya kwanza</h2>
 <h3 id="5-ripoti">5. Ripoti</h3>
 <p>Ripoti husaidia polisi kuunganisha kesi. Huenda ukahitaji namba ya kumbukumbu kwa ajili ya benki yako.</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Wapi</th><th scope="col">Mahali pa kuripoti</th></tr></thead><tbody><tr><td>Marekani, utapeli</td><td>ReportFraud.ftc.gov</td></tr><tr><td>Marekani, wizi wa utambulisho</td><td>IdentityTheft.gov, au piga simu 1-877-438-4338. Unapata mpango binafsi wa kujikwamua.</td></tr><tr><td>Marekani, uhalifu wa mtandaoni</td><td>IC3 ya FBI</td></tr><tr><td>England, Wales, Ireland ya Kaskazini</td><td><strong>Report Fraud</strong> (imechukua nafasi ya Action Fraud), au piga simu 0300 123 2040</td></tr><tr><td>Scotland</td><td>Police Scotland kwa 101</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre</td></tr><tr><td>Australia na New Zealand</td><td>IDCARE hutoa msaada wa bure kuhusu wizi wa utambulisho</td></tr><tr><td>Umoja wa Ulaya</td><td>Ripoti kwa polisi wa taifa lako. Europol inaorodhesha tovuti ya kuripoti mtandaoni ya kila nchi.</td></tr><tr><td>Ununuzi wa mtandaoni kuvuka mipaka</td><td>econsumer.gov</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="5. Ripoti"><table><thead><tr><th scope="col">Wapi</th><th scope="col">Mahali pa kuripoti</th></tr></thead><tbody><tr><td>Marekani, utapeli</td><td>ReportFraud.ftc.gov</td></tr><tr><td>Marekani, wizi wa utambulisho</td><td>IdentityTheft.gov, au piga simu 1-877-438-4338. Unapata mpango binafsi wa kujikwamua.</td></tr><tr><td>Marekani, uhalifu wa mtandaoni</td><td>IC3 ya FBI</td></tr><tr><td>England, Wales, Ireland ya Kaskazini</td><td><strong>Report Fraud</strong> (imechukua nafasi ya Action Fraud), au piga simu 0300 123 2040</td></tr><tr><td>Scotland</td><td>Police Scotland kwa 101</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre</td></tr><tr><td>Australia na New Zealand</td><td>IDCARE hutoa msaada wa bure kuhusu wizi wa utambulisho</td></tr><tr><td>Umoja wa Ulaya</td><td>Ripoti kwa polisi wa taifa lako. Europol inaorodhesha tovuti ya kuripoti mtandaoni ya kila nchi.</td></tr><tr><td>Ununuzi wa mtandaoni kuvuka mipaka</td><td>econsumer.gov</td></tr></tbody></table></div>
 <p><strong>Ziada kwa Uingereza:</strong> tuma mbele ujumbe mfupi wa utapeli kwa <strong>7726</strong> (bure). Tuma mbele barua pepe za utapeli kwa <strong>report@phishing.gov.uk</strong>.</p>
 <p>Kumbuka: huduma za Marekani, Uingereza, Kanada, Australia na nchi nyingine zilizotajwa katika mwongozo huu ni mifano tu. Tafuta huduma rasmi inayolingana nayo katika nchi yako (polisi, mamlaka ya kumlinda mlaji, benki kuu au mdhibiti wa huduma za fedha).</p>
 <h3 id="6-linda-utambulisho-wako">6. Linda utambulisho wako</h3>

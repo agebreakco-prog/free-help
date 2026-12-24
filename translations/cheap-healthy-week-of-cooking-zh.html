@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -127,7 +131,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p><strong>冷冻</strong></p>
 <ul><li>什锦蔬菜，1 公斤</li><li>菠菜或豌豆，1 袋</li></ul>
 <h2 id="">一周计划</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">日期</th><th scope="col">早餐</th><th scope="col">午餐</th><th scope="col">晚餐</th></tr></thead><tbody><tr><td>周一</td><td>燕麦粥 + 香蕉</td><td>鸡蛋吐司 + 苹果</td><td>红扁豆汤</td></tr><tr><td>周二</td><td>燕麦粥 + 苹果</td><td>扁豆汤（剩的）</td><td>豆子辣酱配米饭</td></tr><tr><td>周三</td><td>酸奶 + 燕麦 + 香蕉</td><td>辣酱（剩的）</td><td>番茄扁豆酱拌面</td></tr><tr><td>周四</td><td>燕麦粥 + 香蕉</td><td>拌面（剩的）</td><td>蔬菜蛋炒饭</td></tr><tr><td>周五</td><td>花生酱吐司 + 香蕉</td><td>炒饭（剩的）</td><td>土豆卷心菜煎蛋</td></tr><tr><td>周六</td><td>燕麦粥 + 苹果</td><td>土豆煎蛋（剩的）或冷冻的汤</td><td>鹰嘴豆蔬菜咖喱配米饭</td></tr><tr><td>周日</td><td>酸奶 + 燕麦 + 苹果</td><td>咖喱（剩的）</td><td>"清冰箱"汤或煎蛋卷</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="一周计划"><table><thead><tr><th scope="col">日期</th><th scope="col">早餐</th><th scope="col">午餐</th><th scope="col">晚餐</th></tr></thead><tbody><tr><td>周一</td><td>燕麦粥 + 香蕉</td><td>鸡蛋吐司 + 苹果</td><td>红扁豆汤</td></tr><tr><td>周二</td><td>燕麦粥 + 苹果</td><td>扁豆汤（剩的）</td><td>豆子辣酱配米饭</td></tr><tr><td>周三</td><td>酸奶 + 燕麦 + 香蕉</td><td>辣酱（剩的）</td><td>番茄扁豆酱拌面</td></tr><tr><td>周四</td><td>燕麦粥 + 香蕉</td><td>拌面（剩的）</td><td>蔬菜蛋炒饭</td></tr><tr><td>周五</td><td>花生酱吐司 + 香蕉</td><td>炒饭（剩的）</td><td>土豆卷心菜煎蛋</td></tr><tr><td>周六</td><td>燕麦粥 + 苹果</td><td>土豆煎蛋（剩的）或冷冻的汤</td><td>鹰嘴豆蔬菜咖喱配米饭</td></tr><tr><td>周日</td><td>酸奶 + 燕麦 + 苹果</td><td>咖喱（剩的）</td><td>"清冰箱"汤或煎蛋卷</td></tr></tbody></table></div>
 <p>零食：水果、胡萝卜条、吐司、酸奶。</p>
 <h2 id="">六道简单食谱</h2>
 <h3 id="1-4">1. 红扁豆汤（4 份）</h3>
