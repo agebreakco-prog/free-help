@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>还债规划器</title>
+<meta name="description" content="免费还债规划器。对比雪球法和雪崩法，查看每笔债还清的日期和总利息。无需注册，可离线使用。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+#debts td input{min-height:40px;padding:6px 8px}
+#debts td:nth-child(1){min-width:130px}
+#debts td:nth-child(n+2):nth-child(-n+4){min-width:90px}
+.best{outline:3px solid var(--accent);outline-offset:-3px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.cmp .card{margin:0}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:20px;padding:1px 10px;font-size:.85rem;font-weight:700}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/debt.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="还债规划器">
+<meta property="og:description" content="免费还债规划器。对比雪球法和雪崩法，查看每笔债还清的日期和总利息。无需注册，可离线使用。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/debt.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="还债规划器">
+<meta name="twitter:description" content="免费还债规划器。对比雪球法和雪崩法，查看每笔债还清的日期和总利息。无需注册，可离线使用。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/debt.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/debt.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/debt.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/debt.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/debt.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/debt.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/debt.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/debt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/debt.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/debt.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/debt.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/debt.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/debt.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/debt.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/debt.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../debt.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>还债规划器</h1>
+<p class="lead">列出你的债务，以及每月总共能还多少。看看用两种最常见的方法，你什么时候能还清所有债务，各要付多少利息。</p>
+
+<section class="card" aria-labelledby="h-d">
+<h2 id="h-d">1. 你的债务</h2>
+<p class="muted">请使用最近账单上的数字。"利率"指年利率（APR），单位为百分比。免息的债务填 0。</p>
+<div class="row"><div style="max-width:200px"><label for="currency">货币符号</label><input id="currency" maxlength="4" value="¥"></div></div>
+<div class="tablewrap">
+<table id="debts" class="stack">
+<thead><tr><th scope="col">名称</th><th scope="col" class="num">欠款余额</th><th scope="col" class="num">年利率 %</th><th scope="col" class="num">每月最低还款</th><th scope="col"><span class="sr">删除</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions"><button type="button" id="add">+ 添加一笔债务</button></div>
+</section>
+
+<section class="card" aria-labelledby="h-b">
+<h2 id="h-b">2. 每月能还多少</h2>
+<div class="row">
+<div><label for="extra">在最低还款之外额外多还 <span class="hint">（可以填 0）</span></label><input id="extra" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="start">第一次还款月份</label><input id="start" type="month"></div>
+</div>
+<p class="muted" id="budgetLine"></p>
+</section>
+
+<section aria-labelledby="h-r">
+<h2 id="h-r">3. 方案对比</h2>
+<div id="warn" aria-live="polite"></div>
+<div class="cmp" id="cmp" aria-live="polite"></div>
+<div id="detail"></div>
+</section>
+
+<section class="card" aria-labelledby="h-how">
+<h2 id="h-how">两种方法怎么用</h2>
+<p>两种方法都要每笔债按最低还款额还。所有多出来的钱，一次只集中还一笔债。一笔债还清后，它的还款额转到下一笔，所以你每月还款总额不变。</p>
+<ul>
+<li><strong>雪球法：</strong> 先还 <em>余额最小的</em> 债务。能更快还清整笔债，很多人觉得这样更有动力。</li>
+<li><strong>雪崩法：</strong> 先还 <em>利率最高的</em> 债务。通常总利息最少。</li>
+</ul>
+<p>两种都不错。最好的方案，是你能坚持下去的那个。</p>
+<p class="muted">结果仅为估算。实际放贷机构可能按天计息、收取额外费用或调整最低还款额。以上为一般信息，不构成理财建议。如果你连最低还款都还不上，请在逾期之前联系你所在地区免费、非营利的债务咨询服务。</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">你的数据</h2>
+<p class="muted">只保存在这个浏览器里，不会发送到任何地方。</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">打印</button>
+<button type="button" class="danger" id="clearBtn">全部清除</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下制作。不构成理财建议。</strong></p><p>无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+/* Month-by-month simulation. debts: [{name,balance,apr,min}], budget: total paid per month.
+   Each month: interest is added, every debt gets its minimum (or what is left of it),
+   and the rest of the budget goes to the target debt chosen by the method. */
+function simulate(debts,budget,method){
+ var ds=debts.map(function(d,i){return {i:i,name:d.name,bal:d.balance,rate:d.apr/1200,min:d.min,paidMonth:null,interest:0};});
+ var month=0,totalInterest=0,totalPaid=0;
+ function order(){var open=ds.filter(function(d){return d.bal>0.005;});open.sort(method==='snowball'?function(a,b){return a.bal-b.bal||b.rate-a.rate||a.i-b.i;}:function(a,b){return b.rate-a.rate||a.bal-b.bal||a.i-b.i;});return open;}
+ while(ds.some(function(d){return d.bal>0.005;})){
+  month++;
+  if(month>1200)return {ok:false,reason:'never'};
+  var open=order();
+  open.forEach(function(d){var it=d.bal*d.rate;d.bal+=it;d.interest+=it;totalInterest+=it;});
+  var left=budget;
+  open.forEach(function(d){var p=Math.min(d.min,d.bal,left);d.bal-=p;left-=p;totalPaid+=p;});
+  for(var k=0;k<open.length&&left>0.004;k++){var d=open[k];var p=Math.min(d.bal,left);d.bal-=p;left-=p;totalPaid+=p;}
+  open.forEach(function(d){if(d.bal<=0.005&&d.paidMonth===null){d.bal=0;d.paidMonth=month;}});
+  var endTotal=ds.reduce(function(s,d){return s+d.bal;},0);
+  if(month===12&&endTotal>=debts.reduce(function(s,d){return s+d.balance;},0))return {ok:false,reason:'growing'};
+ }
+ return {ok:true,months:month,interest:totalInterest,paid:totalPaid,debts:ds.map(function(d){return {name:d.name,month:d.paidMonth,interest:d.interest};})};
+}
+(function(){
+var KEY='freehelp.debt.v1';
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.debts)return s;}catch(e){}return {currency:'¥',extra:'',start:'',debts:[{name:'信用卡',balance:'',apr:'',min:''},{name:'贷款',balance:'',apr:'',min:''}]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){return (state.currency||'')+n.toLocaleString('zh-Hans-CN',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var $=function(id){return document.getElementById(id);};
+function startDate(){var m=/^(\d{4})-(\d{2})$/.exec(state.start||'');if(m)return new Date(+m[1],+m[2]-1,1);var d=new Date();return new Date(d.getFullYear(),d.getMonth()+1,1);}
+function dateFor(month){var s=startDate();var d=new Date(s.getFullYear(),s.getMonth()+month-1,1);return d.toLocaleDateString('zh-Hans-CN',{month:'long',year:'numeric'});}
+function span(m){var y=Math.floor(m/12),r=m%12;var a=[];if(y)a.push(y+(y>1?' 年':' 年'));if(r)a.push(r+(r>1?' 个月':' 个月'));return a.join(' ')||'0 个月';}
+function renderRows(){
+ var tb=document.querySelector('#debts tbody');tb.innerHTML='';
+ state.debts.forEach(function(d,i){
+  var tr=document.createElement('tr');
+  var nm=esc(d.name||'这笔债务');
+  tr.innerHTML='<td data-label="名称"><label class="sr" for="dn'+i+'">债务名称</label><input id="dn'+i+'" value="'+esc(d.name)+'" placeholder="名称"></td>'+
+  '<td data-label="欠款余额"><label class="sr" for="db'+i+'">欠款余额： '+nm+'</label><input id="db'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.balance)+'" placeholder="0"></td>'+
+  '<td data-label="年利率 %"><label class="sr" for="da'+i+'">年利率百分比： '+nm+'</label><input id="da'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.apr)+'" placeholder="0"></td>'+
+  '<td data-label="每月最低还款"><label class="sr" for="dm'+i+'">每月最低还款： '+nm+'</label><input id="dm'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.min)+'" placeholder="0"></td>'+
+  '<td><button type="button" class="small ghost" aria-label="删除 '+nm+'">删除</button></td>';
+  [['dn','name'],['db','balance'],['da','apr'],['dm','min']].forEach(function(p){tr.querySelector('#'+p[0]+i).addEventListener('input',function(e){d[p[1]]=e.target.value;update();});});
+  tr.querySelector('button').addEventListener('click',function(){state.debts.splice(i,1);renderRows();update();var bs=document.querySelectorAll('#debts tbody button');(bs[Math.min(i,bs.length-1)]||$('add')).focus();});
+  tb.appendChild(tr);
+ });
+}
+function card(title,blurb,r,best){
+ if(!r.ok)return '<div class="card"><h3>'+title+'</h3><p class="alert">按这个每月金额，债务永远还不完。请试试更高的每月金额。</p></div>';
+ return '<div class="card'+(best?' best':'')+'"><h3>'+title+(best?' <span class="tag">利息最少</span>':'')+'</h3><p class="muted">'+blurb+'</p>'+
+ '<div class="stats"><div class="stat"><div class="lbl">还清日期</div><div class="big">'+dateFor(r.months)+'</div><div class="muted">用时 '+span(r.months)+'</div></div>'+
+ '<div class="stat"><div class="lbl">总利息</div><div class="big">'+money(r.interest)+'</div><div class="muted">共支付 '+money(r.paid)+'</div></div></div></div>';
+}
+function detail(title,r){
+ if(!r.ok)return '';
+ var rows=r.debts.slice().sort(function(a,b){return a.month-b.month;}).map(function(d,i){return '<tr><td>'+(i+1)+'</td><td>'+esc(d.name||'未命名')+'</td><td>'+dateFor(d.month)+'</td><td class="num">'+money(d.interest)+'</td></tr>';}).join('');
+ return '<div class="card"><h3>'+title+'：还款顺序和还清日期</h3><div class="tablewrap"><table><thead><tr><th scope="col">#</th><th scope="col">债务</th><th scope="col">还清时间</th><th scope="col" class="num">已付利息</th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+}
+function update(){
+ save();
+ var debts=state.debts.filter(function(d){return num(d.balance)>0;}).map(function(d){return {name:d.name,balance:num(d.balance),apr:num(d.apr),min:num(d.min)};});
+ var mins=debts.reduce(function(s,d){return s+d.min;},0),budget=mins+num(state.extra);
+ $('budgetLine').textContent=debts.length?'每月合计： '+money(budget)+' (最低还款 '+money(mins)+' + 额外 '+money(num(state.extra))+').':'';
+ var w=$('warn');w.innerHTML='';
+ if(!debts.length){$('cmp').innerHTML='<p class="card muted">至少添加一笔有余额的债务，才能看到方案。</p>';$('detail').innerHTML='';return;}
+ var noMin=debts.filter(function(d){return d.min<=0;});
+ if(noMin.length)w.innerHTML='<p class="alert">'+noMin.length+(noMin.length>1?' 笔债务':' 笔债务')+' 没有填写最低还款额。请填入账单上的最低还款额，方案才更符合实际。</p>';
+ if(budget<=0){$('cmp').innerHTML='<p class="card alert">请填入最低还款额或额外还款金额，才能看到方案。</p>';$('detail').innerHTML='';return;}
+ var s=simulate(debts,budget,'snowball'),a=simulate(debts,budget,'avalanche');
+ var aBest=a.ok&&s.ok&&a.interest<s.interest-0.5,sBest=a.ok&&s.ok&&s.interest<a.interest-0.5;
+ $('cmp').innerHTML=card('雪球法','先还余额最小的。',s,sBest)+card('雪崩法','先还利率最高的。',a,aBest);
+ var msg='';
+ if(a.ok&&s.ok){var diff=Math.abs(s.interest-a.interest);msg=diff<0.5?'在这里两种方法的花费差不多。选一个你觉得更容易坚持的就好。':'雪崩法可节省 '+money(s.interest-a.interest)+' 利息'+(s.months!==a.months?' ，还清日期相差 '+span(Math.abs(s.months-a.months)):'')+'。雪球法还清第一笔完整债务的时间 '+(firstMonth(s)<firstMonth(a)?'更早 ('+dateFor(firstMonth(s))+' ，而不是 '+dateFor(firstMonth(a))+')':'相同或更晚')+'.';if(s.interest<a.interest-0.5)msg='在这里雪球法的利息恰好更少，少了 '+money(a.interest-s.interest)+'.';}
+ $('detail').innerHTML=(msg?'<p class="note" style="margin-top:12px">'+msg+'</p>':'')+detail('雪球法',s)+detail('雪崩法',a);
+}
+function firstMonth(r){return Math.min.apply(null,r.debts.map(function(d){return d.month;}));}
+$('currency').value=state.currency||'¥';$('currency').addEventListener('input',function(e){state.currency=e.target.value;update();});
+$('extra').value=state.extra||'';$('extra').addEventListener('input',function(e){state.extra=e.target.value;update();});
+var sd=startDate();$('start').value=state.start||(sd.getFullYear()+'-'+String(sd.getMonth()+1).padStart(2,'0'));
+$('start').addEventListener('input',function(e){state.start=e.target.value;update();});
+$('add').addEventListener('click',function(){state.debts.push({name:'',balance:'',apr:'',min:''});renderRows();update();var r=document.querySelector('#debts tbody tr:last-child input');if(r)r.focus();});
+$('clearBtn').addEventListener('click',function(){if(!confirm('要从这台设备上删除你所有的债务数字吗？'))return;state={currency:state.currency,extra:'',start:'',debts:[{name:'',balance:'',apr:'',min:''}]};$('extra').value='';renderRows();update();});
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>这是骗局吗？</title>
+<meta name="description" content="针对工作邀请、贷款推销和各种消息的免费防骗清单。勾选符合的情况，用大白话看懂其中的危险信号。可离线使用，数据不会离开你的设备。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/scam-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="这是骗局吗？">
+<meta property="og:description" content="针对工作邀请、贷款推销和各种消息的免费防骗清单。勾选符合的情况，用大白话看懂其中的危险信号。可离线使用，数据不会离开你的设备。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/scam-checker.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="这是骗局吗？">
+<meta name="twitter:description" content="针对工作邀请、贷款推销和各种消息的免费防骗清单。勾选符合的情况，用大白话看懂其中的危险信号。可离线使用，数据不会离开你的设备。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/scam-checker.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/scam-checker.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/scam-checker.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/scam-checker.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/scam-checker.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/scam-checker.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/scam-checker.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/scam-checker.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/scam-checker.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/scam-checker.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/scam-checker.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/scam-checker.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/scam-checker.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/scam-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/scam-checker.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../scam-checker.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>这是骗局吗？</h1>
+<p class="lead">收到工作邀请、贷款推销或奇怪的消息？把所有符合的情况都勾上，你会看到风险有多大，以及原因。</p>
+<div class="alert"><strong>黄金法则：</strong> 找工作永远不该先交钱，贷款到手之前也永远不该先交手续费。</div>
+
+<div class="card">
+<fieldset class="plain">
+<legend><strong>这是哪一类邀请？</strong></legend>
+<div class="seg" id="kinds"></div>
+</fieldset>
+</div>
+
+<form class="card" id="qs" onsubmit="return false">
+<h2 id="qtitle">勾选所有符合的情况</h2>
+<div id="qlist"></div>
+<div class="actions"><button type="button" class="danger" id="reset">全部取消勾选</button></div>
+</form>
+
+<section class="card" id="result" aria-live="polite" aria-atomic="true"></section>
+
+<div class="card">
+<h2>答应之前，先这样核实</h2>
+<ol>
+<li>搜索公司或个人的名字，加上"骗局""评价"或"投诉"。</li>
+<li>自己联系这家公司，用你自己查到的电话或网站，不要用消息里给的。</li>
+<li>如果是贷款，去你所在地区金融监管部门的名录里查一查，这家放贷机构有没有牌照。</li>
+<li>在官方的企业登记系统里查一查这家公司是否存在。</li>
+<li>付钱或提供任何信息之前，先和你信任的人商量。</li>
+</ol>
+<h2>如果你已经付了钱或泄露了信息</h2>
+<ol>
+<li>立即停止付款。不要再转钱，即使对方承诺退还你已付的钱。</li>
+<li>马上打电话给你的银行或发卡机构，用你卡背面的电话号码。</li>
+<li>修改你泄露过的密码，并开启两步验证登录。</li>
+<li>保存截图、聊天记录、收据和电话号码。</li>
+<li>举报：econsumer.gov（任何国家）、ReportFraud.ftc.gov（美国）、reportfraud.police.uk（英国）、antifraudcentre-centreantifraude.ca（加拿大），或向当地警方报案（在中国大陆可拨打 110 或 96110 反诈专线）。</li>
+<li>小心那些收费帮你"追回损失"的服务。这往往是第二次诈骗。</li>
+</ol>
+<p>被骗不是你的错。骗子都是很专业的老手。</p>
+<p class="hint">依据美国联邦贸易委员会（FTC）、英国金融行为监管局（FCA）和英国公民咨询局（Citizens Advice）的建议。分数低并不能证明这个邀请就是安全的。</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下制作。不构成理财或法律建议。</strong></p><p>无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-scamcheck-v1';
+var KINDS={job:'工作或兼职邀请',loan:'贷款或债务帮助推销',msg:'消息、电话或"中奖"'};
+// w: weight. stop: true = on its own means "very likely a scam".
+var Q=[
+ {id:'payfirst',k:['job'],w:10,stop:1,q:'对方要我先交钱（培训费、入门套装、设备费、背景调查费、签证费）。',why:'正规雇主绝不会收你钱才给你工作（美国 FTC）。这是招聘骗局最明显的信号。'},
+ {id:'bigpay',k:['job'],w:4,q:'工作很轻松或不需要经验，工资却特别高。',why:'FTC 表示，号称短时间、少干活就能赚大钱的邀请，几乎都是骗局。'},
+ {id:'cheque',k:['job','msg'],w:10,stop:1,q:'对方给我寄了支票或打了一笔钱，然后让我退回一部分，或者用这笔钱买礼品卡。',why:'这张支票或这笔款项之后会被退回，你将欠银行全部金额。'},
+ {id:'task',k:['job'],w:10,stop:1,q:'我靠点赞视频、给商品打分或给应用"刷单"赚钱，而且必须先充值自己的钱才能提现。',why:'这是"刷单任务骗局"（FTC）。收益是假的，充进去的钱会消失。'},
+ {id:'reship',k:['job'],w:10,stop:1,q:'工作内容是在家收包裹，再转寄出去。',why:'FTC 表示，转寄货物从来都不是真正的工作。你可能在帮忙转移赃物。'},
+ {id:'notapplied',k:['job','loan','msg'],w:3,q:'对方主动通过短信、WhatsApp、社交媒体或电话联系我，说的是我根本没申请过的东西。',why:'大多数骗局都从陌生人主动联系开始。真正的机会通常是你先做了什么之后才来的。'},
+ {id:'chatonly',k:['job'],w:3,q:'"面试"只通过文字聊天，没有视频、电话或见面。',why:'骗子不敢露脸或出声。真正的雇主会想和你交谈。'},
+ {id:'freemail',k:['job','loan'],w:2,q:'对方用免费邮箱（比如 Gmail、Outlook 或 QQ 邮箱）联系，而不是公司邮箱。',why:'正规公司的招聘人员和放贷机构，通常使用公司邮箱。'},
+ {id:'upfront',k:['loan'],w:10,stop:1,q:'放款之前，对方要我交"保证金""手续费""保险费"或"工本费"。',why:'这是"贷款手续费诈骗"（英国 FCA）。你交了钱，贷款却永远不会到账。'},
+ {id:'refundable',k:['loan'],w:4,q:'对方说这笔费用可以退。',why:'FCA 表示，你既拿不到贷款，也拿不回钱。'},
+ {id:'guaranteed',k:['loan','msg'],w:4,q:'对方承诺"保证"批贷，即使征信不好或不查征信。',why:'正规放贷机构会审核你有没有还款能力。"保证批贷"是推销套路。'},
+ {id:'notlicensed',k:['loan'],w:5,q:'我在所在地区持牌放贷机构名录里查不到对方。',why:'在大多数国家，正规放贷机构和信贷中介都必须持牌经营。名录上查不到的，不要和他们打交道。'},
+ {id:'wipedebt',k:['loan','msg'],w:6,q:'对方说能"一笔勾销"我的债务，或帮我申请政府补助，但要先交钱。',why:'债务减免和补助骗局会先收费，然后什么都不做。'},
+ {id:'impersonate',k:['msg','loan'],w:5,q:'消息自称来自我的银行、税务部门、快递公司或社保部门，要我点链接或拨打某个电话。',why:'骗子会冒充真实的机构。请用你自己查到的电话或网站，主动联系该机构。'},
+ {id:'prize',k:['msg'],w:6,q:'我"中"了一个从没参加过或申请过的奖、彩票或退款，但必须先交钱或提供个人信息才能领取。',why:'没参加过的抽奖不可能中奖。交钱才能领奖，是典型的骗局。'},
+ {id:'details',k:['job','loan','msg'],w:6,q:'对方一开始就要我的身份证号、护照复印件、网银登录信息、银行卡号或手机收到的验证码。',why:'骗子会用这些盗用你的身份或掏空你的账户。永远不要把验证码告诉任何人。'},
+ {id:'oddpay',k:['job','loan','msg'],w:7,q:'对方要求用礼品卡、加密货币、汇款服务或支付应用付款。',why:'这类付款很难追查或撤回。正规公司很少要求这样付款。'},
+ {id:'pressure',k:['job','loan','msg'],w:3,q:'对方催我："今天必须回复""优惠一小时后结束""你的账户将被关闭"。',why:'施压是为了让你来不及思考和核实。真正的机会会给你时间。'},
+ {id:'secret',k:['job','loan','msg'],w:3,q:'对方让我保密，或者不要告诉银行和家人。',why:'骗子知道，你信任的人会提醒你。'},
+ {id:'cantcheck',k:['job','loan','msg'],w:3,q:'我查不到这家公司，或者网站看起来很新、像是抄来的，或者评价里有人说是骗局。',why:'真正的企业会留下可以查证的痕迹：地址、工商注册信息、真实的评价。'},
+ {id:'mistakes',k:['job','loan','msg'],w:1,q:'消息里有很多错别字、语句别扭，或者发件人名称、号码很奇怪。',why:'单凭这一点不能证明什么，但在诈骗消息里很常见。'}
+];
+var state={kind:'job',ticked:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&KINDS[s.kind]&&s.ticked)state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function qsFor(kind){return Q.filter(function(q){return q.k.indexOf(kind)>=0;});}
+// Pure: score a kind + list of ticked ids -> {score, level, flags}
+function assess(kind,ids){
+  var list=qsFor(kind).filter(function(q){return ids.indexOf(q.id)>=0;});
+  var score=list.reduce(function(a,q){return a+q.w;},0);
+  var stop=list.some(function(q){return q.stop;});
+  var level;
+  if(stop||score>=10)level='high';
+  else if(score>=5)level='medium';
+  else if(score>=1)level='low';
+  else level='none';
+  return {score:score,level:level,flags:list.sort(function(a,b){return b.w-a.w;})};
+}
+var LEVELS={
+ high:{t:'很可能是骗局',d:'停下来。不要付任何钱，也不要再提供更多信息。用你自己查到的联系方式核实这个邀请，并和你信任的人商量。',c:'alert'},
+ medium:{t:'有警示信号：务必非常小心',d:'有好几处不对劲。在用你自己查到的信息核实对方身份之前，不要付钱，也不要提供个人信息。',c:'alert'},
+ low:{t:'需要留个心眼',d:'有一个小的警示信号。继续之前，先核实一下这家公司或这个人。',c:'note'},
+ none:{t:'还没有勾选任何警示信号',d:'把这个邀请符合的情况都勾上。没有勾选并不能证明它是安全的：如果感觉不对，先核实。',c:'note'}
+};
+function renderKinds(){
+  var el=document.getElementById('kinds');el.innerHTML='';
+  Object.keys(KINDS).forEach(function(k){
+    var id='kind-'+k,w=document.createElement('span');
+    w.innerHTML='<input type="radio" name="kind" id="'+id+'" value="'+k+'"'+(state.kind===k?' checked':'')+'><label for="'+id+'">'+KINDS[k]+'</label>';
+    w.querySelector('input').addEventListener('change',function(){state.kind=k;save();renderQs();});
+    el.appendChild(w);
+  });
+}
+function renderQs(){
+  var el=document.getElementById('qlist'),h='<ul class="checks">';
+  qsFor(state.kind).forEach(function(q){var id='q-'+q.id;h+='<li><input type="checkbox" id="'+id+'" data-id="'+q.id+'"'+(state.ticked[q.id]?' checked':'')+'><label for="'+id+'">'+esc(q.q)+'</label></li>';});
+  el.innerHTML=h+'</ul>';
+  el.querySelectorAll('input').forEach(function(c){c.addEventListener('change',function(){if(c.checked)state.ticked[c.getAttribute('data-id')]=1;else delete state.ticked[c.getAttribute('data-id')];save();renderResult();});});
+  renderResult();
+}
+function renderResult(){
+  var r=assess(state.kind,Object.keys(state.ticked)),L=LEVELS[r.level];
+  var h='<h2>结果</h2><div class="'+L.c+' level-'+r.level+'"><p class="big">'+L.t+'</p><p>'+L.d+'</p>'+(r.flags.length?'<p class="hint">风险分数： '+r.score+' ('+r.flags.length+(r.flags.length===1?' 个警示信号':' 个警示信号')+')</p>':'')+'</div>';
+  if(r.flags.length){h+='<h3>为什么这些是危险信号</h3><ul>';r.flags.forEach(function(q){h+='<li><strong>'+esc(q.q)+'</strong><br>'+esc(q.why)+'</li>';});h+='</ul>';}
+  document.getElementById('result').innerHTML=h;
+}
+load();renderKinds();renderQs();
+document.getElementById('reset').addEventListener('click',function(){state.ticked={};save();renderQs();});
+window.__fh={assess:assess,Q:Q};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

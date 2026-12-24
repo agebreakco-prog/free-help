@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费写信助手</title>
+<meta name="description" content="免费写信助手，提供可直接填写的模板：向债主提出分期还款、请房东维修、要求账单明细、求职申请跟进。可复制或打印，可离线使用。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="免费写信助手">
+<meta property="og:description" content="免费写信助手，提供可直接填写的模板：向债主提出分期还款、请房东维修、要求账单明细、求职申请跟进。可复制或打印，可离线使用。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="免费写信助手">
+<meta name="twitter:description" content="免费写信助手，提供可直接填写的模板：向债主提出分期还款、请房东维修、要求账单明细、求职申请跟进。可复制或打印，可离线使用。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/letter-writer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>写信助手</h1>
+<p class="lead">选一封信，填好空格，然后复制、打印或保存。没填的空格会显示为[方括号]，方便你看出还缺什么。</p>
+
+<div class="card noprint">
+<label for="tpl">你需要哪种信？</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>你的个人信息</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">清空这封信的空格</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">你的信件</h2>
+<label class="noprint" for="out">复制之前，你也可以在这里修改文字。 <span class="hint">（如果你修改了上面的空格，这里的改动不会保存。）</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">复制信件</button>
+<button type="button" class="ghost" id="print">打印</button>
+<button type="button" class="ghost" id="dl">保存为文本文件</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下制作。不构成理财或法律建议。</strong></p><p>无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'你的姓名'},
+ {k:'myaddress',l:'你的地址',t:'area'},
+ {k:'mycontact',l:'你的电话或邮箱',h:'选填'},
+ {k:'date',l:'日期',h:'例如 2026年12月24日'}
+];
+var T={
+ payplan:{
+  title:'向债主提出分期还款',
+  help:'适用于无法一次付清的账单或债务。提出一个付完房租、吃饭和其他账单后你真正负担得起的金额。',
+  fields:[
+   {k:'to',l:'你写信给谁？',h:'公司或个人名称'},
+   {k:'toaddress',l:'对方地址',t:'area',h:'选填'},
+   {k:'ref',l:'账号或参考编号'},
+   {k:'owed',l:'欠款金额',h:'例如 ¥3,200'},
+   {k:'reason',l:'为什么现在无法一次付清',t:'area',h:'一两句话，例如：我在 11 月失业了'},
+   {k:'offer',l:'每月能还的金额',h:'例如 ¥200'},
+   {k:'start',l:'第一次还款日期',h:'例如 2027年1月15日'},
+   {k:'review',l:'什么时候重新评估还款计划',h:'例如 6 个月后'}
+  ],
+  body:function(f){return [
+   '事由：账号 {ref}','',
+   '尊敬的{to}：','',
+   '我写信是关于上述账户中 {owed} 的欠款。','',
+   '我愿意偿还欠款，但无法一次全部付清。{reason}','',
+   '我仔细核算了自己的收入和必要开支，每月可以支付 {offer}，从 {start} 开始。我希望在 {review}重新评估这一安排；如果我的情况有变化，也可以提前评估。','',
+   '恳请您：',
+   '- 书面确认接受这个还款计划；',
+   '- 在我按计划还款期间，冻结或减少后续的利息和费用；以及',
+   '- 暂停任何催收行动。','',
+   '如有需要，我可以提供收支情况说明。','',
+   '感谢您的帮助。请以书面形式回复到上述地址。','',
+   '此致敬礼！','','{myname}'
+  ];},
+  tips:'请保留信件副本。不要承诺超出你能力的金额：一个中途断掉的计划，比一个能坚持的小额计划更糟。免费的债务咨询公益机构可以帮你算出能负担的金额。'
+ },
+ repair:{
+  title:'请房东维修',
+  help:'适用于受潮、发霉、暖气坏了、漏水或门锁故障等问题。书面通知可以留下你何时告知对方的记录。',
+  fields:[
+   {k:'to',l:'房东或中介名称'},
+   {k:'toaddress',l:'对方地址',t:'area',h:'选填'},
+   {k:'property',l:'所租房屋的地址',t:'area',h:'如与你的地址相同可不填'},
+   {k:'problem',l:'出了什么问题？',t:'area',h:'例如：热水器坏了，没有热水也没有暖气'},
+   {k:'since',l:'从什么时候开始？',h:'例如 2026年12月10日'},
+   {k:'effect',l:'对你有什么影响？',t:'area',h:'选填，例如：我的孩子有哮喘，房子里非常冷'},
+   {k:'told',l:'你之前告诉过对方吗？怎么告诉的、什么时候？',h:'选填，例如：12月12日打电话说过'},
+   {k:'deadline',l:'希望什么时候之前修好？',h:'例如 7 天内；如果没有暖气，24 小时内'},
+   {k:'access',l:'什么时候可以上门？',h:'例如 工作日下午 3 点以后'}
+  ],
+  body:function(f){return [
+   '事由：{property}需要维修','',
+   '尊敬的{to}：','',
+   '我写信是请您对我向您租住的房屋进行维修。','',
+   '问题：{problem}','',
+   '问题从 {since} 开始。'+(f.effect?' {effect}':''),
+   f.told?'我已于 {told}首次报告过这个问题，但至今还没有修好。':'',
+   '',
+   '请安排在 {deadline}修好。可以上门的时间：{access}。请联系我约定时间。','',
+   '我已经拍下问题的照片，并保留了这封信的副本。','',
+   '请书面回复，确认何时进行维修。','',
+   '此致敬礼！','','{myname}'
+  ];},
+  tips:'拍下带日期的照片。等待期间继续按时交房租，并保留所有信件和消息的副本。如果问题有危险（燃气味、冬天没有暖气、电路故障），请立刻拨打房东、燃气或电力公司的紧急电话。当地政府部门或租户咨询机构可以告诉你有哪些权利。'
+ },
+ billbreakdown:{
+  title:'要求提供账单的完整明细',
+  help:'适用于账单比预期高，或你看不懂其中的收费。很多人付的账单其实有错误。',
+  fields:[
+   {k:'to',l:'公司名称'},
+   {k:'toaddress',l:'对方地址',t:'area',h:'选填'},
+   {k:'ref',l:'账号或客户编号'},
+   {k:'billdate',l:'账单日期',h:'例如 2026年12月1日'},
+   {k:'amount',l:'账单金额',h:'例如 ¥1,562.50'},
+   {k:'concern',l:'哪里看起来不对或不清楚？',t:'area',h:'例如：这次账单是平时的两倍，而且用的是估算的表读数'},
+   {k:'reading',l:'你自己抄的表读数和日期',h:'选填，适用于电费、燃气费或水费账单'}
+  ],
+  body:function(f){return [
+   '事由：账号 {ref}，账单日期 {billdate}','',
+   '尊敬的{to}：','',
+   '我收到了一份日期为 {billdate}、金额为 {amount} 的账单。{concern}','',
+   '请给我寄一份这份账单完整、逐项列出的明细，包括：',
+   '- 每一项收费及其用途；',
+   '- 每项收费覆盖的日期；',
+   '- 每个金额是怎么算出来的（包括表读数，以及是估算还是实际读数）；以及',
+   '- 任何手续费、利息或滞纳金，以及收取的原因。',
+   f.reading?'\n我在上述日期自己抄的表读数是 {reading}。如有需要，请据此更正账单。':'',
+   '',
+   '在收到这份明细之前，我对该金额持有异议。在我的问题处理期间，请不要加收费用，也不要把账户转交催收。','',
+   '请书面回复。','',
+   '此致敬礼！','','{myname}'
+  ];},
+  tips:'对你认可的那部分账单，继续照常支付。记下你寄出这封信的日期。如果公司不回复，或你不同意他们的答复，请走他们的投诉流程，然后再向你所在地区该行业的免费调解机构或监管部门投诉。'
+ },
+ jobfollow:{
+  title:'跟进求职申请',
+  help:'在投递或面试后大约 1-2 周发送。礼貌、简短最好。',
+  fields:[
+   {k:'to',l:'对方姓名或团队',h:'例如 王女士，或招聘团队'},
+   {k:'company',l:'公司名称'},
+   {k:'role',l:'职位名称'},
+   {k:'applied',l:'你什么时候投递或面试的？',h:'例如 12月10日'},
+   {k:'stage',l:'发生了什么？',t:'select',o:['我投递了申请','我参加了面试']},
+   {k:'strength',l:'你适合这个职位的一个理由',t:'area',h:'例如 我三年的客户服务经验'}
+  ],
+  body:function(f){var iv=f.stage==='我参加了面试';return [
+   '主题：跟进我应聘的 {role} 职位','',
+   '尊敬的{to}：','',
+   iv?'再次感谢您 {applied}与我见面，和我聊了 {company} 的 {role} 职位。很高兴能更多地了解团队。':'我于 {applied}申请了 {company} 的 {role} 职位，想了解一下我的申请目前进展如何。',
+   '',
+   '我仍然对这个职位非常感兴趣。我相信 {strength}能帮助我做好这份工作。','',
+   iv?'请问您预计什么时候做出决定？还需要我提供其他材料吗？':'请问还需要我提供更多信息吗？您预计什么时候联系应聘者？',
+   '','感谢您抽出时间。','',
+   '祝好，','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'跟进一次之后，再等一到两周，才发第二条简短的消息。如果对方说"不"，可以礼貌地请对方给些反馈。'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='我投递了申请';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>小贴士：</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('要清空这封信的空格吗？你的姓名和地址会保留。'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('已复制。');}catch(e){flash('请选中文字后手动复制。');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('已复制。');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

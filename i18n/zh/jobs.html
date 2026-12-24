@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>求职助手</title>
+<meta name="description" content="免费的求职申请记录工具，带跟进提醒，还有简单的简历和求职信生成器，可打印成 PDF。无需注册，可离线使用。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+nav.tabs button{background:transparent;color:var(--accent)}
+nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+.due-over{color:var(--warn);font-weight:700}
+.due-today{font-weight:700}
+.rem li{margin:6px 0}
+.app{border:1px solid var(--line);border-radius:8px;padding:12px;margin:10px 0;background:var(--bg)}
+.app h3{margin:0 0 4px}
+.app .meta{color:var(--muted);font-size:.93rem}
+.entry{border:1px dashed var(--line);border-radius:8px;padding:10px;margin:10px 0}
+.paper{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:28px;font-family:Georgia,"Times New Roman",serif;line-height:1.45}
+.paper .cvname{font-size:1.8rem;font-weight:700;line-height:1.2;margin:0}
+.paper h2{font-family:inherit;font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid #999;padding-bottom:2px;margin:1.1em 0 .5em}
+.paper .sub{color:#444;margin:.2em 0}
+.paper .job{margin:0 0 .7em}
+.paper .job .head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-weight:700}
+.paper ul{margin:.3em 0 .3em 1.2em;padding:0}
+.paper p{margin:.4em 0}
+.letter{white-space:pre-wrap}
+@media (max-width:560px){.paper{padding:16px}}
+@media print{
+ body.print-cv main>*:not(#cvPreviewWrap),body.print-letter main>*:not(#letterPreviewWrap){display:none!important}
+ body.print-cv #cvPreviewWrap,body.print-letter #letterPreviewWrap{display:block!important}
+ #cvPreviewWrap>*:not(.paper),#letterPreviewWrap>*:not(.paper){display:none!important}
+ .paper{border:none;padding:0}
+ @page{margin:16mm}
+}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/jobs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="求职助手">
+<meta property="og:description" content="免费的求职申请记录工具，带跟进提醒，还有简单的简历和求职信生成器，可打印成 PDF。无需注册，可离线使用。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/jobs.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="求职助手">
+<meta name="twitter:description" content="免费的求职申请记录工具，带跟进提醒，还有简单的简历和求职信生成器，可打印成 PDF。无需注册，可离线使用。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/jobs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/jobs.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/jobs.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/jobs.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/jobs.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/jobs.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/jobs.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/jobs.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/jobs.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/jobs.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/jobs.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/jobs.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/jobs.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/jobs.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/jobs.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../jobs.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>求职助手</h1>
+<p class="lead">记录你投递的每一份工作，按时提醒你跟进，还能做一份简单的简历和求职信，打印或保存为 PDF。所有内容只保存在这台设备上。</p>
+
+<nav class="tabs noprint" role="tablist" aria-label="栏目">
+<button type="button" role="tab" id="t-apps" aria-controls="p-apps" aria-selected="true">求职申请</button>
+<button type="button" role="tab" id="t-cv" aria-controls="p-cv" aria-selected="false">简历生成器</button>
+<button type="button" role="tab" id="t-letter" aria-controls="p-letter" aria-selected="false">求职信</button>
+</nav>
+
+<!-- APPLICATIONS -->
+<section id="p-apps" role="tabpanel" aria-labelledby="t-apps">
+<div class="card" aria-live="polite">
+<h2 style="margin-top:0">跟进提醒</h2>
+<ul class="rem" id="reminders"></ul>
+<p class="muted">投递后大约一周，发一封简短、礼貌的跟进信很正常，还能让你更受关注。</p>
+</div>
+
+<div class="card">
+<h2 style="margin-top:0" id="formTitle">添加一条申请</h2>
+<form id="appForm">
+<input type="hidden" id="editId">
+<div class="row">
+<div><label for="fCompany">公司</label><input id="fCompany" required autocomplete="organization"></div>
+<div><label for="fRole">职位名称</label><input id="fRole" required></div>
+</div>
+<div class="row">
+<div><label for="fApplied">投递日期</label><input id="fApplied" type="date"></div>
+<div><label for="fFollow">跟进日期 <span class="hint">（不填 = 投递后 7 天）</span></label><input id="fFollow" type="date"></div>
+<div><label for="fStatus">状态</label><select id="fStatus"></select></div>
+</div>
+<label for="fLink">招聘启事链接 <span class="hint">（选填）</span></label><input id="fLink" type="url" inputmode="url" placeholder="https://">
+<label for="fContact">联系人或邮箱 <span class="hint">（选填）</span></label><input id="fContact">
+<label for="fNotes">备注 <span class="hint">（薪资、面试时间、你发了什么材料）</span></label><textarea id="fNotes"></textarea>
+<div class="actions"><button type="submit" id="saveApp">保存申请</button><button type="button" class="ghost" id="cancelEdit" hidden>取消</button></div>
+</form>
+</div>
+
+<div class="card">
+<div class="row" style="align-items:center"><h2 style="margin:0">你的求职申请 <span class="muted" id="count"></span></h2>
+<div class="fit"><label for="filter" class="sr">显示</label><select id="filter"><option value="active">显示进行中的</option><option value="all">显示全部</option></select></div></div>
+<div id="list"></div>
+</div>
+
+<div class="card noprint">
+<h2 style="margin-top:0">你的数据</h2>
+<p class="muted">只保存在这个浏览器里，不会发送到任何地方。如需备份或换设备使用，请把副本保存为文件。</p>
+<div class="actions">
+<button type="button" class="ghost" id="exportBtn">保存副本（文件）</button>
+<label class="btn ghost" style="margin:0">载入副本<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearApps">删除所有申请</button>
+</div>
+</div>
+</section>
+
+<!-- CV -->
+<section id="p-cv" role="tabpanel" aria-labelledby="t-cv" hidden>
+<div class="card">
+<h2 style="margin-top:0">你的个人信息</h2>
+<div class="row"><div><label for="cvName">姓名</label><input id="cvName" data-cv="name" autocomplete="name"></div><div><label for="cvHeadline">一句话简介 <span class="hint">（例如"持有叉车证的仓库操作员"）</span></label><input id="cvHeadline" data-cv="headline"></div></div>
+<div class="row"><div><label for="cvEmail">邮箱</label><input id="cvEmail" data-cv="email" type="email" autocomplete="email"></div><div><label for="cvPhone">手机费</label><input id="cvPhone" data-cv="phone" type="tel" autocomplete="tel"></div><div><label for="cvLocation">所在城市</label><input id="cvLocation" data-cv="location" autocomplete="address-level2"></div></div>
+<label for="cvLink">个人网站或领英 <span class="hint">（选填）</span></label><input id="cvLink" data-cv="link">
+<label for="cvSummary">关于你 <span class="hint">（2-3 句话：你擅长什么、想找什么工作）</span></label><textarea id="cvSummary" data-cv="summary"></textarea>
+</div>
+<div class="card">
+<h2 style="margin-top:0">工作经历</h2>
+<p class="muted">最近的写在最前面。志愿服务、照顾家人和短期工作都算。每行写一项成绩效果最好。</p>
+<div id="expList"></div>
+<button type="button" id="addExp">+ 添加一段工作</button>
+</div>
+<div class="card">
+<h2 style="margin-top:0">教育和培训</h2>
+<div id="eduList"></div>
+<button type="button" id="addEdu">+ 添加学历或课程</button>
+</div>
+<div class="card">
+<h2 style="margin-top:0">技能和其他</h2>
+<label for="cvSkills">技能 <span class="hint">（用逗号分隔）</span></label><input id="cvSkills" data-cv="skills" placeholder="客户服务, Excel, 驾照">
+<label for="cvExtra">其他 <span class="hint">（语言、证书、兴趣爱好；选填）</span></label><textarea id="cvExtra" data-cv="extra"></textarea>
+</div>
+<div class="actions noprint"><button type="button" id="printCv">打印或保存简历为 PDF</button></div>
+<p class="muted noprint">提示：在打印窗口里，把打印机选为"另存为 PDF"。</p>
+</section>
+
+<!-- LETTER -->
+<section id="p-letter" role="tabpanel" aria-labelledby="t-letter" hidden>
+<div class="card">
+<h2 style="margin-top:0">关于这份工作</h2>
+<p class="muted">你的姓名和联系方式来自简历生成器。</p>
+<div class="row"><div><label for="lCompany">公司</label><input id="lCompany" data-l="company"></div><div><label for="lRole">职位名称</label><input id="lRole" data-l="role"></div></div>
+<label for="lManager">招聘负责人姓名 <span class="hint">（不知道可以不填）</span></label><input id="lManager" data-l="manager">
+<label for="lWhy">为什么想做这份工作或去这家公司？ <span class="hint">（一两句话）</span></label><textarea id="lWhy" data-l="why"></textarea>
+<label for="lMatch">你为什么适合这份工作？ <span class="hint">（招聘启事里你能做到的 2-3 点，每行一点）</span></label><textarea id="lMatch" data-l="match"></textarea>
+<label for="lAvail">什么时候可以入职？ <span class="hint">（选填）</span></label><input id="lAvail" data-l="avail" placeholder="随时">
+<div class="actions"><button type="button" id="makeLetter">帮我写求职信</button></div>
+</div>
+<div class="card">
+<label for="lText">你的信件 <span class="hint">（可以随意修改，输入时会自动保存）</span></label>
+<textarea id="lText" style="min-height:320px"></textarea>
+</div>
+<div class="actions noprint"><button type="button" id="printLetter">打印或保存求职信为 PDF</button></div>
+</section>
+
+<div id="cvPreviewWrap" hidden><h2 class="noprint">简历预览</h2><div class="paper" id="cvPaper"></div></div>
+<div id="letterPreviewWrap" hidden><h2 class="noprint">求职信预览</h2><div class="paper letter" id="letterPaper"></div></div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下制作。不构成理财建议。</strong></p><p>无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.jobs.v1';
+var STATUSES=[['applied','已投递'],['interview','面试'],['offer','录用'],['waiting','等待回复'],['rejected','这次未成功'],['withdrawn','已撤回'],['planned','想投递']];
+var ACTIVE={applied:1,interview:1,offer:1,waiting:1,planned:1};
+var S=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.apps)return s;}catch(e){}return {apps:[],cv:{exp:[{role:'',org:'',dates:'',points:''}],edu:[{what:'',where:'',dates:''}]},letter:{},letterText:''};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function today(){return iso(new Date());}
+function addDays(s,n){var p=s.split('-');var d=new Date(+p[0],+p[1]-1,+p[2]+n);return iso(d);}
+function nice(s){if(!s)return '';var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('zh-Hans-CN',{day:'numeric',month:'short',year:'numeric'});}
+function daysBetween(a,b){var pa=a.split('-'),pb=b.split('-');return Math.round((new Date(+pb[0],+pb[1]-1,+pb[2])-new Date(+pa[0],+pa[1]-1,+pa[2]))/864e5);}
+var stName={};STATUSES.forEach(function(s){stName[s[0]]=s[1];});
+$('fStatus').innerHTML=STATUSES.map(function(s){return '<option value="'+s[0]+'">'+s[1]+'</option>';}).join('');
+
+/* tabs */
+var tabs=['apps','cv','letter'];
+function show(t){tabs.forEach(function(x){$('t-'+x).setAttribute('aria-selected',x===t);$('t-'+x).tabIndex=x===t?0:-1;$('p-'+x).hidden=x!==t;});$('cvPreviewWrap').hidden=t!=='cv';$('letterPreviewWrap').hidden=t!=='letter';try{sessionStorage.setItem('freehelp.jobs.tab',t);}catch(e){}}
+tabs.forEach(function(t,i){var b=$('t-'+t);b.addEventListener('click',function(){show(t);});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n);$('t-'+n).focus();}});});
+var startTab='apps';try{startTab=sessionStorage.getItem('freehelp.jobs.tab')||'apps';}catch(e){}
+if(location.hash==='#cv')startTab='cv';if(location.hash==='#letter')startTab='letter';
+
+/* applications */
+function resetForm(){$('appForm').reset();$('editId').value='';$('fApplied').value=today();$('formTitle').textContent='添加一条申请';$('cancelEdit').hidden=true;}
+$('appForm').addEventListener('submit',function(e){e.preventDefault();
+ var id=$('editId').value||String(Date.now());var applied=$('fApplied').value||today();
+ var a={id:id,company:$('fCompany').value.trim(),role:$('fRole').value.trim(),applied:applied,follow:$('fFollow').value||addDays(applied,7),status:$('fStatus').value,link:$('fLink').value.trim(),contact:$('fContact').value.trim(),notes:$('fNotes').value};
+ var i=S.apps.findIndex(function(x){return x.id===id;});if(i>=0){a.history=S.apps[i].history||[];S.apps[i]=a;}else{a.history=[];S.apps.unshift(a);}
+ save();resetForm();renderApps();});
+$('cancelEdit').addEventListener('click',resetForm);
+$('filter').addEventListener('change',renderApps);
+function edit(a){$('editId').value=a.id;$('fCompany').value=a.company;$('fRole').value=a.role;$('fApplied').value=a.applied;$('fFollow').value=a.follow||'';$('fStatus').value=a.status;$('fLink').value=a.link||'';$('fContact').value=a.contact||'';$('fNotes').value=a.notes||'';$('formTitle').textContent='编辑申请';$('cancelEdit').hidden=false;$('fCompany').focus();$('appForm').scrollIntoView({behavior:'smooth'});}
+function ics(a){var d=(a.follow||today()).replace(/-/g,'');var nd=addDays(a.follow||today(),1).replace(/-/g,'');function e(s){return String(s).replace(/[\\;,]/g,function(c){return '\\'+c;}).replace(/\n/g,'\\n');}
+ var txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free Help Tools//Job Helper//EN','BEGIN:VEVENT','UID:'+a.id+'-'+d+'@free-help','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+nd,'SUMMARY:'+e('跟进： '+a.role+' @ '+a.company),'DESCRIPTION:'+e((a.contact?'联系人： '+a.contact+'\n':'')+(a.link?a.link+'\n':'')),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+e('跟进： '+a.company),'TRIGGER:PT9H','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ var b=new Blob([txt],{type:'text/calendar'});var l=document.createElement('a');l.href=URL.createObjectURL(b);l.download='follow-up-'+a.company.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.ics';document.body.appendChild(l);l.click();setTimeout(function(){URL.revokeObjectURL(l.href);l.remove();},500);}
+function followText(a){var name=(S.cv&&S.cv.name)||'[your name]';return '主题：跟进我应聘的职位： '+a.role+'\n\n您好'+(a.contact&&!/@/.test(a.contact)?' '+a.contact:'')+'，\n\n我申请了贵公司的 '+a.role+' 职位（ '+a.company+' ），投递日期为 '+nice(a.applied)+'。我仍然非常感兴趣，想了解一下后续步骤是否有进展。\n\n如果还需要其他材料，我很乐意提供。\n\n祝好，\n'+name;}
+function renderApps(){
+ var t=today(),f=$('filter').value;
+ var act=S.apps.filter(function(a){return ACTIVE[a.status];});
+ var due=act.filter(function(a){return a.follow&&a.status!=='planned'&&daysBetween(t,a.follow)<=7;}).sort(function(a,b){return a.follow<b.follow?-1:1;});
+ $('reminders').innerHTML=due.length?due.map(function(a){var n=daysBetween(t,a.follow);var w=n<0?'<span class="due-over">'+(-n)+(n===-1?' 天前到期':' 天前到期')+'</span>':n===0?'<span class="due-today">今天</span>':'还有'+n+(n===1?' 天':' 天')+' ('+nice(a.follow)+')';return '<li>'+w+'：跟进 <strong>'+esc(a.company)+'</strong>，职位： '+esc(a.role)+'</li>';}).join(''):'<li class="muted">未来 7 天内没有需要跟进的申请。</li>';
+ var shown=f==='all'?S.apps:act;
+ $('count').textContent='('+act.length+' 个进行中，共 '+S.apps.length+' 个)';
+ var L=$('list');L.innerHTML='';
+ if(!shown.length){L.innerHTML='<p class="muted">还没有申请记录。在上面添加第一条吧。</p>';return;}
+ shown.forEach(function(a){
+  var d=document.createElement('div');d.className='app';
+  var n=a.follow?daysBetween(t,a.follow):null;
+  d.innerHTML='<h3>'+esc(a.role)+' <span class="muted">@</span> '+esc(a.company)+'</h3>'+
+  '<div class="meta">投递于 '+nice(a.applied)+(ACTIVE[a.status]&&a.follow?' · 跟进日期 '+(n<0?'<span class="due-over">'+nice(a.follow)+' （已逾期）</span>':nice(a.follow)):'')+(a.link&&/^https?:\/\//i.test(a.link)?' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">招聘启事</a>':'')+'</div>'+
+  (a.contact?'<div class="meta">联系人： '+esc(a.contact)+'</div>':'')+
+  (a.notes?'<p style="white-space:pre-wrap;margin:.4em 0">'+esc(a.notes)+'</p>':'')+
+  ((a.history&&a.history.length)?'<details><summary>历史记录 ('+a.history.length+')</summary><ul>'+a.history.map(function(h){return '<li>'+nice(h.d)+': '+esc(h.t)+'</li>';}).join('')+'</ul></details>':'')+
+  '<div class="row" style="margin-top:8px"><div style="max-width:220px"><label class="sr" for="st'+a.id+'">状态： '+esc(a.company)+'</label><select id="st'+a.id+'">'+STATUSES.map(function(s){return '<option value="'+s[0]+'"'+(s[0]===a.status?' selected':'')+'>'+s[1]+'</option>';}).join('')+'</select></div></div>'+
+  '<div class="actions"><button type="button" class="small" data-act="done">我已跟进</button><button type="button" class="small ghost" data-act="copy">复制跟进邮件</button><button type="button" class="small ghost" data-act="ics">把提醒添加到日历</button><button type="button" class="small ghost" data-act="edit">编辑</button><button type="button" class="small danger" data-act="del">删除</button></div>';
+  d.querySelector('select').addEventListener('change',function(e){a.history=a.history||[];a.history.push({d:t,t:'状态： '+stName[e.target.value]});a.status=e.target.value;save();renderApps();});
+  d.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var act=b.getAttribute('data-act');
+   if(act==='done'){a.history=a.history||[];a.history.push({d:t,t:'已跟进'});a.follow=addDays(t,7);save();renderApps();}
+   else if(act==='copy'){var txt=followText(a);if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){b.textContent='已复制';setTimeout(function(){b.textContent='复制跟进邮件';},2000);},function(){prompt('请复制这段文字：',txt);});}else prompt('请复制这段文字：',txt);}
+   else if(act==='ics')ics(a);
+   else if(act==='edit')edit(a);
+   else if(act==='del'){if(confirm('要删除这条申请吗： '+a.role+' @ '+a.company+'?')){S.apps=S.apps.filter(function(x){return x.id!==a.id;});save();renderApps();}}
+  });});
+  L.appendChild(d);
+ });
+}
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-job-search.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.apps))throw 0;S=s;S.cv=S.cv||{exp:[],edu:[]};S.letter=S.letter||{};save();location.reload();}catch(err){alert('无法读取这个文件。请选择从本页保存的文件。');}};r.readAsText(f);e.target.value='';});
+$('clearApps').addEventListener('click',function(){if(confirm('要从这台设备上删除所有已保存的申请吗？你的简历和求职信会保留。')){S.apps=[];save();renderApps();}});
+
+/* CV */
+S.cv=S.cv||{};S.cv.exp=S.cv.exp||[];S.cv.edu=S.cv.edu||[];
+document.querySelectorAll('[data-cv]').forEach(function(el){var k=el.getAttribute('data-cv');el.value=S.cv[k]||'';el.addEventListener('input',function(){S.cv[k]=el.value;save();renderCv();});});
+function listEditor(box,arr,fields,label){
+ var B=$(box);B.innerHTML='';
+ arr.forEach(function(it,i){var d=document.createElement('div');d.className='entry';
+  d.innerHTML=fields.map(function(f){var id=box+i+f[0];return '<label for="'+id+'">'+f[1]+(f[3]?' <span class="hint">'+f[3]+'</span>':'')+'</label>'+(f[2]==='ta'?'<textarea id="'+id+'">'+esc(it[f[0]])+'</textarea>':'<input id="'+id+'" value="'+esc(it[f[0]])+'">');}).join('')+
+  '<div class="actions"><button type="button" class="small ghost" data-m="up"'+(i?'':' disabled')+'>上移</button><button type="button" class="small danger" data-m="rm">删除 '+label+'</button></div>';
+  fields.forEach(function(f){d.querySelector('#'+box+i+f[0]).addEventListener('input',function(e){it[f[0]]=e.target.value;save();renderCv();});});
+  d.querySelector('[data-m=rm]').addEventListener('click',function(){arr.splice(i,1);save();renders();var bs=$(box).querySelectorAll('[data-m=rm]');var t=bs[Math.min(i,bs.length-1)]||$(box).parentNode.querySelector('button:not([data-m])');if(t)t.focus();});
+  d.querySelector('[data-m=up]').addEventListener('click',function(){if(i){var x=arr[i-1];arr[i-1]=arr[i];arr[i]=x;save();renders();var u=$(box).querySelectorAll('[data-m=up]')[i-1];if(u)(u.disabled?$(box).querySelectorAll('[data-m=rm]')[i-1]:u).focus();}});
+  B.appendChild(d);});
+}
+var EXPF=[['role','职位名称'],['org','雇主'],['dates','时间','',"（例如 2022年3月 - 至今）"],['points','你做了什么、取得了什么成绩','ta','（每行一项）']];
+var EDUF=[['what','学历或课程'],['where','学校、学院或培训机构'],['dates','时间']];
+function renders(){listEditor('expList',S.cv.exp,EXPF,'此工作');listEditor('eduList',S.cv.edu,EDUF,'此学历');renderCv();}
+$('addExp').addEventListener('click',function(){S.cv.exp.push({role:'',org:'',dates:'',points:''});save();renders();});
+$('addEdu').addEventListener('click',function(){S.cv.edu.push({what:'',where:'',dates:''});save();renders();});
+function lines(s){return String(s||'').split('\n').map(function(x){return x.replace(/^\s*[-*•]\s*/,'').trim();}).filter(Boolean);}
+function renderCv(){var c=S.cv;var contact=[c.email,c.phone,c.location,c.link].filter(Boolean).map(esc).join(' &middot; ');
+ var exp=c.exp.filter(function(e){return e.role||e.org;}),edu=c.edu.filter(function(e){return e.what||e.where;});
+ var skills=String(c.skills||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
+ $('cvPaper').innerHTML='<div class="cvname">'+(esc(c.name)||'你的姓名')+'</div>'+(c.headline?'<p class="sub">'+esc(c.headline)+'</p>':'')+(contact?'<p class="sub">'+contact+'</p>':'')+
+ (c.summary?'<h2>个人简介</h2><p>'+esc(c.summary)+'</p>':'')+
+ (exp.length?'<h2>工作经历</h2>'+exp.map(function(e){var p=lines(e.points);return '<div class="job"><div class="head"><span>'+esc(e.role)+(e.org?', '+esc(e.org):'')+'</span><span>'+esc(e.dates)+'</span></div>'+(p.length?'<ul>'+p.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'')+'</div>';}).join(''):'')+
+ (edu.length?'<h2>教育和培训</h2>'+edu.map(function(e){return '<div class="job"><div class="head"><span>'+esc(e.what)+(e.where?', '+esc(e.where):'')+'</span><span>'+esc(e.dates)+'</span></div></div>';}).join(''):'')+
+ (skills.length?'<h2>技能</h2><p>'+skills.map(esc).join(' &middot; ')+'</p>':'')+
+ (c.extra?'<h2>其他</h2><p style="white-space:pre-wrap">'+esc(c.extra)+'</p>':'');}
+function doPrint(cls){document.body.classList.add(cls);var done=function(){document.body.classList.remove(cls);window.removeEventListener('afterprint',done);};window.addEventListener('afterprint',done);window.print();setTimeout(done,1500);}
+$('printCv').addEventListener('click',function(){renderCv();doPrint('print-cv');});
+
+/* letter */
+S.letter=S.letter||{};
+document.querySelectorAll('[data-l]').forEach(function(el){var k=el.getAttribute('data-l');el.value=S.letter[k]||'';el.addEventListener('input',function(){S.letter[k]=el.value;save();});});
+$('lText').value=S.letterText||'';
+$('lText').addEventListener('input',function(e){S.letterText=e.target.value;save();renderLetter();});
+function buildLetter(){var c=S.cv,l=S.letter;var role=l.role||'[job title]',co=l.company||'[company]';var m=lines(l.match);
+ var head=[c.name,c.location,c.email,c.phone].filter(Boolean).join('\n');
+ var date=new Date().toLocaleDateString('zh-Hans-CN',{day:'numeric',month:'long',year:'numeric'});
+ var t=(head?head+'\n\n':'')+date+'\n\n'+(l.manager?'尊敬的 '+l.manager+',':'尊敬的招聘负责人：')+'\n\n'+
+ '我写信是想申请 '+role+' 职位，应聘单位： '+co+'.'+(c.headline?' 我是一名'+lowerFirst(c.headline)+'。':'')+'\n\n'+
+ (l.why?l.why.trim()+'\n\n':'')+
+ (m.length?'我认为自己很适合这份工作，因为：\n'+m.map(function(x){return '- '+x;}).join('\n')+'\n\n':'')+
+ '我很希望有机会进一步沟通，谈谈我能为以下单位做些什么： '+co+'.'+(l.avail?' 我的到岗时间： '+l.avail.trim()+'.':'')+' 感谢您抽出时间考虑我的申请。\n\n'+
+ '祝好，\n'+(c.name||'[your name]');
+ return t;}
+function aOrAn(s){return /^[aeiou]/i.test(s.trim())?'an':'a';}
+function lowerFirst(s){s=s.trim();return /^[A-Z][a-z]/.test(s)?s.charAt(0).toLowerCase()+s.slice(1):s;}
+$('makeLetter').addEventListener('click',function(){if(S.letterText&&!confirm('要用一封新信替换下面这封吗？'))return;S.letterText=buildLetter();$('lText').value=S.letterText;save();renderLetter();$('lText').focus();});
+function renderLetter(){$('letterPaper').textContent=S.letterText||'填好表格，然后点击"帮我写求职信"。';}
+$('printLetter').addEventListener('click',function(){renderLetter();doPrint('print-letter');});
+
+resetForm();renderApps();renders();renderLetter();show(startTab);
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
