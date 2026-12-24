@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectura Fácil: Ayuda gratuita con problemas de juego y deudas de juego</title>
+<meta name="description" content="Busque el servicio oficial de su país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Lectura Fácil: Ayuda gratuita con problemas de juego y deudas de juego">
+<meta property="og:description" content="Busque el servicio oficial de su país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lectura Fácil: Ayuda gratuita con problemas de juego y deudas de juego">
+<meta name="twitter:description" content="Busque el servicio oficial de su país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-gambling-harm-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-gambling-harm-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-gambling-harm-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="lectura-f-cil-ayuda-gratuita-con-problemas-de-juego-y-deudas">Lectura Fácil: Ayuda gratuita con problemas de juego y deudas de juego</h1>
+<p><strong>Nota:</strong> los servicios del Reino Unido, Irlanda, EE. UU., Canadá y Australia en esta guía son ejemplos.</p>
+<p>Busque el servicio oficial de su país.</p>
+<h2 id="necesita-ayuda-ahora-mismo">¿Necesita ayuda ahora mismo?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>¿Está en peligro?</strong></p>
+<p><strong>¿O hay alguien herido?</strong></p>
+<p><strong>Llame a su número de emergencias:</strong></p>
+<ul><li><strong>Reino Unido:</strong> 999</li><li><strong>Irlanda:</strong> 112 o 999</li><li><strong>EE. UU. y Canadá:</strong> 911</li><li><strong>Australia:</strong> 000</li></ul>
+<p><strong>¿Siente que no hay esperanza?</strong></p>
+<p><strong>¿Tiene pensamientos de quitarse la vida?</strong></p>
+<p>Puede hablar con alguien gratis:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans. Llame al <strong>116 123</strong>.</li><li>Es gratis.</li><li>Puede llamar de día o de noche.</li><li><strong>EE. UU.:</strong> llame o envíe un mensaje de texto al <strong>988</strong>.</li><li><strong>Canadá:</strong> llame o envíe un mensaje de texto al <strong>988</strong>.</li><li>Está abierto las 24 horas del día.</li><li>Está abierto todos los días del año.</li><li><strong>Australia:</strong> Lifeline. Llame al <strong>13 11 14</strong>.</li><li>Puede llamar 24/7.</li><li>O envíe un mensaje de texto al <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>¿Quiere hablar hoy sobre el juego?</strong></p>
+<ul><li>Mire las líneas de ayuda gratuitas sobre el juego más abajo.</li><li>Muchas están abiertas 24/7.</li><li>Los familiares también pueden llamar.</li></ul>
+<h2 id="para-qu-sirve-esta-gu-a">Para qué sirve esta guía</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Muchas personas tienen problemas con el <strong>juego</strong> (las apuestas).</p>
+<p>La <strong>CCPC</strong> dice que unos 130.000 adultos en Irlanda tienen un problema con el juego.</p>
+<p>Esto es una estimación.</p>
+<p>No es nada de lo que avergonzarse.</p>
+<p>La ayuda es gratuita y <strong>confidencial</strong>.</p>
+<p>A menudo está abierta de día y de noche.</p>
+<p>Esta guía trata sobre:</p>
+<ul><li>señales de que el juego puede estar causando daño</li><li>líneas de ayuda gratuitas</li><li>herramientas que bloquean el juego</li><li>cómo afrontar las <strong>deudas</strong> de juego</li><li>ayuda para familiares y amigos</li></ul>
+<p>Los servicios son diferentes en cada país.</p>
+<p>Por eso, consulte las páginas oficiales del lugar donde vive.</p>
+<h2 id="se-ales-de-que-el-juego-puede-estar-causando-da-o">Señales de que el juego puede estar causando daño</h2>
+<p><img class="er-icon" src="../easy-read-icons/question.svg" alt="" width="48" height="48"></p>
+<p>El NHS (Reino Unido) le sugiere hacerse preguntas como estas:</p>
+<ul><li>¿Apuesta más de lo que se puede permitir perder?</li><li>¿Necesita apostar más dinero ahora?</li><li>¿Para tener la misma sensación que antes?</li><li>¿Ha intentado recuperar dinero que perdió?</li><li>Esto se llama <strong>perseguir las pérdidas</strong>.</li><li>¿Ha pedido dinero prestado para jugar?</li><li>¿O ha vendido algo para conseguir dinero para jugar?</li><li>¿El juego le ha causado problemas de dinero?</li><li>A usted o a las personas con las que vive.</li><li>¿El juego le ha causado <strong>estrés</strong> o preocupación?</li><li>¿O se ha sentido culpable por ello?</li><li>¿Otras personas le han dicho que tiene un problema con el juego?</li></ul>
+<p>StepChange es una organización benéfica de deudas del Reino Unido.</p>
+<p>Añade otras señales:</p>
+<ul><li>Juega con dinero que era para deudas o facturas importantes.</li><li>Juega en secreto.</li><li>Oculta cuánto juega.</li></ul>
+<p>¿Algo de esto se parece a usted?</p>
+<p>No necesita esperar a que las cosas empeoren.</p>
+<p>El NHS dice que incluso una puntuación baja puede ser importante.</p>
+<p>Puede significar que el juego le está haciendo daño.</p>
+<p>Hay apoyo para usted.</p>
+<h2 id="l-neas-de-ayuda-gratuitas-y-confidenciales-sobre-el-juego">Líneas de ayuda gratuitas y confidenciales sobre el juego</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<h3 id="reino-unido-inglaterra-y-escocia">Reino Unido (Inglaterra y Escocia)</h3>
+<ul><li><strong>National Gambling Helpline.</strong></li><li>La gestiona GamCare.</li><li>Llame gratis al <strong>0808 8020 133</strong>.</li><li>O use el chat en directo.</li><li>O WhatsApp en el mismo número.</li><li>Está abierta las 24 horas del día.</li><li>Está abierta todos los días del año.</li></ul>
+<h3 id="gales">Gales</h3>
+<ul><li>StepChange incluye en su lista la <strong>NHS Wales Gambling Helpline</strong>.</li><li>Llame gratis al <strong>0808 281 9265</strong>.</li><li>Está abierta las 24 horas del día, los 7 días de la semana.</li></ul>
+<h3 id="irlanda-del-norte">Irlanda del Norte</h3>
+<ul><li>StepChange incluye en su lista la <strong>Problem Gambling Helpline</strong> de Dunlewey.</li><li>Llame gratis al <strong>08000 886 725</strong>.</li><li>Está abierta las 24 horas del día, los 7 días de la semana.</li></ul>
+<h3 id="irlanda">Irlanda</h3>
+<ul><li><strong>Gambling Awareness Trust</strong> (GamblingCare).</li><li>Llame al <strong>1800 936 725</strong>.</li><li>Está abierta las 24 horas, los 365 días del año.</li><li><strong>Dunlewey Addiction Services.</strong></li><li>Para Irlanda e Irlanda del Norte.</li><li>Llame al <strong>08000 886 725</strong>.</li><li>Está abierto 24/7.</li><li>Da consejo y <strong>terapia</strong> (counselling) gratuitos y confidenciales.</li><li>Es para adultos (18 años o más).</li></ul>
+<h3 id="ee-uu">EE. UU.</h3>
+<ul><li><strong>National Problem Gambling Helpline.</strong></li><li>La gestiona el <strong>NCPG</strong>.</li><li>Llame o envíe un mensaje de texto al <strong>1-800-MY-RESET</strong>.</li><li>Es lo mismo que el <strong>1-800-697-3738</strong>.</li><li>O use el chat en 1800myreset.org.</li><li>Está abierta 24/7.</li><li>Es gratuita y confidencial.</li><li>Funciona en los 50 estados.</li></ul>
+<p><strong>Sobre los números de EE. UU.:</strong></p>
+<ul><li>Antes, la línea de ayuda nacional se anunciaba como 1-800-GAMBLER.</li><li>Ahora el NCPG usa el <strong>1-800-MY-RESET</strong>.</li><li>El número antiguo del NCPG todavía funciona.</li><li>Es el <strong>1-800-522-4700</strong>.</li><li>Ahora el 1-800-GAMBLER lo gestiona otro grupo.</li><li>Es el Council on Compulsive Gambling of New Jersey.</li><li>Es una línea de ayuda gratuita 24/7 para Nueva Jersey.</li><li>El NCPG dice que las llamadas se pasan según su prefijo (area code).</li><li>Es el prefijo de su teléfono.</li><li>La línea de ayuda puede ponerle en contacto con ayuda en su estado.</li><li>La línea de ayuda del NCPG <strong>no</strong> es una línea de crisis.</li><li>En una crisis, llame al <strong>911</strong> o al <strong>988</strong>.</li></ul>
+<h3 id="canad">Canadá</h3>
+<ul><li><strong>Ontario:</strong> ConnexOntario.</li><li>Llame al <strong>1-866-531-2600</strong>.</li><li>O envíe un mensaje de texto, o use el chat en directo.</li><li>Es gratuito y está abierto 24/7.</li><li><strong>Columbia Británica:</strong> Gambling Support BC.</li><li>Llame al <strong>1-888-795-6111</strong>.</li><li>Es gratuito y está abierto 24/7.</li><li>Es para personas que viven en Columbia Británica (BC).</li><li>¿Vive en otro lugar de Canadá?</li><li>Busque el servicio de ayuda con el juego de su provincia o territorio.</li></ul>
+<h3 id="australia">Australia</h3>
+<ul><li><strong>National Gambling Helpline</strong> (Gambling Help Online).</li><li>Llame al <strong>1800 858 858</strong>.</li><li>O use el chat y la terapia por correo electrónico, gratuitos y 24/7.</li><li>Vaya a gamblinghelponline.org.au.</li><li>Es gratuita y confidencial.</li><li>Está abierta las 24 horas del día, todos los días.</li></ul>
+<h3 id="bueno-saber-reino-unido">Bueno saber (Reino Unido)</h3>
+<ul><li>GamCare dice que guarda las grabaciones de llamadas y las <strong>transcripciones</strong> de chat durante 28 días.</li><li>Esto es para controles de calidad.</li></ul>
+<h2 id="qu-pasa-cuando-llama">Qué pasa cuando llama</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Esto es lo que dice el NCPG (EE. UU.):</p>
+<ul><li>Personal formado responde a las llamadas.</li><li>Saben mucho sobre los problemas con el juego.</li><li>Pueden darle apoyo e información.</li><li>Pueden informarle sobre ayuda local.</li><li>No necesita dar datos de pago ni de su <strong>seguro</strong>.</li><li>Puede que tenga que decir dónde está.</li><li>Así pueden pasarle a un centro local.</li></ul>
+<h2 id="otro-apoyo-gratuito">Otro apoyo gratuito</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Inglaterra: clínicas del NHS para el juego.</strong></li><li>Son clínicas especiales para problemas con el juego.</li><li>También pueden apoyar a familiares y amigos.</li><li>Puede <strong>derivarse</strong> usted mismo.</li><li>O pedírselo a un <strong>médico de cabecera</strong> (GP).</li><li><strong>Irlanda:</strong></li><li>Puede recibir tratamiento de los servicios de <strong>adicción</strong> del HSE.</li><li>Hágalo a través de su oficina de salud local o de su médico de cabecera.</li><li>Extern Problem Gambling da terapia especial gratuita.</li><li>Llame al <strong>089 241 5401</strong>.</li><li><strong>Gamblers Anonymous:</strong></li><li>Tiene reuniones de apoyo locales en el Reino Unido, Irlanda y Australia.</li><li>En Irlanda, las reuniones son gratuitas.</li></ul>
+<h2 id="herramientas-que-bloquean-el-juego">Herramientas que bloquean el juego</h2>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="" width="48" height="48"></p>
+<p>Los bloqueos ponen una pausa entre usted y el juego.</p>
+<p>GAMSTOP dice que los bloqueos del banco funcionan mejor junto con otras herramientas.</p>
+<p>Por ejemplo, la <strong>autoexclusión</strong> y los programas de bloqueo.</p>
+<h3 id="autoexclusi-n">Autoexclusión</h3>
+<ul><li><strong>Reino Unido: GAMSTOP.</strong></li><li>Es gratis.</li><li>Le bloquea en sitios web y aplicaciones de juego.</li><li>Son los que tienen <strong>licencia</strong> en Gran Bretaña.</li><li>Usted elige cuánto tiempo.</li><li>Lo más corto es 6 meses.</li><li>Lo más largo es 5 años.</li><li>Puede elegir que se renueve <strong>automáticamente</strong>.</li><li>Solo puede inscribirse usted mismo.</li><li>No puede inscribir a otra persona.</li><li>A menos que tenga autoridad legal.</li><li>Por ejemplo, un <strong>poder notarial</strong> (Power of Attorney) válido.</li><li><strong>Australia: BetStop.</strong></li><li>Es el registro nacional de autoexclusión (National Self-Exclusion Register).</li><li>Es un servicio gratuito del Gobierno de Australia.</li><li>Le bloquea en todas las empresas de apuestas australianas con licencia.</li><li>Por internet y por teléfono.</li><li>Inscribirse lleva unos 5 minutos.</li><li>El tiempo más corto es 3 meses.</li><li>Puede nombrar hasta 5 personas de apoyo.</li><li>Las empresas deberían hacer estas cosas:</li><li>cerrar sus cuentas</li><li>devolverle cualquier saldo</li><li>dejar de enviarle <strong>publicidad</strong></li><li>¿No tiene permiso de conducir, pasaporte ni tarjeta Medicare?</li><li>Llame a BetStop al <strong>1800 238 786</strong>.</li><li>Hable sobre otras formas de demostrar quién es.</li><li><strong>Irlanda:</strong></li><li>La Competition and Consumer Protection Commission (CCPC) dice esto:</li><li>Puede excluirse usted mismo de las empresas de juego.</li><li>Puede hacerlo durante un tiempo fijo.</li><li>O sin fecha de fin.</li><li><strong>EE. UU.:</strong></li><li>La línea de ayuda nacional puede informarle sobre ayuda en su estado.</li><li>Y sobre sus opciones allí.</li><li><strong>Locales de juego:</strong></li><li>En Australia hay programas separados.</li><li>Le bloquean en lugares con máquinas tragaperras (poker machines) y en casinos.</li><li>Son diferentes en cada estado.</li></ul>
+<h3 id="bloqueos-de-apuestas-del-banco">Bloqueos de apuestas del banco</h3>
+<p><img class="er-icon" src="../easy-read-icons/bank-card.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Reino Unido:</strong></li><li>La mayoría de los bancos del Reino Unido ofrecen bloqueos de apuestas gratuitos.</li><li>Detienen los pagos con tarjeta que el banco ve como juego.</li><li>Por internet y en persona.</li><li>Tiene que activar el bloqueo en cada tarjeta.</li><li>Muchos bancos le hacen esperar para desactivarlo otra vez.</li><li>Esto se llama un <strong>periodo de reflexión</strong> (cooling-off).</li><li>Puede que un pago aun así se haga.</li><li>Esto puede pasar si una empresa de juego tiene un código equivocado.</li><li>Si pasa esto, dígaselo a su banco.</li><li><strong>Irlanda:</strong></li><li>La CCPC dice que los bancos irlandeses ofrecen un servicio para bloquear tarjetas.</li><li>Bloquea a las empresas de juego.</li><li>Esto incluye sitios de apuestas, casinos en línea y sitios web de lotería.</li><li><strong>Australia:</strong></li><li>Muchos bancos grandes le permiten bloquear los pagos de juego.</li><li>Pregunte a su banco cómo.</li><li><strong>En todas partes:</strong></li><li>Pregunte a su banco o a la empresa de su tarjeta qué bloqueos de apuestas ofrece.</li></ul>
+<h3 id="otros-pasos-que-sugiere-el-nhs">Otros pasos que sugiere el NHS</h3>
+<ul><li>Ponga programas de bloqueo en sus dispositivos.</li><li>Por ejemplo, Gamban.</li><li>Pague las facturas importantes el día de cobro, antes de jugar.</li><li>Por ejemplo, el alquiler o la <strong>hipoteca</strong>.</li><li>Las <strong>domiciliaciones</strong> (direct debits) o las <strong>transferencias periódicas</strong> (standing orders) pueden ayudar.</li><li>Pase más tiempo con personas que no juegan.</li><li>Hable con alguien de confianza.</li><li>No vea el juego como una forma de ganar dinero.</li></ul>
+<h2 id="afrontar-las-deudas-de-juego">Afrontar las deudas de juego</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Las deudas pueden parecer demasiado.</p>
+<p>Pero usted no está solo.</p>
+<p>Hay ayuda gratuita.</p>
+<p><strong>Intente no pedir más dinero prestado para pagar deudas de juego.</strong></p>
+<p><strong>No juegue para intentar recuperar el dinero.</strong></p>
+<ul><li>Quebec tiene un servicio gratuito de ayuda con el juego.</li><li>Advierte sobre esperar un gran premio para pagar deudas.</li><li>Dice que esta esperanza es "completamente irreal".</li><li>Perseguir las pérdidas es 1 de las señales de alarma del NHS.</li><li>Hable primero con un <strong>asesor de deudas</strong> gratuito.</li><li>Hágalo antes de pedir un préstamo nuevo o una tarjeta de crédito.</li><li>O un <strong>préstamo rápido</strong> (payday loan).</li></ul>
+<p>Pasos que ayudan:</p>
+<ul><li>☐ <strong>No ignore las deudas.</strong></li><li>Citizens Advice (Reino Unido) dice esto:</li><li>Empiece a ocuparse de ellas lo antes posible.</li><li>Un asesor de deudas puede ayudarle.</li><li>Le ayuda a elegir qué deudas atender primero.</li><li>☐ <strong>Consiga asesoramiento gratuito sobre deudas.</strong></li><li>Vea la lista más abajo.</li><li>☐ <strong>Hable con las personas o empresas a las que debe dinero.</strong></li><li>Citizens Advice dice que puede que le den más tiempo para pagar.</li><li>Esto significa su banco o la empresa a la que debe dinero.</li><li>☐ <strong>Reino Unido: compruebe si puede reclamar por un préstamo.</strong></li><li>Citizens Advice dice que puede reclamar en este caso:</li><li>Un prestamista le dejó pedir dinero prestado.</li><li>Y usted no podía permitirse devolverlo.</li><li>Por ejemplo, un préstamo o un <strong>descubierto</strong> (overdraft).</li><li>Debería reclamar si estas dos cosas son ciertas:</li><li>Usó el dinero para jugar.</li><li>El prestamista debería haber sabido que usted juega.</li><li>Por ejemplo, sus extractos bancarios mostraban juego.</li><li>¿La reclamación sale bien?</li><li>Entonces el prestamista debería quitar o devolver los cargos y los <strong>intereses</strong>.</li><li>Normalmente tendrá que devolver igualmente el dinero que pidió prestado.</li><li>☐ <strong>Tenga cuidado con los "arreglos" de deudas que cuestan dinero.</strong></li><li>La Federal Trade Commission (FTC) de EE. UU. dice esto:</li><li>Algunos servicios dicen que son <strong>sin ánimo de lucro</strong>.</li><li>Esto no garantiza que sean gratuitos o baratos.</li><li>Los programas de <strong>liquidación de deudas</strong> (debt settlement) pueden ser arriesgados.</li></ul>
+<h3 id="ayuda-gratuita-con-las-deudas">Ayuda gratuita con las deudas</h3>
+<ul><li><strong>Reino Unido:</strong></li><li>National Debtline: <strong>0808 808 4000</strong>.</li><li>StepChange: <strong>0800 138 1111</strong>.</li><li>Es un número gratuito, también desde móviles.</li><li>Las dos son organizaciones benéficas de deudas gratuitas.</li><li>En Navidad de 2026, National Debtline está cerrada.</li><li>Cierra a las 12:30 del 24 de diciembre.</li><li>Abre otra vez a las 9 a. m. del 4 de enero.</li><li><strong>Irlanda:</strong></li><li>MABS (Money Advice and Budgeting Service): <strong>0818 07 2000</strong>.</li><li>De lunes a viernes, de 9 a. m. a 8 p. m.</li><li>Es gratuito y confidencial.</li><li>No le juzga.</li><li><strong>EE. UU.:</strong></li><li>La FTC dice que busque <strong>asesoría de crédito</strong> (credit counseling) en estos lugares:</li><li>cooperativas de crédito (credit unions)</li><li>universidades</li><li>oficinas del Cooperative Extension Service</li><li>asesores financieros personales del ejército</li><li>Muchos cobran tarifas bajas.</li><li>Por eso, pregunte primero cuánto cobran.</li><li>La CFPB dice esto sobre un buen asesor de crédito:</li><li>Primero debería enviarle información gratuita.</li><li>Es información sobre sus servicios.</li><li><strong>Canadá:</strong></li><li>Un <strong>asesor de crédito</strong> (credit counsellor) puede ayudarle a hacer un plan.</li><li>La Financial Consumer Agency of Canada dice esto:</li><li>Ninguna agencia buena le cobrará por la primera reunión.</li><li>Las tarifas de otros servicios pueden ser muy diferentes.</li><li>Por eso, pregunte primero.</li><li>En Quebec, las asociaciones ACEF ayudan con presupuestos y deudas.</li><li><strong>Australia:</strong></li><li>National Debt Helpline: <strong>1800 007 007</strong>.</li><li>Es gratuita y confidencial.</li><li>De 9:30 a. m. a 4:30 p. m., de lunes a viernes.</li><li>En Victoria, Gambler's Help ofrece asesoramiento de dinero gratuito y confidencial.</li></ul>
+<h2 id="si-alguien-cercano-a-usted-juega">Si alguien cercano a usted juega</h2>
+<p><img class="er-icon" src="../easy-read-icons/family.svg" alt="" width="48" height="48"></p>
+<p>Los problemas con el juego también afectan a familiares y amigos.</p>
+<p>Es normal sentirse preocupado, enfadado o dolido.</p>
+<p>También hay apoyo para usted.</p>
+<p>No solo para la persona que juega.</p>
+<ul><li><strong>Las líneas de ayuda atienden llamadas de familiares y amigos.</strong></li><li>Por ejemplo:</li><li>la National Gambling Helpline del Reino Unido</li><li>la línea de ayuda de EE. UU. (1-800-MY-RESET)</li><li>el 1800 858 858 de Australia</li><li>Gambling Support BC</li><li><strong>Grupos de apoyo para familias:</strong></li><li><strong>Reino Unido:</strong> el NHS incluye en su lista GamAnon y GamFam.</li><li><strong>Irlanda:</strong> la Family Addiction Support Network.</li><li>Llame al <strong>042 935 5251</strong>.</li><li>Es una línea de ayuda de 24 horas.</li><li>Apoya a familias de un ser querido que juega.</li><li>O que consume drogas o alcohol.</li><li><strong>No puede inscribir a otra persona en la autoexclusión.</strong></li><li>GAMSTOP y BetStop dicen que la persona tiene que elegirlo ella misma.</li><li>Usted puede hablarle de ello.</li><li>En el Reino Unido, puede inscribirse usted mismo en GAMSTOP.</li><li>Así sus datos no se pueden usar para jugar por internet.</li><li>En Australia, puede que la persona se inscriba en BetStop.</li><li>Entonces la persona puede nombrarle a usted como persona de apoyo.</li><li><strong>Prestar dinero:</strong></li><li>La experiencia de GamCare es esta:</li><li>Prestar dinero rara vez ayuda a largo plazo.</li><li>El asesoramiento gratuito sobre deudas normalmente ayuda más.</li><li><strong>¿Tiene que pagar sus deudas?</strong></li><li>En Inglaterra, Citizens Advice dice esto:</li><li>Solo tiene que pagar las deudas que están a su nombre.</li><li>Un préstamo <strong>conjunto</strong> significa que los dos tienen que pagar.</li><li>¿Alguien pidió dinero prestado a su nombre sin su permiso?</li><li>Eso es <strong>fraude</strong>.</li><li>Dígaselo al prestamista lo antes posible.</li><li>Las reglas son diferentes en otros lugares.</li><li>Por eso, pregunte a un asesor de deudas gratuito.</li><li><strong>¿Siente miedo o se siente amenazado por la persona que juega?</strong></li><li>Citizens Advice dice que podría ser <strong>violencia doméstica</strong>.</li><li>Puede conseguir ayuda.</li><li>¿Está en peligro ahora? Llame al:</li><li><strong>Reino Unido:</strong> 999</li><li><strong>Irlanda:</strong> 112 o 999</li><li><strong>EE. UU. y Canadá:</strong> 911</li><li><strong>Australia:</strong> 000</li><li>Líneas de ayuda contra la violencia doméstica:</li><li><strong>Reino Unido:</strong> National Domestic Abuse Helpline: <strong>0808 2000 247</strong>.</li><li>Es gratuita y está abierta las 24 horas.</li><li><strong>Reino Unido:</strong> Men's Advice Line: <strong>0808 801 0327</strong>.</li><li>Es gratuita.</li><li>De lunes a viernes, de 10 a. m. a 5 p. m.</li><li><strong>Irlanda:</strong> Women's Aid: <strong>1800 341 900</strong>.</li><li>Es gratuita y está abierta las 24 horas.</li><li><strong>EE. UU.:</strong> National Domestic Violence Hotline: <strong>1-800-799-7233</strong>.</li><li>Es lo mismo que el 800-799-SAFE.</li><li>O envíe la palabra START por mensaje de texto al <strong>88788</strong>.</li><li><strong>Canadá:</strong> busque un <strong>refugio</strong> local en sheltersafe.ca.</li><li><strong>Australia:</strong> 1800RESPECT: <strong>1800 737 732</strong>.</li><li>Es gratuita.</li><li>Está abierta las 24 horas del día, los 7 días de la semana.</li></ul>
+<h2 id="lista-de-comprobaci-n">Lista de comprobación</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Guardé un número de una línea de ayuda sobre el juego en mi teléfono.</li><li>☐ Hablé con una línea de ayuda, un médico o alguien de confianza.</li><li>☐ Me inscribí en la autoexclusión.</li><li>GAMSTOP, BetStop o lo que haya donde vivo.</li><li>☐ Activé los bloqueos de apuestas en todas mis tarjetas bancarias.</li><li>☐ Organicé mis facturas para pagarlas el día de cobro.</li><li>☐ Contacté con un asesor de deudas gratuito, no con un prestamista nuevo.</li><li>☐ Le dije a mi familia dónde puede conseguir apoyo también.</li></ul>
+<h2 id="palabras-dif-ciles">Palabras difíciles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Juego:</strong> apostar dinero en juegos, deportes o suerte.</li><li><strong>CCPC:</strong> la Competition and Consumer Protection Commission de Irlanda.</li><li><strong>Confidencial:</strong> privado. Mantienen en privado lo que usted les cuenta.</li><li><strong>Deuda:</strong> dinero que usted debe.</li><li><strong>Perseguir las pérdidas:</strong> jugar más para recuperar el dinero perdido.</li><li><strong>Estrés:</strong> sentirse bajo mucha presión.</li><li><strong>Terapia (counselling):</strong> hablar de sus problemas con una persona formada.</li><li><strong>NCPG:</strong> National Council on Problem Gambling, un grupo de EE. UU.</li><li><strong>Transcripción:</strong> una copia escrita de lo que se dijo.</li><li><strong>Seguro:</strong> un plan que paga algunos gastos de salud.</li><li><strong>Derivar:</strong> enviar a alguien a un servicio.</li><li><strong>Médico de cabecera (GP):</strong> un médico de familia.</li><li><strong>Adicción:</strong> cuando no puede dejar de hacer algo que le hace daño.</li><li><strong>Autoexclusión:</strong> pedir que le bloqueen el acceso al juego.</li><li><strong>Con licencia:</strong> con permiso de la ley para hacer negocios.</li><li><strong>Automáticamente:</strong> solo, sin que usted haga nada.</li><li><strong>Poder notarial (Power of Attorney):</strong> un documento legal. Le permite actuar en nombre de otra persona.</li><li><strong>Publicidad:</strong> anuncios y ofertas.</li><li><strong>Periodo de reflexión (cooling-off):</strong> una espera antes de que ocurra un cambio.</li><li><strong>Hipoteca:</strong> un préstamo para comprar una casa.</li><li><strong>Domiciliación, transferencia periódica:</strong> formas en que su banco paga facturas por usted.</li><li><strong>Asesor de deudas:</strong> una persona que le ayuda con sus deudas.</li><li><strong>Préstamo rápido (payday loan):</strong> un préstamo corto que cuesta mucho.</li><li><strong>Descubierto (overdraft):</strong> sacar más dinero del que tiene en el banco.</li><li><strong>Intereses:</strong> dinero extra que paga además del préstamo.</li><li><strong>Sin ánimo de lucro:</strong> un grupo que no gana dinero para sus dueños. Aun así puede cobrar tarifas.</li><li><strong>Liquidación de deudas (debt settlement):</strong> un servicio de pago que ofrece reducir sus deudas.</li><li><strong>Asesoría de crédito, asesor de crédito:</strong> ayuda para planear cómo pagar las deudas.</li><li><strong>Conjunto:</strong> a su nombre y al nombre de otra persona.</li><li><strong>Fraude:</strong> un delito en el que alguien miente para conseguir dinero.</li><li><strong>Violencia doméstica:</strong> cuando una pareja, una expareja o un familiar le hace daño, le asusta o le controla.</li><li><strong>Refugio:</strong> un lugar seguro para quedarse.</li></ul>
+<h2 id="enlaces">Enlaces</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>NHS, ayuda con los problemas de juego: <a href="https://www.nhs.uk/live-well/addiction-support/gambling-addiction/" rel="noopener noreferrer">https://www.nhs.uk/live-well/addiction-support/gambling-addiction/</a></li><li>GamCare, hable con nosotros ahora (National Gambling Helpline): <a href="https://www.gamcare.org.uk/get-support/talk-to-us-now/" rel="noopener noreferrer">https://www.gamcare.org.uk/get-support/talk-to-us-now/</a></li><li>GamCare, gestionar su dinero: <a href="https://www.gamcare.org.uk/recovery-toolkit/managing-your-money/" rel="noopener noreferrer">https://www.gamcare.org.uk/recovery-toolkit/managing-your-money/</a></li><li>GamCare, ¿debería prestar dinero a alguien con un problema de juego?: <a href="https://www.gamcare.org.uk/news-and-blog/blog/should-i-lend-money-to-someone-with-a-gambling-problem/" rel="noopener noreferrer">https://www.gamcare.org.uk/news-and-blog/blog/should-i-lend-money-to-someone-with-a-gambling-problem/</a></li><li>GAMSTOP: <a href="https://www.gamstop.co.uk/" rel="noopener noreferrer">https://www.gamstop.co.uk/</a></li><li>GAMSTOP, tómese un descanso del juego: <a href="https://www.gamstop.co.uk/take-a-break" rel="noopener noreferrer">https://www.gamstop.co.uk/take-a-break</a></li><li>GAMSTOP, apoyar a un ser querido que juega: <a href="https://www.gamstop.co.uk/support-loved-one" rel="noopener noreferrer">https://www.gamstop.co.uk/support-loved-one</a></li><li>GAMSTOP, bloqueos de apuestas del banco: <a href="https://www.gamstop.co.uk/corporate/blog/bank-gambling-blocks" rel="noopener noreferrer">https://www.gamstop.co.uk/corporate/blog/bank-gambling-blocks</a></li><li>StepChange, deudas de juego: <a href="https://www.stepchange.org/debt-info/gambling-debt.aspx" rel="noopener noreferrer">https://www.stepchange.org/debt-info/gambling-debt.aspx</a></li><li>StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>National Debtline: <a href="https://www.nationaldebtline.org/" rel="noopener noreferrer">https://www.nationaldebtline.org/</a></li><li>Citizens Advice, conseguir ayuda con problemas de juego: <a href="https://www.citizensadvice.org.uk/debt-and-money/gambling-problems/get-help-with-gambling-problems/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/gambling-problems/get-help-with-gambling-problems/</a></li><li>Citizens Advice, si le preocupa el juego de otra persona: <a href="https://www.citizensadvice.org.uk/debt-and-money/gambling-problems/if-youre-worried-about-someones-gambling/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/gambling-problems/if-youre-worried-about-someones-gambling/</a></li><li>Gambling Regulatory Authority of Ireland, conseguir ayuda: <a href="https://www.grai.ie/gambling-safety/get-support/get-help" rel="noopener noreferrer">https://www.grai.ie/gambling-safety/get-support/get-help</a></li><li>CCPC (Irlanda), deudas de juego: <a href="https://www.ccpc.ie/manage-your-money/managing-debt/gambling-debt" rel="noopener noreferrer">https://www.ccpc.ie/manage-your-money/managing-debt/gambling-debt</a></li><li>NCPG, preguntas frecuentes sobre la línea de ayuda 1-800-MY-RESET: <a href="https://www.ncpgambling.org/1-800-my-reset-national-problem-gambling-helpline-faq/" rel="noopener noreferrer">https://www.ncpgambling.org/1-800-my-reset-national-problem-gambling-helpline-faq/</a></li><li>NCPG, sobre la National Problem Gambling Helpline: <a href="https://www.ncpgambling.org/help-treatment/about-the-national-problem-gambling-helpline/" rel="noopener noreferrer">https://www.ncpgambling.org/help-treatment/about-the-national-problem-gambling-helpline/</a></li><li>NCPG, declaración sobre el número de la línea de ayuda: <a href="https://www.ncpgambling.org/news/ncpg-statement-national-problem-gambling-helpline-number/" rel="noopener noreferrer">https://www.ncpgambling.org/news/ncpg-statement-national-problem-gambling-helpline-number/</a></li><li>NCPG, chat de la línea de ayuda: <a href="https://www.1800myreset.org/" rel="noopener noreferrer">https://www.1800myreset.org/</a></li><li>Council on Compulsive Gambling of New Jersey, 800-GAMBLER: <a href="https://800gambler.org/" rel="noopener noreferrer">https://800gambler.org/</a></li><li>FTC (EE. UU.), cómo salir de las deudas: <a href="https://consumer.ftc.gov/articles/how-get-out-debt" rel="noopener noreferrer">https://consumer.ftc.gov/articles/how-get-out-debt</a></li><li>CFPB (EE. UU.), ¿qué es la asesoría de crédito?: <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-credit-counseling-en-1451/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/what-is-credit-counseling-en-1451/</a></li><li>ConnexOntario: <a href="https://www.connexontario.ca/" rel="noopener noreferrer">https://www.connexontario.ca/</a></li><li>Gambling Support BC: <a href="https://www.gamblingsupportbc.ca/" rel="noopener noreferrer">https://www.gamblingsupportbc.ca/</a></li><li>Financial Consumer Agency of Canada, conseguir ayuda de un asesor de crédito: <a href="https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" rel="noopener noreferrer">https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html</a></li><li>Gambling: Help and Referral (Quebec), saldar sus deudas: <a href="https://aidejeu.ca/en/articles/clear-your-debts/" rel="noopener noreferrer">https://aidejeu.ca/en/articles/clear-your-debts/</a></li><li>BetStop (Australia): <a href="https://www.betstop.gov.au/" rel="noopener noreferrer">https://www.betstop.gov.au/</a></li><li>BetStop, qué esperar: <a href="https://www.betstop.gov.au/what-to-expect/" rel="noopener noreferrer">https://www.betstop.gov.au/what-to-expect/</a></li><li>BetStop, herramientas de apoyo: <a href="https://www.betstop.gov.au/support-tools/" rel="noopener noreferrer">https://www.betstop.gov.au/support-tools/</a></li><li>Gambling Help Online (Australia): <a href="https://www.gamblinghelponline.org.au/" rel="noopener noreferrer">https://www.gamblinghelponline.org.au/</a></li><li>Better Health Channel (Victoria), el juego y los problemas de dinero: <a href="https://www.betterhealth.vic.gov.au/health/HealthyLiving/gambling-financial-issues" rel="noopener noreferrer">https://www.betterhealth.vic.gov.au/health/HealthyLiving/gambling-financial-issues</a></li><li>National Domestic Abuse Helpline (Reino Unido): <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>Men's Advice Line (Reino Unido): <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>Women's Aid (Irlanda): <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>National Domestic Violence Hotline (EE. UU.): <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>ShelterSafe (Canadá): <a href="https://sheltersafe.ca/" rel="noopener noreferrer">https://sheltersafe.ca/</a></li><li>1800RESPECT (Australia): <a href="https://www.1800respect.org.au/" rel="noopener noreferrer">https://www.1800respect.org.au/</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EE. UU.): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canadá): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Dice: ¿su seguridad está en riesgo? Llame al 9-1-1.</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlanda), qué hacer en una emergencia por drogas (llame al 112 o al 999): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li><li>FRANK (Reino Unido), qué hacer en una emergencia (llame al 999): <a href="https://www.talktofrank.com/get-help/what-to-do-in-an-emergency" rel="noopener noreferrer">https://www.talktofrank.com/get-help/what-to-do-in-an-emergency</a></li><li>Alcohol and Drug Foundation (Australia), la naloxona salva vidas (llame al 000): <a href="https://adf.org.au/insights/naloxone-saves/" rel="noopener noreferrer">https://adf.org.au/insights/naloxone-saves/</a></li></ul>
+<h2 id="de-d-nde-viene-esta-informaci-n">De dónde viene esta información</h2>
+<p>Esta guía en Lectura Fácil usa solo datos de la guía completa.</p>
+<p>Sigue las reglas de Lectura Fácil de <strong>Inclusion Europe</strong>.</p>
+<p>Sus reglas se llaman "Information for all" (Información para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional. Esta es una versión en Lectura Fácil de: Ayuda gratuita con problemas de juego y deudas de juego</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help With Gambling Problems and Gambling Debts English version: free-help/guides/easy-read-gambling-harm-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-gambling-harm-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
