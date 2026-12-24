@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leitura Fácil: Depois de um crime: ajuda gratuita para vítimas</title>
+<meta name="description" content="Procure o serviço oficial do seu país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-pt-br.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Leitura Fácil: Depois de um crime: ajuda gratuita para vítimas">
+<meta property="og:description" content="Procure o serviço oficial do seu país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-pt-br.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leitura Fácil: Depois de um crime: ajuda gratuita para vítimas">
+<meta name="twitter:description" content="Procure o serviço oficial do seu país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pt-BR/index.html">Todas as páginas em português</a></p>
+<h1 id="leitura-f-cil-depois-de-um-crime-ajuda-gratuita-para-v-timas">Leitura Fácil: Depois de um crime: ajuda gratuita para vítimas</h1>
+<p><strong>Observação:</strong> os serviços do Reino Unido, Irlanda, EUA, Canadá e Austrália neste guia são exemplos.</p>
+<p>Procure o serviço oficial do seu país.</p>
+<h2 id="o-seu-celular-ou-computador-est-seguro">O seu celular ou computador está seguro?</h2>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="" width="48" height="48"></p>
+<p><strong>A pessoa que machucou você olha o seu celular ou computador?</strong></p>
+<p><strong>Ou ela pode olhar?</strong></p>
+<p>Então:</p>
+<ul><li>Use um celular ou computador que ela não consiga acessar.</li><li>Por exemplo, o celular de um amigo.</li><li>Ou um computador de biblioteca.</li><li>Use a <strong>navegação privada</strong>.</li><li>Apague ligações ou mensagens que ela possa ver.</li><li>Só ligue ou procure ajuda quando for seguro.</li></ul>
+<h2 id="voc-precisa-de-ajuda-agora">Você precisa de ajuda agora?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Você está em perigo?</strong></p>
+<p><strong>Ou alguém está ferido?</strong></p>
+<p><strong>Ligue para o seu número de emergência:</strong></p>
+<ul><li><strong>Reino Unido:</strong> 999</li><li><strong>Irlanda:</strong> 112 ou 999</li><li><strong>EUA e Canadá:</strong> 911</li><li><strong>Austrália:</strong> 000</li></ul>
+<p><strong>Você se sente sem esperança?</strong></p>
+<p><strong>Você tem pensamentos de tirar a própria vida?</strong></p>
+<p>Você pode conversar com alguém de graça:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans. Ligue para <strong>116 123</strong>.</li><li>É grátis.</li><li>Você pode ligar de dia ou de noite.</li><li><strong>EUA:</strong> ligue ou mande mensagem de texto para <strong>988</strong>.</li><li>Funciona 24/7 (24 horas por dia, 7 dias por semana).</li><li><strong>Canadá:</strong> ligue ou mande mensagem de texto para <strong>988</strong>.</li><li>Funciona 24 horas por dia.</li><li>Funciona todos os dias do ano.</li><li><strong>Austrália:</strong> Lifeline. Ligue para <strong>13 11 14</strong>.</li><li>Ou mande mensagem de texto para <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Você quer falar hoje sobre o que aconteceu?</strong></p>
+<ul><li><strong>Inglaterra e País de Gales:</strong> a Supportline da Victim Support.</li><li>Ligue para <strong>08 08 16 89 111</strong>.</li><li>Ou use o chat ao vivo.</li><li>Os dois funcionam 24/7.</li><li><strong>EUA:</strong> VictimConnect.</li><li>Ligue ou mande mensagem de texto para <strong>1-855-484-2846</strong>.</li><li>Funciona 24/7.</li><li><strong>Colúmbia Britânica:</strong> VictimLinkBC.</li><li>Ligue para <strong>1-800-563-0808</strong>.</li><li>Funciona de dia e de noite.</li></ul>
+<h2 id="para-que-serve-este-guia">Para que serve este guia</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Um <strong>crime</strong> pode deixar você abalado, com medo, com raiva ou sem sentir nada.</p>
+<p>Às vezes por muito tempo.</p>
+<p>Todos esses sentimentos são normais.</p>
+<p>Existe ajuda gratuita.</p>
+<p>Ela é <strong>confidencial</strong>.</p>
+<p>Alguns serviços ajudam você se você contou à polícia.</p>
+<p>Eles também ajudam você se você não contou à polícia.</p>
+<p>Este guia fala de:</p>
+<ul><li>como denunciar um crime</li><li>apoio para os seus sentimentos</li><li>programas de <strong>indenização</strong></li><li>apoio jurídico</li></ul>
+<p>É para o Reino Unido, a Irlanda, os EUA, o Canadá e a Austrália.</p>
+<p>Os serviços são diferentes em cada país.</p>
+<p>Então confira as páginas oficiais do lugar onde você mora.</p>
+<p>O crime foi um <strong>golpe</strong> ou um <strong>roubo de identidade</strong>?</p>
+<ul><li>Veja o nosso guia "Caiu num golpe ou teve a identidade roubada? O que fazer primeiro".</li></ul>
+<p>Alguém em casa está machucando você?</p>
+<ul><li>Veja o nosso guia "Como buscar ajuda com segurança se alguém em casa machuca você".</li></ul>
+<h2 id="como-denunciar-o-crime">Como denunciar o crime</h2>
+<p><img class="er-icon" src="../easy-read-icons/police.svg" alt="" width="48" height="48"></p>
+<p>Você decide se vai denunciar o crime.</p>
+<p>Alguns serviços de apoio ajudam você mesmo que você nunca denuncie.</p>
+<p><strong>A maioria dos programas de indenização exige um boletim de ocorrência.</strong></p>
+<p>Você acha que talvez queira uma indenização mais tarde?</p>
+<p>Um profissional de apoio pode ajudar você a pensar sobre isso.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Como denunciar o crime"><table><thead><tr><th scope="col">País</th><th scope="col">Emergência</th><th scope="col">Não é uma emergência</th></tr></thead><tbody><tr><td>Reino Unido</td><td><strong>999</strong> se um crime está acontecendo agora ou se alguém está em perigo agora</td><td><strong>101</strong>, ou faça a denúncia on-line com a polícia da sua região. Para dar informações sem dizer quem você é: Crimestoppers <strong>0800 555 111</strong>.</td></tr><tr><td>Irlanda</td><td><strong>999 ou 112</strong></td><td>Faça a denúncia na delegacia da Garda (polícia irlandesa) da sua região</td></tr><tr><td>EUA</td><td><strong>911</strong></td><td>A linha para casos que não são emergência da polícia da sua região</td></tr><tr><td>Canadá</td><td><strong>911</strong></td><td>A linha para casos que não são emergência da polícia da sua região</td></tr><tr><td>Austrália</td><td><strong>000</strong></td><td>A polícia do seu estado ou território</td></tr></tbody></table></div>
+<p>Dicas:</p>
+<ul><li>☐ Anote o que aconteceu, quando e onde.</li><li>Faça isso enquanto você ainda se lembra.</li><li>☐ É seguro guardar <strong>provas</strong>?</li><li><strong>Só se for seguro</strong>, guarde qualquer prova.</li><li>Por exemplo, fotos, mensagens e recibos.</li><li>Você pode deixar cópias com alguém de confiança.</li><li>☐ Você denunciou o crime?</li><li>Peça um <strong>número de referência do crime</strong>.</li><li>Guarde esse número.</li><li>Você vai precisar dele para pedidos de indenização.</li><li>Por exemplo, a <strong>CICA</strong> na Grã-Bretanha pede esse número.</li><li>☐ Guarde os recibos dos gastos causados pelo crime.</li><li>Por exemplo, custos médicos, transporte, salário perdido e consertos.</li></ul>
+<h2 id="apoio-para-os-seus-sentimentos-e-ajuda-pr-tica">Apoio para os seus sentimentos e ajuda prática</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<h3 id="inglaterra-e-pa-s-de-gales">Inglaterra e País de Gales</h3>
+<ul><li><strong>Victim Support.</strong></li><li>Supportline: <strong>08 08 16 89 111</strong>.</li><li>Ou chat ao vivo.</li><li>Funciona 24/7.</li><li>É gratuito e confidencial.</li><li>É para qualquer pessoa afetada por um crime na Inglaterra ou no País de Gales.</li></ul>
+<h3 id="esc-cia">Escócia</h3>
+<ul><li><strong>Victim Support Scotland.</strong></li><li>Ligue para <strong>0800 160 1985</strong>.</li><li>Ou use o chat on-line.</li><li>De segunda a sexta, das 8am às 8pm.</li><li>Sábado e domingo, das 10am às 4pm.</li><li><strong>Fica fechado nos dias 25, 26 e 27 de dezembro.</strong></li><li><strong>Fica fechado nos dias 1 e 2 de janeiro.</strong></li><li>É gratuito, "qualquer que seja o crime".</li></ul>
+<h3 id="irlanda-do-norte">Irlanda do Norte</h3>
+<ul><li><strong>Victim Support NI.</strong></li><li>Belfast: <strong>028 9024 3133</strong>.</li><li>Foyle: <strong>028 7137 0086</strong>.</li><li>De segunda a sexta, das 9am às 5pm.</li><li>É gratuito e confidencial.</li><li>Ajuda "quer o crime tenha sido denunciado, quer não".</li></ul>
+<h3 id="irlanda">Irlanda</h3>
+<ul><li><strong>Crime Victims Helpline.</strong></li><li>Ligue de graça para <strong>116 006</strong>.</li><li>Ou mande mensagem de texto para <strong>085 133 7711</strong>.</li><li>De segunda a quinta, das 10am às 7:30pm.</li><li>Sexta, das 10am às 5pm.</li><li>Sábado e feriados (bank holidays), das 2pm às 4pm.</li><li>Fica fechado no domingo.</li><li>Pode responder perguntas sobre o <strong>sistema de justiça criminal</strong>.</li><li>Pode orientar você para um serviço de apoio à vítima local ou especializado.</li></ul>
+<h3 id="eua">EUA</h3>
+<ul><li><strong>VictimConnect Resource Center.</strong></li><li>Ligue ou mande mensagem de texto para <strong>1-855-484-2846</strong>.</li><li>É o mesmo que 855-4VICTIM.</li><li>Ou use o chat on-line.</li><li>Funciona 24/7.</li><li>Você não precisa dizer quem você é.</li><li>É confidencial.</li><li>Oferece apoio, informação e <strong>encaminhamentos</strong>.</li><li>Isso é sobre como o crime afeta você.</li><li>O seu corpo, os seus sentimentos, questões jurídicas e dinheiro.</li><li>A VictimConnect diz o seguinte:</li><li>O apoio por telefone, mensagem de texto ou chat é só para quando você estiver seguro.</li><li>Isso quer dizer seguro contra danos físicos.</li><li>Você está em perigo agora? Ligue para 911.</li></ul>
+<h3 id="canad">Canadá</h3>
+<ul><li><strong>Colúmbia Britânica: VictimLinkBC.</strong></li><li>Ligue ou mande mensagem de texto para <strong>1-800-563-0808</strong>.</li><li>Ou mande um e-mail para 211-VictimLinkBC@uwbc.ca.</li><li>Funciona de dia e de noite, todos os dias.</li><li>A ligação é gratuita.</li><li>É confidencial.</li><li>Funciona em até 150 línguas.</li><li><strong>Outros lugares do Canadá:</strong></li><li>Entre em contato com os serviços para vítimas da sua província ou território.</li><li>Procure no <strong>Victim Services Directory</strong> (lista de serviços para vítimas) do Department of Justice Canada.</li><li>Procure pelo código postal.</li><li>Os horários são diferentes.</li><li>Cada província e território administra os seus próprios serviços para vítimas.</li><li>Eles podem funcionar na polícia, nos tribunais ou na comunidade.</li><li>Alguns programas ligados aos tribunais apoiam as vítimas durante os processos criminais.</li></ul>
+<h3 id="austr-lia">Austrália</h3>
+<ul><li><strong>Victoria: Victims of Crime Helpline.</strong></li><li>Ligue para <strong>1800 819 817</strong>.</li><li>Ou mande mensagem de texto para <strong>0427 767 891</strong>.</li><li>De segunda a sexta, das 8am às 7pm.</li><li>Fins de semana e feriados, das 8am às 5pm.</li><li><strong>Nova Gales do Sul: Victims Services, Victims Access Line.</strong></li><li>Ligue para <strong>1800 633 063</strong>.</li><li>Aboriginal Contact Line (linha para pessoas aborígenes): <strong>1800 019 123</strong>.</li><li>De segunda a sexta, das 9am às 5pm.</li><li><strong>Outros estados e territórios:</strong></li><li>Procure a página para vítimas de crime do governo do seu estado.</li><li>Os horários são diferentes.</li></ul>
+<h2 id="os-seus-direitos-como-v-tima">Os seus direitos como vítima</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<h3 id="inglaterra-e-pa-s-de-gales-o-victims-code">Inglaterra e País de Gales: o Victims' Code</h3>
+<p>O Victims' Code (código das vítimas) define <strong>padrões mínimos</strong>.</p>
+<p>As organizações têm que oferecer esses padrões às vítimas.</p>
+<p>Eles incluem o seu direito de:</p>
+<ul><li>ser compreendido</li><li>ter o crime registrado sem um atraso injustificado</li><li>ser encaminhado a serviços de apoio</li><li>receber informações sobre indenização</li><li>receber informações sobre a investigação e o processo</li><li>fazer uma <strong>Victim Personal Statement</strong> (declaração pessoal da vítima)</li><li>É uma chance de contar ao tribunal como o crime afetou você.</li><li>reclamar se você não receber os seus direitos</li></ul>
+<h3 id="outros-pa-ses">Outros países</h3>
+<ul><li>Outros países têm os seus próprios direitos das vítimas.</li><li>Pergunte quais direitos você tem.</li><li>Pergunte aos serviços de apoio deste guia.</li><li>Ou pergunte ao policial que está cuidando do seu caso.</li></ul>
+<h2 id="programas-de-indeniza-o">Programas de indenização</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Os programas de indenização são principalmente para <strong>crimes violentos</strong>.</p>
+<p>Eles podem ser demorados.</p>
+<p>Muitas vezes eles têm <strong>prazos</strong>.</p>
+<p>Então pergunte cedo.</p>
+<p>As regras são diferentes em cada país e em cada estado.</p>
+<h3 id="gr-bretanha-inglaterra-esc-cia-e-pa-s-de-gales-cica">Grã-Bretanha (Inglaterra, Escócia e País de Gales): CICA</h3>
+<p>A CICA é a Criminal Injuries Compensation Authority (autoridade de indenização por lesões causadas por crime).</p>
+<p>Ela administra o programa para crimes violentos.</p>
+<p>O crime precisa ter acontecido na Inglaterra, no País de Gales ou na Escócia.</p>
+<p><strong>Quem pode pedir?</strong></p>
+<p>Você talvez possa pedir se:</p>
+<ul><li>você foi ferido no corpo ou na mente</li><li>você foi vítima de <strong>agressão sexual</strong></li><li>um parente próximo morreu</li><li>você viu um crime acontecer com alguém que você ama</li><li>você pagou o funeral de alguém que morreu</li></ul>
+<p><strong>Importante:</strong></p>
+<ul><li>O crime precisa ser denunciado à polícia antes de você fazer o pedido.</li><li>Normalmente você precisa fazer o pedido em até <strong>2 anos</strong> depois do crime.</li><li>Você talvez possa pedir mais tarde nestes casos:</li><li>abuso sexual ou físico na infância</li><li>a sua saúde mental ou física impediu você de pedir antes</li><li>Você não precisa esperar a polícia terminar.</li><li>Nem esperar um processo no tribunal terminar.</li></ul>
+<p><strong>O que não é coberto:</strong></p>
+<ul><li>acidentes</li><li>Por exemplo, ataques de cachorro ou lesões causadas por veículos.</li><li>A não ser que a pessoa quisesse machucar você.</li></ul>
+<p><strong>Como fazer o pedido:</strong></p>
+<ul><li>Fazer o pedido é gratuito.</li><li>Você pode fazer o pedido on-line.</li><li>Você não se sente confiante para usar a internet?</li><li>A linha de ajuda da CICA pode ajudar.</li><li>Ligue para <strong>0300 003 3601</strong>.</li><li>De segunda a sexta, das 8:30am às 3pm.</li><li>Você é surdo ou tem dificuldade para falar?</li><li>Use o Relay UK: <strong>18001 0300 003 3601</strong>.</li><li>Você não precisa usar um consultor jurídico.</li><li>O GOV.UK diz o seguinte:</li><li>Se você escolher usar um, não pode pedir o reembolso desse custo.</li><li>Um amigo ou parente pode fazer o pedido por você.</li></ul>
+<p><strong>Tenha isto em mãos:</strong></p>
+<ul><li>quando e onde aconteceu</li><li>a polícia para a qual você denunciou</li><li>o seu número de referência do crime</li><li>o nome e o endereço do seu GP</li></ul>
+<h3 id="irlanda-do-norte">Irlanda do Norte</h3>
+<ul><li>A Irlanda do Norte tem os seus próprios programas de indenização por lesões causadas por crime.</li><li>A Compensation Services cuida deles.</li><li>O programa que você usa depende de quando você foi ferido.</li><li>O nidirect diz o seguinte:</li><li>Você não pode pedir o reembolso de honorários de advogado ou custos jurídicos.</li><li>Não como parte do seu pedido.</li><li>A Victim Support NI dá orientação gratuita.</li><li>Ela é <strong>independente</strong>.</li></ul>
+<h3 id="irlanda-criminal-injuries-compensation-scheme">Irlanda: Criminal Injuries Compensation Scheme</h3>
+<p>O Criminal Injuries Compensation Tribunal decide os pedidos.</p>
+<p>Ele faz parte do Department of Justice (Ministério da Justiça).</p>
+<p>É para lesões causadas por crimes violentos na Irlanda.</p>
+<p>O site EU e-Justice diz:</p>
+<ul><li>O crime precisa ser denunciado aos <strong>Gardaí</strong> sem demora.</li><li>Você precisa colaborar com a investigação.</li><li>Faça o pedido o quanto antes.</li><li>O prazo normal é de <strong>3 meses</strong> a partir de quando aconteceu.</li><li>Pedidos atrasados podem ser aceitos em casos especiais.</li><li>Você precisa explicar os seus motivos por escrito.</li><li>Isso vale até <strong>2 anos</strong> depois de ter acontecido.</li><li>Não depois disso.</li><li>As indenizações podem cobrir:</li><li>custos médicos e de cuidados que têm recibo</li><li>transporte para tratamento</li><li>salário perdido</li><li>outros gastos que você mesmo pagou</li><li>O programa não reembolsa custos jurídicos.</li><li>Talvez o <strong>agressor</strong> nunca tenha sido pego.</li><li>Ou nunca tenha sido condenado.</li><li>Você talvez ainda possa receber indenização.</li><li>Mas o crime precisa ter sido denunciado.</li><li>Contato:</li><li>Ligue para <strong>+353 1 479 0290</strong>.</li><li>Ou mande um e-mail para criminalinjuries@justice.ie.</li></ul>
+<h3 id="eua-indeniza-o-estadual-para-v-timas-de-crime">EUA: indenização estadual para vítimas de crime</h3>
+<ul><li>Cada estado tem o seu próprio programa de indenização para vítimas de crime.</li><li>Washington, D.C. e alguns territórios também têm.</li><li>O Office for Victims of Crime (<strong>OVC</strong>) ajuda a pagar esses programas.</li><li>Ele faz parte do governo nacional.</li><li>A indenização pode reembolsar a você gastos causados pelo crime, como:</li><li>atendimento médico</li><li><strong>terapia</strong> de saúde mental</li><li>renda perdida</li><li>custos de funeral ou enterro</li><li>Faça o pedido no <strong>estado onde o crime aconteceu</strong>.</li><li>Quem tem direito é diferente em cada estado.</li><li>Os prazos são diferentes em cada estado.</li><li>Então confirme com o programa do seu estado.</li><li>A VictimConnect (<strong>1-855-484-2846</strong>) pode encaminhar você.</li><li>Para o programa do seu estado.</li><li>E para ajuda local.</li></ul>
+<h3 id="canad-programas-das-prov-ncias">Canadá: programas das províncias</h3>
+<p>A ajuda financeira para vítimas depende da sua província ou território.</p>
+<p>Os programas são muito diferentes no que cobrem.</p>
+<p>O Department of Justice Canada dá estes exemplos:</p>
+<ul><li><strong>Colúmbia Britânica:</strong></li><li>Ajuda financeira para vítimas que têm direito.</li><li>Também para familiares próximos e algumas <strong>testemunhas</strong>.</li><li>Por exemplo, aconselhamento, medidas para manter você seguro e apoio de renda.</li><li><strong>Alberta:</strong></li><li>Ajuda financeira rápida para necessidades urgentes.</li><li>Por exemplo, coisas básicas de que você precisa.</li><li>Outras ajudas também.</li><li><strong>Saskatchewan:</strong></li><li>Um Victims Compensation Program (programa de indenização para vítimas).</li><li>Ele reembolsa gastos razoáveis causados por crimes violentos.</li><li><strong>Manitoba:</strong></li><li>Indenização para vítimas de alguns crimes.</li><li>Para vítimas que se feriram, passam por dificuldades ou têm gastos.</li><li><strong>Ontário:</strong></li><li>O Victim Quick Response Program+ (<strong>VQRP+</strong>).</li><li>Ele ajuda vítimas de crimes violentos que têm direito.</li><li>Por exemplo, com um lugar para ficar em uma emergência, e com aconselhamento.</li><li><strong>Outros lugares:</strong></li><li>Pergunte aos serviços para vítimas da sua província ou território.</li></ul>
+<h3 id="austr-lia-programas-dos-estados">Austrália: programas dos estados</h3>
+<p>Cada estado e território tem o seu próprio programa.</p>
+<p>Aqui estão 2 exemplos:</p>
+<ul><li><strong>Nova Gales do Sul: Victims Support Scheme.</strong></li><li>É para vítimas de crimes violentos em NSW.</li><li>Ou de <strong>escravidão moderna</strong> em NSW.</li><li>Oferece:</li><li>aconselhamento</li><li>ajuda financeira para necessidades urgentes</li><li>ajuda financeira pelo dinheiro que você perdeu</li><li>um <strong>pagamento de reconhecimento</strong></li><li>Os prazos dependem da sua situação.</li><li>Então ligue cedo para a Victims Access Line.</li><li>Ligue para <strong>1800 633 063</strong>.</li><li><strong>Victoria:</strong></li><li>Ajuda financeira para a sua recuperação depois de um crime violento em Victoria.</li><li>A Victims of Crime Helpline pode orientar você sobre isso.</li><li>Ligue para <strong>1800 819 817</strong>.</li></ul>
+<h3 id="cuidado">Cuidado</h3>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>Algumas pessoas querem uma parte da sua indenização em troca de "ajuda".</li><li>Tenha cuidado com elas.</li><li>Na Grã-Bretanha, você não precisa de advogado para fazer um pedido à CICA.</li><li>E você não pode pedir o reembolso dos custos jurídicos.</li><li>Os serviços gratuitos de apoio à vítima podem ajudar você com os formulários.</li></ul>
+<h2 id="ajuda-jur-dica-gratuita">Ajuda jurídica gratuita</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="" width="48" height="48"></p>
+<h3 id="reino-unido">Reino Unido</h3>
+<ul><li>Você tem problemas jurídicos causados pelo crime?</li><li>Veja o nosso guia "Como encontrar ajuda jurídica gratuita".</li><li><strong>Irlanda do Norte:</strong> a Victim Support NI dá orientação gratuita.</li><li>É orientação sobre pedidos de indenização.</li><li>Ela é independente.</li></ul>
+<h3 id="irlanda">Irlanda</h3>
+<ul><li>O Legal Aid Board pode dar orientação jurídica a pessoas que denunciam:</li><li><strong>estupro</strong></li><li>alguns outros crimes sexuais</li><li>Isso vale quando há um <strong>processo</strong>.</li><li>A lei irlandesa diz que o Board "deverá conceder orientação jurídica" nesses casos.</li><li>A lei é o Civil Legal Aid Act 1995, section 26(3A).</li><li>Ela diz que isso vale "não obstante qualquer outra disposição" da lei.</li><li>O acusado fala no tribunal sobre a sua vida sexual passada?</li><li>Então a <strong>assistência jurídica</strong> está disponível.</li><li>Isso quer dizer um advogado pelo Legal Aid Board.</li><li>Entre em contato com o Law Centre da sua região.</li><li>Ou ligue para <strong>0818 615 200</strong>.</li><li>De segunda a sexta, das 9am às 5pm.</li><li>Peça que eles verifiquem se há algum custo para você.</li></ul>
+<h3 id="eua">EUA</h3>
+<ul><li>A Legal Services Corporation (<strong>LSC</strong>) paga assistência jurídica gratuita na área civil.</li><li>Isso é para pessoas de baixa renda.</li><li>Use a ferramenta de busca da LSC.</li><li>Encontre o escritório de assistência jurídica da sua região.</li><li>A VictimConnect também pode encaminhar você para ajuda jurídica.</li></ul>
+<h3 id="canad-e-austr-lia">Canadá e Austrália</h3>
+<ul><li>Pergunte aos serviços para vítimas da sua província, território ou estado.</li><li>Pergunte sobre ajuda jurídica.</li><li>Pergunte sobre apoio no tribunal.</li></ul>
+<h2 id="como-cuidar-de-voc">Como cuidar de você</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Muitas pessoas sentem isto depois de um crime:</p>
+<ul><li>dificuldade para dormir</li><li>sentir-se em alerta o tempo todo</li><li>pensar no que aconteceu de novo e de novo</li></ul>
+<p>Conversar com um serviço de apoio pode ajudar.</p>
+<p>Pode ajudar mesmo semanas ou meses depois.</p>
+<p>As coisas estão difíceis para você?</p>
+<ul><li>Conte ao seu GP ou médico.</li><li>Isso é muito importante se você foi ferido.</li></ul>
+<p>O crime aconteceu em casa?</p>
+<p>Ou alguém que você conhece fez isso?</p>
+<ul><li>Planeje a sua segurança primeiro.</li><li>Veja as dicas sobre celular e computador no começo deste guia.</li></ul>
+<p>Familiares e amigos também podem ser afetados.</p>
+<p>Muitos dos serviços deste guia também apoiam essas pessoas.</p>
+<h2 id="lista-de-verifica-o">Lista de verificação</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Estou seguro agora.</li><li>Ou liguei para o número de emergência.</li><li>☐ Decidi se quero denunciar o crime.</li><li>☐ Guardei o meu número de referência do crime.</li><li>☐ Anotei o que aconteceu.</li><li>☐ Guardei provas e recibos, se era seguro.</li><li>☐ Entrei em contato com um serviço de apoio à vítima.</li><li>☐ Verifiquei se posso pedir indenização.</li><li>E verifiquei o prazo.</li><li>☐ Perguntei sobre ajuda jurídica gratuita, se eu preciso.</li><li>☐ Salvei o número de uma linha de crise no meu celular.</li></ul>
+<h2 id="palavras-dif-ceis">Palavras difíceis</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Navegação privada:</strong> usar a internet sem salvar o que você viu.</li><li><strong>Crime:</strong> algo que é contra a lei.</li><li><strong>Confidencial:</strong> privado. Eles mantêm em segredo o que você conta.</li><li><strong>Indenização:</strong> dinheiro pago a você por causa de uma lesão ou de uma perda.</li><li><strong>Golpe:</strong> uma armação para pegar o seu dinheiro.</li><li><strong>Roubo de identidade:</strong> quando alguém usa os seus dados para fingir que é você.</li><li><strong>Provas:</strong> coisas que mostram o que aconteceu.</li><li><strong>Número de referência do crime:</strong> o número que a polícia dá à sua denúncia.</li><li><strong>CICA:</strong> a Criminal Injuries Compensation Authority na Grã-Bretanha.</li><li><strong>Sistema de justiça criminal:</strong> a polícia, os tribunais e as prisões.</li><li><strong>Encaminhamento, encaminhar:</strong> mandar alguém para um serviço que pode ajudar.</li><li><strong>Victim Personal Statement:</strong> você conta ao tribunal como o crime afetou você.</li><li><strong>Crime violento:</strong> um crime em que alguém machuca ou ataca uma pessoa.</li><li><strong>Prazo:</strong> a última data em que você pode fazer o pedido.</li><li><strong>Agressão sexual:</strong> toque sexual sem o seu consentimento.</li><li><strong>GP:</strong> um médico de família.</li><li><strong>Gardaí:</strong> a polícia da Irlanda.</li><li><strong>Padrões mínimos:</strong> o mínimo que tem que ser feito.</li><li><strong>Independente:</strong> que não é controlado por outro grupo.</li><li><strong>Agressor:</strong> a pessoa que cometeu o crime.</li><li><strong>OVC:</strong> o Office for Victims of Crime nos EUA.</li><li><strong>Terapia, aconselhamento:</strong> conversar com uma pessoa treinada sobre os seus problemas.</li><li><strong>Testemunha:</strong> uma pessoa que viu o que aconteceu.</li><li><strong>VQRP+:</strong> o Victim Quick Response Program+ em Ontário.</li><li><strong>Escravidão moderna:</strong> obrigar uma pessoa a trabalhar, ou controlar a vida dela.</li><li><strong>Pagamento de reconhecimento:</strong> um pagamento que reconhece o mal que fizeram a você.</li><li><strong>Estupro:</strong> sexo forçado sem o seu consentimento.</li><li><strong>Processo:</strong> um caso no tribunal contra uma pessoa acusada de um crime.</li><li><strong>Assistência jurídica:</strong> ajuda gratuita ou barata de um advogado.</li><li><strong>LSC:</strong> a Legal Services Corporation nos EUA.</li></ul>
+<h2 id="links">Links</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Victim Support (Inglaterra e País de Gales), Receba ajuda: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/</a></li><li>Victim Support, Apoio perto de você: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/</a></li><li>Victim Support Scotland: <a href="https://victimsupport.scot/" rel="noopener noreferrer">https://victimsupport.scot/</a></li><li>Victim Support NI: <a href="https://www.victimsupportni.com/" rel="noopener noreferrer">https://www.victimsupportni.com/</a></li><li>Victim Support NI, Fale conosco: <a href="https://www.victimsupportni.com/about-us/contact-us/" rel="noopener noreferrer">https://www.victimsupportni.com/about-us/contact-us/</a></li><li>GOV.UK, Entre em contato com a polícia: <a href="https://www.gov.uk/contact-police" rel="noopener noreferrer">https://www.gov.uk/contact-police</a></li><li>Crimestoppers: <a href="https://crimestoppers-uk.org/" rel="noopener noreferrer">https://crimestoppers-uk.org/</a></li><li>GOV.UK, Código de Conduta para Vítimas de Crime: <a href="https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime" rel="noopener noreferrer">https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime</a></li><li>GOV.UK, Peça indenização se você foi vítima de um crime violento: <a href="https://www.gov.uk/claim-compensation-criminal-injury" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury</a></li><li>GOV.UK, Indenização por lesões causadas por crime, Quem tem direito: <a href="https://www.gov.uk/claim-compensation-criminal-injury/eligibility" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/eligibility</a></li><li>GOV.UK, Indenização por lesões causadas por crime, Faça um pedido: <a href="https://www.gov.uk/claim-compensation-criminal-injury/make-claim" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/make-claim</a></li><li>nidirect, Pedidos por lesões causadas por crime sofridas a partir de abril de 2009: <a href="https://nidirect.gov.uk/node/5081" rel="noopener noreferrer">https://nidirect.gov.uk/node/5081</a></li><li>Crime Victims Helpline (Irlanda): <a href="https://www.crimevictimshelpline.ie/" rel="noopener noreferrer">https://www.crimevictimshelpline.ie/</a></li><li>Portal Europeu de e-Justice, Indenização na Irlanda: <a href="https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en" rel="noopener noreferrer">https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en</a></li><li>Civil Legal Aid Act 1995, section 26 (versão revisada, Law Reform Commission): <a href="https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html" rel="noopener noreferrer">https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html</a></li><li>Legal Aid Board (Irlanda), Estupro e violência sexual: <a href="https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/" rel="noopener noreferrer">https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/</a></li><li>VictimConnect Resource Center (EUA): <a href="https://victimconnect.org/" rel="noopener noreferrer">https://victimconnect.org/</a></li><li>Office for Victims of Crime (EUA), Indenização para vítimas: <a href="https://ovc.ojp.gov/topics/victim-compensation" rel="noopener noreferrer">https://ovc.ojp.gov/topics/victim-compensation</a></li><li>National Association of Crime Victim Compensation Boards (EUA): <a href="https://nacvcb.org/" rel="noopener noreferrer">https://nacvcb.org/</a></li><li>Legal Services Corporation (EUA), Receba ajuda jurídica: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>Department of Justice Canada, Victim Services Directory: <a href="https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html</a></li><li>Department of Justice Canada, Serviços para vítimas nas províncias e territórios: <a href="https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html</a></li><li>Governo da Colúmbia Britânica, VictimLinkBC: <a href="https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc</a></li><li>Victims of Crime (Victoria, Austrália): <a href="https://www.victimsofcrime.vic.gov.au/" rel="noopener noreferrer">https://www.victimsofcrime.vic.gov.au/</a></li><li>Governo de NSW, Serviços de apoio para vítimas e testemunhas de crime: <a href="https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime" rel="noopener noreferrer">https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EUA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canadá): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>O site diz: a sua segurança está em risco? Ligue para 9-1-1.</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>O site diz: há uma vida em perigo? Ligue para 000.</li></ul>
+<h2 id="de-onde-vem-esta-informa-o">De onde vem esta informação</h2>
+<p>Este guia em Leitura Fácil usa só fatos do guia completo.</p>
+<p>Ele segue as regras de Leitura Fácil da <strong>Inclusion Europe</strong>.</p>
+<p>As regras deles se chamam "Information for all" (Informação para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Livre para compartilhar (CC0). Criado por IA (Claude) a pedido de Mick Paja. Informação geral, não é aconselhamento profissional. Esta é uma versão em Leitura Fácil de: Depois de um crime: ajuda gratuita para vítimas</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: After a Crime: Free Help for Victims English version: free-help/guides/easy-read-after-a-crime-victims-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-after-a-crime-victims-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pt-BR/index.html">Todas as páginas em português</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>आसान भाषा: अपराध के बाद: पीड़ितों के लिए मुफ़्त मदद</title>
+<meta name="description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-hi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="आसान भाषा: अपराध के बाद: पीड़ितों के लिए मुफ़्त मदद">
+<meta property="og:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-hi.html">
+<meta property="og:locale" content="hi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="आसान भाषा: अपराध के बाद: पीड़ितों के लिए मुफ़्त मदद">
+<meta name="twitter:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/hi/index.html">हिन्दी में सभी पन्ने</a></p>
+<h1 id="">आसान भाषा: अपराध के बाद: पीड़ितों के लिए मुफ़्त मदद</h1>
+<p><strong>नोट:</strong> इस गाइड में ब्रिटेन, आयरलैंड, अमेरिका, कनाडा और ऑस्ट्रेलिया की सेवाएँ सिर्फ़ उदाहरण हैं।</p>
+<p>अपने देश की आधिकारिक सेवा ढूँढें।</p>
+<h2 id="">क्या आपका फ़ोन या कंप्यूटर सुरक्षित है?</h2>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="" width="48" height="48"></p>
+<p><strong>क्या आपको चोट पहुँचाने वाला व्यक्ति आपका फ़ोन या कंप्यूटर चेक करता है?</strong></p>
+<p><strong>या क्या वह इसे चेक कर सकता है?</strong></p>
+<p>तो:</p>
+<ul><li>ऐसा फ़ोन या कंप्यूटर इस्तेमाल करें, जिस तक वह व्यक्ति नहीं पहुँच सकता।</li><li>जैसे, किसी दोस्त का फ़ोन।</li><li>या लाइब्रेरी का कोई कंप्यूटर।</li><li><strong>प्राइवेट ब्राउज़िंग</strong> का इस्तेमाल करें।</li><li>ऐसी कॉल या मैसेज डिलीट करें, जिन्हें वह व्यक्ति देख सकता है।</li><li>सिर्फ़ तभी कॉल करें या मदद ढूँढें, जब ऐसा करना सुरक्षित हो।</li></ul>
+<h2 id="">क्या आपको अभी मदद चाहिए?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>क्या आप ख़तरे में हैं?</strong></p>
+<p><strong>या किसी को चोट लगी है?</strong></p>
+<p><strong>अपना आपातकालीन नंबर मिलाएँ:</strong></p>
+<ul><li><strong>ब्रिटेन:</strong> 999</li><li><strong>आयरलैंड:</strong> 112 या 999</li><li><strong>अमेरिका और कनाडा:</strong> 911</li><li><strong>ऑस्ट्रेलिया:</strong> 000</li></ul>
+<p><strong>क्या आपको कोई उम्मीद नहीं दिखती?</strong></p>
+<p><strong>क्या आपको अपनी जान लेने के विचार आ रहे हैं?</strong></p>
+<p>आप मुफ़्त में किसी से बात कर सकते हैं:</p>
+<ul><li><strong>ब्रिटेन और आयरलैंड:</strong> Samaritans. <strong>116 123</strong> पर कॉल करें।</li><li>यह मुफ़्त है।</li><li>आप दिन हो या रात, कॉल कर सकते हैं।</li><li><strong>अमेरिका:</strong> <strong>988</strong> पर कॉल या टेक्स्ट करें।</li><li>यह 24/7 खुली है।</li><li><strong>कनाडा:</strong> <strong>988</strong> पर कॉल या टेक्स्ट करें।</li><li>यह दिन के 24 घंटे खुली है।</li><li>यह साल के हर दिन खुली है।</li><li><strong>ऑस्ट्रेलिया:</strong> Lifeline. <strong>13 11 14</strong> पर कॉल करें।</li><li>या <strong>0477 13 11 14</strong> पर टेक्स्ट करें।</li></ul>
+<p><strong>क्या आप आज जो हुआ, उसके बारे में बात करना चाहते हैं?</strong></p>
+<ul><li><strong>इंग्लैंड और वेल्स:</strong> Victim Support की Supportline.</li><li><strong>08 08 16 89 111</strong> पर कॉल करें।</li><li>या लाइव चैट का इस्तेमाल करें।</li><li>दोनों 24/7 खुले हैं।</li><li><strong>अमेरिका:</strong> VictimConnect.</li><li><strong>1-855-484-2846</strong> पर कॉल या टेक्स्ट करें।</li><li>यह 24/7 खुली है।</li><li><strong>ब्रिटिश कोलंबिया:</strong> VictimLinkBC.</li><li><strong>1-800-563-0808</strong> पर कॉल करें।</li><li>यह दिन-रात खुली है।</li></ul>
+<h2 id="">यह गाइड किसलिए है</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>कोई <strong>अपराध</strong> आपको हिला सकता है, डरा सकता है, गुस्सा दिला सकता है या सुन्न कर सकता है।</p>
+<p>कभी-कभी लंबे समय तक।</p>
+<p>ये सभी भावनाएँ सामान्य हैं।</p>
+<p>मुफ़्त मदद मौजूद है।</p>
+<p>यह <strong>गोपनीय</strong> है।</p>
+<p>कुछ सेवाएँ आपकी मदद करती हैं, अगर आपने पुलिस को बताया है।</p>
+<p>वे आपकी मदद तब भी करती हैं, अगर आपने पुलिस को नहीं बताया है।</p>
+<p>यह गाइड इनके बारे में है:</p>
+<ul><li>अपराध की रिपोर्ट करना</li><li>आपकी भावनाओं के लिए सहायता</li><li><strong>मुआवज़ा</strong> योजनाएँ</li><li>क़ानूनी सहायता</li></ul>
+<p>यह ब्रिटेन, आयरलैंड, अमेरिका, कनाडा और ऑस्ट्रेलिया के लिए है।</p>
+<p>हर देश में सेवाएँ अलग होती हैं।</p>
+<p>इसलिए आप जहाँ रहते हैं, वहाँ के आधिकारिक पेज देखें।</p>
+<p>क्या अपराध कोई <strong>धोखाधड़ी</strong> या <strong>पहचान की चोरी</strong> था?</p>
+<ul><li>हमारी गाइड "धोखा हुआ है या पहचान चोरी हो गई है? सबसे पहले क्या करें" देखें।</li></ul>
+<p>क्या घर पर कोई आपको चोट पहुँचा रहा है?</p>
+<ul><li>हमारी गाइड "अगर घर पर कोई आपको चोट पहुँचाए, तो सुरक्षित तरीके से मदद पाएँ" देखें।</li></ul>
+<h2 id="">अपराध की रिपोर्ट करना</h2>
+<p><img class="er-icon" src="../easy-read-icons/police.svg" alt="" width="48" height="48"></p>
+<p>आप तय करते हैं कि आप अपराध की रिपोर्ट करेंगे या नहीं।</p>
+<p>कुछ सहायता सेवाएँ आपकी मदद करती हैं, भले ही आप कभी रिपोर्ट न करें।</p>
+<p><strong>ज़्यादातर मुआवज़ा योजनाओं के लिए पुलिस रिपोर्ट ज़रूरी है।</strong></p>
+<p>क्या आपको लगता है कि आप बाद में शायद मुआवज़ा चाहेंगे?</p>
+<p>कोई सहायता कार्यकर्ता इस पर सोचने में आपकी मदद कर सकता है।</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="अपराध की रिपोर्ट करना"><table><thead><tr><th scope="col">देश</th><th scope="col">आपातकाल</th><th scope="col">आपातकाल नहीं</th></tr></thead><tbody><tr><td>ब्रिटेन</td><td><strong>999</strong>, अगर अभी कोई अपराध हो रहा है या कोई अभी ख़तरे में है</td><td><strong>101</strong>, या अपनी पुलिस फ़ोर्स के साथ ऑनलाइन रिपोर्ट करें। अपना नाम बताए बिना जानकारी देने के लिए: Crimestoppers <strong>0800 555 111</strong>.</td></tr><tr><td>आयरलैंड</td><td><strong>999 या 112</strong></td><td>अपने स्थानीय Garda स्टेशन पर रिपोर्ट करें</td></tr><tr><td>अमेरिका</td><td><strong>911</strong></td><td>आपके स्थानीय पुलिस विभाग की गैर-आपातकालीन लाइन</td></tr><tr><td>कनाडा</td><td><strong>911</strong></td><td>आपकी स्थानीय पुलिस की गैर-आपातकालीन लाइन</td></tr><tr><td>ऑस्ट्रेलिया</td><td><strong>000</strong></td><td>आपके राज्य या टेरिटरी की पुलिस</td></tr></tbody></table></div>
+<p>सुझाव:</p>
+<ul><li>☐ लिखें कि क्या हुआ, कब हुआ और कहाँ हुआ।</li><li>यह तब करें, जब आपको अभी भी याद हो।</li><li>☐ क्या <strong>सबूत</strong> रखना सुरक्षित है?</li><li><strong>सिर्फ़ अगर यह सुरक्षित है</strong>, तो कोई भी सबूत रखें।</li><li>जैसे, फ़ोटो, मैसेज और रसीदें।</li><li>आप चाहें तो कॉपियाँ किसी भरोसेमंद व्यक्ति के पास रख सकते हैं।</li><li>☐ क्या आपने अपराध की रिपोर्ट की?</li><li><strong>अपराध संदर्भ नंबर</strong> (crime reference number) माँगें।</li><li>इसे संभालकर रखें।</li><li>मुआवज़े के दावों के लिए आपको इसकी ज़रूरत होगी।</li><li>जैसे, ग्रेट ब्रिटेन में <strong>CICA</strong> इसे माँगता है।</li><li>☐ अपराध की वजह से हुए ख़र्चों की रसीदें रखें।</li><li>जैसे, मेडिकल ख़र्च, आना-जाना, खोई हुई तनख़्वाह और मरम्मत।</li></ul>
+<h2 id="">आपकी भावनाओं के लिए सहायता और व्यावहारिक मदद</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<h3 id="">इंग्लैंड और वेल्स</h3>
+<ul><li><strong>Victim Support.</strong></li><li>Supportline: <strong>08 08 16 89 111</strong>.</li><li>या लाइव चैट।</li><li>यह 24/7 खुली है।</li><li>यह मुफ़्त और गोपनीय है।</li><li>यह इंग्लैंड या वेल्स में अपराध से प्रभावित किसी भी व्यक्ति के लिए है।</li></ul>
+<h3 id="">स्कॉटलैंड</h3>
+<ul><li><strong>Victim Support Scotland.</strong></li><li><strong>0800 160 1985</strong> पर कॉल करें।</li><li>या वेब चैट का इस्तेमाल करें।</li><li>सोमवार से शुक्रवार, 8am से 8pm.</li><li>शनिवार और रविवार, 10am से 4pm.</li><li><strong>यह 25, 26 और 27 December को बंद रहती है।</strong></li><li><strong>यह 1 और 2 January को बंद रहती है।</strong></li><li>यह मुफ़्त है, "अपराध चाहे जो भी हो"।</li></ul>
+<h3 id="">उत्तरी आयरलैंड</h3>
+<ul><li><strong>Victim Support NI.</strong></li><li>Belfast: <strong>028 9024 3133</strong>.</li><li>Foyle: <strong>028 7137 0086</strong>.</li><li>सोमवार से शुक्रवार, 9am से 5pm.</li><li>यह मुफ़्त और गोपनीय है।</li><li>यह मदद करती है, "चाहे अपराध की रिपोर्ट हुई हो या नहीं"।</li></ul>
+<h3 id="">आयरलैंड</h3>
+<ul><li><strong>Crime Victims Helpline.</strong></li><li><strong>116 006</strong> पर मुफ़्त कॉल करें।</li><li>या <strong>085 133 7711</strong> पर टेक्स्ट करें।</li><li>सोमवार से गुरुवार, 10am से 7:30pm.</li><li>शुक्रवार, 10am से 5pm.</li><li>शनिवार और बैंक की छुट्टियों पर, 2pm से 4pm.</li><li>यह रविवार को बंद रहती है।</li><li>यह <strong>आपराधिक न्याय व्यवस्था</strong> के बारे में सवालों के जवाब दे सकती है।</li><li>यह आपको स्थानीय या ख़ास पीड़ित सहायता तक पहुँचा सकती है।</li></ul>
+<h3 id="">अमेरिका</h3>
+<ul><li><strong>VictimConnect Resource Center.</strong></li><li><strong>1-855-484-2846</strong> पर कॉल या टेक्स्ट करें।</li><li>यह वही नंबर है जो 855-4VICTIM है।</li><li>या ऑनलाइन चैट का इस्तेमाल करें।</li><li>यह 24/7 खुली है।</li><li>आपको यह बताना ज़रूरी नहीं है कि आप कौन हैं।</li><li>यह गोपनीय है।</li><li>यह सहायता, जानकारी और <strong>रेफ़रल</strong> देती है।</li><li>यह इस बारे में है कि अपराध का आप पर क्या असर होता है।</li><li>आपके शरीर, भावनाओं, क़ानूनी मामलों और पैसे पर।</li><li>VictimConnect यह कहती है:</li><li>फ़ोन, टेक्स्ट या चैट सहायता सिर्फ़ तब के लिए है, जब आप सुरक्षित हों।</li><li>इसका मतलब है, शारीरिक नुकसान से सुरक्षित।</li><li>क्या आप अभी ख़तरे में हैं? 911 पर कॉल करें।</li></ul>
+<h3 id="">कनाडा</h3>
+<ul><li><strong>ब्रिटिश कोलंबिया: VictimLinkBC.</strong></li><li><strong>1-800-563-0808</strong> पर कॉल या टेक्स्ट करें।</li><li>या 211-VictimLinkBC@uwbc.ca पर ईमेल करें।</li><li>यह हर दिन, दिन-रात खुली है।</li><li>कॉल मुफ़्त है।</li><li>यह गोपनीय है।</li><li>यह 150 तक भाषाओं में काम करती है।</li><li><strong>कनाडा की दूसरी जगहें:</strong></li><li>अपने प्रांत या टेरिटरी की पीड़ित सेवाओं से संपर्क करें।</li><li>Department of Justice Canada की <strong>Victim Services Directory</strong> में खोजें।</li><li>पोस्टल कोड से खोजें।</li><li>खुलने का समय अलग-अलग होता है।</li><li>हर प्रांत और टेरिटरी अपनी पीड़ित सेवाएँ खुद चलाता है।</li><li>ये पुलिस में, अदालतों में या समुदाय में हो सकती हैं।</li><li>अदालतों में कुछ कार्यक्रम आपराधिक अदालती मामलों के दौरान पीड़ितों की सहायता करते हैं।</li></ul>
+<h3 id="">ऑस्ट्रेलिया</h3>
+<ul><li><strong>विक्टोरिया: Victims of Crime Helpline.</strong></li><li><strong>1800 819 817</strong> पर कॉल करें।</li><li>या <strong>0427 767 891</strong> पर टेक्स्ट करें।</li><li>सोमवार से शुक्रवार, 8am से 7pm.</li><li>वीकेंड और सरकारी छुट्टियों पर, 8am से 5pm.</li><li><strong>न्यू साउथ वेल्स: Victims Services, Victims Access Line.</strong></li><li><strong>1800 633 063</strong> पर कॉल करें।</li><li>Aboriginal Contact Line: <strong>1800 019 123</strong>.</li><li>सोमवार से शुक्रवार, 9am से 5pm.</li><li><strong>दूसरे राज्य और टेरिटरी:</strong></li><li>अपनी राज्य सरकार का अपराध पीड़ितों वाला पेज देखें।</li><li>खुलने का समय अलग-अलग होता है।</li></ul>
+<h2 id="">पीड़ित के रूप में आपके अधिकार</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<h3 id="victims-code">इंग्लैंड और वेल्स: Victims' Code</h3>
+<p>Victims' Code (पीड़ितों की संहिता) <strong>न्यूनतम मानक</strong> तय करता है।</p>
+<p>संगठनों को ये पीड़ितों को देने ही होंगे।</p>
+<p>इनमें आपके ये अधिकार शामिल हैं:</p>
+<ul><li>आपकी बात समझी जाए</li><li>अपराध बिना किसी अनुचित देरी के दर्ज किया जाए</li><li>आपको सहायता सेवाओं के पास भेजा जाए</li><li>मुआवज़े के बारे में जानकारी मिले</li><li>जाँच और मामले के बारे में जानकारी मिले</li><li><strong>Victim Personal Statement</strong> (पीड़ित का निजी बयान) दें</li><li>यह अदालत को यह बताने का मौका है कि अपराध का आप पर क्या असर हुआ।</li><li>अगर आपको आपके अधिकार नहीं मिलते, तो शिकायत करें</li></ul>
+<h3 id="">दूसरे देश</h3>
+<ul><li>दूसरे देशों में पीड़ितों के अपने अधिकार हैं।</li><li>पूछें कि आपके क्या अधिकार हैं।</li><li>इस गाइड की सहायता सेवाओं से पूछें।</li><li>या आपके मामले पर काम कर रहे पुलिस अधिकारी से पूछें।</li></ul>
+<h2 id="">मुआवज़ा योजनाएँ</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>मुआवज़ा योजनाएँ ज़्यादातर <strong>हिंसक अपराध</strong> के लिए होती हैं।</p>
+<p>इनमें समय लग सकता है।</p>
+<p>इनकी अक्सर <strong>समय-सीमाएँ</strong> होती हैं।</p>
+<p>इसलिए जल्दी पूछें।</p>
+<p>हर देश और राज्य में नियम अलग होते हैं।</p>
+<h3 id="cica">ग्रेट ब्रिटेन (इंग्लैंड, स्कॉटलैंड और वेल्स): CICA</h3>
+<p>CICA का मतलब Criminal Injuries Compensation Authority है।</p>
+<p>यह हिंसक अपराधों के लिए योजना चलाती है।</p>
+<p>ज़रूरी है कि अपराध इंग्लैंड, वेल्स या स्कॉटलैंड में हुआ हो।</p>
+<p><strong>कौन दावा कर सकता है?</strong></p>
+<p>आप शायद दावा कर सकते हैं, अगर:</p>
+<ul><li>आपको शरीर या मन में चोट पहुँची</li><li>आप <strong>यौन हमले</strong> के शिकार हुए</li><li>आपके किसी करीबी रिश्तेदार की मृत्यु हुई</li><li>आपने किसी प्रियजन के साथ अपराध होते देखा</li><li>आपने मरने वाले किसी व्यक्ति के अंतिम संस्कार का ख़र्च दिया</li></ul>
+<p><strong>ज़रूरी बातें:</strong></p>
+<ul><li>आवेदन करने से पहले अपराध की पुलिस को रिपोर्ट होनी ज़रूरी है।</li><li>आमतौर पर आपको अपराध के <strong>2 साल</strong> के भीतर आवेदन करना होता है।</li><li>इन मामलों में आप शायद बाद में भी दावा कर सकते हैं:</li><li>बचपन का यौन या शारीरिक शोषण</li><li>आपके मानसिक या शारीरिक स्वास्थ्य ने आपको पहले दावा करने से रोका</li><li>आपको पुलिस का काम ख़त्म होने का इंतज़ार करने की ज़रूरत नहीं है।</li><li>न ही किसी अदालती मामले के ख़त्म होने का।</li></ul>
+<p><strong>इसमें शामिल नहीं:</strong></p>
+<ul><li>दुर्घटनाएँ</li><li>जैसे, कुत्ते के हमले या गाड़ियों से लगी चोटें।</li><li>जब तक उस व्यक्ति ने आपको जानबूझकर चोट न पहुँचाई हो।</li></ul>
+<p><strong>आवेदन कैसे करें:</strong></p>
+<ul><li>आवेदन करना मुफ़्त है।</li><li>आप ऑनलाइन आवेदन कर सकते हैं।</li><li>क्या आपको ऑनलाइन काम करने में भरोसा नहीं है?</li><li>CICA की हेल्पलाइन मदद कर सकती है।</li><li><strong>0300 003 3601</strong> पर कॉल करें।</li><li>सोमवार से शुक्रवार, 8:30am से 3pm.</li><li>क्या आप सुन नहीं सकते या आपको बोलने में मुश्किल होती है?</li><li>Relay UK का इस्तेमाल करें: <strong>18001 0300 003 3601</strong>.</li><li>आपके लिए किसी क़ानूनी सलाहकार की मदद लेना ज़रूरी नहीं है।</li><li>GOV.UK यह कहता है:</li><li>अगर आप किसी को रखना चुनते हैं, तो आप उसका ख़र्च वापस नहीं माँग सकते।</li><li>कोई दोस्त या रिश्तेदार आपकी ओर से आवेदन कर सकता है।</li></ul>
+<p><strong>यह तैयार रखें:</strong></p>
+<ul><li>यह कब और कहाँ हुआ</li><li>वह पुलिस फ़ोर्स, जिसे आपने रिपोर्ट की</li><li>आपका अपराध संदर्भ नंबर</li><li>आपके GP का नाम और पता</li></ul>
+<h3 id="">उत्तरी आयरलैंड</h3>
+<ul><li>उत्तरी आयरलैंड की आपराधिक चोटों के लिए मुआवज़े की अपनी योजनाएँ हैं।</li><li>Compensation Services इन्हें सँभालती है।</li><li>आप कौन-सी योजना इस्तेमाल करेंगे, यह इस पर निर्भर करता है कि आपको चोट कब लगी।</li><li>nidirect यह कहता है:</li><li>आप सॉलिसिटर (वकील) या क़ानूनी फ़ीस वापस नहीं माँग सकते।</li><li>अपने दावे के हिस्से के रूप में नहीं।</li><li>Victim Support NI मुफ़्त सलाह देती है।</li><li>यह <strong>स्वतंत्र</strong> है।</li></ul>
+<h3 id="criminal-injuries-compensation-scheme">आयरलैंड: Criminal Injuries Compensation Scheme</h3>
+<p>Criminal Injuries Compensation Tribunal दावों पर फ़ैसला करता है।</p>
+<p>यह Department of Justice का हिस्सा है।</p>
+<p>यह आयरलैंड में हिंसक अपराध से लगी चोटों के लिए है।</p>
+<p>EU e-Justice वेबसाइट कहती है:</p>
+<ul><li>अपराध की रिपोर्ट बिना देरी के <strong>Gardaí</strong> को होनी ज़रूरी है।</li><li>आपको जाँच में मदद करनी होगी।</li><li>जितनी जल्दी हो सके, आवेदन करें।</li><li>आम सीमा घटना के समय से <strong>3 महीने</strong> है।</li><li>ख़ास मामलों में देर से किए गए आवेदन स्वीकार किए जा सकते हैं।</li><li>आपको अपने कारण लिखकर देने होंगे।</li><li>यह घटना के बाद <strong>2 साल</strong> तक है।</li><li>उसके बाद नहीं।</li><li>मुआवज़े में ये शामिल हो सकते हैं:</li><li>मेडिकल और देखभाल के ख़र्च, जिनकी रसीदें आपके पास हैं</li><li>इलाज के लिए आना-जाना</li><li>खोई हुई तनख़्वाह</li><li>दूसरे ख़र्च, जो आपने खुद चुकाए</li><li>यह योजना क़ानूनी ख़र्च वापस नहीं देती।</li><li>हो सकता है कि <strong>अपराधी</strong> कभी पकड़ा ही न गया हो।</li><li>या कभी दोषी न पाया गया हो।</li><li>फिर भी आपको शायद मुआवज़ा मिल सकता है।</li><li>लेकिन ज़रूरी है कि अपराध की रिपोर्ट हुई हो।</li><li>संपर्क:</li><li><strong>+353 1 479 0290</strong> पर कॉल करें।</li><li>या criminalinjuries@justice.ie पर ईमेल करें।</li></ul>
+<h3 id="">अमेरिका: राज्य का अपराध पीड़ित मुआवज़ा</h3>
+<ul><li>हर राज्य अपना अपराध पीड़ित मुआवज़ा कार्यक्रम खुद चलाता है।</li><li>Washington, D.C. और कुछ टेरिटरी भी ऐसा करते हैं।</li><li>Office for Victims of Crime (<strong>OVC</strong>) इनके ख़र्च में मदद करता है।</li><li>यह राष्ट्रीय सरकार का हिस्सा है।</li><li>मुआवज़ा अपराध की वजह से हुए ख़र्च आपको वापस दे सकता है, जैसे:</li><li>मेडिकल देखभाल</li><li>मानसिक स्वास्थ्य <strong>काउंसलिंग</strong></li><li>खोई हुई आमदनी</li><li>अंतिम संस्कार या दफ़नाने का ख़र्च</li><li>उस <strong>राज्य में आवेदन करें, जहाँ अपराध हुआ</strong>।</li><li>यह किसे मिल सकता है, यह हर राज्य में अलग है।</li><li>समय-सीमाएँ हर राज्य में अलग हैं।</li><li>इसलिए अपने राज्य के कार्यक्रम से पता करें।</li><li>VictimConnect (<strong>1-855-484-2846</strong>) आपको रेफ़र कर सकती है।</li><li>आपके राज्य के कार्यक्रम के पास।</li><li>और स्थानीय मदद के पास।</li></ul>
+<h3 id="">कनाडा: प्रांतीय कार्यक्रम</h3>
+<p>पीड़ितों के लिए पैसे की मदद आपके प्रांत या टेरिटरी पर निर्भर करती है।</p>
+<p>कार्यक्रमों में जो चीज़ें शामिल हैं, वे बहुत अलग-अलग हैं।</p>
+<p>Department of Justice Canada ये उदाहरण देता है:</p>
+<ul><li><strong>ब्रिटिश कोलंबिया:</strong></li><li>उन पीड़ितों के लिए पैसे की मदद, जो इसे पा सकते हैं।</li><li>करीबी परिवार के सदस्यों और कुछ <strong>गवाहों</strong> के लिए भी।</li><li>जैसे, काउंसलिंग, आपको सुरक्षित रखने के तरीके, और आय सहायता।</li><li><strong>अल्बर्टा:</strong></li><li>तुरंत ज़रूरतों के लिए जल्दी पैसे की मदद।</li><li>जैसे, ज़रूरत की बुनियादी चीज़ें।</li><li>दूसरी मदद भी।</li><li><strong>सस्केचेवान:</strong></li><li>एक Victims Compensation Program.</li><li>यह हिंसक अपराध की वजह से हुए उचित ख़र्च वापस देता है।</li><li><strong>मैनिटोबा:</strong></li><li>कुछ अपराधों के पीड़ितों के लिए मुआवज़ा।</li><li>उन पीड़ितों के लिए, जिन्हें चोट लगी है, मुश्किल हुई है या ख़र्च हुआ है।</li><li><strong>ओंटारियो:</strong></li><li>Victim Quick Response Program+ (<strong>VQRP+</strong>).</li><li>यह हिंसक अपराध के उन पीड़ितों की मदद करता है, जो इसे पा सकते हैं।</li><li>जैसे, आपात स्थिति में रहने की जगह, और काउंसलिंग के साथ।</li><li><strong>दूसरी जगहें:</strong></li><li>अपने प्रांत या टेरिटरी की पीड़ित सेवाओं से पूछें।</li></ul>
+<h3 id="">ऑस्ट्रेलिया: राज्य की योजनाएँ</h3>
+<p>हर राज्य और टेरिटरी की अपनी योजना है।</p>
+<p>यहाँ 2 उदाहरण हैं:</p>
+<ul><li><strong>न्यू साउथ वेल्स: Victims Support Scheme.</strong></li><li>यह NSW में हिंसक अपराध के पीड़ितों के लिए है।</li><li>या NSW में <strong>आधुनिक गुलामी</strong> के पीड़ितों के लिए।</li><li>यह ये चीज़ें देती है:</li><li>काउंसलिंग</li><li>तुरंत ज़रूरतों के लिए पैसे की मदद</li><li>खोए हुए पैसे के लिए पैसे की मदद</li><li>एक <strong>मान्यता भुगतान</strong> (recognition payment)</li><li>समय-सीमाएँ आपकी स्थिति पर निर्भर करती हैं।</li><li>इसलिए Victims Access Line पर जल्दी कॉल करें।</li><li><strong>1800 633 063</strong> पर कॉल करें।</li><li><strong>विक्टोरिया:</strong></li><li>विक्टोरिया में हिंसक अपराध के बाद आपके ठीक होने के लिए पैसे की मदद।</li><li>Victims of Crime Helpline इस बारे में आपको सलाह दे सकती है।</li><li><strong>1800 819 817</strong> पर कॉल करें।</li></ul>
+<h3 id="">सावधान रहें</h3>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>कुछ लोग "मदद" के बदले आपके मुआवज़े का एक हिस्सा चाहते हैं।</li><li>उनसे सावधान रहें।</li><li>ग्रेट ब्रिटेन में, CICA से दावा करने के लिए आपको वकील की ज़रूरत नहीं है।</li><li>और आप क़ानूनी ख़र्च वापस नहीं माँग सकते।</li><li>पीड़ितों की मुफ़्त सहायता सेवाएँ फ़ॉर्म भरने में आपकी मदद कर सकती हैं।</li></ul>
+<h2 id="">मुफ़्त क़ानूनी मदद</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="" width="48" height="48"></p>
+<h3 id="">ब्रिटेन</h3>
+<ul><li>क्या अपराध की वजह से आपकी कोई क़ानूनी समस्या है?</li><li>हमारी गाइड "मुफ़्त क़ानूनी मदद कैसे पाएँ" देखें।</li><li><strong>उत्तरी आयरलैंड:</strong> Victim Support NI मुफ़्त सलाह देती है।</li><li>यह मुआवज़े के दावों पर सलाह है।</li><li>यह स्वतंत्र है।</li></ul>
+<h3 id="">आयरलैंड</h3>
+<ul><li>Legal Aid Board उन लोगों को क़ानूनी सलाह दे सकता है, जो इनकी रिपोर्ट करते हैं:</li><li><strong>बलात्कार</strong></li><li>कुछ दूसरे यौन अपराध</li><li>यह तब है, जब कोई <strong>मुक़दमा</strong> (prosecution) चल रहा हो।</li><li>आयरलैंड का क़ानून कहता है कि इन मामलों में Board को "क़ानूनी सलाह देनी होगी"।</li><li>यह क़ानून Civil Legal Aid Act 1995, section 26(3A) है।</li><li>यह कहता है कि यह Act के "किसी भी दूसरे प्रावधान के बावजूद" लागू है।</li><li>क्या आरोपी व्यक्ति अदालत में आपकी पिछली यौन ज़िंदगी के बारे में बात करता है?</li><li>तब <strong>क़ानूनी सहायता</strong> मिल सकती है।</li><li>इसका मतलब है, Legal Aid Board के ज़रिए एक वकील।</li><li>अपने स्थानीय Law Centre से संपर्क करें।</li><li>या <strong>0818 615 200</strong> पर कॉल करें।</li><li>सोमवार से शुक्रवार, 9am से 5pm.</li><li>उनसे जाँच करने को कहें कि क्या आपके लिए कोई ख़र्च है।</li></ul>
+<h3 id="">अमेरिका</h3>
+<ul><li>Legal Services Corporation (<strong>LSC</strong>) मुफ़्त सिविल क़ानूनी सहायता का ख़र्च देता है।</li><li>यह कम आमदनी वाले लोगों के लिए है।</li><li>इसके खोज टूल का इस्तेमाल करें।</li><li>अपने इलाके का क़ानूनी सहायता कार्यालय ढूँढें।</li><li>VictimConnect भी आपको क़ानूनी मदद के पास रेफ़र कर सकती है।</li></ul>
+<h3 id="">कनाडा और ऑस्ट्रेलिया</h3>
+<ul><li>अपने प्रांत, टेरिटरी या राज्य की पीड़ित सेवाओं से पूछें।</li><li>क़ानूनी मदद के बारे में पूछें।</li><li>अदालत में सहायता के बारे में पूछें।</li></ul>
+<h2 id="">अपना ख़याल रखना</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>अपराध के बाद बहुत से लोगों को ऐसा महसूस होता है:</p>
+<ul><li>सोने में परेशानी</li><li>बेचैनी महसूस होना</li><li>जो हुआ, उसके बारे में बार-बार सोचना</li></ul>
+<p>किसी सहायता सेवा से बात करने से मदद मिल सकती है।</p>
+<p>हफ़्तों या महीनों बाद भी इससे मदद मिल सकती है।</p>
+<p>क्या आपको चीज़ें मुश्किल लग रही हैं?</p>
+<ul><li>अपने GP या डॉक्टर को बताएँ।</li><li>अगर आपको चोट लगी थी, तो यह बहुत ज़रूरी है।</li></ul>
+<p>क्या अपराध घर पर हुआ?</p>
+<p>या क्या यह किसी जान-पहचान वाले ने किया?</p>
+<ul><li>पहले सुरक्षा की योजना बनाएँ।</li><li>इस गाइड में सबसे ऊपर फ़ोन और कंप्यूटर वाले सुझाव देखें।</li></ul>
+<p>परिवार और दोस्तों पर भी असर पड़ सकता है।</p>
+<p>इस गाइड की कई सेवाएँ उनकी भी सहायता करती हैं।</p>
+<h2 id="">चेकलिस्ट</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ मैं अभी सुरक्षित हूँ।</li><li>या मैंने आपातकालीन नंबर पर कॉल किया।</li><li>☐ मैंने तय किया कि मैं अपराध की रिपोर्ट करना चाहता/चाहती हूँ या नहीं।</li><li>☐ मैंने अपना अपराध संदर्भ नंबर संभालकर रखा।</li><li>☐ मैंने लिखा कि क्या हुआ।</li><li>☐ अगर ऐसा करना सुरक्षित था, तो मैंने सबूत और रसीदें रखीं।</li><li>☐ मैंने किसी पीड़ित सहायता सेवा से संपर्क किया।</li><li>☐ मैंने पता किया कि क्या मैं मुआवज़े का दावा कर सकता/सकती हूँ।</li><li>और मैंने समय-सीमा पता की।</li><li>☐ ज़रूरत होने पर, मैंने मुफ़्त क़ानूनी मदद के बारे में पूछा।</li><li>☐ मैंने अपने फ़ोन में एक संकट हेल्पलाइन का नंबर सेव किया।</li></ul>
+<h2 id="">कठिन शब्द</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>प्राइवेट ब्राउज़िंग:</strong> इंटरनेट का ऐसे इस्तेमाल, जिसमें आपने जो देखा वह सेव नहीं होता।</li><li><strong>अपराध:</strong> कुछ ऐसा, जो क़ानून के ख़िलाफ़ है।</li><li><strong>गोपनीय:</strong> निजी। आप जो बताते हैं, वे उसे निजी रखते हैं।</li><li><strong>मुआवज़ा:</strong> किसी चोट या नुकसान की वजह से आपको दिया जाने वाला पैसा।</li><li><strong>धोखाधड़ी:</strong> आपका पैसा लेने के लिए एक चाल।</li><li><strong>पहचान की चोरी:</strong> जब कोई आपकी जानकारी का इस्तेमाल करके आप होने का दिखावा करता है।</li><li><strong>सबूत:</strong> वे चीज़ें, जो दिखाती हैं कि क्या हुआ।</li><li><strong>अपराध संदर्भ नंबर:</strong> वह नंबर, जो पुलिस आपकी रिपोर्ट को देती है।</li><li><strong>CICA:</strong> ग्रेट ब्रिटेन की Criminal Injuries Compensation Authority.</li><li><strong>आपराधिक न्याय व्यवस्था:</strong> पुलिस, अदालतें और जेलें।</li><li><strong>रेफ़रल, रेफ़र:</strong> किसी को ऐसी सेवा के पास भेजना, जो मदद कर सकती है।</li><li><strong>Victim Personal Statement:</strong> आप अदालत को बताते हैं कि अपराध का आप पर क्या असर हुआ।</li><li><strong>हिंसक अपराध:</strong> ऐसा अपराध, जिसमें कोई किसी व्यक्ति को चोट पहुँचाता है या उस पर हमला करता है।</li><li><strong>समय-सीमा:</strong> आख़िरी तारीख़, जब तक आप आवेदन कर सकते हैं।</li><li><strong>यौन हमला:</strong> आपकी मर्ज़ी के बिना यौन रूप से छूना।</li><li><strong>GP:</strong> परिवार का डॉक्टर।</li><li><strong>Gardaí:</strong> आयरलैंड की पुलिस।</li><li><strong>न्यूनतम मानक:</strong> कम से कम जो करना ज़रूरी है।</li><li><strong>स्वतंत्र:</strong> किसी दूसरे समूह के नियंत्रण में नहीं।</li><li><strong>अपराधी:</strong> वह व्यक्ति, जिसने अपराध किया।</li><li><strong>OVC:</strong> अमेरिका का Office for Victims of Crime.</li><li><strong>काउंसलिंग:</strong> किसी प्रशिक्षित व्यक्ति से अपनी समस्याओं के बारे में बात करना।</li><li><strong>गवाह:</strong> एक व्यक्ति, जिसने देखा कि क्या हुआ।</li><li><strong>VQRP+:</strong> ओंटारियो का Victim Quick Response Program+.</li><li><strong>आधुनिक गुलामी:</strong> किसी व्यक्ति से ज़बरदस्ती काम करवाना, या उसकी ज़िंदगी पर नियंत्रण रखना।</li><li><strong>मान्यता भुगतान (recognition payment):</strong> एक भुगतान, जो आपको पहुँचे नुकसान को मान्यता देता है।</li><li><strong>बलात्कार:</strong> आपकी मर्ज़ी के बिना ज़बरदस्ती किया गया सेक्स।</li><li><strong>मुक़दमा (prosecution):</strong> अपराध के आरोपी व्यक्ति के ख़िलाफ़ अदालत का मामला।</li><li><strong>क़ानूनी सहायता (legal aid):</strong> किसी वकील से मुफ़्त या सस्ती मदद।</li><li><strong>LSC:</strong> अमेरिका का Legal Services Corporation.</li></ul>
+<h2 id="">लिंक</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Victim Support (इंग्लैंड और वेल्स), मदद पाएँ: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/</a></li><li>Victim Support, आपके पास सहायता: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/</a></li><li>Victim Support Scotland: <a href="https://victimsupport.scot/" rel="noopener noreferrer">https://victimsupport.scot/</a></li><li>Victim Support NI: <a href="https://www.victimsupportni.com/" rel="noopener noreferrer">https://www.victimsupportni.com/</a></li><li>Victim Support NI, हमसे संपर्क करें: <a href="https://www.victimsupportni.com/about-us/contact-us/" rel="noopener noreferrer">https://www.victimsupportni.com/about-us/contact-us/</a></li><li>GOV.UK, पुलिस से संपर्क करें: <a href="https://www.gov.uk/contact-police" rel="noopener noreferrer">https://www.gov.uk/contact-police</a></li><li>Crimestoppers: <a href="https://crimestoppers-uk.org/" rel="noopener noreferrer">https://crimestoppers-uk.org/</a></li><li>GOV.UK, अपराध पीड़ितों के लिए आचार संहिता (Code of Practice for Victims of Crime): <a href="https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime" rel="noopener noreferrer">https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime</a></li><li>GOV.UK, अगर आप हिंसक अपराध के शिकार हुए हैं, तो मुआवज़े का दावा करें: <a href="https://www.gov.uk/claim-compensation-criminal-injury" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury</a></li><li>GOV.UK, आपराधिक चोट मुआवज़ा, कौन दावा कर सकता है: <a href="https://www.gov.uk/claim-compensation-criminal-injury/eligibility" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/eligibility</a></li><li>GOV.UK, आपराधिक चोट मुआवज़ा, दावा करें: <a href="https://www.gov.uk/claim-compensation-criminal-injury/make-claim" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/make-claim</a></li><li>nidirect, April 2009 से लगी आपराधिक चोटों के लिए दावा: <a href="https://nidirect.gov.uk/node/5081" rel="noopener noreferrer">https://nidirect.gov.uk/node/5081</a></li><li>Crime Victims Helpline (आयरलैंड): <a href="https://www.crimevictimshelpline.ie/" rel="noopener noreferrer">https://www.crimevictimshelpline.ie/</a></li><li>European e-Justice Portal, आयरलैंड में मुआवज़ा: <a href="https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en" rel="noopener noreferrer">https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en</a></li><li>Civil Legal Aid Act 1995, section 26 (संशोधित, Law Reform Commission): <a href="https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html" rel="noopener noreferrer">https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html</a></li><li>Legal Aid Board (आयरलैंड), बलात्कार और यौन हमला: <a href="https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/" rel="noopener noreferrer">https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/</a></li><li>VictimConnect Resource Center (अमेरिका): <a href="https://victimconnect.org/" rel="noopener noreferrer">https://victimconnect.org/</a></li><li>Office for Victims of Crime (अमेरिका), पीड़ित मुआवज़ा: <a href="https://ovc.ojp.gov/topics/victim-compensation" rel="noopener noreferrer">https://ovc.ojp.gov/topics/victim-compensation</a></li><li>National Association of Crime Victim Compensation Boards (अमेरिका): <a href="https://nacvcb.org/" rel="noopener noreferrer">https://nacvcb.org/</a></li><li>Legal Services Corporation (अमेरिका), क़ानूनी मदद पाएँ: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>Department of Justice Canada, Victim Services Directory: <a href="https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html</a></li><li>Department of Justice Canada, प्रांतों और टेरिटरी में पीड़ित सेवाएँ: <a href="https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html</a></li><li>Government of British Columbia, VictimLinkBC: <a href="https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc</a></li><li>Victims of Crime (विक्टोरिया, ऑस्ट्रेलिया): <a href="https://www.victimsofcrime.vic.gov.au/" rel="noopener noreferrer">https://www.victimsofcrime.vic.gov.au/</a></li><li>NSW Government, अपराध के पीड़ितों और गवाहों के लिए सहायता सेवाएँ: <a href="https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime" rel="noopener noreferrer">https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime</a></li><li>Samaritans (ब्रिटेन और आयरलैंड): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (अमेरिका): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (कनाडा): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>यह कहती है: क्या आपकी सुरक्षा ख़तरे में है? 9-1-1 पर कॉल करें।</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>यह कहती है: क्या किसी की जान ख़तरे में है? 000 पर कॉल करें।</li></ul>
+<h2 id="">यह जानकारी कहाँ से आती है</h2>
+<p>यह आसान भाषा गाइड सिर्फ़ पूरी गाइड के तथ्यों का इस्तेमाल करती है।</p>
+<p>यह <strong>Inclusion Europe</strong> के आसान भाषा नियमों का पालन करती है।</p>
+<p>उनके नियमों का नाम "Information for all" (सबके लिए जानकारी) है।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>साझा करने के लिए स्वतंत्र (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं। यह इसका आसान भाषा संस्करण है: अपराध के बाद: पीड़ितों के लिए मुफ़्त मदद</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: After a Crime: Free Help for Victims English version: free-help/guides/easy-read-after-a-crime-victims-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-after-a-crime-victims-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/hi/index.html">हिन्दी में सभी पन्ने</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

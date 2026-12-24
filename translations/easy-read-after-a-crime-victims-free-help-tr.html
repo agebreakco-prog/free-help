@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Bir Suçtan Sonra: Mağdurlar İçin Ücretsiz Yardım</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Bir Suçtan Sonra: Mağdurlar İçin Ücretsiz Yardım">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Bir Suçtan Sonra: Mağdurlar İçin Ücretsiz Yardım">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-a-crime-victims-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-a-crime-victims-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-bir-su-tan-sonra-ma-durlar-i-in-cretsiz-yard-m">Kolay Okunur: Bir Suçtan Sonra: Mağdurlar İçin Ücretsiz Yardım</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="telefonunuz-veya-bilgisayar-n-z-g-venli-mi">Telefonunuz veya bilgisayarınız güvenli mi?</h2>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="" width="48" height="48"></p>
+<p><strong>Size zarar veren kişi telefonunuzu veya bilgisayarınızı kontrol ediyor mu?</strong></p>
+<p><strong>Ya da kontrol edebilir mi?</strong></p>
+<p>O zaman:</p>
+<ul><li>Onun erişemeyeceği bir telefon veya bilgisayar kullanın.</li><li>Örneğin bir arkadaşınızın telefonu.</li><li>Ya da bir kütüphane bilgisayarı.</li><li><strong>Gizli gezinme</strong> (özel tarama) kullanın.</li><li>Onun görebileceği aramaları veya mesajları silin.</li><li>Yalnızca güvenli olduğunda telefon edin veya yardım arayın.</li></ul>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Tehlikede misiniz?</strong></p>
+<p><strong>Ya da biri yaralandı mı?</strong></p>
+<p><strong>Acil durum numaranızı arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>İrlanda:</strong> 112 veya 999</li><li><strong>ABD ve Kanada:</strong> 911</li><li><strong>Avustralya:</strong> 000</li></ul>
+<p><strong>Kendinizi umutsuz mu hissediyorsunuz?</strong></p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong> numarasını arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong> numarasını arayın veya mesaj gönderin.</li><li>7/24 açıktır.</li><li><strong>Kanada:</strong> <strong>988</strong> numarasını arayın veya mesaj gönderin.</li><li>Günün 24 saati açıktır.</li><li>Yılın her günü açıktır.</li><li><strong>Avustralya:</strong> Lifeline. <strong>13 11 14</strong> numarasını arayın.</li><li>Ya da <strong>0477 13 11 14</strong> numarasına mesaj gönderin.</li></ul>
+<p><strong>Bugün yaşadıklarınız hakkında konuşmak mı istiyorsunuz?</strong></p>
+<ul><li><strong>İngiltere (England) ve Galler:</strong> Victim Support'un Supportline hattı.</li><li><strong>08 08 16 89 111</strong> numarasını arayın.</li><li>Ya da canlı sohbeti kullanın.</li><li>İkisi de 7/24 açıktır.</li><li><strong>ABD:</strong> VictimConnect.</li><li><strong>1-855-484-2846</strong> numarasını arayın veya mesaj gönderin.</li><li>7/24 açıktır.</li><li><strong>British Columbia:</strong> VictimLinkBC.</li><li><strong>1-800-563-0808</strong> numarasını arayın.</li><li>Gece gündüz açıktır.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bir <strong>suç</strong> sizi sarsılmış, korkmuş, öfkeli veya duygusal olarak uyuşmuş hâlde bırakabilir.</p>
+<p>Bazen uzun bir süre.</p>
+<p>Bu duyguların hepsi normaldir.</p>
+<p>Ücretsiz yardım vardır.</p>
+<p>Yardım <strong>gizlidir</strong>.</p>
+<p>Bazı hizmetler, polise anlattıysanız size yardım eder.</p>
+<p>Polise anlatmadıysanız da size yardım ederler.</p>
+<p>Bu rehber şu konular hakkındadır:</p>
+<ul><li>suçu bildirmek</li><li>duygularınız için destek</li><li><strong>tazminat</strong> programları</li><li>hukuki destek</li></ul>
+<p>Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya içindir.</p>
+<p>Hizmetler her ülkede farklıdır.</p>
+<p>Bu nedenle yaşadığınız yerin resmî sayfalarını kontrol edin.</p>
+<p>Suç bir <strong>dolandırıcılık</strong> veya <strong>kimlik hırsızlığı</strong> mıydı?</p>
+<ul><li>"Dolandırıldınız mı veya Kimliğiniz mi Çalındı? Önce Ne Yapmalısınız" rehberimize bakın.</li></ul>
+<p>Evde biri size zarar mı veriyor?</p>
+<ul><li>"Evde Biri Size Zarar Veriyorsa Güvenli Şekilde Yardım Almak" rehberimize bakın.</li></ul>
+<h2 id="su-u-bildirmek">Suçu bildirmek</h2>
+<p><img class="er-icon" src="../easy-read-icons/police.svg" alt="" width="48" height="48"></p>
+<p>Suçu bildirip bildirmeyeceğinize siz karar verirsiniz.</p>
+<p>Bazı destek hizmetleri, suçu hiç bildirmeseniz bile size yardım eder.</p>
+<p><strong>Tazminat programlarının çoğu bir polis raporu ister.</strong></p>
+<p>İleride tazminat isteyebileceğinizi mi düşünüyorsunuz?</p>
+<p>Bir destek görevlisi bunu düşünmenize yardım edebilir.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Suçu bildirmek"><table><thead><tr><th scope="col">Ülke</th><th scope="col">Acil durum</th><th scope="col">Acil durum değil</th></tr></thead><tbody><tr><td>Birleşik Krallık</td><td>Şu anda bir suç işleniyorsa veya biri şu anda tehlikedeyse <strong>999</strong></td><td><strong>101</strong> ya da polis teşkilatınıza çevrim içi bildirin. Kim olduğunuzu söylemeden bilgi vermek için: Crimestoppers <strong>0800 555 111</strong>.</td></tr><tr><td>İrlanda</td><td><strong>999 veya 112</strong></td><td>Yerel Garda karakolunuzda bildirimde bulunun</td></tr><tr><td>ABD</td><td><strong>911</strong></td><td>Yerel polis teşkilatınızın acil olmayan durumlar hattı</td></tr><tr><td>Kanada</td><td><strong>911</strong></td><td>Yerel polisinizin acil olmayan durumlar hattı</td></tr><tr><td>Avustralya</td><td><strong>000</strong></td><td>Eyaletinizin veya bölgenizin polisi</td></tr></tbody></table></div>
+<p>İpuçları:</p>
+<ul><li>☐ Ne olduğunu, ne zaman ve nerede olduğunu yazın.</li><li>Bunu hâlâ hatırlarken yapın.</li><li>☐ <strong>Kanıt</strong> saklamak güvenli mi?</li><li><strong>Yalnızca güvenliyse</strong>, kanıtları saklayın.</li><li>Örneğin fotoğraflar, mesajlar ve makbuzlar.</li><li>Kopyalarını güvendiğiniz birinde saklayabilirsiniz.</li><li>☐ Suçu bildirdiniz mi?</li><li>Bir <strong>suç referans numarası</strong> isteyin.</li><li>Bu numarayı saklayın.</li><li>Tazminat talepleri için buna ihtiyacınız olacak.</li><li>Örneğin Büyük Britanya'da <strong>CICA</strong> bunu ister.</li><li>☐ Suçun yol açtığı masrafların makbuzlarını saklayın.</li><li>Örneğin tıbbi masraflar, yol masrafları, kaybedilen ücret ve onarımlar.</li></ul>
+<h2 id="duygular-n-z-i-in-destek-ve-pratik-yard-m">Duygularınız için destek ve pratik yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<h3 id="i-ngiltere-england-ve-galler">İngiltere (England) ve Galler</h3>
+<ul><li><strong>Victim Support.</strong></li><li>Supportline: <strong>08 08 16 89 111</strong>.</li><li>Ya da canlı sohbet.</li><li>7/24 açıktır.</li><li>Ücretsiz ve gizlidir.</li><li>İngiltere veya Galler'de suçtan etkilenen herkes içindir.</li></ul>
+<h3 id="i-sko-ya">İskoçya</h3>
+<ul><li><strong>Victim Support Scotland.</strong></li><li><strong>0800 160 1985</strong> numarasını arayın.</li><li>Ya da web sohbetini kullanın.</li><li>Pazartesiden cumaya, sabah 8'den akşam 8'e kadar.</li><li>Cumartesi ve pazar, sabah 10'dan öğleden sonra 4'e kadar.</li><li><strong>25, 26 ve 27 Aralık'ta kapalıdır.</strong></li><li><strong>1 ve 2 Ocak'ta kapalıdır.</strong></li><li>"Suç ne olursa olsun" ücretsizdir.</li></ul>
+<h3 id="kuzey-i-rlanda">Kuzey İrlanda</h3>
+<ul><li><strong>Victim Support NI.</strong></li><li>Belfast: <strong>028 9024 3133</strong>.</li><li>Foyle: <strong>028 7137 0086</strong>.</li><li>Pazartesiden cumaya, sabah 9'dan akşam 5'e kadar.</li><li>Ücretsiz ve gizlidir.</li><li>"Suç bildirilmiş olsun ya da olmasın" yardım eder.</li></ul>
+<h3 id="i-rlanda">İrlanda</h3>
+<ul><li><strong>Crime Victims Helpline.</strong></li><li><strong>116 006</strong> numarasını ücretsiz arayın.</li><li>Ya da <strong>085 133 7711</strong> numarasına mesaj gönderin.</li><li>Pazartesiden perşembeye, sabah 10'dan akşam 7:30'a kadar.</li><li>Cuma, sabah 10'dan akşam 5'e kadar.</li><li>Cumartesi ve resmî tatillerde, öğleden sonra 2'den 4'e kadar.</li><li>Pazar günü kapalıdır.</li><li><strong>Ceza adalet sistemi</strong> hakkındaki soruları yanıtlayabilir.</li><li>Sizi yerel veya özel mağdur desteğine yönlendirebilir.</li></ul>
+<h3 id="abd">ABD</h3>
+<ul><li><strong>VictimConnect Resource Center.</strong></li><li><strong>1-855-484-2846</strong> numarasını arayın veya mesaj gönderin.</li><li>Bu, 855-4VICTIM ile aynıdır.</li><li>Ya da çevrim içi sohbeti kullanın.</li><li>7/24 açıktır.</li><li>Kim olduğunuzu söylemek zorunda değilsiniz.</li><li>Gizlidir.</li><li>Destek, bilgi ve <strong>yönlendirme</strong> sağlar.</li><li>Bu, suçun sizi nasıl etkilediğiyle ilgilidir.</li><li>Bedeniniz, duygularınız, hukuki işleriniz ve paranız.</li><li>VictimConnect şunu söyler:</li><li>Telefon, mesaj veya sohbet desteği yalnızca güvende olduğunuz zamanlar içindir.</li><li>Bu, fiziksel zarardan güvende olmak demektir.</li><li>Şu anda tehlikede misiniz? 911'i arayın.</li></ul>
+<h3 id="kanada">Kanada</h3>
+<ul><li><strong>British Columbia: VictimLinkBC.</strong></li><li><strong>1-800-563-0808</strong> numarasını arayın veya mesaj gönderin.</li><li>Ya da 211-VictimLinkBC@uwbc.ca adresine e-posta gönderin.</li><li>Her gün, gece gündüz açıktır.</li><li>Arama ücretsizdir.</li><li>Gizlidir.</li><li>150'ye kadar dilde hizmet verir.</li><li><strong>Kanada'nın diğer yerleri:</strong></li><li>Eyaletinizin veya bölgenizin mağdur hizmetleriyle iletişime geçin.</li><li>Department of Justice Canada'nın <strong>Victim Services Directory</strong> rehberinde arama yapın.</li><li>Posta koduna göre arayın.</li><li>Çalışma saatleri farklıdır.</li><li>Her eyalet ve bölge kendi mağdur hizmetlerini yürütür.</li><li>Bu hizmetler polis bünyesinde, mahkemelerde veya toplum içinde olabilir.</li><li>Mahkemelerdeki bazı programlar, ceza davaları boyunca mağdurlara destek olur.</li></ul>
+<h3 id="avustralya">Avustralya</h3>
+<ul><li><strong>Victoria: Victims of Crime Helpline.</strong></li><li><strong>1800 819 817</strong> numarasını arayın.</li><li>Ya da <strong>0427 767 891</strong> numarasına mesaj gönderin.</li><li>Pazartesiden cumaya, sabah 8'den akşam 7'ye kadar.</li><li>Hafta sonları ve resmî tatillerde, sabah 8'den akşam 5'e kadar.</li><li><strong>New South Wales: Victims Services, Victims Access Line.</strong></li><li><strong>1800 633 063</strong> numarasını arayın.</li><li>Aboriginal Contact Line (Aborjin İletişim Hattı): <strong>1800 019 123</strong>.</li><li>Pazartesiden cumaya, sabah 9'dan akşam 5'e kadar.</li><li><strong>Diğer eyaletler ve bölgeler:</strong></li><li>Eyalet hükümetinizin suç mağdurları sayfasına bakın.</li><li>Çalışma saatleri farklıdır.</li></ul>
+<h2 id="ma-dur-olarak-haklar-n-z">Mağdur olarak haklarınız</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<h3 id="i-ngiltere-england-ve-galler-victims-code">İngiltere (England) ve Galler: Victims' Code</h3>
+<p>Victims' Code (Mağdur Hakları Yönetmeliği) <strong>asgari standartları</strong> belirler.</p>
+<p>Kuruluşlar bunları mağdurlara sağlamak zorundadır.</p>
+<p>Bunlar arasında şu haklarınız vardır:</p>
+<ul><li>anlaşılmak</li><li>suçun haksız bir gecikme olmadan kayda geçirilmesi</li><li>destek hizmetlerine yönlendirilmek</li><li>tazminat hakkında bilgi almak</li><li>soruşturma ve dava hakkında bilgi almak</li><li>bir <strong>Victim Personal Statement</strong> (mağdur kişisel beyanı) vermek</li><li>Bu, suçun sizi nasıl etkilediğini mahkemeye anlatma fırsatıdır.</li><li>haklarınızı alamazsanız şikâyette bulunmak</li></ul>
+<h3 id="di-er-lkeler">Diğer ülkeler</h3>
+<ul><li>Diğer ülkelerin kendi mağdur hakları vardır.</li><li>Hangi haklarınız olduğunu sorun.</li><li>Bu rehberdeki destek hizmetlerine sorun.</li><li>Ya da davanızla ilgilenen polis memuruna sorun.</li></ul>
+<h2 id="tazminat-programlar">Tazminat programları</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Tazminat programları çoğunlukla <strong>şiddet suçları</strong> içindir.</p>
+<p>Yavaş olabilirler.</p>
+<p>Çoğu zaman <strong>süre sınırları</strong> vardır.</p>
+<p>Bu nedenle erken sorun.</p>
+<p>Kurallar her ülkede ve eyalette farklıdır.</p>
+<h3 id="b-y-k-britanya-i-ngiltere-i-sko-ya-ve-galler-cica">Büyük Britanya (İngiltere, İskoçya ve Galler): CICA</h3>
+<p>CICA, Criminal Injuries Compensation Authority'dir (Suç Kaynaklı Yaralanmalar Tazminat Kurumu).</p>
+<p>Şiddet suçları için tazminat programını yürütür.</p>
+<p>Suç İngiltere, Galler veya İskoçya'da işlenmiş olmalıdır.</p>
+<p><strong>Kimler talepte bulunabilir?</strong></p>
+<p>Şu durumlardan biri varsa talepte bulunabilirsiniz:</p>
+<ul><li>bedeninize veya ruhunuza zarar verildiyse</li><li>bir <strong>cinsel saldırının</strong> mağduru olduysanız</li><li>yakın bir akrabanız öldüyse</li><li>sevdiğiniz birine karşı işlenen bir suça tanık olduysanız</li><li>ölen birinin cenaze masraflarını ödediyseniz</li></ul>
+<p><strong>Önemli:</strong></p>
+<ul><li>Başvurmadan önce suç polise bildirilmiş olmalıdır.</li><li>Genellikle suçtan sonraki <strong>2 yıl</strong> içinde başvurmanız gerekir.</li><li>Şu durumlarda daha sonra talepte bulunabilirsiniz:</li><li>çocuklukta yaşanan cinsel veya fiziksel istismar</li><li>ruh sağlığınız veya bedensel sağlığınız daha önce talepte bulunmanızı engellediyse</li><li>Polisin işini bitirmesini beklemeniz gerekmez.</li><li>Bir mahkeme davasının bitmesini de beklemeniz gerekmez.</li></ul>
+<p><strong>Kapsanmayanlar:</strong></p>
+<ul><li>kazalar</li><li>Örneğin köpek saldırıları veya araçların neden olduğu yaralanmalar.</li><li>Kişinin size bilerek zarar vermek istediği durumlar hariç.</li></ul>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>Başvuru ücretsizdir.</li><li>Çevrim içi başvurabilirsiniz.</li><li>İnternet kullanmakta kendinize güvenmiyor musunuz?</li><li>CICA'nın yardım hattı yardım edebilir.</li><li><strong>0300 003 3601</strong> numarasını arayın.</li><li>Pazartesiden cumaya, sabah 8:30'dan öğleden sonra 3'e kadar.</li><li>İşitme engelli misiniz veya konuşmakta zorlanıyor musunuz?</li><li>Relay UK'yi kullanın: <strong>18001 0300 003 3601</strong>.</li><li>Bir hukuk danışmanı kullanmak zorunda değilsiniz.</li><li>GOV.UK şunu söyler:</li><li>Bir danışman kullanmayı seçerseniz, masrafını geri talep edemezsiniz.</li><li>Bir arkadaşınız veya akrabanız sizin yerinize başvurabilir.</li></ul>
+<p><strong>Şunları hazır bulundurun:</strong></p>
+<ul><li>olayın ne zaman ve nerede yaşandığı</li><li>suçu bildirdiğiniz polis teşkilatı</li><li>suç referans numaranız</li><li>GP'nizin adı ve adresi</li></ul>
+<h3 id="kuzey-i-rlanda">Kuzey İrlanda</h3>
+<ul><li>Kuzey İrlanda'nın suç kaynaklı yaralanmalar için kendi tazminat programları vardır.</li><li>Bunları Compensation Services yürütür.</li><li>Hangi programı kullanacağınız, ne zaman zarar gördüğünüze bağlıdır.</li><li>nidirect şunu söyler:</li><li>Avukat (solicitor) veya hukuki masrafları geri talep edemezsiniz.</li><li>Talebinizin bir parçası olarak da edemezsiniz.</li><li>Victim Support NI ücretsiz tavsiye verir.</li><li><strong>Bağımsızdır</strong>.</li></ul>
+<h3 id="i-rlanda-criminal-injuries-compensation-scheme">İrlanda: Criminal Injuries Compensation Scheme</h3>
+<p>Talepler hakkında Criminal Injuries Compensation Tribunal karar verir.</p>
+<p>Bu kurul, Adalet Bakanlığının (Department of Justice) bir parçasıdır.</p>
+<p>İrlanda'daki şiddet suçlarından kaynaklanan yaralanmalar içindir.</p>
+<p>EU e-Justice web sitesi şunu söyler:</p>
+<ul><li>Suç gecikmeden <strong>Gardaí</strong>'ye bildirilmiş olmalıdır.</li><li>Soruşturmaya yardım etmelisiniz.</li><li>Mümkün olan en kısa sürede başvurun.</li><li>Olağan süre sınırı, olaydan itibaren <strong>3 ay</strong>dır.</li><li>Özel durumlarda geç başvurular kabul edilebilir.</li><li>Gerekçelerinizi yazılı olarak vermelisiniz.</li><li>Bu, olaydan sonraki <strong>2 yıla</strong> kadar mümkündür.</li><li>Bundan sonra mümkün değildir.</li><li>Tazminat şunları kapsayabilir:</li><li>makbuzunuz olan tıbbi ve bakım masrafları</li><li>tedavi için yol masrafları</li><li>kaybedilen ücret</li><li>kendi cebinizden ödediğiniz diğer masraflar</li><li>Program hukuki masrafları geri ödemez.</li><li>Belki <strong>fail</strong> hiç yakalanmadı.</li><li>Ya da hiç suçlu bulunmadı.</li><li>Yine de tazminat alabilirsiniz.</li><li>Ama suçun bildirilmiş olması gerekir.</li><li>İletişim:</li><li><strong>+353 1 479 0290</strong> numarasını arayın.</li><li>Ya da criminalinjuries@justice.ie adresine e-posta gönderin.</li></ul>
+<h3 id="abd-eyalet-su-ma-duru-tazminat">ABD: eyalet suç mağduru tazminatı</h3>
+<ul><li>Her eyalet kendi suç mağduru tazminat programını yürütür.</li><li>Washington, D.C. ve bazı bölgeler (territories) de yürütür.</li><li>Office for Victims of Crime (<strong>OVC</strong>) bu programların finansmanına yardım eder.</li><li>OVC, federal hükümetin bir parçasıdır.</li><li>Tazminat, suçun yol açtığı masrafları size geri ödeyebilir, örneğin:</li><li>tıbbi bakım</li><li>ruh sağlığı <strong>danışmanlığı</strong></li><li>kaybedilen gelir</li><li>cenaze veya defin masrafları</li><li><strong>Suçun işlendiği eyalette</strong> başvurun.</li><li>Kimlerin alabileceği her eyalette farklıdır.</li><li>Son başvuru tarihleri her eyalette farklıdır.</li><li>Bu nedenle eyaletinizin programına danışın.</li><li>VictimConnect (<strong>1-855-484-2846</strong>) sizi yönlendirebilir.</li><li>Eyaletinizin programına.</li><li>Ve yerel yardıma.</li></ul>
+<h3 id="kanada-eyalet-programlar">Kanada: eyalet programları</h3>
+<p>Mağdurlara yapılan para yardımı, eyaletinize veya bölgenize bağlıdır.</p>
+<p>Programlar, neleri kapsadıkları konusunda çok farklıdır.</p>
+<p>Department of Justice Canada şu örnekleri verir:</p>
+<ul><li><strong>British Columbia:</strong></li><li>Hak kazanan mağdurlara para yardımı.</li><li>Ayrıca yakın aile üyelerine ve bazı <strong>tanıklara</strong>.</li><li>Örneğin danışmanlık, sizi güvende tutmanın yolları ve gelir desteği.</li><li><strong>Alberta:</strong></li><li>Acil ihtiyaçlar için hızlı para yardımı.</li><li>Örneğin ihtiyacınız olan temel şeyler.</li><li>Başka yardımlar da var.</li><li><strong>Saskatchewan:</strong></li><li>Bir Victims Compensation Program.</li><li>Şiddet suçunun yol açtığı makul masrafları geri öder.</li><li><strong>Manitoba:</strong></li><li>Bazı suçların mağdurları için tazminat.</li><li>Zarar gören, zor bir dönem yaşayan veya masrafları olan mağdurlar için.</li><li><strong>Ontario:</strong></li><li>Victim Quick Response Program+ (<strong>VQRP+</strong>).</li><li>Hak kazanan şiddet suçu mağdurlarına yardım eder.</li><li>Örneğin acil durumda kalacak bir yer ve danışmanlık konusunda.</li><li><strong>Diğer yerler:</strong></li><li>Eyaletinizin veya bölgenizin mağdur hizmetlerine sorun.</li></ul>
+<h3 id="avustralya-eyalet-programlar">Avustralya: eyalet programları</h3>
+<p>Her eyalet ve bölgenin kendi programı vardır.</p>
+<p>İşte 2 örnek:</p>
+<ul><li><strong>New South Wales: Victims Support Scheme.</strong></li><li>NSW'deki şiddet suçu mağdurları içindir.</li><li>Ya da NSW'deki <strong>modern kölelik</strong> mağdurları için.</li><li>Şunları sunar:</li><li>danışmanlık</li><li>acil ihtiyaçlar için para yardımı</li><li>kaybettiğiniz para için para yardımı</li><li>bir <strong>tanınma ödemesi</strong></li><li>Süre sınırları durumunuza bağlıdır.</li><li>Bu nedenle Victims Access Line'ı erken arayın.</li><li><strong>1800 633 063</strong> numarasını arayın.</li><li><strong>Victoria:</strong></li><li>Victoria'da bir şiddet suçundan sonra iyileşmeniz için para yardımı.</li><li>Victims of Crime Helpline bu konuda size tavsiye verebilir.</li><li><strong>1800 819 817</strong> numarasını arayın.</li></ul>
+<h3 id="dikkat-edin">Dikkat edin</h3>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>Bazı kişiler "yardım" karşılığında tazminatınızdan pay ister.</li><li>Bu kişilere karşı dikkatli olun.</li><li>Büyük Britanya'da CICA'dan tazminat talep etmek için avukata ihtiyacınız yoktur.</li><li>Ve hukuki masrafları geri talep edemezsiniz.</li><li>Ücretsiz mağdur destek hizmetleri formlar konusunda size yardım edebilir.</li></ul>
+<h2 id="cretsiz-hukuki-yard-m">Ücretsiz hukuki yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="" width="48" height="48"></p>
+<h3 id="birle-ik-krall-k">Birleşik Krallık</h3>
+<ul><li>Suçun yol açtığı hukuki sorunlarınız mı var?</li><li>"Ücretsiz Hukuki Yardım Nasıl Bulunur" rehberimize bakın.</li><li><strong>Kuzey İrlanda:</strong> Victim Support NI ücretsiz tavsiye verir.</li><li>Bu, tazminat talepleri hakkında tavsiyedir.</li><li>Bağımsızdır.</li></ul>
+<h3 id="i-rlanda">İrlanda</h3>
+<ul><li>Legal Aid Board, şunları bildiren kişilere hukuki tavsiye verebilir:</li><li><strong>tecavüz</strong></li><li>bazı diğer cinsel suçlar</li><li>Bu, bir <strong>kovuşturma</strong> olduğunda geçerlidir.</li><li>İrlanda hukukuna göre Kurul bu davalarda "hukuki tavsiye vermek zorundadır".</li><li>Yasa, Civil Legal Aid Act 1995, section 26(3A)'dır.</li><li>Yasa, bunun Yasa'nın "diğer herhangi bir hükmüne bakılmaksızın" geçerli olduğunu söyler.</li><li>Sanık mahkemede geçmiş cinsel yaşamınızdan mı söz ediyor?</li><li>O zaman <strong>adli yardım</strong> alabilirsiniz.</li><li>Bu, Legal Aid Board aracılığıyla bir avukat demektir.</li><li>Yerel Law Centre'ınızla iletişime geçin.</li><li>Ya da <strong>0818 615 200</strong> numarasını arayın.</li><li>Pazartesiden cumaya, sabah 9'dan akşam 5'e kadar.</li><li>Sizin için herhangi bir ücret olup olmadığını kontrol etmelerini isteyin.</li></ul>
+<h3 id="abd">ABD</h3>
+<ul><li>Legal Services Corporation (<strong>LSC</strong>), ücretsiz hukuki yardımın (civil legal aid) parasını öder.</li><li>Bu, düşük gelirli kişiler içindir.</li><li>Arama aracını kullanın.</li><li>Bölgenizdeki adli yardım ofisini bulun.</li><li>VictimConnect da sizi hukuki yardıma yönlendirebilir.</li></ul>
+<h3 id="kanada-ve-avustralya">Kanada ve Avustralya</h3>
+<ul><li>Eyaletinizin veya bölgenizin mağdur hizmetlerine sorun.</li><li>Hukuki yardımı sorun.</li><li>Mahkemede desteği sorun.</li></ul>
+<h2 id="kendinize-iyi-bakmak">Kendinize iyi bakmak</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Birçok kişi bir suçtan sonra şunları yaşar:</p>
+<ul><li>uyumakta zorluk</li><li>sürekli tetikte hissetmek</li><li>olanları tekrar tekrar düşünmek</li></ul>
+<p>Bir destek hizmetiyle konuşmak yardımcı olabilir.</p>
+<p>Haftalar ve hatta aylar sonra bile yardımcı olabilir.</p>
+<p>Zorlanıyor musunuz?</p>
+<ul><li>GP'nize veya doktorunuza söyleyin.</li><li>Yaralandıysanız bu çok önemlidir.</li></ul>
+<p>Suç evde mi yaşandı?</p>
+<p>Ya da suçu tanıdığınız biri mi işledi?</p>
+<ul><li>Önce güvenliğinizi planlayın.</li><li>Bu rehberin en üstündeki telefon ve bilgisayar ipuçlarına bakın.</li></ul>
+<p>Aile ve arkadaşlar da etkilenebilir.</p>
+<p>Bu rehberdeki hizmetlerin birçoğu onlara da destek olur.</p>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Şu anda güvendeyim.</li><li>Ya da acil durum numarasını aradım.</li><li>☐ Suçu bildirmek isteyip istemediğime karar verdim.</li><li>☐ Suç referans numaramı sakladım.</li><li>☐ Ne olduğunu yazdım.</li><li>☐ Güvenliyse kanıtları ve makbuzları sakladım.</li><li>☐ Bir mağdur destek hizmetiyle iletişime geçtim.</li><li>☐ Tazminat talep edip edemeyeceğimi kontrol ettim.</li><li>Ve süre sınırını kontrol ettim.</li><li>☐ İhtiyacım varsa ücretsiz hukuki yardımı sordum.</li><li>☐ Telefonuma bir kriz hattı numarası kaydettim.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Gizli gezinme (özel tarama):</strong> baktıklarınızı kaydetmeden internet kullanmak.</li><li><strong>Suç:</strong> yasaya aykırı bir şey.</li><li><strong>Gizli:</strong> özel. Onlara söylediklerinizi gizli tutarlar.</li><li><strong>Tazminat:</strong> bir yaralanma veya kayıp nedeniyle size ödenen para.</li><li><strong>Dolandırıcılık:</strong> paranızı almak için yapılan bir hile.</li><li><strong>Kimlik hırsızlığı:</strong> birinin sizin bilgilerinizi kullanarak siz gibi davranması.</li><li><strong>Kanıt:</strong> ne olduğunu gösteren şeyler.</li><li><strong>Suç referans numarası:</strong> polisin bildiriminize verdiği numara.</li><li><strong>CICA:</strong> Büyük Britanya'daki Criminal Injuries Compensation Authority.</li><li><strong>Ceza adalet sistemi:</strong> polis, mahkemeler ve cezaevleri.</li><li><strong>Yönlendirme, yönlendirmek:</strong> birini yardım edebilecek bir hizmete göndermek.</li><li><strong>Victim Personal Statement (mağdur kişisel beyanı):</strong> suçun sizi nasıl etkilediğini mahkemeye anlatırsınız.</li><li><strong>Şiddet suçu:</strong> birinin bir kişiye zarar verdiği veya saldırdığı suç.</li><li><strong>Süre sınırı:</strong> başvurabileceğiniz son tarih.</li><li><strong>Cinsel saldırı:</strong> sizin onayınız olmadan cinsel dokunma.</li><li><strong>GP:</strong> aile hekimi.</li><li><strong>Gardaí:</strong> İrlanda polisi.</li><li><strong>Asgari standartlar:</strong> yapılması gereken en az şey.</li><li><strong>Bağımsız:</strong> başka bir kuruluşun kontrolünde değil.</li><li><strong>Fail:</strong> suçu işleyen kişi.</li><li><strong>OVC:</strong> ABD'deki Office for Victims of Crime.</li><li><strong>Danışmanlık (counseling, counselling):</strong> sorunlarınız hakkında eğitimli bir kişiyle konuşmak.</li><li><strong>Tanık:</strong> olanları gören kişi.</li><li><strong>VQRP+:</strong> Ontario'daki Victim Quick Response Program+.</li><li><strong>Modern kölelik:</strong> bir kişiyi çalışmaya zorlamak veya hayatını kontrol etmek.</li><li><strong>Tanınma ödemesi:</strong> size verilen zararı tanıyan bir ödeme.</li><li><strong>Tecavüz:</strong> sizin onayınız olmadan zorla cinsel ilişki.</li><li><strong>Kovuşturma:</strong> suçla itham edilen bir kişiye karşı açılan dava.</li><li><strong>Adli yardım:</strong> bir avukattan ücretsiz veya ucuz yardım.</li><li><strong>LSC:</strong> ABD'deki Legal Services Corporation.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Victim Support (İngiltere ve Galler), Yardım alın: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/</a></li><li>Victim Support, Yakınınızdaki destek: <a href="https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/" rel="noopener noreferrer">https://www.victimsupport.org.uk/help-and-support/get-help/support-near-you/</a></li><li>Victim Support Scotland: <a href="https://victimsupport.scot/" rel="noopener noreferrer">https://victimsupport.scot/</a></li><li>Victim Support NI: <a href="https://www.victimsupportni.com/" rel="noopener noreferrer">https://www.victimsupportni.com/</a></li><li>Victim Support NI, Bize ulaşın: <a href="https://www.victimsupportni.com/about-us/contact-us/" rel="noopener noreferrer">https://www.victimsupportni.com/about-us/contact-us/</a></li><li>GOV.UK, Polisle iletişime geçin: <a href="https://www.gov.uk/contact-police" rel="noopener noreferrer">https://www.gov.uk/contact-police</a></li><li>Crimestoppers: <a href="https://crimestoppers-uk.org/" rel="noopener noreferrer">https://crimestoppers-uk.org/</a></li><li>GOV.UK, Suç Mağdurları İçin Uygulama Yönetmeliği (Code of Practice for Victims of Crime): <a href="https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime" rel="noopener noreferrer">https://www.gov.uk/government/publications/the-code-of-practice-for-victims-of-crime</a></li><li>GOV.UK, Şiddet suçu mağduruysanız tazminat talep edin: <a href="https://www.gov.uk/claim-compensation-criminal-injury" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury</a></li><li>GOV.UK, Suç kaynaklı yaralanma tazminatı, Uygunluk: <a href="https://www.gov.uk/claim-compensation-criminal-injury/eligibility" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/eligibility</a></li><li>GOV.UK, Suç kaynaklı yaralanma tazminatı, Talepte bulunun: <a href="https://www.gov.uk/claim-compensation-criminal-injury/make-claim" rel="noopener noreferrer">https://www.gov.uk/claim-compensation-criminal-injury/make-claim</a></li><li>nidirect, Nisan 2009'dan itibaren uğranılan suç kaynaklı yaralanmalar için talepte bulunmak: <a href="https://nidirect.gov.uk/node/5081" rel="noopener noreferrer">https://nidirect.gov.uk/node/5081</a></li><li>Crime Victims Helpline (İrlanda): <a href="https://www.crimevictimshelpline.ie/" rel="noopener noreferrer">https://www.crimevictimshelpline.ie/</a></li><li>European e-Justice Portal, İrlanda'da tazminat: <a href="https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en" rel="noopener noreferrer">https://e-justice.europa.eu/topics/your-rights/victims-crime/compensation/if-my-claim-be-considered-country/ie_en</a></li><li>Civil Legal Aid Act 1995, section 26 (güncellenmiş metin, Law Reform Commission): <a href="https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html" rel="noopener noreferrer">https://revisedacts.lawreform.ie/eli/1995/act/32/section/26/revised/en/html</a></li><li>Legal Aid Board (İrlanda), Tecavüz ve cinsel saldırı: <a href="https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/" rel="noopener noreferrer">https://www.legalaidboard.ie/our-legal-aid-service/how-we-can-help-you/other-areas/rape-and-sexual-assault/</a></li><li>VictimConnect Resource Center (ABD): <a href="https://victimconnect.org/" rel="noopener noreferrer">https://victimconnect.org/</a></li><li>Office for Victims of Crime (ABD), Mağdur tazminatı: <a href="https://ovc.ojp.gov/topics/victim-compensation" rel="noopener noreferrer">https://ovc.ojp.gov/topics/victim-compensation</a></li><li>National Association of Crime Victim Compensation Boards (ABD): <a href="https://nacvcb.org/" rel="noopener noreferrer">https://nacvcb.org/</a></li><li>Legal Services Corporation (ABD), Hukuki yardım alın: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>Department of Justice Canada, Victim Services Directory: <a href="https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/cj-jp/victims-victimes/vsd-rsv/index.html</a></li><li>Department of Justice Canada, Eyalet ve bölgelerdeki mağdur hizmetleri: <a href="https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html" rel="noopener noreferrer">https://www.justice.gc.ca/eng/rp-pr/jr/vsc-savc/servicespt.html</a></li><li>Government of British Columbia, VictimLinkBC: <a href="https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/justice/criminal-justice/victims-of-crime/victimlinkbc</a></li><li>Victims of Crime (Victoria, Avustralya): <a href="https://www.victimsofcrime.vic.gov.au/" rel="noopener noreferrer">https://www.victimsofcrime.vic.gov.au/</a></li><li>NSW Government, Suç mağdurları ve tanıkları için destek hizmetleri: <a href="https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime" rel="noopener noreferrer">https://www.nsw.gov.au/legal-and-justice/going-to-court-as-victim-or-witness/support-services-for-victims-of-crime</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Kanada): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Sitede şöyle yazar: güvenliğiniz tehlikede mi? 9-1-1'i arayın.</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>Sitede şöyle yazar: bir hayat tehlikede mi? 000'ı arayın.</li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Bir Suçtan Sonra: Mağdurlar İçin Ücretsiz Yardım</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: After a Crime: Free Help for Victims English version: free-help/guides/easy-read-after-a-crime-victims-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-after-a-crime-victims-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
