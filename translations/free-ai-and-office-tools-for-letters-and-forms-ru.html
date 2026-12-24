@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бесплатные ИИ и офисные программы для писем и заполнения форм</title>
+<meta name="description" content="Многие откладывают важные письма и формы. Они не уверены в формулировках или у них нет Microsoft Word. Платить ни за что не нужно. Бесплатные инструменты…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Бесплатные ИИ и офисные программы для писем и заполнения форм">
+<meta property="og:description" content="Многие откладывают важные письма и формы. Они не уверены в формулировках или у них нет Microsoft Word. Платить ни за что не нужно. Бесплатные инструменты…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Бесплатные ИИ и офисные программы для писем и заполнения форм">
+<meta name="twitter:description" content="Многие откладывают важные письма и формы. Они не уверены в формулировках или у них нет Microsoft Word. Платить ни за что не нужно. Бесплатные инструменты…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-sw.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">Бесплатные ИИ и офисные программы для писем и заполнения форм</h1>
+<p>Многие откладывают важные письма и формы. Они не уверены в формулировках или у них нет Microsoft Word. Платить ни за что не нужно. Бесплатные инструменты помогут написать понятное письмо, проверить орфографию и сохранить аккуратную копию.</p>
+<p>Это руководство объясняет, какими бесплатными инструментами пользоваться, как попросить помощи у ИИ-ассистента и как при этом сохранить безопасность.</p>
+<h2 id="">Бесплатные офисные программы (платить не нужно)</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Инструмент</th><th scope="col">Что это</th><th scope="col">Что нужно</th></tr></thead><tbody><tr><td>Google Docs</td><td>Создание документов в браузере или в приложении на телефоне</td><td>Бесплатный аккаунт Google</td></tr><tr><td>Microsoft 365 для веба</td><td>Бесплатные онлайн-версии Word, Excel и PowerPoint</td><td>Бесплатная учётная запись Microsoft</td></tr><tr><td>LibreOffice</td><td>Бесплатный офисный пакет, который устанавливается на компьютер</td><td>Компьютер с Windows, Mac или Linux</td></tr></tbody></table></div>
+<p>Все три умеют:</p>
+<ul><li>создавать и оформлять письма,</li><li>проверять орфографию,</li><li>сохранять работу в PDF (самый надёжный формат для отправки или печати),</li><li>открывать файлы Word (.docx), которые вам присылают.</li></ul>
+<p><strong>Совет:</strong> в Google Docs есть бесплатный голосовой ввод (Инструменты &gt; Голосовой ввод) в последних версиях браузеров Chrome, Edge и Safari. В Word для веба есть кнопка «Диктовать». Это помогает, если вам трудно печатать.</p>
+<h2 id="">Бесплатные ИИ-ассистенты</h2>
+<p>К бесплатным ИИ-чатам относятся ChatGPT, Google Gemini, Microsoft Copilot и Claude. Вы пишете просьбу простыми словами, а они составляют для вас черновик текста.</p>
+<p>Они хорошо умеют:</p>
+<ul><li>превращать ваши заметки в вежливое и понятное письмо,</li><li>делать письмо короче или официальнее,</li><li>объяснять непонятные слова в форме или официальном письме,</li><li>проверять грамматику и тон,</li><li>переводить черновик, чтобы вы его поняли (важные переводы всегда просите проверить человека, свободно владеющего языком).</li></ul>
+<p>Они <strong>не</strong> умеют:</p>
+<ul><li>точно знать законы и правила там, где вы живёте,</li><li>знать ваши сроки, номера дел или личные обстоятельства,</li><li>всегда быть правыми. Они могут уверенно выдумывать факты.</li></ul>
+<h2 id="">Как попросить ИИ написать письмо: простой рецепт</h2>
+<p>Сообщите ИИ пять вещей:</p>
+<ol><li><strong>Кому</strong> адресовано письмо (например, «моему арендодателю», «моей энергокомпании»).</li><li><strong>Что произошло</strong> — в нескольких коротких пунктах.</li><li><strong>Чего вы хотите</strong> (возврат денег, ремонт, отсрочку платежа, встречу).</li><li><strong>Тон</strong> (вежливо и твёрдо, дружелюбно, официально).</li><li><strong>Объём</strong> (например, «не более 200 слов»).</li></ol>
+<h3 id="">Пример просьбы</h3>
+<blockquote><p>Напиши короткое, вежливое, но твёрдое письмо моему арендодателю. Кухонный кран течёт уже три недели. Я сообщил(а) об этом по телефону 2 марта, и никто не пришёл. Я хочу, чтобы дату ремонта назначили в течение 14 дней. Не более 200 слов. Оставь пропуски для моего имени, адреса и даты.</p></blockquote>
+<p>Затем внимательно прочитайте результат. Попросите изменения: «Сделай короче», «Сделай менее резким», «Используй слова попроще».</p>
+<h3 id="">Полезные уточняющие просьбы</h3>
+<ul><li>«Перечисли факты, которые стоит добавить, чтобы письмо было убедительнее».</li><li>«Объясни этот абзац моей формы простым языком». (Вставляйте только инструкции из формы, а не свои личные данные.)</li><li>«Переделай это в короткое электронное письмо».</li><li>«Проверь только орфографию и грамматику. Не меняй смысл».</li></ul>
+<h2 id="">Безопасность и конфиденциальность</h2>
+<p>ИИ-чат — не личный дневник. На собственной странице справки Google о Gemini сказано, что некоторые разговоры могут читать проверяющие сотрудники, и пользователей просят не вводить конфиденциальную информацию.</p>
+<p><strong>Никогда не вставляйте в ИИ-чат:</strong></p>
+<ul><li>☐ пароли или одноразовые коды</li><li>☐ номера банковских карт или счетов</li><li>☐ номера удостоверения личности, социального страхования или паспорта</li><li>☐ полные медицинские документы</li><li>☐ личные данные других людей</li></ul>
+<p>Используйте в черновике пропуски вроде [ИМЯ], [НОМЕР СЧЁТА]. Настоящие данные потом впишите сами в свой документ.</p>
+<h2 id="">Заполнение форм</h2>
+<ol><li><strong>Сначала прочитайте всю форму.</strong> Отметьте срок и какие документы нужно приложить.</li><li><strong>Пользуйтесь только официальной формой.</strong> Скачайте её с настоящего сайта организации.</li><li><strong>Сделайте черновую копию.</strong> Сначала напишите ответы в документе, затем перенесите их в форму.</li><li><strong>Используйте ИИ для объяснений, а не для выдумывания.</strong> Спросите: «Что обычно означает „доход домохозяйства“ в такой форме?» Затем сверьтесь с пояснениями к самой форме. Пояснения к форме важнее, чем ответ ИИ.</li><li><strong>Будьте правдивы и точны.</strong> Неправильные ответы в официальных формах могут создать большие проблемы.</li><li><strong>Заполняйте PDF-формы</strong> в бесплатной программе для чтения PDF или в браузере — там часто можно печатать прямо в полях формы. LibreOffice Draw тоже может открывать и редактировать многие PDF-файлы.</li><li><strong>Сохраняйте копию</strong> всего, что отправляете, с датой.</li></ol>
+<h2 id="">Чек-лист перед отправкой любого письма</h2>
+<ul><li>☐ Ваше имя, адрес и дата указаны верно</li><li>☐ Номер дела или счёта указан и он верный</li><li>☐ Факты и даты правдивы (ИИ ничего не выдумал)</li><li>☐ Вы ясно пишете, чего хотите и к какому сроку</li><li>☐ Тон вежливый. На сердитые письма отвечают медленнее.</li><li>☐ Орфография проверена</li><li>☐ Сохранено в PDF, копия оставлена у вас</li><li>☐ Отправлено способом, который можно подтвердить (e-mail, заказное письмо с отслеживанием, квитанция об отправке онлайн-формы)</li></ul>
+<h2 id="">Когда нужна помощь человека</h2>
+<p>ИИ и шаблоны подходят для повседневных писем. По юридическим спорам, судебным документам, иммиграции, долгам, которые вы не можете выплатить, или обжалованию решений о пособиях получите бесплатную консультацию в местном консультационном центре, службе юридической помощи, профсоюзе или библиотеке. Во многих странах есть благотворительные организации, которые консультируют бесплатно. Найдите официальный аналог в своей стране.</p>
+<h2 id="">Источники</h2>
+<ul><li>Microsoft 365 для веба (бесплатно): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Справка по голосовому вводу в Google Docs: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Справка по диктовке в Microsoft Word: <a href="https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web" rel="noopener noreferrer">https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Справка по LibreOffice Draw: <a href="https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html" rel="noopener noreferrer">https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html</a></li><li>Справка о конфиденциальности в приложениях Gemini (уведомление о проверке людьми): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Можно свободно распространять (CC0). Создано ИИ (Claude) по поручению Mick Paja. Общая информация, а не профессиональная консультация.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-ai-and-office-tools-for-letters-and-forms.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

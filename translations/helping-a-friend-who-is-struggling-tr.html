@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duygusal Olarak Zorlanan Bir Arkadaşa Yardım Etmek</title>
+<meta name="description" content="Belki bir arkadaşınız moralsiz, içine kapanık, kaygılı ya da her zamanki gibi değil görünüyor. Yardım etmek istiyorsunuz ama yanlış bir şey söylemekten…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Duygusal Olarak Zorlanan Bir Arkadaşa Yardım Etmek">
+<meta property="og:description" content="Belki bir arkadaşınız moralsiz, içine kapanık, kaygılı ya da her zamanki gibi değil görünüyor. Yardım etmek istiyorsunuz ama yanlış bir şey söylemekten…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Duygusal Olarak Zorlanan Bir Arkadaşa Yardım Etmek">
+<meta name="twitter:description" content="Belki bir arkadaşınız moralsiz, içine kapanık, kaygılı ya da her zamanki gibi değil görünüyor. Yardım etmek istiyorsunuz ama yanlış bir şey söylemekten…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/helping-a-friend-who-is-struggling.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/helping-a-friend-who-is-struggling-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/helping-a-friend-who-is-struggling.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="duygusal-olarak-zorlanan-bir-arkada-a-yard-m-etmek">Duygusal Olarak Zorlanan Bir Arkadaşa Yardım Etmek</h1>
+<p>Belki bir arkadaşınız moralsiz, içine kapanık, kaygılı ya da her zamanki gibi değil görünüyor. Yardım etmek istiyorsunuz ama yanlış bir şey söylemekten korkuyorsunuz. Bu normaldir. Uzman olmanıza gerek yok. Dinlemek, sakin kalmak ve destek bulmasına yardım etmek gerçek bir fark yaratabilir.</p>
+<p><strong>Biri hemen şimdi tehlikedeyse yerel acil durum numaranızı arayın</strong> (örneğin ABD ve Kanada'da 911, Birleşik Krallık'ta 999 veya 112, AB'de 112, Avustralya'da 000).</p>
+<p>Not: Bu rehberde adı geçen ABD ve Birleşik Krallık hizmetleri (988, Samaritans, NHS 111) örnektir. Kendi ülkenizdeki resmî karşılığını arayın (ulusal kriz hattı, acil sağlık danışma hattı); findahelpline.com ve acil durum numaraları her yerde geçerlidir.</p>
+<h2 id="bir-arkada-n-zorland-n-g-steren-i-aretler">Bir arkadaşın zorlandığını gösteren işaretler</h2>
+<p>Her zamanki hâlinden farklı olan değişikliklere dikkat edin:</p>
+<ul><li>arkadaşlarından, ailesinden veya eskiden sevdiği etkinliklerden uzaklaşmak,</li><li>çok daha fazla veya çok daha az uyumak ya da yemek yemek,</li><li>daha fazla alkol veya uyuşturucu kullanmak,</li><li>umutsuz, çok kaygılı, öfkeli veya hissiz görünmek,</li><li>başkalarına yük olduğundan ya da kapana kısılmış hissettiğinden söz etmek,</li><li>eşyalarını dağıtmak veya alışılmadık şekillerde vedalaşmak,</li><li>ölümden veya ölmek istemekten söz etmek.</li></ul>
+<p>Son üçü ciddi uyarı işaretleridir. Bunlarla ilgili aynı gün harekete geçin.</p>
+<h2 id="konu-maya-nas-l-ba-lan-r">Konuşmaya nasıl başlanır</h2>
+<p>Sessiz, baş başa kalabileceğiniz bir an seçin. Bir yürüyüş ya da araba yolculuğu, yüz yüze oturmaktan daha kolay gelebilir. İlk adım olarak bir mesaj atmak da olur.</p>
+<p>Şöyle diyebilirsiniz:</p>
+<ul><li>"Son zamanlarda biraz moralsiz göründüğünü fark ettim. Gerçekten nasılsın?"</li><li>"Konuşmak istersen buradayım. Hiç baskı yok."</li><li>"Pek kendin gibi görünmüyorsun. Bir şey mi oldu?"</li></ul>
+<p>"İyiyim" der ama siz emin değilseniz, nazikçe tekrar sormanızda sakınca yok: "Emin misin? Dinlemekten memnuniyet duyarım."</p>
+<h2 id="i-e-yarayan-konu-maktan-ok-dinleyin">İşe yarayan: konuşmaktan çok dinleyin</h2>
+<ul><li>☐ <strong>Tüm dikkatinizi ona verin.</strong> Telefonunuzu kaldırın.</li><li>☐ <strong>Evet ya da hayırdan fazlasını gerektiren açık uçlu sorular sorun.</strong> "Bu senin için nasıl geçti?" "En zor kısmı ne oldu?"</li><li>☐ <strong>Sessizliklere izin verin.</strong> Kelimeleri bulmak için zamana ihtiyacı olabilir.</li><li>☐ <strong>Duyduklarınızı ona geri yansıtın.</strong> "Kendini gerçekten yalnız hissediyorsun gibi geliyor."</li><li>☐ <strong>Onu ciddiye alın.</strong> Sorun size küçük görünse bile duyguları gerçektir.</li><li>☐ <strong>Size anlattığı için teşekkür edin.</strong> Paylaşmak zordur.</li></ul>
+<h2 id="ka-n-lmas-gerekenler">Kaçınılması gerekenler</h2>
+<ul><li>Hemen bir şeyleri düzeltmeye çalışmak veya bir sürü tavsiye vermek</li><li>"Neşelen", "Başkaları daha kötü durumda", "Sadece olumlu düşün"</li><li>Konuyu kendi sorunlarınıza getirmek</li><li>Her şeyi gizli tutacağınıza söz vermek. Hayatı tehlikedeyse yardım çağırmanız gerekebilir.</li><li>Böyle hissetmesi "gerekip gerekmediği" konusunda tartışmak</li><li>Paniğe kapılmak. Elinizden geldiğince sakin kalın.</li></ul>
+<h2 id="i-ntihar-sormak">İntiharı sormak</h2>
+<p>Endişeleniyorsanız doğrudan sorun: <strong>"İntiharı düşünüyor musun?"</strong></p>
+<p>Bunu söylemek korkutucu gelir. Ancak ABD Ulusal Ruh Sağlığı Enstitüsü (NIMH), araştırmaların bu soruyu sormanın intihar düşüncelerini veya davranışını artırmadığını gösterdiğini belirtiyor. Bu soru, önemsediğinizi gösterir ve ona dürüstçe konuşma izni verir.</p>
+<p>Evet derse, NIMH ve #BeThe1To kampanyasının <strong>5 eylem adımını</strong> uygulayın:</p>
+<ol><li><strong>Sorun.</strong> En zor kısmı zaten yaptınız.</li><li><strong>Yanında olun.</strong> Yargılamadan dinleyin. Yanında kalın ya da iletişimi koparmayın.</li><li><strong>Güvende kalmasına yardım edin.</strong> Bir planı olup olmadığını sorun. Kendine zarar vermek için kullanabileceği şeylerle (ilaçlar, silahlar) arasına mesafe koymaya yardım edin.</li><li><strong>Bağlantı kurmasına yardım edin.</strong> Bir kriz hattıyla, bir doktorla, bir danışmanla veya güvendiği biriyle.</li><li><strong>Takip edin.</strong> Sonraki günlerde halini hatırını sorun. Kısa bir mesaj bile yardımcı olur: "Aklımdasın. Bugün nasılsın?"</li></ol>
+<h2 id="bir-kriz-hatt-ne-zaman-aranmal">Bir kriz hattı ne zaman aranmalı</h2>
+<p>Şu durumlarda bir kriz hattını arayın veya onunla iletişime geçin (ya da arkadaşınızın bunu yapmasına yardım edin):</p>
+<ul><li>☐ intihardan veya kendine zarar vermekten söz ediyorsa,</li><li>☐ başa çıkamıyor veya kendini güvende tutamıyor gibi görünüyorsa,</li><li>☐ siz de kendinizi aşılmış hissediyor ve tavsiyeye ihtiyaç duyuyorsanız.</li></ul>
+<p>Kriz hatları yalnızca krizdeki kişiye değil, <strong>endişelenen arkadaşlara ve aileye</strong> de yardım eder.</p>
+<h3 id="her-yerde-bir-yard-m-hatt-bulmak">Her yerde bir yardım hattı bulmak</h3>
+<p><strong>findahelpline.com</strong>, birçok ülke için telefon, mesaj ve sohbet seçenekleriyle ücretsiz ve gizli yardım hatlarını listeler. Ülkeye ve konuya göre arama yapabilirsiniz.</p>
+<p>Birkaç örnek:</p>
+<ul><li><strong>ABD:</strong> 988'i arayın veya mesaj atın (988 Suicide &amp; Crisis Lifeline - İntihar ve Kriz Hattı)</li><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans, 116 123, ücretsiz, gece gündüz</li><li><strong>Birleşik Krallık (NHS):</strong> acil tavsiye için 111'i arayın ve ruh sağlığı seçeneğini seçin</li></ul>
+<p>Biri kendine zaten zarar verdiyse veya vermek üzereyse, bir yardım hattını değil acil servisleri arayın.</p>
+<h2 id="uzun-vadeli-deste-e-te-vik-etmek">Uzun vadeli desteğe teşvik etmek</h2>
+<ul><li>Bir doktorla konuşmasını önerin. Randevu almasına yardım etmeyi veya onunla gitmeyi teklif edin.</li><li>Küçük pratik işlerde yardım edin: yemek, bir yere bırakmak, biraz toparlamak, evrak işleri. Düşük ruh hali küçük işleri dev gibi gösterir.</li><li>Onu baskı içermeyen şeylere davet edin: kısa bir yürüyüş, bir kahve, bir film.</li><li>Bazen hayır dese bile davet etmeye devam edin.</li><li>Sabırlı olun. İyileşme nadiren düz bir çizgide ilerler.</li></ul>
+<h2 id="kendinize-de-iyi-bak-n">Kendinize de iyi bakın</h2>
+<p>Birine destek olmak yorucu olabilir.</p>
+<ul><li>Onu "düzeltmekten" siz sorumlu değilsiniz.</li><li>O da kabul ederse yükü güvendiği başka kişilerle paylaşın (hayatı tehlikedeyse onayı olmadan da).</li><li>Nasıl hissettiğinizi biriyle konuşun. Kriz hatları yardım edenlere de destek olur.</li><li>Kendi uykunuza, beslenmenize ve açık havada geçirdiğiniz zamana dikkat etmeye devam edin.</li></ul>
+<h2 id="k-sa-hat-rlatma-kart">Kısa hatırlatma kartı</h2>
+<ul><li>☐ Değişiklikleri fark edin</li><li>☐ Sorun: "Gerçekten nasılsın?"</li><li>☐ Dinleyin, düzeltmeye çalışmayın</li><li>☐ Endişeleniyorsanız intiharı doğrudan sorun</li><li>☐ Şu an tehlike mi var? Acil durum numarası</li><li>☐ Emin değil misiniz? findahelpline.com</li><li>☐ Birkaç gün içinde takip edin</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>NIMH, İntihar düşünceleri olan birine yardım etmek için 5 eylem adımı: <a href="https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide" rel="noopener noreferrer">https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide</a></li><li>#BeThe1To, adımlar ve kanıtlar: <a href="https://www.bethe1to.com/bethe1to-steps-evidence/" rel="noopener noreferrer">https://www.bethe1to.com/bethe1to-steps-evidence/</a></li><li>988 Lifeline, Başka birine yardım etmek: <a href="https://988lifeline.org/help-someone-else/" rel="noopener noreferrer">https://988lifeline.org/help-someone-else/</a></li><li>Samaritans, Başka biri için endişeleniyorsanız: <a href="https://www.samaritans.org/how-we-can-help/if-youre-worried-about-someone-else/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/if-youre-worried-about-someone-else/</a></li><li>Samaritans, Endişelendiğiniz birine nasıl destek olunur: <a href="https://www.samaritans.org/how-we-can-help/if-youre-worried-about-someone-else/how-support-someone-youre-worried-about/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/if-youre-worried-about-someone-else/how-support-someone-youre-worried-about/</a></li><li>NHS, Ruh sağlığı için acil yardım nereden alınır: <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>DSÖ (WHO), İntihar bilgi notu: <a href="https://www.who.int/news-room/fact-sheets/detail/suicide" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/suicide</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/helping-a-friend-who-is-struggling.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/helping-a-friend-who-is-struggling.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
