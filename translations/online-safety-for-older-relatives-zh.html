@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>上网安全：写给年长亲人（以及帮助他们的人）的指南 | Free Money Help</title>
+<meta name="description" content="骗子针对所有人。老年人往往更容易成为目标，因为骗子觉得他们待人客气、容易相信别人。本指南介绍能挡住大多数攻击的三件事：识别网络钓鱼、使用好的密码、开启两步验证。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="上网安全：写给年长亲人（以及帮助他们的人）的指南">
+<meta property="og:description" content="骗子针对所有人。老年人往往更容易成为目标，因为骗子觉得他们待人客气、容易相信别人。本指南介绍能挡住大多数攻击的三件事：识别网络钓鱼、使用好的密码、开启两步验证。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="上网安全：写给年长亲人（以及帮助他们的人）的指南">
+<meta name="twitter:description" content="骗子针对所有人。老年人往往更容易成为目标，因为骗子觉得他们待人客气、容易相信别人。本指南介绍能挡住大多数攻击的三件事：识别网络钓鱼、使用好的密码、开启两步验证。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-bn.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pt-br.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-sw.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">上网安全：写给年长亲人（以及帮助他们的人）的指南</h1>
+<p>骗子针对所有人。老年人往往更容易成为目标，因为骗子觉得他们待人客气、容易相信别人。本指南介绍能挡住大多数攻击的三件事：识别网络钓鱼、使用好的密码、开启两步验证。</p>
+<p>你可以和亲人一起阅读。慢慢来。如果需要，每次探望时只讲一个部分。</p>
+<p>注意：本指南中提到的英国、美国等国的举报渠道只是示例。请查找你所在国家或地区的官方对应渠道（警方反诈热线或举报平台、消费者保护机构）。</p>
+<h2 id="1">1. 识别网络钓鱼（虚假消息）</h2>
+<p>网络钓鱼是指虚假的电子邮件、短信、电话或社交媒体消息。它试图让你点击链接、打开文件、付钱或透露个人信息。</p>
+<h3 id="">警告信号</h3>
+<ul><li><strong>催得很急。</strong> "你的账户今天将被关闭。""立即行动。"</li><li><strong>制造恐慌或兴奋。</strong> 包裹出了问题、退税、中奖、警方警告。</li><li><strong>索要个人信息。</strong> 密码、PIN 码、银行卡号、一次性验证码。</li><li><strong>奇怪的付款方式。</strong> 礼品卡、加密货币、转账到所谓的"安全账户"。</li><li><strong>陌生的发件人。</strong> 名字看起来没问题，但邮箱地址或号码不对。</li><li><strong>用新号码发来的家人急事。</strong> "妈，我手机丢了，能给我转点钱吗？"</li></ul>
+<h3 id="">黄金法则</h3>
+<p><strong>停下来。不要点击。换一种方式核实。</strong></p>
+<p>如果一条消息自称来自你的银行，先把它关掉。然后用银行卡背面的电话号码，或你自己输入网址打开的官方网站联系银行。绝不要使用消息里给出的电话号码或链接。</p>
+<p>真正的银行或政府部门绝不会索要你的完整密码或一次性验证码。</p>
+<h3 id="">如果"亲人"向你要钱</h3>
+<ul><li>用你原来存着的旧号码给他们打电话。</li><li>或者问一个只有真正的本人才知道的问题。</li><li>提前和家人约定一个"安全暗号"。</li></ul>
+<h2 id="2">2. 真正能保护你的密码</h2>
+<p>弱密码和重复使用的密码风险很大。只要有一个网站被黑，犯罪分子就会拿同一个密码到处去试。</p>
+<h3 id="">简单规则</h3>
+<ul><li><strong>一个账户一个密码。</strong> 电子邮箱的密码绝不要在其他地方使用。</li><li><strong>密码要长。</strong> 英国国家网络安全中心（NCSC）建议用三个随机的词，例如"teapot-river-violin"（茶壶-河流-小提琴）。美国网络安全和基础设施安全局（CISA）建议至少 16 个字符。</li><li><strong>先保护好电子邮箱。</strong> 谁控制了你的邮箱，谁就能重置你大多数其他账户的密码。</li><li>如果可以，<strong>使用密码管理器</strong>。它会帮你记住密码。许多手机和网页浏览器都内置了这个功能。</li><li><strong>把密码写在笔记本上</strong>并安全地放在家里，比到处重复使用同一个弱密码要好。不要把它放在钱包里随身携带。</li></ul>
+<h3 id="">检查密码是否泄露</h3>
+<p>免费网站 Have I Been Pwned 可以让你输入一个电子邮箱地址。它会告诉你这个地址是否出现在已知的数据泄露事件中。如果出现了，请修改那个密码，以及所有使用相同密码的其他账户。</p>
+<h2 id="3-2sv-2fa">3. 两步验证（2SV / 2FA）</h2>
+<p>两步验证会在输入密码之后再增加一道检查。即使犯罪分子偷到了密码，他们也还是进不去。</p>
+<p>第二步可以是：</p>
+<ul><li>通过短信发送的验证码，</li><li>身份验证器应用生成的验证码（每 30-60 秒变化一次），</li><li>指纹或人脸识别，</li><li>在手机上点一下确认。</li></ul>
+<h3 id="">首先在哪里开启</h3>
+<ol><li>电子邮箱账户</li><li>银行和支付应用</li><li>社交媒体（Facebook、WhatsApp、Instagram、微信等）</li><li>保存了银行卡的购物账户</li></ol>
+<p>在账户设置中查找"安全"、"登录与安全"或"两步验证"。</p>
+<p><strong>重要：</strong> 验证码只给你自己用。绝不要把它念给任何打电话或发消息给你的人听，即使对方说自己是银行工作人员。</p>
+<h2 id="4">4. 日常习惯</h2>
+<ul><li>手机、平板和电脑提示更新时就更新。更新能修复安全漏洞。</li><li>只从官方应用商店安装应用。</li><li>用 PIN 码、指纹或人脸锁住手机。</li><li>使用公共 Wi-Fi 时要小心。不要在上面办理银行业务。</li><li>接到关于"你的电脑中了病毒"的陌生来电，直接挂断。正规公司不会这样打电话。</li><li>绝不要让陌生人远程"控制"你的电脑。</li></ul>
+<h2 id="5">5. 如果出了问题</h2>
+<p>不要感到羞愧。骗局是由"专业人士"精心设计的。尽快行动：</p>
+<ul><li>☐ <strong>已经转了钱或透露了银行卡信息？</strong> 立即用银行卡背面的号码致电你的银行。</li><li>☐ <strong>透露了密码？</strong> 立即修改，同时修改所有使用相同密码的账户。</li><li>☐ <strong>点了链接或安装了什么东西？</strong> 运行安全软件，或请一位可信的帮手检查设备。</li><li>☐ <strong>举报。</strong> 在英国，把诈骗邮件转发到 report@phishing.gov.uk。在英格兰、威尔士和北爱尔兰，向 Report Fraud（已取代 Action Fraud）举报诈骗：reportfraud.police.uk 或 0300 123 2040。在苏格兰，拨打 101 联系 Police Scotland。在美国，到 ReportFraud.ftc.gov 举报。在其他地方，搜索你所在国家警方或消费者保护机构的诈骗举报页面。</li><li>☐ <strong>告诉你信任的人。</strong> 说出来也能提醒其他人。</li></ul>
+<h2 id="">给帮助者的快速清单</h2>
+<ul><li>☐ 电子邮箱密码足够长且独一无二</li><li>☐ 电子邮箱和银行已开启两步验证</li><li>☐ 设备设置为自动更新</li><li>☐ 已约定家庭安全暗号</li><li>☐ 亲人记住了："停下来。不要点击。换一种方式核实。"</li><li>☐ 亲人知道不确定时该打给谁（把你的号码贴在冰箱上）</li></ul>
+<h2 id="">资料来源</h2>
+<ul><li>NCSC，Top tips for staying secure online：<a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online</a></li><li>NCSC，Three random words：<a href="https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0" rel="noopener noreferrer">https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0</a></li><li>NCSC，Report a scam email：<a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>NCSC，Phishing scams: how to spot and report them：<a href="https://www.ncsc.gov.uk/collection/phishing-scams" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams</a></li><li>CISA，Use strong passwords：<a href="https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords</a></li><li>CISA，Turn on multifactor authentication：<a href="https://www.cisa.gov/audiences/individuals-and-families/mfa" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/mfa</a></li><li>Have I Been Pwned：<a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Report Fraud（英格兰、威尔士和北爱尔兰；已取代 Action Fraud）：<a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a></li><li>美国联邦贸易委员会诈骗举报：<a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>Age UK，Scams and fraud：<a href="https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/</a></li></ul>
+<hr>
+<p>可自由分享（CC0）。由 AI（Claude）在 Mick Paja 的指导下创作。仅为一般信息，不构成专业建议。</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/online-safety-for-older-relatives.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/online-safety-for-older-relatives.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
