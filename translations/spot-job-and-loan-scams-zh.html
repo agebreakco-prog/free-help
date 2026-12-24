@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -132,7 +136,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <ol><li><strong>停止付款。</strong> 不要再转钱，即使对方承诺会退还你已付的钱。</li><li><strong>立即致电你的银行或发卡机构。</strong> 要求他们止付或撤回付款。使用银行卡背面的电话号码。</li><li><strong>修改密码</strong>（如果你透露过密码）。开启两步验证登录。</li><li><strong>保留证据：</strong> 截图、聊天记录、邮件、收据、电话号码。</li><li><strong>报案/举报</strong>（见下文）。</li><li><strong>警惕"追回损失"诈骗。</strong> 可能有人联系你，说收费就能帮你把钱追回来。这往往是第二次诈骗。</li></ol>
 <p>被骗不是你的错。骗子是很有手段的"专业人士"。找人聊一聊。英国 Citizens Advice 有一个页面专门介绍被骗后的情绪支持。</p>
 <h2 id="">在哪里举报</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">国家/地区</th><th scope="col">举报渠道</th></tr></thead><tbody><tr><td>任何国家（跨境诈骗）</td><td>econsumer.gov，由许多国家的消费者保护机构支持：<a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></td></tr><tr><td>美国</td><td>ReportFraud.ftc.gov：<a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a> 以及 USA.gov 的举报查询：<a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></td></tr><tr><td>英国</td><td>英格兰、威尔士和北爱尔兰：Report Fraud（原 Action Fraud）：<a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a> 或 0300 123 2040。苏格兰：拨打 101 联系 Police Scotland。金融诈骗可向 FCA 举报</td></tr><tr><td>加拿大</td><td>加拿大反欺诈中心：<a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></td></tr><tr><td>其他国家</td><td>当地警方以及你所在国家的消费者保护机构</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="在哪里举报"><table><thead><tr><th scope="col">国家/地区</th><th scope="col">举报渠道</th></tr></thead><tbody><tr><td>任何国家（跨境诈骗）</td><td>econsumer.gov，由许多国家的消费者保护机构支持：<a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></td></tr><tr><td>美国</td><td>ReportFraud.ftc.gov：<a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a> 以及 USA.gov 的举报查询：<a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></td></tr><tr><td>英国</td><td>英格兰、威尔士和北爱尔兰：Report Fraud（原 Action Fraud）：<a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a> 或 0300 123 2040。苏格兰：拨打 101 联系 Police Scotland。金融诈骗可向 FCA 举报</td></tr><tr><td>加拿大</td><td>加拿大反欺诈中心：<a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></td></tr><tr><td>其他国家</td><td>当地警方以及你所在国家的消费者保护机构</td></tr></tbody></table></div>
 <h2 id="">答应之前的快速测试</h2>
 <p>问问自己：</p>
 <ol><li>他们有没有要我先付钱？<strong>（诈骗信号）</strong></li><li>他们有没有承诺"保证"什么？<strong>（诈骗信号）</strong></li><li>他们是不是在催我？<strong>（诈骗信号）</strong></li><li>我有没有用自己查到的信息核实过他们？<strong>（如果没有，先核实）</strong></li></ol>

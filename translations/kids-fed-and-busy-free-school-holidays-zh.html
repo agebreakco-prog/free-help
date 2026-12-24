@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5">5. 和其他家长分担</h2>
 <ul><li>☐ 轮流帮彼此照看孩子一个上午。</li><li>☐ 组织大家一起去公园，分享零食。</li><li>☐ 交换玩具、书和游戏，而不是买新的。</li><li>☐ 加入本地的线上家长群，了解免费活动。</li></ul>
 <h2 id="6">6. 简单的假期一周计划</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">星期</th><th scope="col">上午</th><th scope="col">下午</th></tr></thead><tbody><tr><td>周一</td><td>去图书馆</td><td>在家搭小窝</td></tr><tr><td>周二</td><td>假期俱乐部或免费餐食计划</td><td>公园野餐</td></tr><tr><td>周三</td><td>一起烘焙</td><td>Scratch 或画画</td></tr><tr><td>周四</td><td>带着寻找清单去自然散步</td><td>家庭知识竞赛</td></tr><tr><td>周五</td><td>免费博物馆</td><td>在家看电影</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. 简单的假期一周计划"><table><thead><tr><th scope="col">星期</th><th scope="col">上午</th><th scope="col">下午</th></tr></thead><tbody><tr><td>周一</td><td>去图书馆</td><td>在家搭小窝</td></tr><tr><td>周二</td><td>假期俱乐部或免费餐食计划</td><td>公园野餐</td></tr><tr><td>周三</td><td>一起烘焙</td><td>Scratch 或画画</td></tr><tr><td>周四</td><td>带着寻找清单去自然散步</td><td>家庭知识竞赛</td></tr><tr><td>周五</td><td>免费博物馆</td><td>在家看电影</td></tr></tbody></table></div>
 <p>请根据孩子的年龄和当地的选择进行调整。</p>
 <h2 id="7">7. 也要照顾好自己</h2>
 <p>假期可能让人压力很大，尤其是在预算紧张时。不是每一天都要很精彩，这没关系。孩子们往往最记得那些简单的事情。</p>

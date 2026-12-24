@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="saa-24-za-kwanza-orodha-ya-ukaguzi">Saa 24 za kwanza: orodha ya ukaguzi</h2>
 <ul><li>☐ <strong>Usiogope na usihame bado.</strong> Kuondoka mapema kunaweza kufanya iwe vigumu zaidi kupata msaada baadaye.</li><li>☐ <strong>Soma notisi kwa makini.</strong> Tafuta: tarehe ilipotolewa, tarehe unayotakiwa kuondoka, na sababu.</li><li>☐ <strong>Andika tarehe ya mwisho</strong> na uiweke mahali utakapoiona.</li><li>☐ <strong>Piga picha</strong> za notisi, bahasha na barua nyingine zozote.</li><li>☐ <strong>Kagua nani aliyeituma.</strong> Je, ni kutoka kwa mwenye nyumba, wakala, au mahakama? Karatasi ya mahakama ni ya dharura zaidi.</li><li>☐ <strong>Wasiliana na huduma ya bure ya ushauri wa makazi au msaada wa kisheria.</strong> Fanya hivyo leo, si wiki ijayo.</li><li>☐ <strong>Endelea kulipa kodi ya nyumba ikiwa unaweza.</strong> Kukosa malipo kunaweza kumpa mwenye nyumba sababu mpya ya kukufukuza.</li></ul>
 <h2 id="elewa-ni-karatasi-ya-aina-gani-uliyonayo">Elewa ni karatasi ya aina gani uliyonayo</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Karatasi</th><th scope="col">Kwa kawaida inamaanisha nini</th><th scope="col">Ni ya dharura kiasi gani</th></tr></thead><tbody><tr><td>Barua au notisi ya mwenye nyumba</td><td>Mwenye nyumba anataka uondoke. Ni hatua ya kwanza.</td><td>Pata ushauri wiki hii</td></tr><tr><td>Karatasi za mahakama au wito wa mahakama</td><td>Mwenye nyumba ameiomba mahakama itoe amri</td><td>Pata ushauri leo. Usikose tarehe</td></tr><tr><td>Amri au hukumu ya mahakama</td><td>Jaji ameamua</td><td>Pata ushauri leo. Bado unaweza kuomba muda zaidi</td></tr><tr><td>Notisi ya dalali wa mahakama au sherifu</td><td>Maafisa watakuja tarehe iliyopangwa</td><td>Dharura. Piga simu kwa huduma ya ushauri na halmashauri yako sasa</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Elewa ni karatasi ya aina gani uliyonayo"><table><thead><tr><th scope="col">Karatasi</th><th scope="col">Kwa kawaida inamaanisha nini</th><th scope="col">Ni ya dharura kiasi gani</th></tr></thead><tbody><tr><td>Barua au notisi ya mwenye nyumba</td><td>Mwenye nyumba anataka uondoke. Ni hatua ya kwanza.</td><td>Pata ushauri wiki hii</td></tr><tr><td>Karatasi za mahakama au wito wa mahakama</td><td>Mwenye nyumba ameiomba mahakama itoe amri</td><td>Pata ushauri leo. Usikose tarehe</td></tr><tr><td>Amri au hukumu ya mahakama</td><td>Jaji ameamua</td><td>Pata ushauri leo. Bado unaweza kuomba muda zaidi</td></tr><tr><td>Notisi ya dalali wa mahakama au sherifu</td><td>Maafisa watakuja tarehe iliyopangwa</td><td>Dharura. Piga simu kwa huduma ya ushauri na halmashauri yako sasa</td></tr></tbody></table></div>
 <p>Katika nchi nyingi, ni mahakama tu inayoweza kukulazimisha kuondoka. Mwenye nyumba anayekuondoa bila amri ya mahakama anaweza kuwa anavunja sheria.</p>
 <h2 id="maswali-ya-kumuuliza-mshauri">Maswali ya kumuuliza mshauri</h2>
 <ul><li>Je, notisi hii ni halali? Ilitolewa kwa njia sahihi na kwa muda wa kutosha?</li><li>Je, mwenye nyumba wangu anahitaji sababu? Je, sababu hiyo ni ya kweli?</li><li>Je, ninaweza kusimamisha au kuchelewesha hili? Kwa mfano, kwa kulipa malimbikizo au kwa mpango wa malipo?</li><li>Je, mwenye nyumba wangu ndiye mwenye makosa? Kwa mfano, kuhusu matengenezo au amana?</li><li>Ikiwa lazima niondoke, je, halmashauri itanisaidia kupata mahali pengine?</li></ul>
