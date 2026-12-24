@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5-berbagi-beban-dengan-orang-tua-lain">5. Berbagi beban dengan orang tua lain</h2>
 <ul><li>☐ Bergantian menjaga anak satu sama lain selama satu pagi.</li><li>☐ Atur jalan-jalan bersama ke taman dan berbagi camilan.</li><li>☐ Bertukar mainan, buku, dan permainan daripada membeli yang baru.</li><li>☐ Bergabung dengan grup orang tua setempat secara online untuk mendengar tentang acara gratis.</li></ul>
 <h2 id="6-rencana-sederhana-untuk-seminggu-libur">6. Rencana sederhana untuk seminggu libur</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Hari</th><th scope="col">Pagi</th><th scope="col">Siang</th></tr></thead><tbody><tr><td>Sen</td><td>Kunjungan ke perpustakaan</td><td>Membuat benteng di rumah</td></tr><tr><td>Sel</td><td>Klub liburan atau program makanan gratis</td><td>Piknik di taman</td></tr><tr><td>Rab</td><td>Membuat kue bersama</td><td>Scratch atau menggambar</td></tr><tr><td>Kam</td><td>Jalan-jalan di alam dengan daftar temuan</td><td>Kuis keluarga</td></tr><tr><td>Jum</td><td>Museum gratis</td><td>Nonton film di rumah</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. Rencana sederhana untuk seminggu libur"><table><thead><tr><th scope="col">Hari</th><th scope="col">Pagi</th><th scope="col">Siang</th></tr></thead><tbody><tr><td>Sen</td><td>Kunjungan ke perpustakaan</td><td>Membuat benteng di rumah</td></tr><tr><td>Sel</td><td>Klub liburan atau program makanan gratis</td><td>Piknik di taman</td></tr><tr><td>Rab</td><td>Membuat kue bersama</td><td>Scratch atau menggambar</td></tr><tr><td>Kam</td><td>Jalan-jalan di alam dengan daftar temuan</td><td>Kuis keluarga</td></tr><tr><td>Jum</td><td>Museum gratis</td><td>Nonton film di rumah</td></tr></tbody></table></div>
 <p>Sesuaikan dengan usia anak Anda dan pilihan yang ada di sekitar Anda.</p>
 <h2 id="7-jaga-diri-anda-juga">7. Jaga diri Anda juga</h2>
 <p>Libur bisa membuat stres, terutama dengan anggaran yang ketat. Tidak apa-apa jika tidak setiap hari seru. Anak-anak sering paling mengingat hal-hal sederhana.</p>

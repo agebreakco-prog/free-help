@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <ul><li><strong>США:</strong> позвоните или напишите SMS на <strong>988</strong> (988 Suicide &amp; Crisis Lifeline — линия помощи при суицидальных мыслях и кризисах): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>Великобритания и Ирландия:</strong> Samaritans, бесплатный звонок на <strong>116 123</strong>: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
 <h2 id="2">2. Найдите «справочную службу помощи» для вашего района</h2>
 <p>Эти службы помогут найти местную помощь с едой, жильём, счетами и поддержкой:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Где</th><th scope="col">Служба</th></tr></thead><tbody><tr><td>США</td><td><strong>211</strong> — наберите 211, конфиденциально: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Канада</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Австралия</td><td><strong>Ask Izzy</strong> — бесплатный поиск еды, жилья, финансовой помощи и многого другого; работает на базе некоммерческой организации Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Другие страны</td><td>Поищите «[ваш город] линия помощи еда жильё» или обратитесь в местный муниципалитет, мэрию или отдел социальных служб</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2. Найдите «справочную службу помощи» для вашего района"><table><thead><tr><th scope="col">Где</th><th scope="col">Служба</th></tr></thead><tbody><tr><td>США</td><td><strong>211</strong> — наберите 211, конфиденциально: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Канада</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Австралия</td><td><strong>Ask Izzy</strong> — бесплатный поиск еды, жилья, финансовой помощи и многого другого; работает на базе некоммерческой организации Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Другие страны</td><td>Поищите «[ваш город] линия помощи еда жильё» или обратитесь в местный муниципалитет, мэрию или отдел социальных служб</td></tr></tbody></table></div>
 <h2 id="3">3. Экстренная продовольственная помощь</h2>
 <p><strong>Продовольственные банки</strong> бесплатно выдают еду нуждающимся. Обычно они работают через местные благотворительные организации.</p>
 <ul><li><strong>Global FoodBanking Network</strong> — участники более чем в 50 странах; есть карта участников: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>European Food Banks Federation (FEBA)</strong> — Европейская федерация продовольственных банков, участники в 28 европейских странах. Большинство выдают еду через местные благотворительные организации; в некоторых странах можно обратиться напрямую: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>США:</strong> поиск продовольственных банков Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>Великобритания:</strong> продовольственные банки Trussell: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
