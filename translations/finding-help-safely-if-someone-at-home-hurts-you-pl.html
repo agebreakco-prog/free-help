@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak bezpiecznie znaleźć pomoc, jeśli ktoś w domu cię krzywdzi</title>
+<meta name="description" content="Wielka Brytania: jeśli dzwonisz pod 999 z telefonu komórkowego i nie możesz mówić, zakaszl lub stuknij w telefon, a potem naciśnij 55, gdy usłyszysz taką…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak bezpiecznie znaleźć pomoc, jeśli ktoś w domu cię krzywdzi">
+<meta property="og:description" content="Wielka Brytania: jeśli dzwonisz pod 999 z telefonu komórkowego i nie możesz mówić, zakaszl lub stuknij w telefon, a potem naciśnij 55, gdy usłyszysz taką…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak bezpiecznie znaleźć pomoc, jeśli ktoś w domu cię krzywdzi">
+<meta name="twitter:description" content="Wielka Brytania: jeśli dzwonisz pod 999 z telefonu komórkowego i nie możesz mówić, zakaszl lub stuknij w telefon, a potem naciśnij 55, gdy usłyszysz taką…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-bezpiecznie-znale-pomoc-je-li-kto-w-domu-ci-krzywdzi">Jak bezpiecznie znaleźć pomoc, jeśli ktoś w domu cię krzywdzi</h1>
+<p><strong>Jeśli grozi ci niebezpieczeństwo teraz, zadzwoń pod lokalny numer alarmowy.</strong></p>
+<ul><li>Europa: <strong>112</strong> (bezpłatnie z każdego telefonu w UE)</li><li>USA i Kanada: <strong>911</strong></li><li>Wielka Brytania: <strong>999</strong> lub <strong>112</strong></li><li>Australia: <strong>000</strong></li></ul>
+<p>Wielka Brytania: jeśli dzwonisz pod 999 z telefonu komórkowego i nie możesz mówić, zakaszl lub stuknij w telefon, a potem naciśnij <strong>55</strong>, gdy usłyszysz taką prośbę.</p>
+<p>Ten poradnik jest dla dorosłych. Jest dla każdego, kogo krzywdzi partner, członek rodziny lub ktoś, z kim mieszka. Nie ma znaczenia, kim jesteś. Przemocy mogą doświadczać wszyscy: kobiety, mężczyźni i osoby niebinarne. Jeśli masz mniej niż 18 lat, zobacz nasz poradnik "For Young People: When Home Doesn't Feel Safe."</p>
+<h2 id="1-to-nie-twoja-wina">1. To nie twoja wina</h2>
+<p>Nikt nie zasługuje na to, by być krzywdzonym albo żyć w strachu we własnym domu. Odpowiedzialność za krzywdę ponosi osoba, która ją wyrządza. Nie ty.</p>
+<p>Przemoc to nie tylko bicie. Może to być również:</p>
+<ul><li>Groźby, obelgi lub ciągłe poniżanie</li><li>Kontrolowanie twoich pieniędzy, telefonu albo tego, z kim się widujesz</li><li>Śledzenie, dokąd chodzisz, lub czytanie twoich wiadomości</li><li>Zmuszanie cię do seksu lub wywieranie na ciebie presji, żeby do niego doszło</li><li>Krzywdzenie dzieci lub zwierząt domowych albo grożenie im</li></ul>
+<p>Jeśli boisz się kogoś, z kim mieszkasz, zasługujesz na wsparcie.</p>
+<h2 id="2-najpierw-sprawd-swoje-urz-dzenie">2. Najpierw sprawdź swoje urządzenie</h2>
+<p>Ktoś w domu może mieć wgląd w twój telefon lub komputer. Zanim zaczniesz szukać pomocy, pomyśl o bezpieczeństwie:</p>
+<ul><li><strong>Jeśli możesz, użyj bezpieczniejszego urządzenia.</strong> Komputer w bibliotece, komputer w pracy albo telefon zaufanego przyjaciela mogą być bezpieczniejsze.</li><li><strong>Przeglądanie prywatne pomaga, ale nie całkowicie.</strong> Tryb incognito lub prywatny nie zapisuje historii na tym urządzeniu. Nie ukrywa wszystkiego, a niektóre aplikacje nadal mogą śledzić.</li><li><strong>Używaj przycisku szybkiego wyjścia.</strong> Wiele stron z pomocą ma taki przycisk. Szybko zamyka stronę.</li><li><strong>Czyść historię tylko wtedy, gdy jest to bezpieczne.</strong> Nagle pusta historia może wzbudzić pytania. Pomyśl, co jest dla ciebie normalne.</li><li><strong>Przeczytaj poradnik o bezpieczeństwie technologii.</strong> Amerykańska National Domestic Violence Hotline ma wskazówki dotyczące bezpieczeństwa w internecie: <a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li><strong>Bezpieczeństwo technologii w Wielkiej Brytanii:</strong> Refuge Tech Safety wyjaśnia, jak sprawcy przemocy nadużywają technologii i jak zachować większe bezpieczeństwo: <a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li></ul>
+<h2 id="3-znajd-infolini-w-swoim-kraju">3. Znajdź infolinię w swoim kraju</h2>
+<p>Infolinie są bezpłatne. Przeszkoleni ludzie wysłuchają cię i pomogą ci przemyśleć możliwości. Nie musisz odchodzić, żeby zadzwonić.</p>
+<p><strong>Międzynarodowe katalogi:</strong></p>
+<ul><li><strong>Find A Helpline</strong> zawiera listę bezpłatnych infolinii w ponad 175 krajach. Wybierz swój kraj i temat, np. przemoc (abuse) lub przemoc domowa (domestic violence). <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li><strong>WAVE (Women Against Violence Europe)</strong> prowadzi listę krajowych infolinii dla kobiet w Europie. Użyj jej wyszukiwarki "Find Help" według kraju. <a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li></ul>
+<p><strong>Niektóre krajowe infolinie (każda jest tylko dla danego kraju):</strong></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="3. Znajdź infolinię w swoim kraju"><table><thead><tr><th scope="col">Kraj</th><th scope="col">Infolinia</th></tr></thead><tbody><tr><td>USA</td><td><strong>National Domestic Violence Hotline</strong>: zadzwoń pod <strong>1-800-799-7233</strong> lub wyślij SMS o treści <strong>START</strong> pod numer <strong>88788</strong>. <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></td></tr><tr><td>Wielka Brytania</td><td><strong>National Domestic Abuse Helpline</strong> (Refuge): zadzwoń pod <strong>0808 2000 247</strong>, bezpłatnie, całą dobę (24 godziny). <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></td></tr><tr><td>Wielka Brytania</td><td><strong>Men's Advice Line</strong>, dla mężczyzn: zadzwoń pod <strong>0808 8010327</strong> (pon.-pt., 10am-5pm). <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></td></tr><tr><td>Irlandia</td><td><strong>Women's Aid</strong>: zadzwoń pod <strong>1800 341 900</strong>, bezpłatny numer czynny 24 godziny na dobę. <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></td></tr><tr><td>Australia</td><td><strong>1800RESPECT</strong>: zadzwoń pod <strong>1800 737 732</strong>, 24/7. <a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></td></tr><tr><td>Kanada</td><td><strong>211 Canada</strong> może połączyć cię z lokalnymi usługami. Wybierz <strong>2-1-1</strong>. <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr></tbody></table></div>
+<p><strong>Wskazówka:</strong> Jeśli ktoś może sprawdzać twój telefon, zapisz numer infolinii na kartce i schowaj ją w bezpiecznym miejscu albo naucz się go na pamięć. Zapisane kontakty i listy połączeń mogą zostać zobaczone.</p>
+<h2 id="4-zr-b-plan-bezpiecze-stwa">4. Zrób plan bezpieczeństwa</h2>
+<p>Plan bezpieczeństwa to osobisty plan, który pomaga ci zadbać o większe bezpieczeństwo. Możesz go zrobić, nawet jeśli planujesz zostać. Infolinia może pomóc ci go zrobić. Amerykańska Hotline ma poradnik: <a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></p>
+<p><strong>Pomysły do twojego planu:</strong></p>
+<ul><li><strong>Bezpieczne miejsce, do którego możesz pójść.</strong> Pomyśl, dokąd możesz szybko pójść, np. do sąsiada albo przyjaciela.</li><li><strong>Hasło lub sygnał.</strong> Ustal hasło lub sygnał z przyjacielem albo sąsiadem. Gdy go zobaczą, wezwą pomoc.</li><li><strong>Numery na pamięć.</strong> Naucz się jednego lub dwóch ważnych numerów. Możesz nie mieć przy sobie telefonu.</li><li><strong>Torba u kogoś, komu ufasz.</strong> Jeśli jest to bezpieczne, zostaw kilka rzeczy u zaufanej osoby. Pomysły:</li><li>Dowód tożsamości, paszport lub ich kopie</li><li>Karta bankowa i trochę gotówki</li><li>Leki i recepty</li><li>Ładowarka do telefonu</li><li>Klucze</li><li>Dokumenty dzieci i ulubiona przytulanka</li><li><strong>Zaplanuj trasę.</strong> Wiedz, dokąd możesz pójść, np. do przyjaciela, członka rodziny albo do schroniska.</li><li><strong>Dzieci.</strong> Wybierz dla nich bezpieczne miejsce. Powiedz im, że ich zadaniem jest zadbać o własne bezpieczeństwo, a nie chronić ciebie.</li></ul>
+<h2 id="5-je-li-zdecydujesz-si-odej">5. Jeśli zdecydujesz się odejść</h2>
+<p>Moment odejścia i czas tuż po nim mogą być najbardziej niebezpieczne. Jeśli możesz, najpierw porozmawiaj z infolinią. Mogą ci pomóc:</p>
+<ul><li>Znaleźć bezpieczne schronisko (czasem nazywane refuge)</li><li>Zaplanować najbezpieczniejszy moment na odejście</li><li>Przemyśleć sprawy dzieci i zwierząt domowych</li><li>Dowiedzieć się, gdzie uzyskać lokalną poradę prawną</li></ul>
+<p>Przepisy dotyczące mieszkania, pieniędzy i dzieci różnią się w zależności od kraju. Lokalna organizacja może wyjaśnić te, które dotyczą ciebie.</p>
+<h2 id="6-je-li-nie-mo-esz-teraz-odej">6. Jeśli nie możesz teraz odejść</h2>
+<p>To w porządku. Wiele osób zostaje przez jakiś czas, z wielu powodów. Nadal możesz otrzymać wsparcie:</p>
+<ul><li>Zadzwoń na infolinię tylko po to, żeby porozmawiać</li><li>Powiedz o tym jednej zaufanej osobie</li><li>Aktualizuj swój plan bezpieczeństwa</li><li>Pokaż lekarzowi wszelkie obrażenia i poproś o notatki w dokumentacji</li></ul>
+<p>To ty decydujesz, co jest dla ciebie właściwe. Wsparcie będzie czekać, kiedy tylko poczujesz gotowość.</p>
+<h2 id="7-je-li-martwisz-si-o-kogo-innego">7. Jeśli martwisz się o kogoś innego</h2>
+<ul><li>Słuchaj bez oceniania.</li><li>Powiedz: "Wierzę ci. To nie twoja wina."</li><li>Nie naciskaj, żeby ta osoba odeszła. To jej decyzja.</li><li>Przekaż numer infolinii w bezpieczny sposób.</li><li>Jeśli tej osobie grozi bezpośrednie niebezpieczeństwo, zadzwoń pod numer alarmowy.</li></ul>
+<p>Women's Aid (Wielka Brytania) ma poradnik Friends and Family Handbook dla osób, które martwią się o kogoś innego: <a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></p>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Numer alarmowy znany</li><li>☐ Infolinia w moim kraju znaleziona</li><li>☐ Wiadomo, którego urządzenia bezpieczniej używać</li><li>☐ Hasło ustalone z zaufaną osobą</li><li>☐ Plan bezpieczeństwa rozpoczęty</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>WAVE, baza danych Find Help: <a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li><li>Komisja Europejska, numer alarmowy 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (Wielka Brytania), Silent Solution (naciśnij 55): <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>National Domestic Violence Hotline (USA): <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>National Domestic Violence Hotline, planowanie bezpieczeństwa: <a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></li><li>National Domestic Violence Hotline, bezpieczeństwo w internecie: <a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li>Commonwealth of Pennsylvania, Office of Victim Services (USA), Safety Planning: <a href="https://www.pa.gov/agencies/pcv/resources/safety-planning.html" rel="noopener noreferrer">https://www.pa.gov/agencies/pcv/resources/safety-planning.html</a></li><li>National Domestic Abuse Helpline (Wielka Brytania): <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>National Domestic Abuse Helpline (Wielka Brytania), Use our chatbot (wskazówki dotyczące prywatności urządzenia): <a href="https://www.nationaldahelpline.org.uk/Chat-to-us-online/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/Chat-to-us-online/</a></li><li>Refuge Tech Safety (Wielka Brytania): <a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li><li>Men's Advice Line (Wielka Brytania): <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>Women's Aid (Wielka Brytania), Friends and Family Handbook: <a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></li><li>Women's Aid (Irlandia): <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>1800RESPECT (Australia): <a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>UN Women, rodzaje przemocy wobec kobiet i dziewcząt: <a href="https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls" rel="noopener noreferrer">https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls</a></li><li>WHO, przemoc wobec kobiet - informacje: <a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/violence-against-women</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada. Jeśli grozi ci niebezpieczeństwo, zadzwoń teraz pod lokalny numer alarmowy.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/finding-help-safely-if-someone-at-home-hurts-you.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

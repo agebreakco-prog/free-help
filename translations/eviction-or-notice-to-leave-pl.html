@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Masz pismo o eksmisji lub wypowiedzenie? Co zrobić teraz</title>
+<meta name="description" content="Pismo, w którym ktoś każe ci opuścić dom, jest przerażające. Ale w większości krajów wypowiedzenie nie oznacza tego samego co wyrzucenie z mieszkania.…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Masz pismo o eksmisji lub wypowiedzenie? Co zrobić teraz">
+<meta property="og:description" content="Pismo, w którym ktoś każe ci opuścić dom, jest przerażające. Ale w większości krajów wypowiedzenie nie oznacza tego samego co wyrzucenie z mieszkania.…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Masz pismo o eksmisji lub wypowiedzenie? Co zrobić teraz">
+<meta name="twitter:description" content="Pismo, w którym ktoś każe ci opuścić dom, jest przerażające. Ale w większości krajów wypowiedzenie nie oznacza tego samego co wyrzucenie z mieszkania.…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/eviction-or-notice-to-leave.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/eviction-or-notice-to-leave-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/eviction-or-notice-to-leave.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="masz-pismo-o-eksmisji-lub-wypowiedzenie-co-zrobi-teraz">Masz pismo o eksmisji lub wypowiedzenie? Co zrobić teraz</h1>
+<p>Pismo, w którym ktoś każe ci opuścić dom, jest przerażające. Ale w większości krajów wypowiedzenie <strong>nie</strong> oznacza tego samego co wyrzucenie z mieszkania. Właściciel mieszkania zwykle musi przestrzegać ściśle określonych kroków. Często masz więcej czasu i więcej praw, niż myślisz. Przepisy różnią się w zależności od kraju i regionu, więc korzystaj z oficjalnych linków poniżej dla miejsca, w którym mieszkasz.</p>
+<h2 id="je-li-dzieje-si-to-teraz">Jeśli dzieje się to teraz</h2>
+<ul><li><strong>Zmienione zamki, wyrzucone rzeczy lub groźby?</strong> W wielu miejscach jest to nielegalna eksmisja. Od razu zadzwoń na policję lub do swojego urzędu lokalnego (council, miejski wydział mieszkaniowy).</li><li><strong>Jesteś w niebezpieczeństwie?</strong> Zadzwoń pod lokalny numer alarmowy.</li><li><strong>Nie masz gdzie spać dziś w nocy?</strong> Skontaktuj się dziś z zespołem ds. mieszkań lub bezdomności w swoim urzędzie lokalnym. W USA zadzwoń pod 211.</li></ul>
+<h2 id="pierwsze-24-godziny-lista-kontrolna">Pierwsze 24 godziny: lista kontrolna</h2>
+<ul><li>☐ <strong>Nie panikuj i jeszcze się nie wyprowadzaj.</strong> Wcześniejsza wyprowadzka może utrudnić uzyskanie pomocy później.</li><li>☐ <strong>Uważnie przeczytaj wypowiedzenie.</strong> Znajdź: datę jego wręczenia, datę, do której musisz się wyprowadzić, oraz powód.</li><li>☐ <strong>Zapisz termin</strong> i umieść go tam, gdzie będziesz go widzieć.</li><li>☐ <strong>Zrób zdjęcia</strong> wypowiedzenia, koperty i wszystkich innych pism.</li><li>☐ <strong>Sprawdź, kto je wysłał.</strong> Czy pochodzi od właściciela mieszkania, agenta czy sądu? Pismo z sądu jest pilniejsze.</li><li>☐ <strong>Skontaktuj się z bezpłatną poradą mieszkaniową lub pomocą prawną.</strong> Zrób to dziś, nie w przyszłym tygodniu.</li><li>☐ <strong>Jeśli możesz, płać dalej czynsz.</strong> Zaległości w płatnościach mogą dać właścicielowi mieszkania nowy powód do eksmisji.</li></ul>
+<h2 id="zrozum-jakie-pismo-masz">Zrozum, jakie pismo masz</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Zrozum, jakie pismo masz"><table><thead><tr><th scope="col">Pismo</th><th scope="col">Co zwykle oznacza</th><th scope="col">Jak pilne</th></tr></thead><tbody><tr><td>Pismo lub wypowiedzenie od właściciela mieszkania</td><td>Właściciel mieszkania chce twojej wyprowadzki. To pierwszy krok.</td><td>Uzyskaj poradę w tym tygodniu</td></tr><tr><td>Pisma sądowe lub wezwanie</td><td>Właściciel mieszkania wystąpił do sądu o nakaz</td><td>Uzyskaj poradę dziś. Nie przegap terminu</td></tr><tr><td>Nakaz lub wyrok sądu</td><td>Sędzia wydał decyzję</td><td>Uzyskaj poradę dziś. Nadal możesz poprosić o więcej czasu</td></tr><tr><td>Zawiadomienie od komorników (bailiffs) lub szeryfa</td><td>Funkcjonariusze przyjdą w wyznaczonym dniu</td><td>Pilne. Zadzwoń teraz do punktu porad i do urzędu lokalnego</td></tr></tbody></table></div>
+<p>W wielu krajach tylko sąd może zmusić cię do wyprowadzki. Właściciel mieszkania, który usuwa cię bez nakazu sądu, może łamać prawo.</p>
+<h2 id="pytania-do-doradcy">Pytania do doradcy</h2>
+<ul><li>Czy to wypowiedzenie jest ważne? Czy zostało wręczone we właściwy sposób i z odpowiednim wyprzedzeniem?</li><li>Czy mój właściciel mieszkania potrzebuje powodu? Czy ten powód jest prawdziwy?</li><li>Czy mogę to zatrzymać lub opóźnić? Na przykład spłacając zaległości lub w ramach planu spłaty?</li><li>Czy mój właściciel mieszkania postępuje niewłaściwie? Na przykład w sprawie napraw lub kaucji?</li><li>Jeśli muszę się wyprowadzić, czy urząd lokalny pomoże mi znaleźć jakieś miejsce?</li></ul>
+<h2 id="je-li-problemem-jest-niezap-acony-czynsz">Jeśli problemem jest niezapłacony czynsz</h2>
+<ul><li>☐ Oblicz dokładnie, ile wynosi twój dług.</li><li>☐ Zaproponuj właścicielowi mieszkania realistyczny plan spłaty, na piśmie.</li><li>☐ Zapytaj o pilną pomoc w opłaceniu czynszu. Wiele urzędów lokalnych, organizacji charytatywnych i rządów ma fundusze dla osób w trudnej sytuacji.</li><li>☐ Sprawdź, czy dostajesz wszystkie świadczenia, do których masz prawo, na przykład wsparcie mieszkaniowe.</li><li>☐ Zachowuj dowód każdej płatności.</li></ul>
+<h2 id="gdzie-uzyska-bezp-atn-pomoc">Gdzie uzyskać bezpłatną pomoc</h2>
+<h3 id="stany-zjednoczone">Stany Zjednoczone</h3>
+<ul><li><strong>Legal Services Corporation:</strong> wpisz swój adres, aby znaleźć bezpłatną pomoc prawną w sprawach cywilnych w pobliżu.</li><li><strong>HUD housing counselors:</strong> bezpłatne lub tanie porady dotyczące wynajmu, eksmisji i przejęcia nieruchomości przez bank (foreclosure).</li><li><strong>USA.gov housing help:</strong> linki do pomocy w opłaceniu najmu i pomocy przy eksmisji.</li><li><strong>211:</strong> zadzwoń lub wyślij SMS pod 211, aby uzyskać lokalną pilną pomoc z czynszem i schroniskiem.</li></ul>
+<h3 id="wielka-brytania-anglia">Wielka Brytania (Anglia)</h3>
+<ul><li><strong>GOV.UK:</strong> zasady, których właściciel mieszkania musi przestrzegać, aby cię eksmitować.</li><li>Od <strong>1 maja 2026</strong> właściciele mieszkań w Anglii nie mogą już stosować wypowiedzeń "Section 21" (bez winy najemcy) przy nowych eksmisjach. Muszą podać powód przewidziany prawem. Uzyskaj poradę, jeśli trafiło do ciebie jakiekolwiek wypowiedzenie.</li><li><strong>Shelter England</strong> (Anglia): bezpłatne porady mieszkaniowe online i telefonicznie.</li><li><strong>Citizens Advice:</strong> bezpłatna pomoc w sprawach wynajmu, długów i świadczeń.</li><li>Szkocja, Walia i Irlandia Północna mają własne przepisy. Skorzystaj z Shelter Scotland, Shelter Cymru lub lokalnego punktu porad.</li></ul>
+<h3 id="irlandia">Irlandia</h3>
+<ul><li><strong>Residential Tenancies Board (RTB):</strong> zasady dotyczące wypowiedzeń i sporów.</li><li><strong>Citizens Information:</strong> proste poradniki o prawach przy wynajmie.</li></ul>
+<h3 id="australia">Australia</h3>
+<ul><li>Każdy stan ma serwis porad dla najemców. W Nowej Południowej Walii spróbuj <strong>Tenants' Union of NSW</strong>. Wyszukaj "[your state] tenants advice".</li></ul>
+<h3 id="unia-europejska-i-inne-miejsca">Unia Europejska i inne miejsca</h3>
+<ul><li><strong>European e-Justice Portal</strong> wyjaśnia zasady pomocy prawnej w każdym kraju UE.</li><li><strong>International Union of Tenants</strong> podaje listę organizacji najemców w wielu krajach.</li><li>Wyszukaj: "[your country] tenant rights eviction" i korzystaj z oficjalnej strony rządowej.</li></ul>
+<h2 id="przygotuj-si-do-rozmowy-z-doradc">Przygotuj się do rozmowy z doradcą</h2>
+<ul><li>☐ Wypowiedzenie i wszystkie pisma sądowe</li><li>☐ Twoja umowa najmu (lease), jeśli ją masz</li><li>☐ Dowody płatności czynszu (wyciągi bankowe, pokwitowania)</li><li>☐ Wiadomości, e-maile i pisma wymienione z właścicielem mieszkania</li><li>☐ Zdjęcia wszelkich problemów wymagających naprawy</li><li>☐ Krótka oś czasu z datami</li></ul>
+<h2 id="uwa-aj">Uważaj</h2>
+<ul><li><strong>Nigdy nie ignoruj pism sądowych.</strong> Jeśli nie odpowiesz lub się nie stawisz, możesz automatycznie przegrać.</li><li><strong>Nie podpisuj niczego</strong>, co mówi, że zgadzasz się wyprowadzić, dopóki nie uzyskasz porady.</li><li><strong>Uważaj na osoby, które pobierają opłaty</strong> za "zatrzymanie eksmisji" z gwarancją. Istnieje bezpłatna pomoc.</li><li><strong>Prowadź zapis</strong> każdej rozmowy telefonicznej: data, nazwisko, co zostało powiedziane.</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Mój termin znaleziony i zapisany</li><li>☐ Zdjęcia wszystkich pism zrobione</li><li>☐ Kontakt z bezpłatną poradą mieszkaniową lub pomocą prawną nawiązany</li><li>☐ Urząd lokalny powiadomiony, jeśli może mi grozić bezdomność</li><li>☐ Czynsz nadal płacony lub plan spłaty zaproponowany</li><li>☐ Moje dokumenty zebrane</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>Legal Services Corporation (USA), I Need Legal Help: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help</a></li><li>HUD (USA), Housing counseling: <a href="https://www.hud.gov/counseling" rel="noopener noreferrer">https://www.hud.gov/counseling</a></li><li>USA.gov, pomoc mieszkaniowa (Housing help): <a href="https://www.usa.gov/housing-help" rel="noopener noreferrer">https://www.usa.gov/housing-help</a></li><li>211 (USA): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>GOV.UK, eksmisje w Anglii, zasady, których musi przestrzegać właściciel mieszkania: <a href="https://www.gov.uk/private-renting-evictions" rel="noopener noreferrer">https://www.gov.uk/private-renting-evictions</a></li><li>GOV.UK, historyczna ochrona najemców obowiązuje w całej Anglii: <a href="https://www.gov.uk/government/news/historic-protections-for-renters-in-action-across-england" rel="noopener noreferrer">https://www.gov.uk/government/news/historic-protections-for-renters-in-action-across-england</a></li><li>Shelter England (Anglia), eksmisja: <a href="https://england.shelter.org.uk/housing_advice/eviction" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/eviction</a></li><li>Citizens Advice, mieszkanie: <a href="https://www.citizensadvice.org.uk/housing/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/housing/</a></li><li>Residential Tenancies Board (Irlandia): <a href="https://rtb.ie/" rel="noopener noreferrer">https://rtb.ie/</a></li><li>Citizens Information (Irlandia), Renting a home: <a href="https://www.citizensinformation.ie/en/housing/renting-a-home/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/housing/renting-a-home/</a></li><li>Tenants' Union of NSW (Australia, związek najemców): <a href="https://www.tenants.org.au/" rel="noopener noreferrer">https://www.tenants.org.au/</a></li><li>European e-Justice Portal, pomoc prawna: <a href="https://e-justice.europa.eu/topics/taking-legal-action/legal-aid_en" rel="noopener noreferrer">https://e-justice.europa.eu/topics/taking-legal-action/legal-aid_en</a></li><li>International Union of Tenants (międzynarodowy związek najemców): <a href="https://www.iut.nu/" rel="noopener noreferrer">https://www.iut.nu/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/eviction-or-notice-to-leave.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/eviction-or-notice-to-leave.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
