@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="the-golden-rules">The golden rules</h2>
 <ul><li><strong>Apply as soon as possible.</strong> In many systems, payments start from the day you claim, not the day you lost your job.</li><li><strong>Apply even if you are not sure you qualify.</strong> Let the agency decide.</li><li><strong>Use only official government websites.</strong> Applying is free. Nobody should charge you to claim.</li><li><strong>Tell the truth.</strong> Wrong answers, even by mistake, can mean paying money back later.</li></ul>
 <h2 id="step-1-find-the-right-official-portal">Step 1: Find the right official portal</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Where you live</th><th scope="col">Where to start</th></tr></thead><tbody><tr><td>United States</td><td>Each state runs its own unemployment insurance. Use the CareerOneStop finder or USA.gov to reach your state's site.</td></tr><tr><td>United Kingdom</td><td>GOV.UK: check benefits, then Universal Credit or New Style Jobseeker's Allowance.</td></tr><tr><td>Ireland</td><td>Citizens Information explains Jobseeker's Benefit and Jobseeker's Allowance.</td></tr><tr><td>EU countries</td><td>The Your Europe portal explains unemployment benefits and links to each country.</td></tr><tr><td>Anywhere else</td><td>Search "[your country] unemployment benefit official". Look for a government web address.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Step 1: Find the right official portal"><table><thead><tr><th scope="col">Where you live</th><th scope="col">Where to start</th></tr></thead><tbody><tr><td>United States</td><td>Each state runs its own unemployment insurance. Use the CareerOneStop finder or USA.gov to reach your state's site.</td></tr><tr><td>United Kingdom</td><td>GOV.UK: check benefits, then Universal Credit or New Style Jobseeker's Allowance.</td></tr><tr><td>Ireland</td><td>Citizens Information explains Jobseeker's Benefit and Jobseeker's Allowance.</td></tr><tr><td>EU countries</td><td>The Your Europe portal explains unemployment benefits and links to each country.</td></tr><tr><td>Anywhere else</td><td>Search "[your country] unemployment benefit official". Look for a government web address.</td></tr></tbody></table></div>
 <p><strong>Tip:</strong> In the UK, the free GOV.UK benefits checker shows what you might get. In the US, Benefits.gov (now part of USA.gov) helps find other programs too.</p>
 <h2 id="step-2-gather-your-documents">Step 2: Gather your documents</h2>
 <p>Most systems ask for some of these. Collect what you can. Missing one paper should not stop you starting.</p>

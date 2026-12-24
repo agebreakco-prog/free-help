@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="if-you-have-no-work-experience">If you have no work experience</h2>
 <p>Put <strong>education first</strong>, right after your introduction.</p>
 <p>Then show skills from everyday life. Examples:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">What you did</th><th scope="col">Skill it shows</th></tr></thead><tbody><tr><td>Looked after younger siblings or a sick relative</td><td>Responsibility, reliability, patience</td></tr><tr><td>Fixed a bike, phone or computer</td><td>Problem solving, practical skills</td></tr><tr><td>Organised a family event or a sports team trip</td><td>Planning, organisation</td></tr><tr><td>Sold things online</td><td>Customer service, handling money</td></tr><tr><td>Helped at a school, church, mosque, club or food bank</td><td>Teamwork, communication</td></tr><tr><td>Finished a free online course</td><td>Self-motivation, a specific skill</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="If you have no work experience"><table><thead><tr><th scope="col">What you did</th><th scope="col">Skill it shows</th></tr></thead><tbody><tr><td>Looked after younger siblings or a sick relative</td><td>Responsibility, reliability, patience</td></tr><tr><td>Fixed a bike, phone or computer</td><td>Problem solving, practical skills</td></tr><tr><td>Organised a family event or a sports team trip</td><td>Planning, organisation</td></tr><tr><td>Sold things online</td><td>Customer service, handling money</td></tr><tr><td>Helped at a school, church, mosque, club or food bank</td><td>Teamwork, communication</td></tr><tr><td>Finished a free online course</td><td>Self-motivation, a specific skill</td></tr></tbody></table></div>
 <p>List <strong>volunteering</strong> in your work history, the same way as a paid job: role, place, dates, 2-3 bullet points of what you did.</p>
 <h2 id="if-you-have-a-gap">If you have a gap</h2>
 <p>The National Careers Service says a gap is not a problem in itself. You may be asked about it. Be honest and ready to say what you did.</p>
