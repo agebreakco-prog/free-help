@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rédacteur de lettres gratuit</title>
+<meta name="description" content="Rédacteur de lettres gratuit avec modèles à remplir : proposition d’échéancier à un créancier, demande de réparation au propriétaire, demande de détail d’une facture, relance de candidature. Copiez ou imprimez. Fonctionne hors ligne.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Rédacteur de lettres gratuit">
+<meta property="og:description" content="Rédacteur de lettres gratuit avec modèles à remplir : proposition d’échéancier à un créancier, demande de réparation au propriétaire, demande de détail d’une facture, relance de candidature. Copiez ou imprimez. Fonctionne hors ligne.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rédacteur de lettres gratuit">
+<meta name="twitter:description" content="Rédacteur de lettres gratuit avec modèles à remplir : proposition d’échéancier à un créancier, demande de réparation au propriétaire, demande de détail d’une facture, relance de candidature. Copiez ou imprimez. Fonctionne hors ligne.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Principal"><a href="../../index.html#h-tools">Outils</a> &middot; <a href="../../index.html#h-guides">Guides</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Rédacteur de lettres</h1>
+<p class="lead">Choisissez une lettre, remplissez les cases, puis copiez, imprimez ou enregistrez-la. Les cases vides apparaissent entre [crochets] pour que vous voyiez ce qui manque.</p>
+
+<div class="card noprint">
+<label for="tpl">De quelle lettre avez-vous besoin ?</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>Vos informations</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">Vider les cases de cette lettre</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">Votre lettre</h2>
+<label class="noprint" for="out">Vous pouvez aussi modifier le texte ici avant de le copier. <span class="hint">(Les modifications faites ici ne sont pas gardées si vous changez les cases au-dessus.)</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">Copier la lettre</button>
+<button type="button" class="ghost" id="print">Imprimer</button>
+<button type="button" class="ghost" id="dl">Enregistrer en fichier texte</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Gratuit pour toujours. Créé par une IA (Claude) sous la direction de Mick Paja. Pas un conseil financier ni juridique.</strong></p><p>Sans inscription, sans publicité, sans pistage. Vos données restent dans votre navigateur.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'Votre nom complet'},
+ {k:'myaddress',l:'Votre adresse',t:'area'},
+ {k:'mycontact',l:'Votre téléphone ou e-mail',h:'facultatif'},
+ {k:'date',l:'Date',h:'ex. : 24 décembre 2026'}
+];
+var T={
+ payplan:{
+  title:'Proposer un échéancier à un créancier',
+  help:'Pour une facture ou une dette que vous ne pouvez pas payer en entier. Proposez un montant que vous pouvez vraiment payer après le loyer, la nourriture et les factures.',
+  fields:[
+   {k:'to',l:'À qui écrivez-vous ?',h:'nom de l’entreprise ou de la personne'},
+   {k:'toaddress',l:'Son adresse',t:'area',h:'facultatif'},
+   {k:'ref',l:'Numéro de compte ou de référence'},
+   {k:'owed',l:'Montant dû',h:'ex. : 640 €'},
+   {k:'reason',l:'Pourquoi vous ne pouvez pas tout payer maintenant',t:'area',h:'une ou deux phrases, ex. : j’ai perdu mon emploi en novembre'},
+   {k:'offer',l:'Montant que vous pouvez payer chaque mois',h:'ex. : 40 €'},
+   {k:'start',l:'Date du premier paiement',h:'ex. : 15 janvier 2027'},
+   {k:'review',l:'Quand vous referez le point sur le plan',h:'ex. : dans 6 mois'}
+  ],
+  body:function(f){return [
+   'Objet : compte n° {ref}','',
+   'À l’attention de {to},','',
+   'Je vous écris au sujet de la somme de {owed} due sur le compte ci-dessus.','',
+   'Je veux payer ce que je dois, mais je ne peux pas tout payer en une fois. {reason}','',
+   'J’ai examiné attentivement mes revenus et mes dépenses essentielles. Je peux payer {offer} chaque mois, à partir du {start}. Je souhaite refaire le point sur cet accord {review}, ou plus tôt si ma situation change.','',
+   'Pourriez-vous, s’il vous plaît :',
+   '- confirmer par écrit que vous acceptez cet échéancier,',
+   '- geler ou réduire les intérêts et frais supplémentaires tant que je respecte le plan, et',
+   '- suspendre toute procédure de recouvrement.','',
+   'Je peux fournir un état de mes revenus et de mes dépenses si vous en avez besoin.','',
+   'Merci pour votre aide. Merci de me répondre par écrit à l’adresse ci-dessus.','',
+   'Veuillez agréer mes salutations distinguées,','','{myname}'
+  ];},
+  tips:'Gardez une copie de la lettre. Ne proposez pas plus que ce que vous pouvez payer : un plan qui échoue est pire qu’un petit plan que vous tenez. Les associations gratuites d’aide aux personnes endettées peuvent vous aider à calculer un montant possible.'
+ },
+ repair:{
+  title:'Demander une réparation à votre propriétaire',
+  help:'Pour des problèmes comme l’humidité, la moisissure, le chauffage en panne, les fuites ou les serrures défectueuses. Écrire garde une trace de la date à laquelle vous les avez prévenus.',
+  fields:[
+   {k:'to',l:'Nom du propriétaire ou de l’agence'},
+   {k:'toaddress',l:'Son adresse',t:'area',h:'facultatif'},
+   {k:'property',l:'Adresse du logement que vous louez',t:'area',h:'laissez vide si c’est la même que votre adresse'},
+   {k:'problem',l:'Quel est le problème ?',t:'area',h:'ex. : La chaudière ne marche pas et il n’y a ni eau chaude ni chauffage'},
+   {k:'since',l:'Depuis quand ?',h:'ex. : 10 décembre 2026'},
+   {k:'effect',l:'Quelles conséquences pour vous ?',t:'area',h:'facultatif, ex. : Mon enfant est asthmatique et l’appartement est très froid'},
+   {k:'told',l:'Les avez-vous déjà prévenus ? Comment et quand ?',h:'facultatif, ex. : par téléphone le 12 décembre'},
+   {k:'deadline',l:'Pour quand la réparation doit-elle être faite ?',h:'ex. : sous 7 jours, ou sous 24 heures s’il n’y a pas de chauffage'},
+   {k:'access',l:'Quand quelqu’un peut-il venir ?',h:'ex. : en semaine après 15 h'}
+  ],
+  body:function(f){return [
+   'Objet : réparation nécessaire au {property}','',
+   'À l’attention de {to},','',
+   'Je vous écris pour vous demander de faire une réparation dans le logement que je vous loue.','',
+   'Le problème : {problem}','',
+   'Cela a commencé le {since}.'+(f.effect?' {effect}':''),
+   f.told?'J’ai signalé ce problème une première fois {told}, mais il n’a pas encore été réglé.':'',
+   '',
+   'Merci de faire réparer cela {deadline}. Quelqu’un peut venir {access}. Merci de me contacter pour fixer un rendez-vous.','',
+   'J’ai pris des photos du problème et gardé une copie de cette lettre.','',
+   'Merci de me répondre par écrit pour confirmer quand la réparation sera faite.','',
+   'Veuillez agréer mes salutations distinguées,','','{myname}'
+  ];},
+  tips:'Prenez des photos datées. Continuez à payer votre loyer en attendant, et gardez une copie de toutes les lettres et de tous les messages. Si le problème est dangereux (odeur de gaz, pas de chauffage en hiver, panne électrique), appelez tout de suite le numéro d’urgence de votre propriétaire ou du service du gaz ou de l’électricité. Votre mairie ou une association d’aide aux locataires peut vous informer sur vos droits.'
+ },
+ billbreakdown:{
+  title:'Demander le détail complet d’une facture',
+  help:'Quand une facture est plus élevée que prévu ou que vous ne comprenez pas les frais. Beaucoup de gens paient des factures qui contiennent des erreurs.',
+  fields:[
+   {k:'to',l:'Nom de l’entreprise'},
+   {k:'toaddress',l:'Son adresse',t:'area',h:'facultatif'},
+   {k:'ref',l:'Numéro de compte ou de client'},
+   {k:'billdate',l:'Date de la facture',h:'ex. : 1er décembre 2026'},
+   {k:'amount',l:'Montant de la facture',h:'ex. : 312,50 €'},
+   {k:'concern',l:'Qu’est-ce qui semble faux ou pas clair ?',t:'area',h:'ex. : La facture est deux fois plus élevée que d’habitude et indique un relevé de compteur estimé'},
+   {k:'reading',l:'Votre propre relevé de compteur et sa date',h:'facultatif, pour les factures d’énergie ou d’eau'}
+  ],
+  body:function(f){return [
+   'Objet : compte n° {ref}, facture du {billdate}','',
+   'À l’attention de {to},','',
+   'J’ai reçu une facture du {billdate} d’un montant de {amount}. {concern}','',
+   'Merci de m’envoyer le détail complet de cette facture, ligne par ligne, avec :',
+   '- chaque frais et à quoi il correspond,',
+   '- les dates couvertes par chaque frais,',
+   '- comment chaque montant a été calculé (y compris les relevés de compteur, et s’ils sont estimés ou réels), et',
+   '- tous les frais, intérêts ou pénalités de retard, et pourquoi ils ont été ajoutés.',
+   f.reading?'\nMon propre relevé de compteur à la date indiquée est {reading}. Merci de l’utiliser pour corriger la facture si besoin.':'',
+   '',
+   'Jusqu’à ce que je reçoive ce détail, je considère ce montant comme contesté. Merci de ne pas ajouter de frais ni de transmettre le dossier au recouvrement tant que ma demande est en cours.','',
+   'Merci de me répondre par écrit.','',
+   'Veuillez agréer mes salutations distinguées,','','{myname}'
+  ];},
+  tips:'Continuez à payer la partie de la facture avec laquelle vous êtes d’accord. Notez la date d’envoi de cette lettre. Si l’entreprise ne répond pas ou si vous n’êtes pas d’accord avec la réponse, utilisez son service réclamations, puis le médiateur gratuit ou le régulateur de ce secteur dans votre pays.'
+ },
+ jobfollow:{
+  title:'Relancer une candidature',
+  help:'À envoyer environ 1 à 2 semaines après la candidature ou après un entretien. Poli et court, c’est le mieux.',
+  fields:[
+   {k:'to',l:'Nom de la personne ou de l’équipe',h:'ex. : Mme Martin, ou l’équipe de recrutement'},
+   {k:'company',l:'Nom de l’entreprise'},
+   {k:'role',l:'Intitulé du poste'},
+   {k:'applied',l:'Quand avez-vous postulé ou eu l’entretien ?',h:'ex. : le 10 décembre'},
+   {k:'stage',l:'Que s’est-il passé ?',t:'select',o:['J’ai postulé','J’ai eu un entretien']},
+   {k:'strength',l:'Une raison pour laquelle vous correspondez au poste',t:'area',h:'ex. : mes trois ans d’expérience en service client'}
+  ],
+  body:function(f){var iv=f.stage==='J’ai eu un entretien';return [
+   'Objet : Suivi de ma candidature au poste de {role}','',
+   'À l’attention de {to},','',
+   iv?'Merci encore de m’avoir reçu {applied} pour parler du poste de {role} chez {company}. J’ai apprécié d’en savoir plus sur l’équipe.':'J’ai postulé au poste de {role} chez {company} {applied}, et je souhaitais savoir où en est ma candidature.',
+   '',
+   'Ce poste m’intéresse toujours beaucoup. Je pense que {strength} m’aiderait à bien faire ce travail.','',
+   iv?'Pourriez-vous me dire quand vous pensez prendre une décision, ou si vous avez besoin d’autre chose de ma part ?':'Pourriez-vous me dire si vous avez besoin d’autres informations de ma part, et quand vous pensez contacter les candidats ?',
+   '','Merci pour votre temps.','',
+   'Cordialement,','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'Envoyez une seule relance, puis attendez encore une ou deux semaines avant un deuxième message court. Si on vous répond « non », vous pouvez poliment demander un retour.'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='J’ai postulé';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>Conseils :</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('Vider les cases de cette lettre ? Votre nom et votre adresse sont conservés.'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('Copié.');}catch(e){flash('Sélectionnez le texte et copiez-le vous-même.');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('Copié.');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
