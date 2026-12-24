@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="sw" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mwandishi wa Barua Bure</title>
+<meta name="description" content="Mwandishi wa barua bure wenye violezo vya kujaza: pendekezo la mpango wa malipo kwa mdai, ombi la matengenezo kwa mwenye nyumba, ombi la maelezo kamili ya bili, ufuatiliaji wa ombi la kazi. Nakili au chapisha. Unafanya kazi bila intaneti.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Mwandishi wa Barua Bure">
+<meta property="og:description" content="Mwandishi wa barua bure wenye violezo vya kujaza: pendekezo la mpango wa malipo kwa mdai, ombi la matengenezo kwa mwenye nyumba, ombi la maelezo kamili ya bili, ufuatiliaji wa ombi la kazi. Nakili au chapisha. Unafanya kazi bila intaneti.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mwandishi wa Barua Bure">
+<meta name="twitter:description" content="Mwandishi wa barua bure wenye violezo vya kujaza: pendekezo la mpango wa malipo kwa mdai, ombi la matengenezo kwa mwenye nyumba, ombi la maelezo kamili ya bili, ufuatiliaji wa ombi la kazi. Nakili au chapisha. Unafanya kazi bila intaneti.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/letter-writer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">Ruka hadi maudhui</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Kuu"><a href="../../index.html#h-tools">Zana</a> &middot; <a href="../../index.html#h-guides">Miongozo</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Mwandishi wa barua</h1>
+<p class="lead">Chagua barua, jaza visanduku, kisha nakili, chapisha au hifadhi. Visanduku vitupu vinaonekana kama [mabano] ili uone kinachokosekana.</p>
+
+<div class="card noprint">
+<label for="tpl">Unahitaji barua gani?</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>Taarifa zako</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">Futa visanduku vya barua hii</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">Barua yako</h2>
+<label class="noprint" for="out">Unaweza pia kuhariri maandishi hapa kabla ya kunakili. <span class="hint">(Mabadiliko hapa hayahifadhiwi ukibadilisha visanduku vilivyo juu.)</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">Nakili barua</button>
+<button type="button" class="ghost" id="print">Chapisha</button>
+<button type="button" class="ghost" id="dl">Hifadhi kama faili la maandishi</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Bure milele. Imetengenezwa na AI (Claude) kwa maelekezo ya Mick Paja. Si ushauri wa kifedha wala wa kisheria.</strong></p><p>Hakuna kujisajili, hakuna matangazo, hakuna ufuatiliaji. Data yako inabaki kwenye kivinjari chako.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'Jina lako kamili'},
+ {k:'myaddress',l:'Anwani yako',t:'area'},
+ {k:'mycontact',l:'Simu au barua pepe yako',h:'si lazima'},
+ {k:'date',l:'Tarehe',h:'mf. 24 Desemba 2026'}
+];
+var T={
+ payplan:{
+  title:'Pendekeza mpango wa malipo kwa mdai',
+  help:'Kwa bili au deni ambalo huwezi kulipa lote. Toa kiasi unachoweza kumudu kweli baada ya kodi ya nyumba, chakula na bili.',
+  fields:[
+   {k:'to',l:'Unamwandikia nani?',h:'jina la kampuni au mtu'},
+   {k:'toaddress',l:'Anwani yao',t:'area',h:'si lazima'},
+   {k:'ref',l:'Namba ya akaunti au kumbukumbu'},
+   {k:'owed',l:'Kiasi unachodaiwa',h:'mf. KSh 64,000'},
+   {k:'reason',l:'Kwa nini huwezi kulipa lote sasa hivi',t:'area',h:'sentensi moja au mbili, mf. Nilipoteza kazi yangu mwezi Novemba'},
+   {k:'offer',l:'Kiasi unachoweza kulipa kila mwezi',h:'mf. KSh 4,000'},
+   {k:'start',l:'Tarehe ya malipo ya kwanza',h:'mf. 15 Januari 2027'},
+   {k:'review',l:'Lini utaukagua mpango upya',h:'mf. baada ya miezi 6'}
+  ],
+  body:function(f){return [
+   'Kuhusu: Namba ya akaunti {ref}','',
+   'Mpendwa {to},','',
+   'Ninaandika kuhusu kiasi cha {owed} kwenye akaunti iliyotajwa hapo juu.','',
+   'Ninataka kulipa ninachodaiwa, lakini siwezi kulipa chote kwa mara moja. {reason}','',
+   'Nimeangalia kwa makini mapato yangu na gharama zangu za lazima. Ninaweza kumudu kulipa {offer} kila mwezi, kuanzia {start}. Ningependa kukagua mpango huu upya {review}, au mapema zaidi hali yangu ikibadilika.','',
+   'Tafadhali naomba:',
+   '- mthibitishe kwa maandishi kwamba mnakubali mpango huu wa malipo,',
+   '- msimamishe au mpunguze riba na ada zozote za ziada wakati ninafuata mpango, na',
+   '- msitishe hatua zozote za kudai deni.','',
+   'Ninaweza kutoa taarifa ya mapato na matumizi yangu mkiihitaji.','',
+   'Asante kwa msaada wenu. Tafadhali jibuni kwa maandishi kwa anwani iliyo hapo juu.','',
+   'Wako mwaminifu,','','{myname}'
+  ];},
+  tips:'Weka nakala ya barua. Usitoe zaidi ya unachoweza kumudu: mpango unaovunjika ni mbaya zaidi kuliko mpango mdogo unaoufuata. Mashirika ya hisani ya ushauri wa madeni bure yanaweza kukusaidia kupata kiasi unachoweza kumudu.'
+ },
+ repair:{
+  title:'Omba matengenezo kwa mwenye nyumba',
+  help:'Kwa matatizo kama unyevu, ukungu, mfumo wa joto ulioharibika, uvujaji au kufuli mbovu. Kuandika kunaweka kumbukumbu ya lini uliwaambia.',
+  fields:[
+   {k:'to',l:'Jina la mwenye nyumba au wakala wa nyumba'},
+   {k:'toaddress',l:'Anwani yao',t:'area',h:'si lazima'},
+   {k:'property',l:'Anwani ya nyumba unayopanga',t:'area',h:'acha tupu kama ni sawa na anwani yako'},
+   {k:'problem',l:'Tatizo ni nini?',t:'area',h:'mf. Hita ya maji haifanyi kazi na hakuna maji ya moto'},
+   {k:'since',l:'Tangu lini?',h:'mf. 10 Desemba 2026'},
+   {k:'effect',l:'Linakuathiri vipi?',t:'area',h:'si lazima, mf. Mtoto wangu ana pumu na nyumba ina baridi sana'},
+   {k:'told',l:'Uliwahi kuwaambia kabla? Vipi na lini?',h:'si lazima, mf. kwa simu tarehe 12 Desemba'},
+   {k:'deadline',l:'Matengenezo yafanyike kabla ya lini?',h:'mf. ndani ya siku 7, au ndani ya saa 24 kama hakuna maji au umeme'},
+   {k:'access',l:'Mtu anaweza kuingia lini?',h:'mf. siku za kazi baada ya saa 9 alasiri'}
+  ],
+  body:function(f){return [
+   'Kuhusu: Matengenezo yanahitajika katika {property}','',
+   'Mpendwa {to},','',
+   'Ninaandika kuwaomba mfanye matengenezo katika nyumba ninayopanga kutoka kwenu.','',
+   'Tatizo: {problem}','',
+   'Hili lilianza tarehe {since}.'+(f.effect?' {effect}':''),
+   f.told?'Niliripoti jambo hili kwa mara ya kwanza {told}, lakini bado halijarekebishwa.':'',
+   '',
+   'Tafadhali panga lirekebishwe {deadline}. Mtu anaweza kuingia {access}. Tafadhali wasiliana nami ili tupange muda.','',
+   'Nimepiga picha za tatizo na nimeweka nakala ya barua hii.','',
+   'Tafadhali jibuni kwa maandishi kuthibitisha lini matengenezo yatafanyika.','',
+   'Wako mwaminifu,','','{myname}'
+  ];},
+  tips:'Piga picha zenye tarehe. Endelea kulipa kodi ya nyumba unaposubiri, na weka nakala za barua na ujumbe wote. Ikiwa tatizo ni la hatari (harufu ya gesi, hitilafu ya umeme), piga mara moja namba ya dharura ya mwenye nyumba wako, au ya huduma ya gesi au umeme. Serikali ya mtaa wako au huduma ya ushauri kwa wapangaji inaweza kukueleza haki zako.'
+ },
+ billbreakdown:{
+  title:'Omba maelezo kamili ya bili',
+  help:'Bili ikiwa juu kuliko ulivyotarajia au huelewi gharama zake. Watu wengi hulipa bili zenye makosa.',
+  fields:[
+   {k:'to',l:'Jina la kampuni'},
+   {k:'toaddress',l:'Anwani yao',t:'area',h:'si lazima'},
+   {k:'ref',l:'Namba ya akaunti au ya mteja'},
+   {k:'billdate',l:'Tarehe ya bili',h:'mf. 1 Desemba 2026'},
+   {k:'amount',l:'Kiasi kwenye bili',h:'mf. KSh 31,250'},
+   {k:'concern',l:'Nini kinaonekana si sahihi au hakieleweki?',t:'area',h:'mf. Bili ni mara mbili ya kawaida na inaonyesha usomaji wa mita wa makadirio'},
+   {k:'reading',l:'Usomaji wako wa mita na tarehe',h:'si lazima, kwa bili za umeme au maji'}
+  ],
+  body:function(f){return [
+   'Kuhusu: Namba ya akaunti {ref}, bili ya tarehe {billdate}','',
+   'Mpendwa {to},','',
+   'Nimepokea bili ya tarehe {billdate} ya {amount}. {concern}','',
+   'Tafadhali nitumieni maelezo kamili ya bili hii, kipengele kwa kipengele, yanayoonyesha:',
+   '- kila gharama na ni ya nini,',
+   '- tarehe ambazo kila gharama inahusu,',
+   '- jinsi kila kiasi kilivyokokotolewa (pamoja na usomaji wowote wa mita, na kama ni wa makadirio au halisi), na',
+   '- ada, riba au faini zozote za kuchelewa, na kwa nini ziliongezwa.',
+   f.reading?'\nUsomaji wangu wa mita katika tarehe iliyotajwa ni {reading}. Tafadhali utumieni kurekebisha bili ikihitajika.':'',
+   '',
+   'Hadi nitakapopokea maelezo haya, ninachukulia kiasi hiki kuwa kinapingwa. Tafadhali msiongeze gharama wala kupeleka akaunti kwa wakusanyaji madeni wakati swali langu bado halijajibiwa.','',
+   'Tafadhali jibuni kwa maandishi.','',
+   'Wako mwaminifu,','','{myname}'
+  ];},
+  tips:'Endelea kulipa sehemu yoyote ya bili unayokubaliana nayo. Andika tarehe uliyotuma barua hii. Kampuni isipojibu au usipokubaliana na jibu, tumia utaratibu wao wa malalamiko, kisha mamlaka ya bure ya kusikiliza malalamiko au mdhibiti wa sekta hiyo katika nchi yako.'
+ },
+ jobfollow:{
+  title:'Fuatilia ombi la kazi',
+  help:'Tuma takriban wiki 1-2 baada ya kuomba au baada ya usaili. Ujumbe wa heshima na mfupi ni bora.',
+  fields:[
+   {k:'to',l:'Jina la mtu au timu',h:'mf. Bi. Wanjiku, au Timu ya Uajiri'},
+   {k:'company',l:'Jina la kampuni'},
+   {k:'role',l:'Cheo cha kazi'},
+   {k:'applied',l:'Uliomba au ulifanya usaili lini?',h:'mf. tarehe 10 Desemba'},
+   {k:'stage',l:'Nini kilitokea?',t:'select',o:['Niliomba','Nilifanya usaili']},
+   {k:'strength',l:'Sababu moja unayofaa',t:'area',h:'mf. uzoefu wangu wa miaka mitatu katika huduma kwa wateja'}
+  ],
+  body:function(f){var iv=f.stage==='Nilifanya usaili';return [
+   'Kichwa: Ufuatiliaji wa ombi langu la nafasi ya {role}','',
+   'Mpendwa {to},','',
+   iv?'Asante tena kwa kukutana nami {applied} kuzungumza kuhusu nafasi ya {role} katika {company}. Nilifurahi kujifunza zaidi kuhusu timu.':'Niliomba nafasi ya {role} katika {company} {applied}, na nilitaka kujua hali ya ombi langu.',
+   '',
+   'Bado ninavutiwa sana na nafasi hii. Ninaamini kwamba {strength} ni jambo litakalonisaidia kufanya kazi hii vizuri.','',
+   iv?'Mnaweza kunijulisha lini mnatarajia kufanya uamuzi, au kama mnahitaji kitu kingine chochote kutoka kwangu?':'Mnaweza kunijulisha kama mnahitaji taarifa zaidi kutoka kwangu, na lini mnatarajia kuwasiliana na waombaji?',
+   '','Asante kwa muda wenu.','',
+   'Kwa heshima,','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'Tuma ujumbe mmoja wa kufuatilia, kisha subiri wiki nyingine moja au mbili kabla ya ujumbe wa pili mfupi. Ukijibiwa "hapana", ni sawa kuomba maoni kwa heshima.'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='Niliomba';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>Vidokezo:</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('Ufute visanduku vya barua hii? Jina na anwani yako vitabaki.'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('Imenakiliwa.');}catch(e){flash('Chagua maandishi na uyanakili kwa mkono.');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('Imenakiliwa.');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

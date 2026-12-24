@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="sw" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mpangaji wa Milo ya Bei Nafuu</title>
+<meta name="description" content="Mpangaji wa bure wa milo nafuu ya wiki. Chagua milo rahisi yenye afya kwa kila siku na upate orodha ya ununuzi moja kwa moja. Hakuna kujisajili, unafanya kazi bila intaneti.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/sw/cheap-meal-planner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Mpangaji wa Milo ya Bei Nafuu">
+<meta property="og:description" content="Mpangaji wa bure wa milo nafuu ya wiki. Chagua milo rahisi yenye afya kwa kila siku na upate orodha ya ununuzi moja kwa moja. Hakuna kujisajili, unafanya kazi bila intaneti.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/sw/cheap-meal-planner.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mpangaji wa Milo ya Bei Nafuu">
+<meta name="twitter:description" content="Mpangaji wa bure wa milo nafuu ya wiki. Chagua milo rahisi yenye afya kwa kila siku na upate orodha ya ununuzi moja kwa moja. Hakuna kujisajili, unafanya kazi bila intaneti.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/cheap-meal-planner.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/cheap-meal-planner.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/cheap-meal-planner.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/cheap-meal-planner.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/cheap-meal-planner.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/cheap-meal-planner.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/cheap-meal-planner.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/cheap-meal-planner.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/cheap-meal-planner.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/cheap-meal-planner.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/cheap-meal-planner.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/cheap-meal-planner.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/cheap-meal-planner.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/cheap-meal-planner.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/cheap-meal-planner.html">
+</head>
+<body>
+<a class="skip" href="#main">Ruka hadi maudhui</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Kuu"><a href="../../index.html#h-tools">Zana</a> &middot; <a href="../../index.html#h-guides">Miongozo</a> &middot; <a href="../../cheap-meal-planner.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Mpangaji wa milo nafuu ya wiki</h1>
+<p class="lead">Chagua mlo kwa kila siku. Orodha ya ununuzi inajitengeneza yenyewe. Milo inatumia vyakula vikuu vya bei nafuu kama shayiri, dengu, maharagwe, mchele, mayai na mboga zilizogandishwa.</p>
+
+<div class="card noprint">
+<div class="row">
+<div><label for="people">Watu wangapi?</label><input id="people" type="number" min="1" max="12" step="1" value="1" inputmode="numeric"></div>
+<div class="fit"><button type="button" id="sample">Jaza kwa wiki ya mfano</button></div>
+<div class="fit"><button type="button" class="danger" id="clear">Futa wiki</button></div>
+</div>
+<p class="hint">Kidokezo: pika mara moja, kula mara mbili. Chakula kingi cha jioni (supu, chili, mchuzi wa curry) kinakuwa chakula cha mchana cha kesho.</p>
+</div>
+
+<div class="card">
+<h2>Wiki yako</h2>
+<div class="tablewrap">
+<table class="stack" id="plan">
+<thead><tr><th>Siku</th><th>Kifungua kinywa</th><th>Chakula cha mchana</th><th>Chakula cha jioni</th></tr></thead>
+<tbody id="planrows"></tbody>
+</table>
+</div>
+</div>
+
+<div class="card" id="shop" aria-live="polite">
+<h2>Orodha ya ununuzi</h2>
+<p class="hint noprint">Weka tiki kwa ulivyonavyo tayari nyumbani. Vilivyowekwa tiki vinakatwa mstari na kuachwa nje ya orodha inayonakiliwa.</p>
+<div id="shoplist"></div>
+<div class="actions noprint">
+<button type="button" id="copy">Nakili orodha ya ununuzi</button>
+<button type="button" class="ghost" id="print">Chapisha mpango na orodha</button>
+<span id="copymsg" class="muted" role="status"></span>
+</div>
+</div>
+
+<div class="card" id="recipes">
+<h2>Mapishi katika mpango wako</h2>
+<div id="recipelist"></div>
+</div>
+
+<div class="card">
+<h2>Usalama wa chakula kwa mabaki</h2>
+<ul>
+<li>Weka chakula kilichopikwa kwenye friji ndani ya saa moja hadi mbili. Gawanya chakula kingi ili kipoe haraka.</li>
+<li>Weka friji kwenye 0-5°C. Kula mabaki ndani ya siku mbili, au yagandishe.</li>
+<li>Pasha moto hadi kitoe mvuke kila mahali ndani.</li>
+</ul>
+<p class="hint">Kulingana na ushauri wa UK Food Standards Agency na NHS Eatwell Guide. Ikiwa una mzio, ugonjwa au lishe maalum, muulize daktari au mtaalamu wa lishe.</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Bure milele. Imetengenezwa na AI (Claude) kwa maelekezo ya Mick Paja. Si ushauri wa kifedha wala wa kisheria.</strong></p><p>Hakuna kujisajili, hakuna matangazo, hakuna ufuatiliaji. Data yako inabaki kwenye kivinjari chako.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-mealplan-v1';
+// Ingredients: name -> {sec, unit, step}. unit 'g','ml' summed; 'pcs','tin','clove','cube','slice' rounded up; 'pantry' = just check you have it.
+var ING={
+ oats:{n:'Shayiri ya uji',sec:'Kabati',u:'g'},
+ rice:{n:'Mchele',sec:'Kabati',u:'g'},
+ pasta:{n:'Pasta',sec:'Kabati',u:'g'},
+ lentils:{n:'Dengu nyekundu (zilizokaushwa)',sec:'Kabati',u:'g'},
+ tomatoes:{n:'Nyanya za kopo zilizokatwa',sec:'Kabati',u:'tin'},
+ beans:{n:'Maharagwe ya kopo (mekundu au mchanganyiko)',sec:'Kabati',u:'tin'},
+ chickpeas:{n:'Njegere za kopo (chickpeas)',sec:'Kabati',u:'tin'},
+ pb:{n:'Siagi ya karanga',sec:'Kabati',u:'g'},
+ bread:{n:'Mkate wa ngano nzima',sec:'Kabati',u:'slice'},
+ stock:{n:'Vidonge vya supu ya mboga',sec:'Kabati',u:'cube'},
+ eggs:{n:'Mayai',sec:'Vibichi',u:'pcs'},
+ onion:{n:'Vitunguu',sec:'Vibichi',u:'pcs'},
+ garlic:{n:'Kitunguu saumu',sec:'Vibichi',u:'clove'},
+ carrot:{n:'Karoti',sec:'Vibichi',u:'pcs'},
+ potato:{n:'Viazi',sec:'Vibichi',u:'pcs'},
+ cabbage:{n:'Kabichi',sec:'Vibichi',u:'g'},
+ banana:{n:'Ndizi',sec:'Vibichi',u:'pcs'},
+ apple:{n:'Tufaha',sec:'Vibichi',u:'pcs'},
+ milk:{n:'Maziwa au maziwa ya mimea',sec:'Vibichi',u:'ml'},
+ yogurt:{n:'Mtindi wa kawaida',sec:'Vibichi',u:'g'},
+ cheese:{n:'Jibini (si lazima)',sec:'Vibichi',u:'g'},
+ frozveg:{n:'Mboga mchanganyiko zilizogandishwa',sec:'Friza',u:'g'},
+ spinach:{n:'Mchicha au njegere zilizogandishwa',sec:'Friza',u:'g'},
+ oil:{n:'Mafuta ya kupikia',sec:'Hakikisha unavyo',u:'pantry'},
+ spices:{n:'Viungo (bizari/unga wa curry, pilipili au paprika, majani makavu ya viungo)',sec:'Hakikisha unavyo',u:'pantry'},
+ soy:{n:'Sosi ya soya (si lazima)',sec:'Hakikisha unavyo',u:'pantry'}
+};
+// Amounts are PER PORTION (from the recipes in the free guide "Cooking cheap and healthy for a week").
+var MEALS={
+ porridge_banana:{n:'Uji wa shayiri + ndizi',slot:'b',ing:{oats:50,milk:200,banana:1}},
+ porridge_apple:{n:'Uji wa shayiri + tufaha',slot:'b',ing:{oats:50,milk:200,apple:1}},
+ yog_oats_banana:{n:'Mtindi + shayiri + ndizi',slot:'b',ing:{yogurt:125,oats:30,banana:1}},
+ yog_oats_apple:{n:'Mtindi + shayiri + tufaha',slot:'b',ing:{yogurt:125,oats:30,apple:1}},
+ pb_toast:{n:'Mkate wa kuoka na siagi ya karanga + ndizi',slot:'b',ing:{bread:2,pb:20,banana:1}},
+ egg_toast:{n:'Yai juu ya mkate wa kuoka + tufaha',slot:'l',ing:{eggs:2,bread:2,apple:1,oil:0}},
+ omelette:{n:'Omeleti ya mboga',slot:'ld',ing:{eggs:3,frozveg:80,oil:0,cheese:15}},
+ lentil_soup:{n:'Supu ya dengu nyekundu',slot:'ld',r:1,ing:{onion:0.25,carrot:0.5,garlic:0.25,lentils:50,tomatoes:0.25,stock:0.125,oil:0,spices:0,bread:1}},
+ chilli:{n:'Chili ya maharagwe na wali',slot:'ld',r:2,ing:{onion:0.25,carrot:0.25,garlic:0.25,beans:0.5,tomatoes:0.25,frozveg:20,rice:75,oil:0,spices:0}},
+ pasta:{n:'Pasta na sosi ya nyanya na dengu',slot:'ld',r:3,ing:{onion:0.34,carrot:0.34,tomatoes:0.34,lentils:34,pasta:84,cheese:10,oil:0,spices:0}},
+ friedrice:{n:'Wali wa kukaanga na yai na mboga',slot:'ld',r:4,ing:{rice:75,frozveg:100,eggs:1,oil:0,soy:0}},
+ hash:{n:'Viazi, kabichi na mayai vya kukaanga',slot:'ld',r:5,ing:{potato:2,onion:0.5,cabbage:200,eggs:1.5,oil:0}},
+ curry:{n:'Mchuzi wa curry wa njegere na mboga na wali',slot:'ld',r:6,ing:{onion:0.34,garlic:0.34,chickpeas:0.34,tomatoes:0.34,spinach:80,yogurt:20,rice:75,oil:0,spices:0}},
+ useup_soup:{n:'Supu ya mboga ya kumalizia mabaki',slot:'ld',ing:{onion:0.25,carrot:0.5,potato:1,frozveg:80,stock:0.25,bread:1,oil:0}}
+};
+var RECIPES={
+ 1:{t:'Supu ya dengu nyekundu (sahani 4)',s:['Katakata kitunguu 1 na karoti 2. Kaanga taratibu kwa mafuta kidogo kwa dakika 5.','Ongeza punje 1 ya kitunguu saumu iliyopondwa na kijiko 1 kidogo cha bizari au unga wa curry.','Ongeza g 200 za dengu nyekundu, kopo 1 la nyanya na lita 1 ya maji pamoja na nusu ya kidonge cha supu.','Chemsha taratibu kwa dakika 20-25 hadi dengu ziwe laini. Koroga mara kwa mara.','Ponda au saga ukipenda. Ongeza pilipili manga.']},
+ 2:{t:'Chili ya maharagwe (sahani 4)',s:['Kaanga kitunguu 1 kilichokatwa na karoti 1 iliyokunwa kwa dakika 5.','Ongeza kitunguu saumu na kijiko 1 kidogo cha unga wa pilipili au paprika.','Ongeza makopo 2 ya maharagwe (yaliyochujwa maji), kopo 1 la nyanya na kiganja cha mboga zilizogandishwa.','Chemsha taratibu kwa dakika 20. Pakua na wali.']},
+ 3:{t:'Pasta na sosi ya nyanya na dengu (sahani 3)',s:['Kaanga kitunguu 1 na karoti 1, vyote vimekatwa.','Ongeza kopo 1 la nyanya, g 100 za dengu nyekundu, ml 400 za maji na majani makavu ya viungo.','Chemsha taratibu kwa dakika 20 hadi iwe nzito.','Pika g 250 za pasta. Changanya pamoja. Ongeza jibini kidogo kama unayo.']},
+ 4:{t:'Wali wa kukaanga na yai (sahani 2)',s:['Tumia wali uliopikwa na kupoa (pika wali wa ziada siku iliyotangulia na uuweke kwenye friji).','Kaanga viganja 2 vya mboga zilizogandishwa kwa mafuta kidogo kwa dakika 3.','Ongeza wali na ukaange huku ukikoroga hadi upate moto kila mahali.','Sogeza upande mmoja, vuruga mayai 2, kisha changanya. Tone dogo la sosi ya soya si lazima.']},
+ 5:{t:'Viazi, kabichi na mayai vya kukaanga (sahani 2)',s:['Chemsha viazi 4, vilivyokatwa vipande vidogo, kwa dakika 10. Chuja maji.','Kaanga kitunguu 1 na robo ya kabichi, iliyokatwa vipande vyembamba, kwa dakika 5.','Ongeza viazi na ukaange hadi viwe rangi ya dhahabu.','Tengeneza nafasi ndogo, vunja mayai 2-4 ndani yake, funika na upike hadi yaive.']},
+ 6:{t:'Mchuzi wa curry wa njegere na mboga (sahani 3)',s:['Kaanga kitunguu 1, kitunguu saumu na vijiko 2 vidogo vya unga wa curry.','Ongeza kopo 1 la njegere (zilizochujwa maji), kopo 1 la nyanya, mchicha au njegere zilizogandishwa na ml 200 za maji.','Chemsha taratibu kwa dakika 15-20. Toa motoni kisha koroga ndani vijiko 2 vya mtindi. Pakua na wali.']}
+};
+var DAYS=['Jumatatu','Jumanne','Jumatano','Alhamisi','Ijumaa','Jumamosi','Jumapili'];
+var SLOTS=[['b','Kifungua kinywa'],['l','Chakula cha mchana'],['d','Chakula cha jioni']];
+var SAMPLE=[
+ ['porridge_banana','egg_toast','lentil_soup'],
+ ['porridge_apple','lentil_soup','chilli'],
+ ['yog_oats_banana','chilli','pasta'],
+ ['porridge_banana','pasta','friedrice'],
+ ['pb_toast','friedrice','hash'],
+ ['porridge_apple','hash','curry'],
+ ['yog_oats_apple','curry','omelette']
+];
+var state={people:1,plan:emptyPlan(),have:{}};
+function emptyPlan(){return DAYS.map(function(){return ['','',''];});}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.plan)&&s.plan.length===7)state=s;if(!state.have)state.have={};}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function people(){var p=parseInt(state.people,10);return p>0&&p<=50?p:1;}
+
+// Pure: build shopping totals from a plan and people count.
+function totals(plan,ppl){
+  var t={};
+  plan.forEach(function(day){day.forEach(function(m){
+    var meal=MEALS[m];if(!meal)return;
+    Object.keys(meal.ing).forEach(function(k){t[k]=(t[k]||0)+meal.ing[k]*ppl;});
+  });});
+  return t;
+}
+function fmtAmount(k,v){
+  var u=ING[k].u;
+  if(u==='pantry')return '';
+  if(u==='g'){if(v>=1000)return (Math.ceil(v/50)*50/1000).toLocaleString('sw-KE',{maximumFractionDigits:2})+' kg';return Math.ceil(v/10)*10+' g';}
+  if(u==='ml'){if(v>=1000)return (Math.ceil(v/100)*100/1000).toLocaleString('sw-KE',{maximumFractionDigits:1})+' lita';return Math.ceil(v/50)*50+' ml';}
+  var n=Math.ceil(v-1e-9);
+  var names={pcs:'',tin:n===1?' kopo':' makopo',clove:n===1?' punje':' punje',cube:n===1?' kidonge':' vidonge',slice:n===1?' kipande':' vipande'};
+  return n+names[u];
+}
+function shopLines(){
+  var t=totals(state.plan,people()),secs={};
+  Object.keys(t).forEach(function(k){(secs[ING[k].sec]=secs[ING[k].sec]||[]).push({k:k,txt:ING[k].n+(fmtAmount(k,t[k])?': '+fmtAmount(k,t[k]):'')});});
+  return secs;
+}
+var ORDER=['Kabati','Vibichi','Friza','Hakikisha unavyo'];
+function renderPlan(){
+  var tb=document.getElementById('planrows');tb.innerHTML='';
+  DAYS.forEach(function(d,di){
+    var tr=document.createElement('tr');
+    var h='<th scope="row" data-label="">'+d+'</th>';
+    SLOTS.forEach(function(s,si){
+      var opts='<option value="">- hakuna -</option>';
+      Object.keys(MEALS).forEach(function(k){var m=MEALS[k];var fits=s[0]==='b'?m.slot==='b':m.slot.indexOf(s[0])>=0;if(fits)opts+='<option value="'+k+'"'+(state.plan[di][si]===k?' selected':'')+'>'+esc(m.n)+'</option>';});
+      h+='<td data-label="'+s[1]+'"><select aria-label="'+d+' '+s[1].toLowerCase()+'" data-d="'+di+'" data-s="'+si+'">'+opts+'</select></td>';
+    });
+    tr.innerHTML=h;tb.appendChild(tr);
+  });
+  tb.querySelectorAll('select').forEach(function(el){el.addEventListener('change',function(){state.plan[+el.getAttribute('data-d')][+el.getAttribute('data-s')]=el.value;save();renderShop();renderRecipes();});});
+}
+function renderShop(){
+  var secs=shopLines(),h='';
+  ORDER.forEach(function(sec){var l=secs[sec];if(!l)return;
+    h+='<h3>'+sec+'</h3><ul class="checks">';
+    l.forEach(function(x){var id='have-'+x.k;h+='<li><input type="checkbox" id="'+id+'" data-k="'+x.k+'"'+(state.have[x.k]?' checked':'')+'><label for="'+id+'">'+esc(x.txt)+'</label></li>';});
+    h+='</ul>';
+  });
+  if(!h)h='<p class="muted">Chagua milo kadhaa hapo juu, au bonyeza "Jaza kwa wiki ya mfano".</p>';
+  else h+='<p class="hint">Kiasi ni makadirio. Pakiti zinakuja kwa ukubwa maalum, kwa hivyo zungusha juu hadi pakiti iliyo karibu (kwa mfano kilo 1 ya shayiri). Vyakula vikuu vinavyobaki vinadumu hadi wiki ijayo.</p>';
+  var el=document.getElementById('shoplist');el.innerHTML=h;
+  el.querySelectorAll('input[type=checkbox]').forEach(function(c){c.addEventListener('change',function(){if(c.checked)state.have[c.getAttribute('data-k')]=1;else delete state.have[c.getAttribute('data-k')];save();});});
+}
+function renderRecipes(){
+  var used={};state.plan.forEach(function(d){d.forEach(function(m){if(MEALS[m]&&MEALS[m].r)used[MEALS[m].r]=1;});});
+  var h='';Object.keys(used).sort().forEach(function(r){var R=RECIPES[r];h+='<details><summary>'+esc(R.t)+'</summary><ol>'+R.s.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></details>';});
+  document.getElementById('recipelist').innerHTML=h||'<p class="muted">Bado hujachagua chakula cha jioni cha kupika.</p>';
+}
+function listText(){
+  var secs=shopLines(),out=['Orodha ya ununuzi ('+people()+(people()===1?' mtu':' watu')+', wiki 1)'];
+  ORDER.forEach(function(sec){var l=(secs[sec]||[]).filter(function(x){return !state.have[x.k];});if(!l.length)return;out.push('');out.push(sec.toUpperCase());l.forEach(function(x){out.push('- '+x.txt);});});
+  return out.join('\n');
+}
+function copyText(t,msg){
+  function done(){msg.textContent='Imenakiliwa.';setTimeout(function(){msg.textContent='';},2500);}
+  function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){msg.textContent='Kunakili hakukufanya kazi. Chagua maandishi na uyanakili kwa mkono.';}document.body.removeChild(ta);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fallback);}else fallback();
+}
+load();
+var pe=document.getElementById('people');pe.value=people();
+pe.addEventListener('input',function(){state.people=pe.value;save();renderShop();});
+document.getElementById('sample').addEventListener('click',function(){state.plan=SAMPLE.map(function(d){return d.slice();});save();renderPlan();renderShop();renderRecipes();});
+document.getElementById('clear').addEventListener('click',function(){if(!confirm('Ufute wiki nzima?'))return;state.plan=emptyPlan();state.have={};save();renderPlan();renderShop();renderRecipes();});
+document.getElementById('copy').addEventListener('click',function(){copyText(listText(),document.getElementById('copymsg'));});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+renderPlan();renderShop();renderRecipes();
+window.__fh={totals:totals,fmtAmount:fmtAmount,listText:listText,SAMPLE:SAMPLE,MEALS:MEALS};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
