@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">যদি কাজের অভিজ্ঞতা না থাকে</h2>
 <p>পরিচিতির ঠিক পরেই <strong>শিক্ষা আগে</strong> রাখুন।</p>
 <p>তারপর দৈনন্দিন জীবন থেকে পাওয়া দক্ষতা দেখান। উদাহরণ:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">আপনি যা করেছেন</th><th scope="col">এতে যে দক্ষতা দেখা যায়</th></tr></thead><tbody><tr><td>ছোট ভাইবোন বা অসুস্থ আত্মীয়ের দেখাশোনা করেছেন</td><td>দায়িত্ববোধ, নির্ভরযোগ্যতা, ধৈর্য</td></tr><tr><td>সাইকেল, ফোন বা কম্পিউটার ঠিক করেছেন</td><td>সমস্যা সমাধান, হাতে-কলমে দক্ষতা</td></tr><tr><td>পারিবারিক অনুষ্ঠান বা খেলার দলের সফর আয়োজন করেছেন</td><td>পরিকল্পনা, সংগঠন</td></tr><tr><td>অনলাইনে জিনিস বিক্রি করেছেন</td><td>গ্রাহকসেবা, টাকা লেনদেন</td></tr><tr><td>স্কুল, গির্জা, মসজিদ, মন্দির, ক্লাব বা খাদ্য ব্যাংকে সাহায্য করেছেন</td><td>দলগত কাজ, যোগাযোগ</td></tr><tr><td>বিনামূল্যের একটি অনলাইন কোর্স শেষ করেছেন</td><td>আত্মপ্রেরণা, নির্দিষ্ট একটি দক্ষতা</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="যদি কাজের অভিজ্ঞতা না থাকে"><table><thead><tr><th scope="col">আপনি যা করেছেন</th><th scope="col">এতে যে দক্ষতা দেখা যায়</th></tr></thead><tbody><tr><td>ছোট ভাইবোন বা অসুস্থ আত্মীয়ের দেখাশোনা করেছেন</td><td>দায়িত্ববোধ, নির্ভরযোগ্যতা, ধৈর্য</td></tr><tr><td>সাইকেল, ফোন বা কম্পিউটার ঠিক করেছেন</td><td>সমস্যা সমাধান, হাতে-কলমে দক্ষতা</td></tr><tr><td>পারিবারিক অনুষ্ঠান বা খেলার দলের সফর আয়োজন করেছেন</td><td>পরিকল্পনা, সংগঠন</td></tr><tr><td>অনলাইনে জিনিস বিক্রি করেছেন</td><td>গ্রাহকসেবা, টাকা লেনদেন</td></tr><tr><td>স্কুল, গির্জা, মসজিদ, মন্দির, ক্লাব বা খাদ্য ব্যাংকে সাহায্য করেছেন</td><td>দলগত কাজ, যোগাযোগ</td></tr><tr><td>বিনামূল্যের একটি অনলাইন কোর্স শেষ করেছেন</td><td>আত্মপ্রেরণা, নির্দিষ্ট একটি দক্ষতা</td></tr></tbody></table></div>
 <p><strong>স্বেচ্ছাসেবা</strong> কাজের ইতিহাসে বেতনের চাকরির মতো করেই লিখুন: পদ, জায়গা, তারিখ, এবং কী করেছেন তার ২-৩টি বুলেট পয়েন্ট।</p>
 <h2 id="">যদি বিরতি থাকে</h2>
 <p>National Careers Service বলে, বিরতি নিজে কোনো সমস্যা নয়। এ নিয়ে আপনাকে প্রশ্ন করা হতে পারে। সৎ থাকুন এবং ওই সময় কী করেছেন তা বলার জন্য প্রস্তুত থাকুন।</p>

@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="24">প্রথম 24 ঘণ্টা: চেকলিস্ট</h2>
 <ul><li>☐ <strong>আতঙ্কিত হবেন না এবং এখনই বাড়ি ছেড়ে দেবেন না।</strong> আগেভাগে চলে গেলে পরে সাহায্য পাওয়া কঠিন হতে পারে।</li><li>☐ <strong>নোটিশটি মনোযোগ দিয়ে পড়ুন।</strong> খুঁজে বের করুন: নোটিশটি কোন তারিখে দেওয়া হয়েছে, কোন তারিখের মধ্যে আপনাকে চলে যেতে হবে, এবং কারণ কী।</li><li>☐ <strong>শেষ তারিখটি লিখে রাখুন</strong> এবং এমন জায়গায় রাখুন যেখানে চোখে পড়বে।</li><li>☐ নোটিশ, খাম এবং অন্য সব চিঠির <strong>ছবি তুলে রাখুন</strong>।</li><li>☐ <strong>কে পাঠিয়েছে দেখুন।</strong> এটা কি আপনার বাড়িওয়ালা, কোনো এজেন্ট, নাকি আদালতের কাছ থেকে এসেছে? আদালতের কাগজ বেশি জরুরি।</li><li>☐ <strong>বিনামূল্যে আবাসন পরামর্শ বা আইনি সহায়তার (লিগ্যাল এইড) সঙ্গে যোগাযোগ করুন।</strong> আজই করুন, আগামী সপ্তাহে নয়।</li><li>☐ <strong>পারলে ভাড়া দিয়ে যান।</strong> ভাড়া বাকি পড়লে বাড়িওয়ালা আপনাকে উচ্ছেদ করার নতুন কারণ পেয়ে যেতে পারেন।</li></ul>
 <h2 id="">বুঝে নিন আপনার কাছে কোন ধরনের কাগজ আছে</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">কাগজ</th><th scope="col">সাধারণত এর মানে</th><th scope="col">কতটা জরুরি</th></tr></thead><tbody><tr><td>বাড়িওয়ালার চিঠি বা নোটিশ</td><td>বাড়িওয়ালা চান আপনি চলে যান। এটা প্রথম ধাপ।</td><td>এই সপ্তাহেই পরামর্শ নিন</td></tr><tr><td>আদালতের কাগজ বা সমন</td><td>বাড়িওয়ালা আদালতের কাছে আদেশ চেয়েছেন</td><td>আজই পরামর্শ নিন। তারিখ যেন বাদ না পড়ে</td></tr><tr><td>আদালতের আদেশ বা রায়</td><td>বিচারক সিদ্ধান্ত দিয়েছেন</td><td>আজই পরামর্শ নিন। আপনি এখনও আরও সময় চাইতে পারেন</td></tr><tr><td>বেলিফ বা শেরিফের নোটিশ</td><td>কর্মকর্তারা নির্দিষ্ট তারিখে আসবেন</td><td>খুব জরুরি। এখনই পরামর্শ সেবা ও আপনার কাউন্সিলকে ফোন করুন</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="বুঝে নিন আপনার কাছে কোন ধরনের কাগজ আছে"><table><thead><tr><th scope="col">কাগজ</th><th scope="col">সাধারণত এর মানে</th><th scope="col">কতটা জরুরি</th></tr></thead><tbody><tr><td>বাড়িওয়ালার চিঠি বা নোটিশ</td><td>বাড়িওয়ালা চান আপনি চলে যান। এটা প্রথম ধাপ।</td><td>এই সপ্তাহেই পরামর্শ নিন</td></tr><tr><td>আদালতের কাগজ বা সমন</td><td>বাড়িওয়ালা আদালতের কাছে আদেশ চেয়েছেন</td><td>আজই পরামর্শ নিন। তারিখ যেন বাদ না পড়ে</td></tr><tr><td>আদালতের আদেশ বা রায়</td><td>বিচারক সিদ্ধান্ত দিয়েছেন</td><td>আজই পরামর্শ নিন। আপনি এখনও আরও সময় চাইতে পারেন</td></tr><tr><td>বেলিফ বা শেরিফের নোটিশ</td><td>কর্মকর্তারা নির্দিষ্ট তারিখে আসবেন</td><td>খুব জরুরি। এখনই পরামর্শ সেবা ও আপনার কাউন্সিলকে ফোন করুন</td></tr></tbody></table></div>
 <p>অনেক দেশে কেবল আদালতই আপনাকে বাড়ি ছাড়তে বাধ্য করতে পারে। যে বাড়িওয়ালা আদালতের আদেশ ছাড়া আপনাকে সরিয়ে দেন, তিনি হয়তো আইন ভাঙছেন।</p>
 <h2 id="">পরামর্শদাতাকে যে প্রশ্নগুলো করবেন</h2>
 <ul><li>এই নোটিশ কি বৈধ? এটা কি সঠিক নিয়মে এবং যথেষ্ট সময় দিয়ে দেওয়া হয়েছে?</li><li>আমার বাড়িওয়ালার কি কারণ দেখানো দরকার? কারণটা কি সত্যি?</li><li>আমি কি এটা থামাতে বা পিছিয়ে দিতে পারি? যেমন, বকেয়া পরিশোধ করে বা কিস্তির পরিকল্পনা করে?</li><li>আমার বাড়িওয়ালা কি ভুল করছেন? যেমন, মেরামত বা জামানত (ডিপোজিট) নিয়ে?</li><li>যদি আমাকে চলে যেতেই হয়, কাউন্সিল কি আমাকে থাকার জায়গা খুঁজে পেতে সাহায্য করবে?</li></ul>

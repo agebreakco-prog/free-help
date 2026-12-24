@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="les-24-premi-res-heures-liste-de-contr-le">Les 24 premières heures : liste de contrôle</h2>
 <ul><li>☐ <strong>Ne paniquez pas et ne quittez pas encore le logement.</strong> Partir trop tôt peut rendre plus difficile l'obtention d'aide par la suite.</li><li>☐ <strong>Lisez l'avis attentivement.</strong> Repérez : la date à laquelle il a été remis, la date à laquelle vous devez partir, et le motif.</li><li>☐ <strong>Notez la date limite</strong> et placez-la là où vous la verrez.</li><li>☐ <strong>Prenez en photo</strong> l'avis, l'enveloppe et toute autre lettre.</li><li>☐ <strong>Vérifiez qui l'a envoyé.</strong> Vient-il de votre propriétaire, d'une agence ou d'un tribunal ? Un document du tribunal est plus urgent.</li><li>☐ <strong>Contactez un service gratuit de conseil logement ou d'aide juridique.</strong> Faites-le aujourd'hui, pas la semaine prochaine.</li><li>☐ <strong>Continuez à payer le loyer si vous le pouvez.</strong> Des impayés peuvent donner à votre propriétaire un nouveau motif pour vous expulser.</li></ul>
 <h2 id="comprendre-quel-type-de-document-vous-avez">Comprendre quel type de document vous avez</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Document</th><th scope="col">Ce qu'il signifie en général</th><th scope="col">Degré d'urgence</th></tr></thead><tbody><tr><td>Lettre ou avis du propriétaire</td><td>Le propriétaire veut que vous partiez. C'est la première étape.</td><td>Demandez conseil cette semaine</td></tr><tr><td>Documents du tribunal ou assignation</td><td>Le propriétaire a demandé une décision à un tribunal</td><td>Demandez conseil aujourd'hui. Ne manquez pas la date</td></tr><tr><td>Décision ou jugement du tribunal</td><td>Un juge a décidé</td><td>Demandez conseil aujourd'hui. Vous pouvez encore demander plus de temps</td></tr><tr><td>Avis d'huissier ou de shérif</td><td>Des agents viendront à une date fixée</td><td>Urgent. Appelez maintenant un service de conseil et votre mairie</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Comprendre quel type de document vous avez"><table><thead><tr><th scope="col">Document</th><th scope="col">Ce qu'il signifie en général</th><th scope="col">Degré d'urgence</th></tr></thead><tbody><tr><td>Lettre ou avis du propriétaire</td><td>Le propriétaire veut que vous partiez. C'est la première étape.</td><td>Demandez conseil cette semaine</td></tr><tr><td>Documents du tribunal ou assignation</td><td>Le propriétaire a demandé une décision à un tribunal</td><td>Demandez conseil aujourd'hui. Ne manquez pas la date</td></tr><tr><td>Décision ou jugement du tribunal</td><td>Un juge a décidé</td><td>Demandez conseil aujourd'hui. Vous pouvez encore demander plus de temps</td></tr><tr><td>Avis d'huissier ou de shérif</td><td>Des agents viendront à une date fixée</td><td>Urgent. Appelez maintenant un service de conseil et votre mairie</td></tr></tbody></table></div>
 <p>Dans de nombreux pays, seul un tribunal peut vous obliger à partir. Un propriétaire qui vous fait sortir sans décision de justice enfreint peut-être la loi.</p>
 <h2 id="questions-poser-un-conseiller">Questions à poser à un conseiller</h2>
 <ul><li>Cet avis est-il valable ? A-t-il été remis de la bonne manière et avec un délai suffisant ?</li><li>Mon propriétaire a-t-il besoin d'un motif ? Ce motif est-il vrai ?</li><li>Puis-je arrêter ou retarder la procédure ? Par exemple en payant les arriérés ou avec un plan de paiement ?</li><li>Mon propriétaire est-il en tort ? Par exemple au sujet des réparations ou d'un dépôt de garantie ?</li><li>Si je dois partir, la mairie m'aidera-t-elle à trouver un logement ?</li></ul>

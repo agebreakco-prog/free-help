@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h3 id="oms-en-tiempos-de-estr-s-haz-lo-que-importa-doing-what-matte">OMS, "En tiempos de estrés, haz lo que importa" (Doing What Matters in Times of Stress)</h3>
 <ul><li>Una guía ilustrada sobre el estrés con ejercicios en audio.</li><li>Disponible en muchos idiomas. Se descarga gratis.</li><li>Unos minutos al día bastan para practicar las técnicas.</li></ul>
 <h2 id="cursos-gratuitos-de-tcc-por-internet">Cursos gratuitos de TCC por internet</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Herramienta</th><th scope="col">Qué es</th><th scope="col">Coste</th></tr></thead><tbody><tr><td>THIS WAY UP (Australia, funciona en todo el mundo)</td><td>Cursos de TCC por internet del St Vincent's Hospital y la UNSW Sydney. No hace falta derivación.</td><td>Algunos cursos son gratis. Otros son gratis si se los receta un profesional sanitario.</td></tr><tr><td>Living Life to the Full</td><td>Curso basado en la TCC para el estrés, la ansiedad y el ánimo bajo. Lo usa NHS 24 en Escocia.</td><td>Curso de iniciación gratuito. Algunos extras cuestan dinero.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Cursos gratuitos de TCC por internet"><table><thead><tr><th scope="col">Herramienta</th><th scope="col">Qué es</th><th scope="col">Coste</th></tr></thead><tbody><tr><td>THIS WAY UP (Australia, funciona en todo el mundo)</td><td>Cursos de TCC por internet del St Vincent's Hospital y la UNSW Sydney. No hace falta derivación.</td><td>Algunos cursos son gratis. Otros son gratis si se los receta un profesional sanitario.</td></tr><tr><td>Living Life to the Full</td><td>Curso basado en la TCC para el estrés, la ansiedad y el ánimo bajo. Lo usa NHS 24 en Escocia.</td><td>Curso de iniciación gratuito. Algunos extras cuestan dinero.</td></tr></tbody></table></div>
 <h2 id="apps-gratuitas">Apps gratuitas</h2>
 <ul><li><strong>PTSD Coach</strong> (Departamento de Asuntos de los Veteranos de EE. UU.): app gratuita para cualquier persona después de un trauma, incluidos los familiares. Tiene herramientas para la ira, el sueño, la preocupación y los recuerdos intrusivos (flashbacks). También hay una versión web para quien no tiene teléfono inteligente.</li></ul>
 <p><strong>¿Va a elegir otras apps?</strong> Busque estas señales:</p>

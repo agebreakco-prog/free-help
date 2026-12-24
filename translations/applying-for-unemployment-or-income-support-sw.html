@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="kanuni-kuu">Kanuni kuu</h2>
 <ul><li><strong>Omba mapema iwezekanavyo.</strong> Katika mifumo mingi, malipo huanza kuanzia siku unayoomba, si siku uliyopoteza kazi.</li><li><strong>Omba hata kama huna uhakika kama unastahili.</strong> Iache ofisi husika iamue.</li><li><strong>Tumia tovuti rasmi za serikali tu.</strong> Kuomba ni bure. Hakuna mtu anayepaswa kukutoza pesa ili uombe.</li><li><strong>Sema ukweli.</strong> Majibu yasiyo sahihi, hata kwa makosa, yanaweza kumaanisha kurudisha pesa baadaye.</li></ul>
 <h2 id="hatua-ya-1-tafuta-tovuti-rasmi-sahihi">Hatua ya 1: Tafuta tovuti rasmi sahihi</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Mahali unapoishi</th><th scope="col">Mahali pa kuanzia</th></tr></thead><tbody><tr><td>Marekani</td><td>Kila jimbo linaendesha bima yake ya ukosefu wa ajira. Tumia kitafutaji cha CareerOneStop au USA.gov kufikia tovuti ya jimbo lako.</td></tr><tr><td>Uingereza</td><td>GOV.UK: kagua mafao, kisha Universal Credit au New Style Jobseeker's Allowance.</td></tr><tr><td>Ireland</td><td>Citizens Information inaeleza Jobseeker's Benefit na Jobseeker's Allowance.</td></tr><tr><td>Nchi za Umoja wa Ulaya</td><td>Tovuti ya Your Europe inaeleza mafao ya ukosefu wa ajira na ina viungo vya kila nchi.</td></tr><tr><td>Kwingineko kokote</td><td>Tafuta "[nchi yako] mafao ya ukosefu wa ajira rasmi". Tafuta anwani ya tovuti ya serikali.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Hatua ya 1: Tafuta tovuti rasmi sahihi"><table><thead><tr><th scope="col">Mahali unapoishi</th><th scope="col">Mahali pa kuanzia</th></tr></thead><tbody><tr><td>Marekani</td><td>Kila jimbo linaendesha bima yake ya ukosefu wa ajira. Tumia kitafutaji cha CareerOneStop au USA.gov kufikia tovuti ya jimbo lako.</td></tr><tr><td>Uingereza</td><td>GOV.UK: kagua mafao, kisha Universal Credit au New Style Jobseeker's Allowance.</td></tr><tr><td>Ireland</td><td>Citizens Information inaeleza Jobseeker's Benefit na Jobseeker's Allowance.</td></tr><tr><td>Nchi za Umoja wa Ulaya</td><td>Tovuti ya Your Europe inaeleza mafao ya ukosefu wa ajira na ina viungo vya kila nchi.</td></tr><tr><td>Kwingineko kokote</td><td>Tafuta "[nchi yako] mafao ya ukosefu wa ajira rasmi". Tafuta anwani ya tovuti ya serikali.</td></tr></tbody></table></div>
 <p><strong>Kidokezo:</strong> Uingereza, kikagua mafao cha bure cha GOV.UK kinaonyesha unachoweza kupata. Marekani, Benefits.gov (sasa sehemu ya USA.gov) husaidia kupata programu nyingine pia.</p>
 <p>Kumbuka: huduma za Marekani, Uingereza, Ireland, Umoja wa Ulaya na nchi nyingine zilizotajwa katika mwongozo huu ni mifano tu. Tafuta huduma rasmi inayolingana nayo katika nchi yako (wizara ya kazi, mfuko wa hifadhi ya jamii, ofisi ya ustawi wa jamii).</p>
 <h2 id="hatua-ya-2-kusanya-nyaraka-zako">Hatua ya 2: Kusanya nyaraka zako</h2>

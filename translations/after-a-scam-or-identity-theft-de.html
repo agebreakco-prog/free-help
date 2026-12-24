@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -124,7 +128,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="der-erste-tag">Der erste Tag</h2>
 <h3 id="5-melden-sie-es">5. Melden Sie es</h3>
 <p>Meldungen helfen der Polizei, Fälle miteinander zu verbinden. Ihre Bank braucht eventuell eine Referenznummer.</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Wo</th><th scope="col">Wo Sie es melden</th></tr></thead><tbody><tr><td>USA, Betrug</td><td>ReportFraud.ftc.gov</td></tr><tr><td>USA, Identitätsdiebstahl</td><td>IdentityTheft.gov, oder rufen Sie 1-877-438-4338 an. Sie bekommen einen persönlichen Wiederherstellungsplan.</td></tr><tr><td>USA, Internetkriminalität</td><td>IC3 des FBI</td></tr><tr><td>England, Wales, Nordirland</td><td><strong>Report Fraud</strong> (ersetzt Action Fraud), oder rufen Sie 0300 123 2040 an</td></tr><tr><td>Schottland</td><td>Police Scotland unter 101</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre (Kanadisches Betrugsbekämpfungszentrum)</td></tr><tr><td>Australien und Neuseeland</td><td>IDCARE bietet kostenlose Unterstützung bei Identitätsdiebstahl</td></tr><tr><td>EU</td><td>Melden Sie es Ihrer nationalen Polizei. Europol listet die Online-Meldestelle jedes Landes auf.</td></tr><tr><td>Grenzüberschreitendes Online-Shopping</td><td>econsumer.gov</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="5. Melden Sie es"><table><thead><tr><th scope="col">Wo</th><th scope="col">Wo Sie es melden</th></tr></thead><tbody><tr><td>USA, Betrug</td><td>ReportFraud.ftc.gov</td></tr><tr><td>USA, Identitätsdiebstahl</td><td>IdentityTheft.gov, oder rufen Sie 1-877-438-4338 an. Sie bekommen einen persönlichen Wiederherstellungsplan.</td></tr><tr><td>USA, Internetkriminalität</td><td>IC3 des FBI</td></tr><tr><td>England, Wales, Nordirland</td><td><strong>Report Fraud</strong> (ersetzt Action Fraud), oder rufen Sie 0300 123 2040 an</td></tr><tr><td>Schottland</td><td>Police Scotland unter 101</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre (Kanadisches Betrugsbekämpfungszentrum)</td></tr><tr><td>Australien und Neuseeland</td><td>IDCARE bietet kostenlose Unterstützung bei Identitätsdiebstahl</td></tr><tr><td>EU</td><td>Melden Sie es Ihrer nationalen Polizei. Europol listet die Online-Meldestelle jedes Landes auf.</td></tr><tr><td>Grenzüberschreitendes Online-Shopping</td><td>econsumer.gov</td></tr></tbody></table></div>
 <p><strong>Zusätzlich im Vereinigten Königreich:</strong> Leiten Sie Betrugs-SMS an die <strong>7726</strong> weiter (kostenlos). Leiten Sie Betrugs-E-Mails an <strong>report@phishing.gov.uk</strong> weiter.</p>
 <p>Hinweis: Die hier genannten Stellen in den USA, im Vereinigten Königreich, in Kanada, Australien und Neuseeland sind Beispiele. Suchen Sie die offizielle Entsprechung in Ihrem Land (Polizei, Online-Wache, Verbraucherzentrale).</p>
 <h3 id="6-sch-tzen-sie-ihre-identit-t">6. Schützen Sie Ihre Identität</h3>
