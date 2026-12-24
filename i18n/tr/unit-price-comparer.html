@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birim Fiyat Karşılaştırıcı</title>
+<meta name="description" content="Ücretsiz market birim fiyat karşılaştırıcı. Kilo, litre veya adet başına en ucuz fiyatı bul. Kayıt yok, internetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/tr/unit-price-comparer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Birim Fiyat Karşılaştırıcı">
+<meta property="og:description" content="Ücretsiz market birim fiyat karşılaştırıcı. Kilo, litre veya adet başına en ucuz fiyatı bul. Kayıt yok, internetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/tr/unit-price-comparer.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Birim Fiyat Karşılaştırıcı">
+<meta name="twitter:description" content="Ücretsiz market birim fiyat karşılaştırıcı. Kilo, litre veya adet başına en ucuz fiyatı bul. Kayıt yok, internetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/unit-price-comparer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/unit-price-comparer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/unit-price-comparer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/unit-price-comparer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/unit-price-comparer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/unit-price-comparer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/unit-price-comparer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/unit-price-comparer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/unit-price-comparer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/unit-price-comparer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/unit-price-comparer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/unit-price-comparer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/unit-price-comparer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/unit-price-comparer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/unit-price-comparer.html">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Ana menü"><a href="../../index.html#h-tools">Araçlar</a> &middot; <a href="../../index.html#h-guides">Rehberler</a> &middot; <a href="../../unit-price-comparer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Birim fiyat karşılaştırıcı</h1>
+<p class="lead">Hangi paket gerçekten daha ucuz? Her ürünün fiyatını ve boyutunu yaz. Araç kilo, litre veya adet başına fiyatı gösterir ve en ucuzu işaretler.</p>
+
+<div class="card">
+<div class="row">
+<div><label for="cur">Para birimi simgesi <span class="hint">(isteğe bağlı)</span></label><input id="cur" maxlength="4" placeholder="e.g. £, $, €"></div>
+</div>
+<h2>Ürünler</h2>
+<p class="hint">Boyut, bir paketin boyutudur. "Paket", o fiyata kaç paket aldığını gösterir (örneğin 3 al 2 öde kampanyaları).</p>
+<div class="tablewrap">
+<table class="stack" id="tbl">
+<thead><tr><th>Ürün adı</th><th>Fiyat</th><th>Bir paketin boyutu</th><th>Birim</th><th>Paket</th><th class="num">Birim fiyatı</th><th><span class="sr">Kaldır</span></th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<div class="actions noprint">
+<button type="button" id="add">Ürün ekle</button>
+<button type="button" class="ghost" id="example">Örnek göster</button>
+<button type="button" class="danger" id="clear">Hepsini temizle</button>
+</div>
+</div>
+
+<div class="card" aria-live="polite" id="result"></div>
+
+<div class="card">
+<h2>İpuçları</h2>
+<ul>
+<li>Büyük paketler her zaman daha ucuz değildir. Kilo başına fiyata bak.</li>
+<li>Büyük paketi ancak bozulmadan önce kullanacaksan veya dondurabileceksen al.</li>
+<li>Market markaları ve açıkta satılan meyve-sebzeler genellikle kilo başına en ucuzudur.</li>
+<li>Birçok raf etiketi zaten "birim fiyat" gösterir. Karşılaştırmadan önce aynı birimde olduğundan emin ol (100 g başına veya kg başına).</li>
+</ul>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Sonsuza kadar ücretsiz. Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Finansal veya hukuki tavsiye değildir.</strong></p><p>Kayıt yok, reklam yok, takip yok. Verilerin tarayıcında kalır.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-unitprice-v1';
+var UNITS={g:{dim:'w',f:0.001,label:'g'},kg:{dim:'w',f:1,label:'kg'},ml:{dim:'v',f:0.001,label:'ml'},cl:{dim:'v',f:0.01,label:'cl'},l:{dim:'v',f:1,label:'litre'},oz:{dim:'w',f:0.028349523125,label:'oz'},lb:{dim:'w',f:0.45359237,label:'lb'},floz:{dim:'v',f:0.0295735295625,label:'ABD sıvı onsu'},item:{dim:'n',f:1,label:'adet'}};
+var DIMNAME={w:'kg başına',v:'litre başına',n:'adet başına'};
+var state={cur:'',items:[]};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.items))state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){if(v===null||v===undefined)return NaN;v=String(v).replace(',','.').trim();if(v==='')return NaN;return Number(v);}
+// returns {dim, perUnit} or null
+function unitPrice(it){
+  var p=num(it.price),s=num(it.size),n=it.packs===''||it.packs===undefined?1:num(it.packs),u=UNITS[it.unit];
+  if(!u||!(p>=0)||!(s>0)||!(n>0))return null;
+  var base=s*u.f*n; // kg, litres or items
+  return {dim:u.dim,per:p/base};
+}
+function money(v){var c=state.cur||'';var d=v<0.1?4:(v<10?3:2);return c+v.toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function blank(){return {name:'',price:'',size:'',unit:'g',packs:'1'};}
+function render(){
+  var tb=document.getElementById('rows');tb.innerHTML='';
+  state.items.forEach(function(it,i){
+    var tr=document.createElement('tr');
+    var opts=Object.keys(UNITS).map(function(k){return '<option value="'+k+'"'+(it.unit===k?' selected':'')+'>'+UNITS[k].label+'</option>';}).join('');
+    tr.innerHTML='<td data-label="Ürün adı"><input aria-label="Ürün '+(i+1)+' (ad)" data-k="name" value="'+esc(it.name)+'" placeholder="örn. Yulaf, A markası"></td>'+
+    '<td data-label="Fiyat"><input aria-label="Ürün '+(i+1)+' (fiyat)" data-k="price" inputmode="decimal" value="'+esc(it.price)+'" placeholder="1.20"></td>'+
+    '<td data-label="Bir paketin boyutu"><input aria-label="Ürün '+(i+1)+' (bir paketin boyutu)" data-k="size" inputmode="decimal" value="'+esc(it.size)+'" placeholder="500"></td>'+
+    '<td data-label="Birim"><select aria-label="Ürün '+(i+1)+' (birim)" data-k="unit">'+opts+'</select></td>'+
+    '<td data-label="Paket"><input aria-label="Ürün '+(i+1)+' (paket sayısı)" data-k="packs" inputmode="numeric" value="'+esc(it.packs)+'"></td>'+
+    '<td data-label="Birim fiyatı" class="num" id="pu'+i+'"></td>'+
+    '<td><button type="button" class="small danger noprint" data-del="'+i+'" aria-label="Kaldır: ürün '+(i+1)+'">Kaldır</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){el.addEventListener('input',function(){it[el.getAttribute('data-k')]=el.value;save();compute();});});
+    tr.querySelector('[data-del]').addEventListener('click',function(){state.items.splice(i,1);if(!state.items.length)state.items.push(blank());save();render();var bs=document.querySelectorAll('#rows [data-del]');(bs[Math.min(i,bs.length-1)]||document.getElementById('add')).focus();});
+    tb.appendChild(tr);
+  });
+  compute();
+}
+function compute(){
+  var groups={};
+  state.items.forEach(function(it,i){
+    var r=unitPrice(it),cell=document.getElementById('pu'+i);
+    if(!cell)return;
+    cell.classList.remove('best');
+    if(!r){cell.textContent='-';return;}
+    cell.textContent=money(r.per)+' '+DIMNAME[r.dim];
+    (groups[r.dim]=groups[r.dim]||[]).push({i:i,per:r.per,name:it.name||('Ürün '+(i+1))});
+  });
+  var out=document.getElementById('result'),html='<h2>Sonuç</h2>',any=false;
+  ['w','v','n'].forEach(function(d){
+    var g=groups[d];if(!g)return;any=true;
+    g.sort(function(a,b){return a.per-b.per;});
+    var best=g[0];
+    g.filter(function(x){return x.per===best.per;}).forEach(function(x){var c=document.getElementById('pu'+x.i);c.classList.add('best');c.textContent+=' (en ucuz)';});
+    html+='<p><strong>En ucuz '+DIMNAME[d]+': '+esc(best.name)+'</strong>, fiyatı: '+money(best.per)+' '+DIMNAME[d]+'.</p>';
+    if(g.length>1){
+      html+='<ul>';
+      g.slice(1).forEach(function(x){var pct=best.per>0?Math.round((x.per/best.per-1)*100):0;html+='<li>'+esc(x.name)+': '+money(x.per)+' '+DIMNAME[d]+(pct>0?' ('+pct+'% daha pahalı)':' (aynı)')+'</li>';});
+      html+='</ul>';
+    }
+  });
+  if(Object.keys(groups).length>1)html+='<p class="hint">Ağırlıkla, hacimle ve adetle ölçülen ürünler ayrı ayrı karşılaştırılır.</p>';
+  if(!any)html+='<p class="muted">En az bir ürün için fiyat ve boyut gir.</p>';
+  out.innerHTML=html;
+}
+load();
+if(!state.items.length)state.items=[blank(),blank()];
+var curEl=document.getElementById('cur');curEl.value=state.cur||'';
+curEl.addEventListener('input',function(){state.cur=curEl.value;save();compute();});
+document.getElementById('add').addEventListener('click',function(){state.items.push(blank());save();render();var ins=document.querySelectorAll('#rows tr:last-child input');if(ins[0])ins[0].focus();});
+document.getElementById('clear').addEventListener('click',function(){if(!confirm('Tüm ürünler kaldırılsın mı?'))return;state.items=[blank(),blank()];save();render();});
+document.getElementById('example').addEventListener('click',function(){
+  state.items=[{name:'Yulaf, küçük paket',price:'0.95',size:'500',unit:'g',packs:'1'},{name:'Yulaf, büyük paket',price:'1.60',size:'1',unit:'kg',packs:'1'},{name:'Yulaf, 3 küçük paket kampanyası',price:'2.20',size:'500',unit:'g',packs:'3'}];
+  save();render();
+});
+render();
+window.__fh={unitPrice:unitPrice,state:function(){return state;}};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

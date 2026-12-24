@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bu Bir Dolandırıcılık mı?</title>
+<meta name="description" content="İş teklifleri, kredi teklifleri ve mesajlar için ücretsiz dolandırıcılık kontrol listesi. Geçerli olanları işaretle, tehlike işaretlerinin açıklamasını sade bir dille gör. İnternetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/tr/scam-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bu Bir Dolandırıcılık mı?">
+<meta property="og:description" content="İş teklifleri, kredi teklifleri ve mesajlar için ücretsiz dolandırıcılık kontrol listesi. Geçerli olanları işaretle, tehlike işaretlerinin açıklamasını sade bir dille gör. İnternetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/tr/scam-checker.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bu Bir Dolandırıcılık mı?">
+<meta name="twitter:description" content="İş teklifleri, kredi teklifleri ve mesajlar için ücretsiz dolandırıcılık kontrol listesi. Geçerli olanları işaretle, tehlike işaretlerinin açıklamasını sade bir dille gör. İnternetsiz çalışır, hiçbir şey cihazından çıkmaz.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/scam-checker.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/scam-checker.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/scam-checker.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/scam-checker.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/scam-checker.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/scam-checker.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/scam-checker.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/scam-checker.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/scam-checker.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/scam-checker.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/scam-checker.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/scam-checker.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/scam-checker.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/scam-checker.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/scam-checker.html">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Ana menü"><a href="../../index.html#h-tools">Araçlar</a> &middot; <a href="../../index.html#h-guides">Rehberler</a> &middot; <a href="../../scam-checker.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Bu bir dolandırıcılık mı?</h1>
+<p class="lead">Bir iş teklifi, kredi teklifi veya garip bir mesaj mı aldın? Doğru olan her şeyi işaretle. Ne kadar riskli göründüğünü ve nedenini göreceksin.</p>
+<div class="alert"><strong>Altın kural:</strong> bir iş almak için asla para ödemen gerekmez; bir krediyi almadan önce de ücret ödemen gerekmez.</div>
+
+<div class="card">
+<fieldset class="plain">
+<legend><strong>Ne tür bir teklif?</strong></legend>
+<div class="seg" id="kinds"></div>
+</fieldset>
+</div>
+
+<form class="card" id="qs" onsubmit="return false">
+<h2 id="qtitle">Doğru olan her şeyi işaretle</h2>
+<div id="qlist"></div>
+<div class="actions"><button type="button" class="danger" id="reset">Tüm işaretleri kaldır</button></div>
+</form>
+
+<section class="card" id="result" aria-live="polite" aria-atomic="true"></section>
+
+<div class="card">
+<h2>"Evet" demeden önce nasıl kontrol edilir</h2>
+<ol>
+<li>Şirketin veya kişinin adını "dolandırıcılık", "yorum" veya "şikayet" kelimeleriyle birlikte ara.</li>
+<li>Şirketle kendin iletişime geç; mesajdakini değil, kendi bulduğun bir telefon numarasını veya web sitesini kullan.</li>
+<li>Kredi için, kredi verenin ülkendeki finansal düzenleyici kurumun kayıtlarında lisanslı olup olmadığını kontrol et.</li>
+<li>Şirketin ülkendeki resmi şirket sicilinde kayıtlı olup olmadığını kontrol et.</li>
+<li>Para ödemeden veya bir şey paylaşmadan önce güvendiğin biriyle konuş.</li>
+</ol>
+<h2>Zaten ödeme yaptıysan veya bilgilerini paylaştıysan</h2>
+<ol>
+<li>Ödemeyi durdur. Ödediğini geri vereceklerine söz verseler bile daha fazla para gönderme.</li>
+<li>Kartının üzerindeki numarayı kullanarak hemen bankanı veya kart sağlayıcını ara.</li>
+<li>Paylaştığın şifreleri değiştir ve iki adımlı girişi aç.</li>
+<li>Ekran görüntülerini, mesajları, makbuzları ve telefon numaralarını sakla.</li>
+<li>Bildir: econsumer.gov (her ülke), ReportFraud.ftc.gov (ABD), reportfraud.police.uk (Birleşik Krallık), antifraudcentre-centreantifraude.ca (Kanada) veya yerel polis.</li>
+<li>Paranı ücret karşılığında geri almayı vaat eden "kurtarma" tekliflerine dikkat et. Bu çoğu zaman ikinci bir dolandırıcılıktır.</li>
+</ol>
+<p>Dolandırılmak senin suçun değil. Dolandırıcılar becerikli profesyonellerdir.</p>
+<p class="hint">ABD Federal Ticaret Komisyonu (FTC), Birleşik Krallık Finansal Davranış Otoritesi (FCA) ve Citizens Advice önerilerine dayanır. Düşük bir puan, bir teklifin güvenli olduğunu kanıtlamaz.</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Sonsuza kadar ücretsiz. Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Finansal veya hukuki tavsiye değildir.</strong></p><p>Kayıt yok, reklam yok, takip yok. Verilerin tarayıcında kalır.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-scamcheck-v1';
+var KINDS={job:'İş veya çalışma teklifi',loan:'Kredi veya borç yardımı teklifi',msg:'Mesaj, arama veya "ödül"'};
+// w: weight. stop: true = on its own means "very likely a scam".
+var Q=[
+ {id:'payfirst',k:['job'],w:10,stop:1,q:'Önce para ödememi istiyorlar (eğitim, başlangıç kiti, ekipman, geçmiş kontrolü, vize ücreti).',why:'Dürüst işverenler iş vermek için asla ücret istemez (ABD FTC). Bu, iş dolandırıcılığının en açık işaretidir.'},
+ {id:'bigpay',k:['job'],w:4,q:'Az iş veya az deneyim için maaş çok yüksek.',why:'FTC\'ye göre az işle kısa sürede çok para teklif etmek neredeyse kesinlikle dolandırıcılıktır.'},
+ {id:'cheque',k:['job','msg'],w:10,stop:1,q:'Bana bir çek veya ödeme gönderip bir kısmını geri göndermemi ya da onunla hediye kartı almamı istediler.',why:'Çek veya ödeme daha sonra karşılıksız çıkar ve bankana tutarın tamamını borçlu kalırsın.'},
+ {id:'task',k:['job'],w:10,stop:1,q:'Video beğenmek, ürün puanlamak veya uygulamaları "öne çıkarmak" için para alıyorum ve kazancımın kilidini açmak için kendi paramı yatırmam gerekiyor.',why:'Bu bir "görev dolandırıcılığı"dır (FTC). Kazançlar sahtedir ve yatırılan paralar kaybolur.'},
+ {id:'reship',k:['job'],w:10,stop:1,q:'İş, evde paket teslim alıp başka yere göndermek.',why:'FTC\'ye göre malları yeniden göndermek asla gerçek bir iş değildir. Çalıntı mal taşıyor olabilirsin.'},
+ {id:'notapplied',k:['job','loan','msg'],w:3,q:'Başvurmadığım bir şey için ilk onlar benimle iletişime geçti; SMS, WhatsApp, sosyal medya veya telefonla.',why:'Dolandırıcılıkların çoğu beklenmedik bir iletişimle başlar. Gerçek teklifler genellikle senin yaptığın bir şeyin ardından gelir.'},
+ {id:'chatonly',k:['job'],w:3,q:'"Mülakat" yalnızca yazışma ile; görüntülü görüşme, telefon veya yüz yüze görüşme yok.',why:'Dolandırıcılar yüzlerini veya seslerini göstermekten kaçınır. Gerçek işverenler seninle konuşmak ister.'},
+ {id:'freemail',k:['job','loan'],w:2,q:'Şirket adresinden değil, ücretsiz bir e-posta adresinden (Gmail veya Outlook gibi) yazıyorlar.',why:'Gerçek şirketlerdeki işe alımcılar ve kredi verenler genellikle şirket e-posta adresi kullanır.'},
+ {id:'upfront',k:['loan'],w:10,stop:1,q:'Krediyi almadan önce "depozito", "dosya masrafı", "sigorta" veya "işlem ücreti" istiyorlar.',why:'Bu bir "kredi ücreti dolandırıcılığı"dır (Birleşik Krallık FCA). Ücreti ödersin ve kredi hiç gelmez.'},
+ {id:'refundable',k:['loan'],w:4,q:'Ücretin iade edileceğini söylüyorlar.',why:'FCA\'ya göre ne krediyi alırsın ne de paranı geri alırsın.'},
+ {id:'guaranteed',k:['loan','msg'],w:4,q:'Kötü kredi notuna rağmen veya kredi notu kontrolü olmadan "garantili" onay vaat ediyorlar.',why:'Gerçek kredi verenler geri ödeyip ödeyemeyeceğini kontrol eder. "Garantili" bir satış hilesidir.'},
+ {id:'notlicensed',k:['loan'],w:5,q:'Onları ülkemdeki lisanslı kredi verenler kaydında bulamıyorum.',why:'Çoğu ülkede gerçek kredi verenlerin ve kredi aracılarının lisanslı olması gerekir. Kayıtta yoksalar onlarla iş yapma.'},
+ {id:'wipedebt',k:['loan','msg'],w:6,q:'Önce bir ücret ödememi isteyip borcumu "silmeyi" veya bana devlet hibesi sağlamayı teklif ediyorlar.',why:'Borç silme ve hibe dolandırıcıları peşin ücret alır ve hiçbir şey yapmaz.'},
+ {id:'impersonate',k:['msg','loan'],w:5,q:'Mesaj bankamdan, vergi dairesinden, bir kargo şirketinden veya bir sosyal yardım kurumundan geldiğini söylüyor ve bir bağlantıya tıklamamı veya bir numarayı aramamı istiyor.',why:'Dolandırıcılar gerçek kurumları taklit eder. Kurumla, kendi bulduğun bir numara veya web sitesi üzerinden kendin iletişime geç.'},
+ {id:'prize',k:['msg'],w:6,q:'Hiç katılmadığım veya istemediğim bir ödül, piyango ya da iade "kazandım", ama almak için ödeme yapmam veya bilgi paylaşmam gerekiyor.',why:'Katılmadığın bir yarışmadan ödül kazanamazsın. Ödülü almak için ücret ödemek klasik bir dolandırıcılıktır.'},
+ {id:'details',k:['job','loan','msg'],w:6,q:'Daha en başta kimlik numaramı, pasaport kopyamı, banka giriş bilgilerimi, kart numaramı veya telefonuma gelen bir kodu istiyorlar.',why:'Dolandırıcılar bunları kimliğini çalmak veya hesabını boşaltmak için kullanır. Tek kullanımlık kodu asla kimseyle paylaşma.'},
+ {id:'oddpay',k:['job','loan','msg'],w:7,q:'Ödemenin hediye kartı, kripto para, para transferi hizmeti veya ödeme uygulamasıyla yapılmasını istiyorlar.',why:'Bu ödemelerin izini sürmek veya geri almak zordur. Gerçek şirketler bunları nadiren ister.'},
+ {id:'pressure',k:['job','loan','msg'],w:3,q:'Beni aceleye getiriyorlar: "bugün yanıt ver", "teklif bir saat içinde bitiyor", "hesabın kapatılacak".',why:'Baskı, düşünmeni ve kontrol etmeni engeller. Gerçek teklifler sana zaman tanır.'},
+ {id:'secret',k:['job','loan','msg'],w:3,q:'Bunu gizli tutmamı ya da bankama veya aileme söylemememi istiyorlar.',why:'Dolandırıcılar, güvendiğin kişilerin seni uyaracağını bilir.'},
+ {id:'cantcheck',k:['job','loan','msg'],w:3,q:'Şirketi bulamıyorum, ya da web sitesi yeni veya kopya görünüyor, ya da yorumlarda dolandırıcılıktan söz ediliyor.',why:'Gerçek bir işletme kontrol edebileceğin izler bırakır: bir adres, şirket kaydı, gerçek yorumlar.'},
+ {id:'mistakes',k:['job','loan','msg'],w:1,q:'Mesajda çok sayıda yazım hatası, tuhaf dil bilgisi veya garip bir gönderen adı ya da numarası var.',why:'Tek başına kanıt değildir, ama dolandırıcılık mesajlarında yaygındır.'}
+];
+var state={kind:'job',ticked:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&KINDS[s.kind]&&s.ticked)state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function qsFor(kind){return Q.filter(function(q){return q.k.indexOf(kind)>=0;});}
+// Pure: score a kind + list of ticked ids -> {score, level, flags}
+function assess(kind,ids){
+  var list=qsFor(kind).filter(function(q){return ids.indexOf(q.id)>=0;});
+  var score=list.reduce(function(a,q){return a+q.w;},0);
+  var stop=list.some(function(q){return q.stop;});
+  var level;
+  if(stop||score>=10)level='high';
+  else if(score>=5)level='medium';
+  else if(score>=1)level='low';
+  else level='none';
+  return {score:score,level:level,flags:list.sort(function(a,b){return b.w-a.w;})};
+}
+var LEVELS={
+ high:{t:'Büyük olasılıkla dolandırıcılık',d:'Dur. Hiçbir şey ödeme ve daha fazla bilgi paylaşma. Teklifi kendi bulduğun iletişim bilgileriyle kontrol et ve güvendiğin biriyle konuş.',c:'alert'},
+ medium:{t:'Uyarı işaretleri: çok dikkatli ol',d:'Birkaç şey yanlış görünüyor. Kendi bulduğun bilgilerle kim olduklarını kontrol edene kadar ödeme yapma veya kişisel bilgilerini paylaşma.',c:'alert'},
+ low:{t:'Biraz dikkat gerekli',d:'Küçük bir uyarı işareti var. Devam etmeden önce şirketi veya kişiyi kontrol et.',c:'note'},
+ none:{t:'Henüz hiçbir uyarı işareti işaretlenmedi',d:'Teklif hakkında doğru olan her şeyi işaretle. Hiç işaret olmaması bir teklifin güvenli olduğunu kanıtlamaz: bir şeyler ters geliyorsa önce kontrol et.',c:'note'}
+};
+function renderKinds(){
+  var el=document.getElementById('kinds');el.innerHTML='';
+  Object.keys(KINDS).forEach(function(k){
+    var id='kind-'+k,w=document.createElement('span');
+    w.innerHTML='<input type="radio" name="kind" id="'+id+'" value="'+k+'"'+(state.kind===k?' checked':'')+'><label for="'+id+'">'+KINDS[k]+'</label>';
+    w.querySelector('input').addEventListener('change',function(){state.kind=k;save();renderQs();});
+    el.appendChild(w);
+  });
+}
+function renderQs(){
+  var el=document.getElementById('qlist'),h='<ul class="checks">';
+  qsFor(state.kind).forEach(function(q){var id='q-'+q.id;h+='<li><input type="checkbox" id="'+id+'" data-id="'+q.id+'"'+(state.ticked[q.id]?' checked':'')+'><label for="'+id+'">'+esc(q.q)+'</label></li>';});
+  el.innerHTML=h+'</ul>';
+  el.querySelectorAll('input').forEach(function(c){c.addEventListener('change',function(){if(c.checked)state.ticked[c.getAttribute('data-id')]=1;else delete state.ticked[c.getAttribute('data-id')];save();renderResult();});});
+  renderResult();
+}
+function renderResult(){
+  var r=assess(state.kind,Object.keys(state.ticked)),L=LEVELS[r.level];
+  var h='<h2>Sonuç</h2><div class="'+L.c+' level-'+r.level+'"><p class="big">'+L.t+'</p><p>'+L.d+'</p>'+(r.flags.length?'<p class="hint">Risk puanı: '+r.score+' ('+r.flags.length+(r.flags.length===1?' uyarı işareti':' uyarı işareti')+')</p>':'')+'</div>';
+  if(r.flags.length){h+='<h3>Bunlar neden tehlike işareti</h3><ul>';r.flags.forEach(function(q){h+='<li><strong>'+esc(q.q)+'</strong><br>'+esc(q.why)+'</li>';});h+='</ul>';}
+  document.getElementById('result').innerHTML=h;
+}
+load();renderKinds();renderQs();
+document.getElementById('reset').addEventListener('click',function(){state.ticked={};save();renderQs();});
+window.__fh={assess:assess,Q:Q};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
