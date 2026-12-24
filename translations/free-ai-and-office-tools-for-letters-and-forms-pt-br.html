@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Como usar ferramentas gratuitas de IA e de escritório para escrever cartas e preencher formulários</title>
+<meta name="description" content="Muita gente adia cartas e formulários importantes. A pessoa não sabe bem como escrever, ou não tem o Microsoft Word. Você não precisa pagar nada. Ferramentas…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="como-usar-ferramentas-gratuitas-de-ia-e-de-escrit-rio-para-e">Como usar ferramentas gratuitas de IA e de escritório para escrever cartas e preencher formulários</h1>
+<p>Muita gente adia cartas e formulários importantes. A pessoa não sabe bem como escrever, ou não tem o Microsoft Word. Você não precisa pagar nada. Ferramentas gratuitas ajudam a escrever uma carta clara, corrigir a ortografia e guardar uma cópia organizada.</p>
+<p>Este guia explica quais ferramentas gratuitas usar, como pedir ajuda a um assistente de IA e como fazer isso com segurança.</p>
+<h2 id="ferramentas-de-escrit-rio-gratuitas-sem-pagar-nada">Ferramentas de escritório gratuitas (sem pagar nada)</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Ferramenta</th><th scope="col">O que é</th><th scope="col">O que você precisa</th></tr></thead><tbody><tr><td>Google Docs</td><td>Escrever documentos no navegador ou no app do celular</td><td>Uma conta Google gratuita</td></tr><tr><td>Microsoft 365 para a web</td><td>Word, Excel e PowerPoint on-line, de graça</td><td>Uma conta Microsoft gratuita</td></tr><tr><td>LibreOffice</td><td>Pacote de escritório gratuito que você instala no computador</td><td>Um computador com Windows, Mac ou Linux</td></tr></tbody></table></div>
+<p>As três permitem:</p>
+<ul><li>escrever e formatar cartas,</li><li>corrigir a ortografia,</li><li>salvar o trabalho em PDF (o formato mais seguro para enviar ou imprimir),</li><li>abrir arquivos do Word (.docx) que mandarem para você.</li></ul>
+<p><strong>Dica:</strong> o Google Docs tem digitação por voz gratuita (Ferramentas &gt; Digitação por voz) nas versões recentes do Chrome, Edge e Safari. O Word para a web tem um botão Ditar. Isso ajuda se digitar for difícil para você.</p>
+<h2 id="assistentes-de-ia-gratuitos">Assistentes de IA gratuitos</h2>
+<p>Entre as ferramentas de chat com IA gratuitas estão o ChatGPT, o Google Gemini, o Microsoft Copilot e o Claude. Você escreve o pedido com palavras simples e elas criam um rascunho do texto.</p>
+<p>Elas são boas para:</p>
+<ul><li>transformar suas anotações em uma carta educada e clara,</li><li>deixar uma carta mais curta ou mais formal,</li><li>explicar palavras confusas em um formulário ou carta oficial,</li><li>verificar gramática e tom,</li><li>traduzir um rascunho para você entender (sempre peça a alguém fluente para conferir traduções importantes).</li></ul>
+<p>Elas <strong>não</strong> são boas para:</p>
+<ul><li>conhecer a lei ou as regras exatas do lugar onde você mora,</li><li>saber seus prazos, números de protocolo ou dados pessoais,</li><li>acertar sempre. Elas podem inventar fatos com muita confiança.</li></ul>
+<h2 id="como-pedir-uma-carta-para-a-ia-uma-receita-simples">Como pedir uma carta para a IA: uma receita simples</h2>
+<p>Dê cinco informações à IA:</p>
+<ol><li><strong>Para quem</strong> é a carta (por exemplo, "meu locador", "a companhia de energia").</li><li><strong>O que aconteceu</strong>, em poucos tópicos curtos.</li><li><strong>O que você quer</strong> (reembolso, conserto, mais prazo para pagar, uma reunião).</li><li><strong>O tom</strong> (educado e firme, amigável, formal).</li><li><strong>O tamanho</strong> (por exemplo, "menos de 200 palavras").</li></ol>
+<h3 id="exemplo-de-pedido">Exemplo de pedido</h3>
+<blockquote><p>Escreva uma carta curta, educada mas firme, para o meu locador. A torneira da cozinha está vazando há três semanas. Avisei por telefone no dia 2 de março e ninguém veio. Quero uma data para o conserto em até 14 dias. Menos de 200 palavras. Deixe espaços em branco para meu nome, endereço e data.</p></blockquote>
+<p>Depois leia o resultado com atenção. Peça ajustes: "Deixe mais curta", "Deixe menos irritada", "Use palavras mais simples".</p>
+<h3 id="pedidos-teis-para-depois">Pedidos úteis para depois</h3>
+<ul><li>"Liste os fatos que eu deveria acrescentar para deixar a carta mais forte."</li><li>"Explique este parágrafo do meu formulário em linguagem simples." (Cole só as instruções do formulário, não seus dados pessoais.)</li><li>"Transforme isto em um e-mail curto."</li><li>"Corrija apenas ortografia e gramática. Não mude o sentido."</li></ul>
+<h2 id="seguran-a-e-privacidade">Segurança e privacidade</h2>
+<p>Chats de IA não são um diário particular. A própria página de ajuda do Gemini, do Google, diz que revisores humanos podem ler algumas conversas e pede que os usuários não insiram informações confidenciais.</p>
+<p><strong>Nunca cole em um chat de IA:</strong></p>
+<ul><li>☐ senhas ou códigos de uso único</li><li>☐ números de cartão ou de conta bancária</li><li>☐ números de documento de identidade, CPF, previdência social ou passaporte</li><li>☐ prontuários médicos completos</li><li>☐ dados pessoais de outras pessoas</li></ul>
+<p>Use espaços como [NOME] e [NÚMERO DA CONTA] no rascunho. Depois preencha você mesmo os dados reais no seu documento.</p>
+<h2 id="preenchendo-formul-rios">Preenchendo formulários</h2>
+<ol><li><strong>Leia o formulário inteiro primeiro.</strong> Anote o prazo e quais documentos anexar.</li><li><strong>Use só o formulário oficial.</strong> Baixe do site verdadeiro da instituição.</li><li><strong>Faça uma cópia de rascunho.</strong> Escreva suas respostas em um documento primeiro e depois copie para o formulário.</li><li><strong>Use a IA para explicar, não para inventar.</strong> Pergunte: "O que 'renda familiar' costuma significar em um formulário como este?" Depois confira nas instruções do próprio formulário. As instruções do formulário valem mais que a IA.</li><li><strong>Seja verdadeiro e exato.</strong> Respostas erradas em formulários oficiais podem causar problemas sérios.</li><li><strong>Preencha formulários em PDF</strong> em um leitor de PDF gratuito ou no navegador, que muitas vezes deixa digitar nos campos. O LibreOffice Draw também abre e edita muitos PDFs.</li><li><strong>Guarde uma cópia</strong> de tudo o que enviar, com a data.</li></ol>
+<h2 id="checklist-antes-de-enviar-qualquer-carta">Checklist antes de enviar qualquer carta</h2>
+<ul><li>☐ Seu nome, endereço e a data estão corretos</li><li>☐ O número de protocolo ou de conta está incluído e correto</li><li>☐ Fatos e datas são verdadeiros (a IA não inventou nada)</li><li>☐ Você diz com clareza o que quer e até quando</li><li>☐ O tom é educado. Cartas irritadas recebem respostas mais lentas.</li><li>☐ A ortografia foi revisada</li><li>☐ Salva em PDF e com uma cópia guardada</li><li>☐ Enviada por um meio que você possa comprovar (e-mail, carta registrada com AR, comprovante de formulário on-line)</li></ul>
+<h2 id="quando-buscar-ajuda-de-uma-pessoa">Quando buscar ajuda de uma pessoa</h2>
+<p>IA e modelos prontos servem bem para cartas do dia a dia. Para disputas judiciais, documentos de tribunal, imigração, dívidas que você não consegue pagar ou recursos sobre benefícios, procure orientação gratuita em um centro de atendimento local, na defensoria pública ou assistência jurídica gratuita, em um sindicato ou em uma biblioteca. Muitos países têm organizações de orientação gratuita. Procure o equivalente oficial no seu país.</p>
+<h2 id="fontes">Fontes</h2>
+<ul><li>Microsoft 365 para a web (gratuito): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Ajuda do Google Docs sobre digitação por voz: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Ajuda do Microsoft Word sobre ditado: <a href="https://support.microsoft.com/en-us/office/dictate-your-documents-in-word-3876e05f-3fcc-418f-b8ab-db7ce0d11d3c" rel="noopener noreferrer">https://support.microsoft.com/en-us/office/dictate-your-documents-in-word-3876e05f-3fcc-418f-b8ab-db7ce0d11d3c</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>LibreOffice Draw (edição de PDF): <a href="https://www.libreoffice.org/discover/draw/" rel="noopener noreferrer">https://www.libreoffice.org/discover/draw/</a></li><li>Ajuda de privacidade dos apps do Gemini (aviso sobre revisão humana): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Livre para compartilhar (CC0). Criado por IA (Claude) a pedido de Mick Paja. Informação geral, não é aconselhamento profissional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

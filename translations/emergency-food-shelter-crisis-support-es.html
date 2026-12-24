@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo encontrar comida, alojamiento y apoyo de emergencia en una crisis</title>
+<meta name="description" content="Si está en peligro ahora mismo, llame al número de emergencias de su zona. En la UE, el 112 es gratuito desde cualquier teléfono. En EE. UU. y Canadá es el…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="c-mo-encontrar-comida-alojamiento-y-apoyo-de-emergencia-en-u">Cómo encontrar comida, alojamiento y apoyo de emergencia en una crisis</h1>
+<p>Si está en peligro ahora mismo, llame al número de emergencias de su zona. En la UE, el <strong>112</strong> es gratuito desde cualquier teléfono. En EE. UU. y Canadá es el <strong>911</strong>. En el Reino Unido funcionan tanto el 999 como el 112. En Australia es el 000.</p>
+<p>Esta guía recoge directorios gratuitos que funcionan en muchos países y luego explica los pasos para encontrar ayuda cerca de usted.</p>
+<p>Nota: los servicios de EE. UU., Reino Unido, Canadá, Australia y otros países que aparecen en esta guía son ejemplos. Busque el equivalente oficial en su país (número local de emergencias, línea nacional de crisis, servicios sociales, bancos de alimentos).</p>
+<h2 id="1-hable-con-alguien-ahora-l-neas-de-ayuda-gratuitas">1. Hable con alguien ahora (líneas de ayuda gratuitas)</h2>
+<p><strong>Find A Helpline</strong> reúne líneas de ayuda gratuitas y confidenciales en más de 175 países. Puede buscar por país y por tema (por ejemplo ansiedad, depresión, autolesiones). La ayuda es por teléfono, chat o mensaje de texto.</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<p>Otros directorios internacionales:</p>
+<ul><li><strong>Befrienders Worldwide</strong> - centros de apoyo emocional; tiene un directorio de líneas de ayuda: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li><strong>Lista de centros de crisis de la IASP</strong> (Asociación Internacional para la Prevención del Suicidio): <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li><strong>Child Helpline International</strong> - líneas de ayuda infantil en 132 países y territorios, para niños, niñas y jóvenes: <a href="https://childhelplineinternational.org/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/find-a-child-helpline/</a></li></ul>
+<p>Algunas líneas nacionales:</p>
+<ul><li><strong>EE. UU.:</strong> llame o envíe un mensaje al <strong>988</strong> (988 Suicide &amp; Crisis Lifeline): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>Reino Unido e Irlanda:</strong> Samaritans, llame gratis al <strong>116 123</strong>: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
+<h2 id="2-busque-un-servicio-de-orientaci-n-para-su-zona">2. Busque un servicio de orientación para su zona</h2>
+<p>Estos servicios le ponen en contacto con ayuda local para comida, vivienda, facturas y apoyo:</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">Dónde</th><th scope="col">Servicio</th></tr></thead><tbody><tr><td>EE. UU.</td><td><strong>211</strong> - marque el 211, confidencial: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Canadá</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Australia</td><td><strong>Ask Izzy</strong> - buscador gratuito de comida, vivienda, ayuda económica y más, gestionado por la organización sin ánimo de lucro Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Otros países</td><td>Busque "[su ciudad] línea de ayuda comida vivienda" o pregunte en su ayuntamiento o en la oficina de servicios sociales</td></tr></tbody></table></div>
+<h2 id="3-comida-de-emergencia">3. Comida de emergencia</h2>
+<p>Los <strong>bancos de alimentos</strong> dan comida gratis a quienes la necesitan. Normalmente funcionan a través de organizaciones benéficas locales.</p>
+<ul><li><strong>Global FoodBanking Network</strong> - miembros en más de 50 países; tiene un mapa de miembros: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Federación Europea de Bancos de Alimentos (FEBA)</strong> - miembros en 28 países europeos. La mayoría reparte la comida a través de entidades benéficas locales; en algunos países se puede acudir directamente: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>EE. UU.:</strong> buscador de bancos de alimentos de Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>Reino Unido:</strong> bancos de alimentos Trussell: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
+<p><strong>Otras fuentes de comida gratuita por las que preguntar:</strong></p>
+<ul><li>Lugares de culto (iglesias, mezquitas, templos, gurdwaras). Muchos ofrecen comidas gratis para cualquiera.</li><li>Cocinas comunitarias y comedores sociales.</li><li>El Ejército de Salvación (presente en muchos países): <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Apps para compartir comida y neveras solidarias en su ciudad.</li><li>Programas de comedor escolar para niños.</li></ul>
+<p><strong>Consejo:</strong> algunos bancos de alimentos piden una derivación de un trabajador social, un médico o un centro de asesoramiento. Pregúntelo cuando llame. Lleve un documento de identidad si lo tiene, pero si no lo tiene, pregunte igualmente.</p>
+<h2 id="4-alojamiento-de-emergencia">4. Alojamiento de emergencia</h2>
+<p>Si esta noche no tiene dónde dormir:</p>
+<ol><li><strong>Llame a su ayuntamiento o a los servicios sociales.</strong> En muchos países tienen la obligación de ayudar a las personas en riesgo de quedarse sin hogar. Las normas cambian según el país.</li><li><strong>Use un servicio de orientación</strong> (211, Ask Izzy o el equivalente en su país).</li><li><strong>Contacte con una organización de ayuda a personas sin hogar.</strong> Ejemplos:</li></ol>
+<ul><li>Reino Unido: Shelter (asesoramiento sobre vivienda): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a> y Homeless Link: <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>Europa: FEANTSA, la federación europea de organizaciones que trabajan con personas sin hogar: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li>Otros países: busque "servicios para personas sin hogar" y el nombre de su ciudad.</li></ul>
+<ol><li><strong>Si está huyendo de la violencia,</strong> dígalo. Muchos lugares tienen refugios seguros especiales.</li></ol>
+<p><strong>Antes de perder su vivienda</strong>, pida asesoramiento cuanto antes. Si va atrasado con el alquiler, consulte nuestra guía sobre cómo hablar con los acreedores. Las deudas de vivienda suelen ir primero.</p>
+<h2 id="5-otras-ayudas-urgentes-por-las-que-preguntar">5. Otras ayudas urgentes por las que preguntar</h2>
+<ul><li><strong>Ayudas económicas de emergencia</strong> de la administración local o de entidades benéficas.</li><li><strong>Prestaciones o ayudas sociales</strong> que quizá no esté solicitando.</li><li><strong>Ayuda con las facturas de luz y gas</strong> de su compañía de energía (pida hablar con el equipo de dificultades económicas).</li><li><strong>Ropa, duchas y lavandería gratis</strong> en centros de día.</li><li><strong>Atención médica gratuita</strong> en clínicas comunitarias.</li></ul>
+<p>Pregunte en cada servicio: "¿Hay alguna otra ayuda a la que pueda tener derecho?" El personal suele conocer ayudas que no se anuncian.</p>
+<h2 id="qu-decir-cuando-llame">Qué decir cuando llame</h2>
+<p>No hacen falta palabras perfectas. Pruebe con:</p>
+<blockquote><p>"Necesito ayuda con comida / un sitio donde dormir esta noche. Estoy en [ciudad]. ¿Me puede decir adónde ir?"</p></blockquote>
+<p>Si puede, tenga a mano:</p>
+<ul><li>Dónde se encuentra</li><li>Quién está con usted (niños, mascotas)</li><li>Cualquier necesidad de salud</li><li>Un número de teléfono al que puedan devolverle la llamada (o pregunte cómo contactar con ellos si no tiene)</li></ul>
+<h2 id="no-tiene-tel-fono-ni-internet">¿No tiene teléfono ni internet?</h2>
+<ul><li>Las bibliotecas públicas suelen tener ordenadores y wifi gratis.</li><li>Pida en una farmacia, una tienda o un centro comunitario que le dejen hacer una llamada.</li><li>Los centros de día y los lugares de culto suelen tener tablones de anuncios con ayuda local.</li></ul>
+<h2 id="si-est-pensando-en-el-suicidio">Si está pensando en el suicidio</h2>
+<p>Usted importa, y hay ayuda disponible ahora mismo. Contacte con una línea de ayuda de la sección 1 o con el número de emergencias de su zona. Si le preocupa otra persona, también puede llamar a una línea de ayuda para pedir consejo.</p>
+<h2 id="lista-de-comprobaci-n">Lista de comprobación</h2>
+<ul><li>☐ ¿En peligro? He llamado al número de emergencias</li><li>☐ He guardado el número de una línea de crisis de findahelpline.com</li><li>☐ He encontrado el servicio de orientación local (211, Ask Izzy o el ayuntamiento)</li><li>☐ He encontrado el banco de alimentos o comedor gratuito más cercano</li><li>☐ He contactado con servicios sociales o con una organización para personas sin hogar si mi vivienda está en riesgo</li><li>☐ He preguntado por prestaciones, ayudas económicas y ayuda con las facturas</li><li>☐ He apuntado todos los números y direcciones en un mismo sitio</li></ul>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Comisión Europea, número de emergencias 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>Befrienders Worldwide: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li>Centros de crisis de la IASP: <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li><li>988 Lifeline (EE. UU.): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>211 (EE. UU.): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Ask Izzy (Australia): <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></li><li>Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>Federación Europea de Bancos de Alimentos: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>Trussell (Reino Unido): <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li><li>Ejército de Salvación: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Shelter (Reino Unido): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>Homeless Link (Reino Unido): <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/emergency-food-shelter-crisis-support.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

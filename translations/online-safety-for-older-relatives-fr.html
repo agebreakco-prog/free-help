@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rester en sécurité sur internet : un guide pour les proches âgés (et ceux qui les aident)</title>
+<meta name="description" content="Les escrocs visent tout le monde. Les personnes âgées sont souvent davantage ciblées, car les escrocs s&#x27;attendent à ce qu&#x27;elles soient polies et confiantes. Ce…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="rester-en-s-curit-sur-internet-un-guide-pour-les-proches-g-s">Rester en sécurité sur internet : un guide pour les proches âgés (et ceux qui les aident)</h1>
+<p>Les escrocs visent tout le monde. Les personnes âgées sont souvent davantage ciblées, car les escrocs s'attendent à ce qu'elles soient polies et confiantes. Ce guide présente les trois choses qui bloquent la plupart des attaques : repérer l'hameçonnage (phishing), utiliser de bons mots de passe et activer la validation en deux étapes.</p>
+<p>Vous pouvez le lire avec un proche. Allez doucement. Si besoin, faites une partie par visite.</p>
+<h2 id="1-rep-rer-l-hame-onnage-faux-messages">1. Repérer l'hameçonnage (faux messages)</h2>
+<p>L'hameçonnage, c'est un faux e-mail, SMS, appel ou message sur les réseaux sociaux. Il cherche à vous faire cliquer sur un lien, ouvrir un fichier, payer ou donner vos informations.</p>
+<h3 id="signaux-d-alerte">Signaux d'alerte</h3>
+<ul><li><strong>L'urgence.</strong> « Votre compte sera fermé aujourd'hui. » « Agissez maintenant. »</li><li><strong>La peur ou l'excitation.</strong> Un problème de colis, un remboursement d'impôts, un gain, un avertissement de la police.</li><li><strong>Une demande d'informations.</strong> Mots de passe, codes PIN, numéros de carte, codes à usage unique.</li><li><strong>Des moyens de paiement bizarres.</strong> Cartes cadeaux, cryptomonnaies, virement vers un « compte sécurisé ».</li><li><strong>Un expéditeur étrange.</strong> Le nom semble correct, mais l'adresse e-mail ou le numéro ne l'est pas.</li><li><strong>Une urgence familiale depuis un nouveau numéro.</strong> « Coucou maman, j'ai perdu mon téléphone, tu peux m'envoyer de l'argent ? »</li></ul>
+<h3 id="la-r-gle-d-or">La règle d'or</h3>
+<p><strong>Stop. Ne cliquez pas. Vérifiez autrement.</strong></p>
+<p>Si un message prétend venir de votre banque, fermez-le. Puis contactez la banque avec le numéro inscrit sur votre carte ou le site officiel que vous tapez vous-même. N'utilisez jamais le numéro ou le lien du message.</p>
+<p>Une vraie banque ou une vraie administration ne vous demandera jamais votre mot de passe complet ni un code à usage unique.</p>
+<h3 id="si-un-proche-vous-demande-de-l-argent">Si un « proche » vous demande de l'argent</h3>
+<ul><li>Appelez-le sur l'ancien numéro que vous avez déjà.</li><li>Ou posez une question dont seule la vraie personne connaît la réponse.</li><li>Convenez à l'avance d'un « mot de code » familial.</li></ul>
+<h2 id="2-des-mots-de-passe-qui-prot-gent-vraiment">2. Des mots de passe qui protègent vraiment</h2>
+<p>Les mots de passe faibles et réutilisés sont un grand risque. Si un site est piraté, les criminels essaient le même mot de passe partout.</p>
+<h3 id="r-gles-simples">Règles simples</h3>
+<ul><li><strong>Un mot de passe par compte.</strong> N'utilisez jamais le mot de passe de votre messagerie ailleurs.</li><li><strong>Faites-le long.</strong> Le Centre national de cybersécurité britannique (NCSC) conseille trois mots au hasard, par exemple « théière-rivière-violon ». L'agence américaine CISA recommande au moins 16 caractères.</li><li><strong>Protégez d'abord votre messagerie.</strong> Celui qui contrôle votre e-mail peut réinitialiser la plupart de vos autres mots de passe.</li><li><strong>Utilisez un gestionnaire de mots de passe</strong> si possible. Il retient les mots de passe pour vous. Beaucoup de téléphones et de navigateurs en ont un intégré.</li><li><strong>Noter les mots de passe dans un carnet</strong> rangé en sécurité à la maison vaut mieux que réutiliser un seul mot de passe faible partout. Ne le gardez pas dans votre portefeuille.</li></ul>
+<h3 id="v-rifiez-si-vos-mots-de-passe-ont-fuit">Vérifiez si vos mots de passe ont fuité</h3>
+<p>Le site gratuit Have I Been Pwned vous permet de saisir une adresse e-mail. Il vous dit si cette adresse figure dans une fuite de données connue. Si oui, changez ce mot de passe, ainsi que celui de tout autre compte qui utilise le même.</p>
+<h2 id="3-validation-en-deux-tapes-2sv-2fa">3. Validation en deux étapes (2SV / 2FA)</h2>
+<p>La validation en deux étapes ajoute une deuxième vérification après votre mot de passe. Même si un criminel vole le mot de passe, il ne peut toujours pas entrer.</p>
+<p>La deuxième étape peut être :</p>
+<ul><li>un code envoyé par SMS,</li><li>un code d'une application d'authentification (il change toutes les 30 à 60 secondes),</li><li>une empreinte digitale ou une reconnaissance du visage,</li><li>une validation d'un simple toucher sur votre téléphone.</li></ul>
+<h3 id="o-l-activer-en-premier">Où l'activer en premier</h3>
+<ol><li>Messagerie e-mail</li><li>Banque et applications de paiement</li><li>Réseaux sociaux (Facebook, WhatsApp, Instagram)</li><li>Comptes d'achat avec cartes enregistrées</li></ol>
+<p>Cherchez « Sécurité », « Connexion et sécurité » ou « Validation en deux étapes » dans les paramètres du compte.</p>
+<p><strong>Important :</strong> le code est pour vous seul. Ne le lisez jamais à quelqu'un qui vous appelle ou vous écrit, même s'il dit être de la banque.</p>
+<h2 id="4-bonnes-habitudes-au-quotidien">4. Bonnes habitudes au quotidien</h2>
+<ul><li>Mettez à jour téléphone, tablette et ordinateur quand on vous le propose. Les mises à jour corrigent des failles de sécurité.</li><li>N'installez des applis que depuis la boutique officielle.</li><li>Verrouillez votre téléphone avec un code, l'empreinte ou le visage.</li><li>Méfiez-vous du Wi-Fi public. Évitez d'y consulter votre banque.</li><li>Raccrochez en cas d'appel inattendu à propos de « virus sur votre ordinateur ». Les vraies entreprises n'appellent pas comme ça.</li><li>Ne laissez jamais un inconnu « prendre le contrôle » de votre ordinateur à distance.</li></ul>
+<h2 id="5-si-quelque-chose-s-est-mal-pass">5. Si quelque chose s'est mal passé</h2>
+<p>N'ayez pas honte. Les arnaques sont conçues par des professionnels. Agissez vite :</p>
+<ul><li>☐ <strong>De l'argent envoyé ou des données de carte données ?</strong> Appelez votre banque immédiatement, au numéro inscrit sur votre carte.</li><li>☐ <strong>Un mot de passe donné ?</strong> Changez-le maintenant, ainsi que celui de tout compte qui utilise le même.</li><li>☐ <strong>Vous avez cliqué sur un lien ou installé quelque chose ?</strong> Lancez votre logiciel de sécurité ou demandez à une personne de confiance de vérifier l'appareil.</li><li>☐ <strong>Signalez-le.</strong> Au Royaume-Uni, transférez les e-mails frauduleux à report@phishing.gov.uk et signalez la fraude à Action Fraud. Aux États-Unis, signalez-la sur ReportFraud.ftc.gov. Ailleurs, cherchez la page officielle de signalement des fraudes de la police nationale ou de l'organisme de protection des consommateurs.</li><li>☐ <strong>Parlez-en à une personne de confiance.</strong> En parler prévient aussi les autres.</li></ul>
+<p>Remarque : les services britanniques et américains cités ici sont des exemples. Cherchez l'équivalent officiel dans votre pays (police, agence de cybersécurité ou de protection des consommateurs).</p>
+<h2 id="liste-rapide-pour-les-aidants">Liste rapide pour les aidants</h2>
+<ul><li>☐ Le mot de passe de la messagerie est long et unique</li><li>☐ La validation en deux étapes est activée pour la messagerie et la banque</li><li>☐ Les appareils se mettent à jour automatiquement</li><li>☐ Un mot de code familial est convenu</li><li>☐ Votre proche connaît la règle : « Stop. Ne cliquez pas. Vérifiez autrement. »</li><li>☐ Votre proche sait qui appeler en cas de doute (mettez votre numéro sur le frigo)</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>NCSC, conseils pour rester en sécurité en ligne : <a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online</a></li><li>NCSC, trois mots au hasard : <a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words</a></li><li>NCSC, activer la validation en deux étapes sur votre messagerie : <a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/activate-2-step-verification-on-your-email</a></li><li>NCSC, signaler un e-mail frauduleux : <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>NCSC, que faire face à un e-mail suspect : <a href="https://www.ncsc.gov.uk/guidance/suspicious-email-actions" rel="noopener noreferrer">https://www.ncsc.gov.uk/guidance/suspicious-email-actions</a></li><li>CISA, Secure Our World : <a href="https://www.cisa.gov/secure-our-world" rel="noopener noreferrer">https://www.cisa.gov/secure-our-world</a></li><li>CISA, utiliser des mots de passe solides : <a href="https://www.cisa.gov/secure-our-world/require-strong-passwords" rel="noopener noreferrer">https://www.cisa.gov/secure-our-world/require-strong-passwords</a></li><li>CISA, activer l'authentification multifacteur : <a href="https://www.cisa.gov/secure-our-world/turn-mfa" rel="noopener noreferrer">https://www.cisa.gov/secure-our-world/turn-mfa</a></li><li>Have I Been Pwned : <a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Action Fraud (Royaume-Uni) : <a href="https://www.actionfraud.police.uk/" rel="noopener noreferrer">https://www.actionfraud.police.uk/</a></li><li>Signalements de fraude de la Federal Trade Commission (États-Unis) : <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>Age UK, arnaques et fraudes : <a href="https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/online-safety-for-older-relatives.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

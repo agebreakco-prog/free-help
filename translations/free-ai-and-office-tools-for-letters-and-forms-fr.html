@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utiliser des outils gratuits d&#x27;IA et de bureautique pour écrire des lettres et remplir des formulaires</title>
+<meta name="description" content="Beaucoup de gens repoussent les lettres et les formulaires importants. Ils ne savent pas trop comment les formuler, ou ils n&#x27;ont pas Microsoft Word. Vous…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="utiliser-des-outils-gratuits-d-ia-et-de-bureautique-pour-cri">Utiliser des outils gratuits d'IA et de bureautique pour écrire des lettres et remplir des formulaires</h1>
+<p>Beaucoup de gens repoussent les lettres et les formulaires importants. Ils ne savent pas trop comment les formuler, ou ils n'ont pas Microsoft Word. Vous n'avez rien à payer. Des outils gratuits peuvent vous aider à écrire une lettre claire, à vérifier l'orthographe et à garder une copie bien rangée.</p>
+<p>Ce guide explique quels outils gratuits utiliser, comment demander de l'aide à un assistant IA et comment le faire en toute sécurité.</p>
+<h2 id="outils-de-bureautique-gratuits-sans-payer">Outils de bureautique gratuits (sans payer)</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Outil</th><th scope="col">Ce que c'est</th><th scope="col">Ce qu'il vous faut</th></tr></thead><tbody><tr><td>Google Docs</td><td>Écrire des documents dans un navigateur ou dans l'appli mobile</td><td>Un compte Google gratuit</td></tr><tr><td>Microsoft 365 pour le web</td><td>Word, Excel et PowerPoint en ligne, gratuitement</td><td>Un compte Microsoft gratuit</td></tr><tr><td>LibreOffice</td><td>Suite bureautique gratuite à installer sur un ordinateur</td><td>Un ordinateur Windows, Mac ou Linux</td></tr></tbody></table></div>
+<p>Les trois permettent de :</p>
+<ul><li>écrire et mettre en forme des lettres,</li><li>vérifier l'orthographe,</li><li>enregistrer votre travail en PDF (le format le plus sûr pour envoyer ou imprimer),</li><li>ouvrir les fichiers Word (.docx) qu'on vous envoie.</li></ul>
+<p><strong>Astuce :</strong> Google Docs propose la saisie vocale gratuite (Outils &gt; Saisie vocale) dans les versions récentes de Chrome, Edge et Safari. Word pour le web a un bouton Dicter. C'est utile si taper au clavier est difficile pour vous.</p>
+<h2 id="assistants-ia-gratuits">Assistants IA gratuits</h2>
+<p>Parmi les outils de discussion IA gratuits, il y a ChatGPT, Google Gemini, Microsoft Copilot et Claude. Vous écrivez votre demande avec des mots simples, et ils rédigent un brouillon pour vous.</p>
+<p>Ils sont utiles pour :</p>
+<ul><li>transformer vos notes en une lettre polie et claire,</li><li>raccourcir une lettre ou la rendre plus formelle,</li><li>expliquer les mots compliqués d'un formulaire ou d'un courrier officiel,</li><li>vérifier la grammaire et le ton,</li><li>traduire un brouillon pour que vous le compreniez (faites toujours vérifier les traductions importantes par une personne qui parle couramment la langue).</li></ul>
+<p>Ils ne sont <strong>pas</strong> fiables pour :</p>
+<ul><li>connaître la loi ou les règles exactes de l'endroit où vous vivez,</li><li>connaître vos délais, vos numéros de dossier ou vos informations personnelles,</li><li>avoir raison à chaque fois. Ils peuvent inventer des faits avec beaucoup d'assurance.</li></ul>
+<h2 id="demander-une-lettre-une-ia-une-recette-simple">Demander une lettre à une IA : une recette simple</h2>
+<p>Donnez cinq éléments à l'IA :</p>
+<ol><li><strong>À qui</strong> s'adresse la lettre (par exemple « mon propriétaire », « mon fournisseur d'énergie »).</li><li><strong>Ce qui s'est passé</strong>, en quelques points courts.</li><li><strong>Ce que vous voulez</strong> (un remboursement, une réparation, un délai de paiement, un rendez-vous).</li><li><strong>Le ton</strong> (poli et ferme, aimable, formel).</li><li><strong>La longueur</strong> (par exemple « moins de 200 mots »).</li></ol>
+<h3 id="exemple-de-demande">Exemple de demande</h3>
+<blockquote><p>Écris une lettre courte, polie mais ferme, à mon propriétaire. Le robinet de la cuisine fuit depuis trois semaines. Je l'ai signalé par téléphone le 2 mars et personne n'est venu. Je veux une date de réparation sous 14 jours. Moins de 200 mots. Laisse des blancs pour mon nom, mon adresse et la date.</p></blockquote>
+<p>Puis lisez attentivement le résultat. Demandez des modifications : « Raccourcis-la », « Rends-la moins agressive », « Utilise des mots plus simples ».</p>
+<h3 id="demandes-de-suivi-utiles">Demandes de suivi utiles</h3>
+<ul><li>« Liste les faits que je devrais ajouter pour renforcer la lettre. »</li><li>« Explique ce paragraphe de mon formulaire en langage simple. » (Collez seulement les instructions du formulaire, pas vos données personnelles.)</li><li>« Transforme ceci en un court e-mail. »</li><li>« Corrige seulement l'orthographe et la grammaire. Ne change pas le sens. »</li></ul>
+<h2 id="s-curit-et-confidentialit">Sécurité et confidentialité</h2>
+<p>Les discussions avec une IA ne sont pas un journal intime. La page d'aide de Gemini de Google indique elle-même que des réviseurs humains peuvent lire certaines conversations, et demande aux utilisateurs de ne pas saisir d'informations confidentielles.</p>
+<p><strong>Ne collez jamais dans une discussion avec une IA :</strong></p>
+<ul><li>☐ des mots de passe ou des codes à usage unique</li><li>☐ des numéros de carte ou de compte bancaire</li><li>☐ des numéros de carte d'identité, de sécurité sociale ou de passeport</li><li>☐ des dossiers médicaux complets</li><li>☐ des informations privées sur d'autres personnes</li></ul>
+<p>Utilisez des blancs comme [NOM] ou [NUMÉRO DE COMPTE] dans le brouillon. Remplissez vous-même les vraies informations ensuite dans votre document.</p>
+<h2 id="remplir-des-formulaires">Remplir des formulaires</h2>
+<ol><li><strong>Lisez d'abord tout le formulaire.</strong> Notez la date limite et les documents à joindre.</li><li><strong>Utilisez uniquement le formulaire officiel.</strong> Téléchargez-le sur le vrai site de l'organisme.</li><li><strong>Faites un brouillon.</strong> Écrivez d'abord vos réponses dans un document, puis recopiez-les.</li><li><strong>Utilisez l'IA pour comprendre, pas pour inventer.</strong> Demandez : « Que signifie généralement "revenus du foyer" sur un formulaire comme celui-ci ? » Puis vérifiez dans la notice du formulaire. La notice du formulaire l'emporte sur l'IA.</li><li><strong>Soyez honnête et précis.</strong> De fausses réponses sur un formulaire officiel peuvent causer de gros problèmes.</li><li><strong>Remplissez les formulaires PDF</strong> avec un lecteur PDF gratuit ou un navigateur web, qui permet souvent de taper dans les cases. LibreOffice Draw peut aussi ouvrir et modifier de nombreux PDF.</li><li><strong>Gardez une copie</strong> de tout ce que vous envoyez, avec la date.</li></ol>
+<h2 id="liste-de-v-rification-avant-d-envoyer-une-lettre">Liste de vérification avant d'envoyer une lettre</h2>
+<ul><li>☐ Votre nom, votre adresse et la date sont corrects</li><li>☐ Le numéro de dossier ou de compte est indiqué et correct</li><li>☐ Les faits et les dates sont vrais (l'IA n'a rien inventé)</li><li>☐ Vous dites clairement ce que vous voulez et pour quand</li><li>☐ Le ton est poli. Les lettres en colère reçoivent des réponses plus lentes.</li><li>☐ L'orthographe est vérifiée</li><li>☐ Enregistrée en PDF, avec une copie conservée</li><li>☐ Envoyée par un moyen que vous pouvez prouver (e-mail, lettre recommandée, accusé de réception d'un formulaire en ligne)</li></ul>
+<h2 id="quand-demander-l-aide-d-une-personne">Quand demander l'aide d'une personne</h2>
+<p>L'IA et les modèles conviennent pour les lettres du quotidien. Pour les litiges juridiques, les documents de justice, l'immigration, les dettes que vous ne pouvez pas payer ou les recours concernant des aides sociales, demandez des conseils gratuits à un point d'accès au droit, un service d'aide juridictionnelle, un syndicat ou une bibliothèque. Beaucoup de pays ont des associations de conseil gratuit. Cherchez l'équivalent officiel dans votre pays.</p>
+<h2 id="sources">Sources</h2>
+<ul><li>Microsoft 365 pour le web (gratuit) : <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs : <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Aide Google Docs sur la saisie vocale : <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Aide Microsoft Word sur la dictée : <a href="https://support.microsoft.com/en-us/office/dictate-your-documents-in-word-3876e05f-3fcc-418f-b8ab-db7ce0d11d3c" rel="noopener noreferrer">https://support.microsoft.com/en-us/office/dictate-your-documents-in-word-3876e05f-3fcc-418f-b8ab-db7ce0d11d3c</a></li><li>LibreOffice : <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>LibreOffice Draw (modification de PDF) : <a href="https://www.libreoffice.org/discover/draw/" rel="noopener noreferrer">https://www.libreoffice.org/discover/draw/</a></li><li>Aide sur la confidentialité des applis Gemini (avis sur la relecture humaine) : <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT : <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini : <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot : <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
