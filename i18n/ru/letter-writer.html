@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бесплатный помощник для писем</title>
+<meta name="description" content="Бесплатный помощник для писем с готовыми шаблонами: предложение кредитору о рассрочке, просьба к арендодателю о ремонте, запрос подробной расшифровки счёта, письмо после отклика на вакансию. Скопируйте или распечатайте. Работает офлайн.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Бесплатный помощник для писем">
+<meta property="og:description" content="Бесплатный помощник для писем с готовыми шаблонами: предложение кредитору о рассрочке, просьба к арендодателю о ремонте, запрос подробной расшифровки счёта, письмо после отклика на вакансию. Скопируйте или распечатайте. Работает офлайн.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Бесплатный помощник для писем">
+<meta name="twitter:description" content="Бесплатный помощник для писем с готовыми шаблонами: предложение кредитору о рассрочке, просьба к арендодателю о ремонте, запрос подробной расшифровки счёта, письмо после отклика на вакансию. Скопируйте или распечатайте. Работает офлайн.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/letter-writer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Главное меню"><a href="../../index.html#h-tools">Инструменты</a> &middot; <a href="../../index.html#h-guides">Руководства</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Помощник для писем</h1>
+<p class="lead">Выберите письмо, заполните поля, затем скопируйте, распечатайте или сохраните его. Незаполненные поля показаны в [скобках], чтобы было видно, чего не хватает.</p>
+
+<div class="card noprint">
+<label for="tpl">Какое письмо вам нужно?</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>Ваши данные</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">Очистить поля этого письма</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">Ваше письмо</h2>
+<label class="noprint" for="out">Здесь можно также отредактировать текст перед копированием. <span class="hint">(Правки здесь не сохранятся, если вы измените поля выше.)</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">Скопировать письмо</button>
+<button type="button" class="ghost" id="print">Печать</button>
+<button type="button" class="ghost" id="dl">Сохранить как текстовый файл</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Бесплатно навсегда. Создано ИИ (Claude) по поручению Mick Paja. Не является финансовой или юридической консультацией.</strong></p><p>Без регистрации, без рекламы, без слежки. Ваши данные остаются в вашем браузере.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'Ваши фамилия и имя'},
+ {k:'myaddress',l:'Ваш адрес',t:'area'},
+ {k:'mycontact',l:'Ваш телефон или e-mail',h:'необязательно'},
+ {k:'date',l:'Дата',h:'напр., 24 декабря 2026 г.'}
+];
+var T={
+ payplan:{
+  title:'Предложить кредитору план погашения',
+  help:'Для счёта или долга, который вы не можете оплатить полностью. Предложите сумму, которую вы действительно можете платить после оплаты жилья, еды и счетов.',
+  fields:[
+   {k:'to',l:'Кому вы пишете?',h:'название компании или имя человека'},
+   {k:'toaddress',l:'Адрес получателя',t:'area',h:'необязательно'},
+   {k:'ref',l:'Номер счёта или договора'},
+   {k:'owed',l:'Сумма долга',h:'напр. 60 000 ₽'},
+   {k:'reason',l:'Почему вы сейчас не можете заплатить всё сразу',t:'area',h:'одно-два предложения, напр.: в ноябре я потерял(а) работу'},
+   {k:'offer',l:'Сколько вы можете платить в месяц',h:'напр. 4 000 ₽'},
+   {k:'start',l:'Дата первого платежа',h:'напр., 15 января 2027 г.'},
+   {k:'review',l:'Когда вы пересмотрите план',h:'напр., через 6 месяцев'}
+  ],
+  body:function(f){return [
+   'Тема: номер счёта/договора {ref}','',
+   'Здравствуйте, {to}!','',
+   'Я пишу по поводу суммы {owed} по указанному выше счёту.','',
+   'Я хочу выплатить долг, но не могу заплатить всё сразу. {reason}','',
+   'Я внимательно посчитал(а) свои доходы и обязательные расходы. Я могу платить {offer} в месяц, начиная с {start}. Я хотел(а) бы пересмотреть эту договорённость {review} или раньше, если моя ситуация изменится.','',
+   'Прошу вас:',
+   '- письменно подтвердить, что вы принимаете этот план погашения,',
+   '- заморозить или снизить дальнейшие проценты и штрафы, пока я соблюдаю план, и',
+   '- приостановить любые меры по взысканию.','',
+   'Если нужно, я могу предоставить расчёт своих доходов и расходов.','',
+   'Спасибо за помощь. Пожалуйста, ответьте письменно по указанному выше адресу.','',
+   'С уважением,','','{myname}'
+  ];},
+  tips:'Сохраните копию письма. Не предлагайте больше, чем можете себе позволить: сорванный план хуже, чем небольшой план, который вы соблюдаете. Бесплатные благотворительные службы помощи с долгами помогут рассчитать посильную сумму.'
+ },
+ repair:{
+  title:'Попросить арендодателя о ремонте',
+  help:'При таких проблемах, как сырость, плесень, сломанное отопление, протечки или неисправные замки. Письмо фиксирует, когда именно вы сообщили о проблеме.',
+  fields:[
+   {k:'to',l:'Имя арендодателя или название агентства'},
+   {k:'toaddress',l:'Адрес получателя',t:'area',h:'необязательно'},
+   {k:'property',l:'Адрес жилья, которое вы снимаете',t:'area',h:'оставьте пустым, если совпадает с вашим адресом'},
+   {k:'problem',l:'В чём проблема?',t:'area',h:'напр.: не работает котёл, нет горячей воды и отопления'},
+   {k:'since',l:'С какого времени?',h:'напр., 10 декабря 2026 г.'},
+   {k:'effect',l:'Как это на вас влияет?',t:'area',h:'необязательно, напр.: у моего ребёнка астма, а в квартире очень холодно'},
+   {k:'told',l:'Вы уже сообщали об этом? Как и когда?',h:'необязательно, напр.: по телефону 12 декабря'},
+   {k:'deadline',l:'К какому сроку нужно сделать ремонт?',h:'напр., в течение 7 дней или в течение 24 часов, если нет отопления'},
+   {k:'access',l:'Когда можно прийти в квартиру?',h:'напр., по будням после 15:00'}
+  ],
+  body:function(f){return [
+   'Тема: требуется ремонт по адресу {property}','',
+   'Здравствуйте, {to}!','',
+   'Прошу вас провести ремонт в жилье, которое я у вас снимаю.','',
+   'Проблема: {problem}','',
+   'Это началось {since}.'+(f.effect?' {effect}':''),
+   f.told?'Впервые я сообщил(а) об этом {told}, но проблема до сих пор не устранена.':'',
+   '',
+   'Пожалуйста, организуйте ремонт {deadline}. Прийти можно {access}. Пожалуйста, свяжитесь со мной, чтобы договориться о времени.','',
+   'Я сфотографировал(а) проблему и сохранил(а) копию этого письма.','',
+   'Пожалуйста, ответьте письменно и подтвердите, когда будет сделан ремонт.','',
+   'С уважением,','','{myname}'
+  ];},
+  tips:'Сделайте фотографии с датой. Продолжайте платить за аренду, пока ждёте, и сохраняйте копии всех писем и сообщений. Если проблема опасна (запах газа, нет отопления зимой, неисправность электрики), сразу звоните в аварийную службу арендодателя, газовой или электросетевой компании. О ваших правах расскажут местные органы власти или служба помощи арендаторам.'
+ },
+ billbreakdown:{
+  title:'Запросить подробную расшифровку счёта',
+  help:'Когда счёт больше, чем ожидалось, или вам непонятны начисления. Многие люди оплачивают счета с ошибками.',
+  fields:[
+   {k:'to',l:'Название компании'},
+   {k:'toaddress',l:'Адрес получателя',t:'area',h:'необязательно'},
+   {k:'ref',l:'Номер лицевого счёта или клиента'},
+   {k:'billdate',l:'Дата счёта',h:'напр., 1 декабря 2026 г.'},
+   {k:'amount',l:'Сумма по счёту',h:'напр. 31 250,50 ₽'},
+   {k:'concern',l:'Что кажется неправильным или непонятным?',t:'area',h:'напр.: счёт в два раза больше обычного, и в нём указаны расчётные показания счётчика'},
+   {k:'reading',l:'Ваши показания счётчика и дата',h:'необязательно, для счетов за электроэнергию, газ или воду'}
+  ],
+  body:function(f){return [
+   'Тема: лицевой счёт {ref}, счёт от {billdate}','',
+   'Здравствуйте, {to}!','',
+   'Я получил(а) счёт от {billdate} на сумму {amount}. {concern}','',
+   'Пожалуйста, пришлите мне полную постатейную расшифровку этого счёта, где указано:',
+   '- каждое начисление и за что оно,',
+   '- за какой период каждое начисление,',
+   '- как была рассчитана каждая сумма (включая показания счётчика и то, расчётные они или фактические), и',
+   '- любые комиссии, проценты или пени и почему они были добавлены.',
+   f.reading?'\nМои собственные показания счётчика на указанную дату: {reading}. Пожалуйста, при необходимости исправьте счёт по ним.':'',
+   '',
+   'Пока я не получу эту расшифровку, я считаю сумму спорной. Пожалуйста, не начисляйте дополнительных платежей и не передавайте долг коллекторам, пока мой запрос не рассмотрен.','',
+   'Пожалуйста, ответьте письменно.','',
+   'С уважением,','','{myname}'
+  ];},
+  tips:'Продолжайте оплачивать ту часть счёта, с которой вы согласны. Запишите дату отправки этого письма. Если компания не отвечает или вы не согласны с ответом, воспользуйтесь её процедурой подачи жалоб, а затем обратитесь к бесплатному омбудсмену или регулятору этой отрасли в вашей стране.'
+ },
+ jobfollow:{
+  title:'Напомнить о себе после отклика на вакансию',
+  help:'Отправьте примерно через 1–2 недели после отклика или собеседования. Лучше всего — вежливо и коротко.',
+  fields:[
+   {k:'to',l:'Имя человека или название отдела',h:'напр., Анна Петрова или отдел кадров'},
+   {k:'company',l:'Название компании'},
+   {k:'role',l:'Должность'},
+   {k:'applied',l:'Когда вы откликнулись или были на собеседовании?',h:'напр., 10 декабря'},
+   {k:'stage',l:'Что было?',t:'select',o:['Я откликнулся(-ась)','У меня было собеседование']},
+   {k:'strength',l:'Одна причина, почему вы подходите',t:'area',h:'напр., мой трёхлетний опыт работы с клиентами'}
+  ],
+  body:function(f){var iv=f.stage==='У меня было собеседование';return [
+   'Тема: мой отклик на вакансию {role}','',
+   'Здравствуйте, {to}!','',
+   iv?'Ещё раз спасибо, что встретились со мной {applied} и рассказали о вакансии {role} в компании {company}. Мне было интересно больше узнать о команде.':'Я откликнулся(-ась) на вакансию {role} в компании {company} {applied} и хотел(а) бы узнать, как продвигается рассмотрение моей кандидатуры.',
+   '',
+   'Эта работа мне по-прежнему очень интересна. Я считаю, что {strength} поможет мне хорошо справляться с ней.','',
+   iv?'Не могли бы вы сообщить, когда планируете принять решение, или нужно ли от меня что-то ещё?':'Не могли бы вы сообщить, нужна ли от меня дополнительная информация и когда вы планируете связаться с кандидатами?',
+   '','Спасибо за ваше время.','',
+   'С уважением,','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'Отправьте одно напоминание, а затем подождите ещё неделю-две, прежде чем написать второе короткое сообщение. Если вам ответили «нет», можно вежливо попросить обратную связь.'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='Я откликнулся(-ась)';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>Советы:</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('Очистить поля этого письма? Ваши имя и адрес сохранятся.'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('Скопировано.');}catch(e){flash('Выделите текст и скопируйте его вручную.');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('Скопировано.');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
