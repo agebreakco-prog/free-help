@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ulaşımda Tasarruf: Bisiklet, Abonman Kartları, İndirimler ve Güvenlik</title>
+<meta name="description" content="Bir yerden bir yere gitmek, kısıtlı bir bütçenin büyük bir kısmını yiyebilir. Yakıt, bilet ücretleri, otopark ve onarımlar hızla birikir. Bu rehber, masrafları…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ulaşımda Tasarruf: Bisiklet, Abonman Kartları, İndirimler ve Güvenlik">
+<meta property="og:description" content="Bir yerden bir yere gitmek, kısıtlı bir bütçenin büyük bir kısmını yiyebilir. Yakıt, bilet ücretleri, otopark ve onarımlar hızla birikir. Bu rehber, masrafları…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ulaşımda Tasarruf: Bisiklet, Abonman Kartları, İndirimler ve Güvenlik">
+<meta name="twitter:description" content="Bir yerden bir yere gitmek, kısıtlı bir bütçenin büyük bir kısmını yiyebilir. Yakıt, bilet ücretleri, otopark ve onarımlar hızla birikir. Bu rehber, masrafları…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="ula-mda-tasarruf-bisiklet-abonman-kartlar-i-ndirimler-ve-g-v">Ulaşımda Tasarruf: Bisiklet, Abonman Kartları, İndirimler ve Güvenlik</h1>
+<p>Bir yerden bir yere gitmek, kısıtlı bir bütçenin büyük bir kısmını yiyebilir. Yakıt, bilet ücretleri, otopark ve onarımlar hızla birikir. Bu rehber, masrafları azaltmanın ve güvende kalmanın basit yollarını gösterir.</p>
+<h2 id="1-u-anda-ne-harcad-n-z-bilin">1. Şu anda ne harcadığınızı bilin</h2>
+<p>Bir hafta boyunca her yolculuğu ve ne kadara mal olduğunu yazın. Şunları dahil edin:</p>
+<ul><li>☐ Otobüs, tren ve tramvay ücretleri</li><li>☐ Yakıt, otopark ve geçiş ücretleri</li><li>☐ Taksiler ve araç çağırma uygulamaları</li><li>☐ Araç sigortası, vergisi ve onarımları (yıllık maliyeti 52'ye bölün)</li></ul>
+<p>Pek çok kişi toplama şaşırır. Artık ne kadar tasarruf edebileceğinizi biliyorsunuz.</p>
+<h2 id="2-k-sa-mesafeleri-y-r-y-n">2. Kısa mesafeleri yürüyün</h2>
+<p>Yürümek ücretsizdir. Sağlığınız için de iyidir. Dünya Sağlık Örgütü (WHO), yetişkinlere haftada en az 150 dakika orta düzeyde fiziksel aktivite önerir. Her gün 20 dakikalık tempolu bir yürüyüş sizi buna yaklaştırır.</p>
+<ul><li>☐ Güvenli olduğunda yaklaşık 2 km'nin (bir milden biraz fazla) altındaki yolları yürüyün.</li><li>☐ Daha ucuz bir ücret bölgesine girmenizi sağlıyorsa otobüsten bir durak önce inin.</li><li>☐ Rotalarınızı ücretsiz bir harita uygulamasında planlayın. Pek çoğu yürüme sürelerini gösterir.</li></ul>
+<h2 id="3-az-parayla-bisiklet">3. Az parayla bisiklet</h2>
+<p>Bisiklet, her gün yolculuk yapmanın en ucuz yolu olabilir.</p>
+<p>Ucuza bisiklet edinmenin yolları:</p>
+<ul><li>☐ Yerel ücretsiz veya ikinci el sitelerinde kullanılmış bisikletlere bakın.</li><li>☐ Topluluk bisiklet projelerini sorun. Pek çoğu bağışlanan bisikletleri onarıp ucuza satar ya da ücretsiz verir.</li><li>☐ Kısa yolculuklar için şehrin bisiklet paylaşım sistemlerini deneyin. Bazıları düşük gelirlilere veya öğrencilere indirim sunar.</li><li><strong>Birleşik Krallık:</strong> Cycle to Work programı, işverenlerin bisiklet ve güvenlik ekipmanını vergisiz sunmasına olanak tanır. Ödemeyi zamanla maaşınızdan yaparsınız. İşvereninize programa katılıp katılmadığını sorun. Rehber: <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li></ul>
+<p>İşletme masraflarını düşük tutun:</p>
+<ul><li>☐ Lastikleri bir iki haftada bir şişirin.</li><li>☐ Zincir kuru görünüyorsa veya gıcırdıyorsa yağlayın.</li><li>☐ Patlak lastik onarmayı öğrenin. Ücretsiz video rehberleri kolayca bulunur.</li><li>☐ Yalnızca tekerleği değil, kadroyu sağlam bir şeye kilitleyin.</li></ul>
+<p>European Cyclists' Federation (Avrupa Bisikletçiler Federasyonu) (<a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a>) ve Cycling UK (<a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a>) gibi bisiklet grupları ücretsiz ipuçları ve yerel iletişim bilgileri paylaşır.</p>
+<h2 id="4-bisiklet-ve-yol-g-venli-i">4. Bisiklet ve yol güvenliği</h2>
+<p>Önce güvenlik gelir. WHO'ya göre trafik kazalarında ölenlerin yarısından fazlası yayalar, bisikletliler ve motosikletlilerdir.</p>
+<ul><li>☐ Başınıza iyi oturan bir kask takın.</li><li>☐ Hava karardıktan sonra ve kötü havada ön ve arka lamba kullanın.</li><li>☐ Parlak renkli veya reflektörlü giysiler giyin.</li><li>☐ Sürmeden önce frenleri ve lastikleri kontrol edin.</li><li>☐ Sürücülerin, özellikle kamyonların ve otobüslerin kör noktalarından uzak durun.</li><li>☐ Sürerken telefonunuzu asla kullanmayın.</li><li>☐ Yerel trafik kurallarını öğrenin. Büyük Britanya'da (Great Britain) Highway Code'u (Karayolu Kuralları) okuyun: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li></ul>
+<p>Yürürken güvenlik:</p>
+<ul><li>☐ Mümkün olduğunda işaretli yaya geçitlerinden geçin.</li><li>☐ Gece bir lamba taşıyın veya reflektörlü bir şey giyin.</li><li>☐ Geç saatte yürüyorsanız rotanızı güvendiğiniz biriyle paylaşın.</li></ul>
+<h2 id="5-daha-ucuz-toplu-ta-ma">5. Daha ucuz toplu taşıma</h2>
+<p>Tek yolculuk biletleri genellikle seyahat etmenin en pahalı yoludur. Şunları sorun:</p>
+<ul><li><strong>Haftalık, aylık veya yıllık abonman kartları.</strong> Bunlar çoğu zaman haftada birkaç yolculuktan sonra kendini amorti eder.</li><li><strong>Ücret tavanı.</strong> Bazı şehirler, aynı kartı okuttuğunuzda günlük veya haftalık bir sınırdan sonra ücret almayı bırakır.</li><li><strong>Yoğun saat dışı biletler.</strong> Mümkünse işe gidiş-dönüş saatleri dışında seyahat edin.</li><li>Uzun yolculuklar için <strong>erken alınan biletler</strong>.</li></ul>
+<p>Gerçek uygulamalardan örnekler (güncel fiyatları resmî sitede kontrol edin):</p>
+<ul><li><strong>Almanya:</strong> Deutschlandticket, Almanya genelinde yerel ve bölgesel toplu taşıma için aylık bir aboneliktir: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li><strong>Avusturya:</strong> KlimaTicket Ö, Avusturya genelinde toplu taşımayı bir yıl boyunca kapsar. Bölgesel versiyonları da vardır: <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li><strong>Büyük Britanya:</strong> Railcard'lar pek çok tren biletinde 1/3 indirim sağlar. Seçenekler arasında 16-25 Railcard (16-25 yaş için) ve Disabled Persons Railcard (engelliler için) bulunur: <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li></ul>
+<h2 id="6-i-ndirimli-tarifeler-hak-kazanabilece-iniz-indirimler">6. İndirimli tarifeler: hak kazanabileceğiniz indirimler</h2>
+<p>Pek çok yer bazı gruplara indirimli veya ücretsiz ulaşım sağlar. Size uyup uymadığını kontrol edin:</p>
+<ul><li>☐ Çocuklar, öğrenciler ve gençler</li><li>☐ Yaşlılar</li><li>☐ Engelliler ve bazen onlarla birlikte seyahat eden bir refakatçi</li><li>☐ Düşük gelirliler veya belirli sosyal yardımları alanlar</li><li>☐ Mülakata giden iş arayanlar (iş merkezinize veya istihdam ofisinize sorun)</li></ul>
+<p>Örnekler:</p>
+<ul><li><strong>İngiltere:</strong> Devlet emeklilik yaşına (State Pension age) ulaştığınızda ücretsiz seyahat için bir otobüs kartı alabilirsiniz. Londra'da, 60 yaşından itibaren Londra içinde ücretsiz seyahat edebilirsiniz. Galler, İskoçya ve Kuzey İrlanda'da yaşlılar için otobüs kartını 60 yaşında alabilirsiniz: <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li><strong>İngiltere:</strong> Engelliler belediyelerinden ücretsiz bir otobüs kartı alabilir. İskoçya, Galler ve Kuzey İrlanda'nın kendi programları vardır: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li><strong>Diğer yerler:</strong> Şehrinizin ulaşım web sitesinde "indirimli bilet", "indirimli tarife" veya "düşük gelir tarifesi" diye arayın.</li></ul>
+<p>Not: Burada adı geçen Almanya, Avusturya ve Birleşik Krallık hizmetleri yalnızca örnektir. Ülkenizdeki resmî karşılığını bulun (belediyenin ulaşım idaresi, öğrenci veya yaşlı indirimli kartları, engelli ulaşım kartı).</p>
+<h2 id="7-ara-kullan-yorsan-z">7. Araç kullanıyorsanız</h2>
+<ul><li>☐ İş arkadaşlarınızla araç paylaşın ve yakıt masrafını bölüşün.</li><li>☐ Depoyu doldurmadan önce ücretsiz bir uygulamayla yakıt fiyatlarını karşılaştırın.</li><li>☐ Yumuşak sürün. Sert fren ve hız yapmak daha fazla yakıt harcatır.</li><li>☐ Lastikleri doğru basınçta tutun.</li><li>☐ İhtiyacınız olmayan tavan raflarını ve ağır eşyaları çıkarın.</li><li>☐ Otomatik yenileme yerine sigortayı her yıl karşılaştırın.</li><li>☐ Araca gerçekten ihtiyacınız olup olmadığını kendinize sorun. Onu satmak size epey para kazandırabilir.</li></ul>
+<h2 id="8-pahal-hatalardan-ka-n-n">8. Pahalı hatalardan kaçının</h2>
+<ul><li>Her zaman bilet alın. Kaçak yolculuk cezaları, bilet ücretinden çok daha pahalıya mal olur.</li><li>Rezervasyon yapmadan önce araç çağırma uygulamasında fiyatın gösterildiğinden emin olun.</li><li>Biletleri yalnızca resmî sitelerden veya uygulamalardan alın. Sahte bilet siteleri vardır.</li></ul>
+<h2 id="k-sa-kontrol-listesi">Kısa kontrol listesi</h2>
+<ul><li>☐ Bir hafta boyunca ulaşım masraflarınızı takip edin</li><li>☐ Güvenli olduğunda kısa mesafeleri yürüyün</li><li>☐ Ucuz, kullanılmış bir bisiklete veya bisiklet programına bakın</li><li>☐ Lamba, kilit ve kask edinin</li><li>☐ Abonman kartlarını tek yolculuk biletleriyle karşılaştırın</li><li>☐ Hak kazanabileceğiniz her indirimi kontrol edin</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>WHO, Physical activity fact sheet (Fiziksel aktivite bilgi notu): <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a></li><li>WHO, Road traffic injuries fact sheet (Trafik yaralanmaları bilgi notu): <a href="https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries</a></li><li>GOV.UK, Cycle to work scheme guidance (Cycle to Work rehberi): <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li><li>GOV.UK, The Highway Code: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li><li>GOV.UK, Older person's bus pass (Yaşlılar için otobüs kartı): <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li>GOV.UK, Disabled person's bus pass (Engelliler için otobüs kartı): <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li>Railcards (Büyük Britanya): <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li><li>Deutsche Bahn, Deutschlandticket: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li>KlimaTicket Ö (Avusturya): <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li>European Cyclists' Federation: <a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a></li><li>Cycling UK: <a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/save-money-on-transport.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/save-money-on-transport.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

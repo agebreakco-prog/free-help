@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Okul Tatillerinde Çocukları Ücretsiz Olarak Doyurmak ve Oyalamak</title>
+<meta name="description" content="Okul tatilleri, aileler için yılın en pahalı dönemi olabilir. Okul yemeği yoktur ve çocuklar yapacak bir şeyler ister. Bu rehber ücretsiz yemek programlarını…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Okul Tatillerinde Çocukları Ücretsiz Olarak Doyurmak ve Oyalamak">
+<meta property="og:description" content="Okul tatilleri, aileler için yılın en pahalı dönemi olabilir. Okul yemeği yoktur ve çocuklar yapacak bir şeyler ister. Bu rehber ücretsiz yemek programlarını…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Okul Tatillerinde Çocukları Ücretsiz Olarak Doyurmak ve Oyalamak">
+<meta name="twitter:description" content="Okul tatilleri, aileler için yılın en pahalı dönemi olabilir. Okul yemeği yoktur ve çocuklar yapacak bir şeyler ister. Bu rehber ücretsiz yemek programlarını…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/kids-fed-and-busy-free-school-holidays.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/kids-fed-and-busy-free-school-holidays.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="okul-tatillerinde-ocuklar-cretsiz-olarak-doyurmak-ve-oyalama">Okul Tatillerinde Çocukları Ücretsiz Olarak Doyurmak ve Oyalamak</h1>
+<p>Okul tatilleri, aileler için yılın en pahalı dönemi olabilir. Okul yemeği yoktur ve çocuklar yapacak bir şeyler ister. Bu rehber ücretsiz yemek programlarını, ücretsiz etkinlikleri ve hiç para gerektirmeyen basit fikirleri ele alır.</p>
+<p>Programlar ülkeye, hatta şehre göre değişir. Yakınınızda neler olduğunu öğrenmek için her zaman yerel belediyenize, okul bölgenize veya şehir ofisine danışın.</p>
+<h2 id="1-tatillerde-cretsiz-yemek-programlar">1. Tatillerde ücretsiz yemek programları</h2>
+<p><strong>İngiltere: Holiday Activities and Food programme (HAF) (Tatil Etkinlikleri ve Yemek programı)</strong></p>
+<ul><li>HAF, sağlıklı bir öğün içeren ücretsiz tatil kulüpleri sunar. Devlet tarafından finanse edilir ve yerel belediyeler tarafından yürütülür.</li><li>Yalnızca İngiltere'yi kapsar. 2026-2027 ve 2027-2028 dönemleri için finansman rehberi yayımlanmıştır.</li><li>Esas olarak, sosyal yardımlara bağlı ücretsiz okul yemeği alan okul çağındaki çocuklar içindir. Eylül 2026'dan itibaren daha fazla aile ücretsiz okul yemeği alıyor, ancak HAF düşük gelirli grupla sınırlı kalıyor; bu yüzden ücretsiz okul yemeği alan her çocuk HAF'tan yararlanamaz. Ayrıntıları belediyeler belirler, bu yüzden belediyenizin web sitesine bakın.</li><li>Devletin sayfası: <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>Belediyenizi bulun: <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li></ul>
+<p><strong>Amerika Birleşik Devletleri: Summer Food Service Program ve Summer EBT</strong></p>
+<ul><li><strong>Summer Food Service Program (SUN Meals olarak da bilinir):</strong> 18 yaş ve altındaki çocuklar için yazın ücretsiz yemek ve atıştırmalıklar. Yemekler, uygun bölgelerdeki okullarda, parklarda ve diğer yerel noktalarda verilir. Bazı kırsal bölgeler gelip alma veya eve teslim seçeneği sunar. Sayfada bir yemek noktası bulma aracının bağlantısı vardır: <a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li><strong>Summer EBT (SUN Bucks olarak da bilinir):</strong> Yaz için, uygun her okul çağındaki çocuk başına $120 tutarında bir market alışverişi yardımı. Her eyalet bu programa katılmaz. Ailesi SNAP, TANF veya benzeri yardımlar alan pek çok çocuk otomatik olarak kaydedilir. Diğerleri kendi eyaletlerine başvurabilir. Eyaletinizi USDA sayfasından kontrol edin: <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>Ayrıca <strong>211</strong>'i arayabilir veya 211'e SMS gönderebilir ya da <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> adresini ziyaret edebilirsiniz</li></ul>
+<p><strong>Diğer ülkeler</strong></p>
+<ul><li>Çocuğunuzun okuluna, yerel belediyenize veya şehir ofisine tatil yemekleri veya kulüpleri hakkında sorun.</li><li>Çocuklarınızın okul döneminde ücretsiz okul yemeğine hak kazanıp kazanmadığını kontrol edin. Bu, tatil yardımlarının da önünü açabilir. <strong>İngiltere:</strong> <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a> (İskoçya, Galler ve Kuzey İrlanda'nın kendi süreçleri vardır.)</li><li>Gıda bankaları ve gıda dağıtım noktaları da yardımcı olabilir. "İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak" (Using a food bank or food pantry for the first time) rehberimize bakın.</li></ul>
+<p>Not: Burada adı geçen İngiltere ve ABD programları yalnızca örnektir. Ülkenizdeki resmî karşılığını bulun (ücretsiz okul yemeği veya tatil yemeği programları, belediyenin çocuk ve aile hizmetleri, çocuklu ailelere yönelik sosyal yardımlar).</p>
+<h2 id="2-evde-ucuz-ve-doyurucu-yemekler">2. Evde ucuz ve doyurucu yemekler</h2>
+<ul><li>☐ Alışverişe çıkmadan önce hafta için basit yemekler planlayın.</li><li>☐ Büyük miktarlarda makarna sosu, çorba veya acılı fasulye (chilli) pişirin. Porsiyonlar hâlinde dondurun.</li><li>☐ Kolay atıştırmalıklar bulundurun: muz, havuç, patlamış mısır taneleri, yulaf.</li><li>☐ Çocukların yemek yapmaya yardım etmesine izin verin. Bu onları meşgul eder ve beceri kazandırır.</li><li>☐ Gezi günlerinde yiyecek satın almak yerine piknik hazırlayın.</li><li>☐ Kiliselerde, camilerde, tapınaklarda ve toplum merkezlerinde tatil öğle yemeği kulüpleri olup olmadığını sorun.</li></ul>
+<h2 id="3-cretsiz-etkinlikler-d-ar-da">3. Ücretsiz etkinlikler: dışarıda</h2>
+<ul><li><strong>Kütüphaneler.</strong> Çoğuna üye olmak ücretsizdir. Pek çoğu tatil etkinlikleri, el işleri ve hikâye saatleri düzenler. Birleşik Krallık'ta pek çok kütüphane, Summer Reading Challenge (Yaz Okuma Yarışması) gibi çocuklara yönelik okuma yarışmaları düzenler: <a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li><strong>Parklar ve oyun alanları.</strong> Ücretsizdir ve pek çoğunda yazın ücretsiz etkinlikler olur.</li><li><strong>Müzeler ve galeriler.</strong> Pek çok ulusal müze ücretsizdir. Aileler için keşif rotalarına ve etkinlik paketlerine bakın.</li><li><strong>Doğa yürüyüşleri.</strong> Bir "bulma listesi" hazırlayın: bir kuş, kırmızı bir yaprak, bir salyangoz, hayvana benzeyen bir bulut.</li><li><strong>Toplum ve gençlik merkezleri.</strong> Ücretsiz spor seansları, tatil kulüpleri ve gençlik grupları olup olmadığını sorun.</li><li><strong>Yerel etkinlikler.</strong> Ücretsiz eğlence günleri için belediyenizin web sitesine ve mahalle ilan panolarına bakın.</li></ul>
+<p>Gezi günleri için güvenlik kontrol listesi:</p>
+<ul><li>☐ Biri kaybolursa diye bir buluşma noktası kararlaştırın.</li><li>☐ Küçük çocukların cebine telefon numaranızın yazılı olduğu bir kart koyun.</li><li>☐ Havaya göre su, güneş kremi veya kalın giysiler götürün.</li></ul>
+<h2 id="4-cretsiz-etkinlikler-evde">4. Ücretsiz etkinlikler: evde</h2>
+<p>Masrafsız fikirler:</p>
+<ul><li>☐ Battaniyeler ve sandalyelerle bir çadır/kale kurun.</li><li>☐ Aile içinde bir yetenek gösterisi veya bilgi yarışması düzenleyin.</li><li>☐ Kutulardan ve rulolardan "atık malzemeden maket" yapın.</li><li>☐ Bir bardakta meyve çekirdeği, fasulye veya mercimek filizlendirin.</li><li>☐ Her gün kitaplar, resim veya kutu oyunlarıyla "ekransız bir saat" geçirin.</li></ul>
+<p>İnternette ücretsiz öğrenme:</p>
+<ul><li><strong>Scratch</strong>, çocukların ücretsiz olarak kendi oyunlarını ve animasyonlarını yapmasını sağlar: <a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li><strong>BBC Bitesize</strong>, Birleşik Krallık okul yaşlarına yönelik ücretsiz eğitici oyunlar ve videolar sunar: <a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li><strong>NASA Learning Resources</strong>, ücretsiz uzay ve bilim etkinlikleri sunar: <a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li></ul>
+<p>Ekran süresini dengeli tutun. Uygulamaların ve sitelerin çocuğunuzun yaşına uygun olduğunu kontrol edin.</p>
+<h2 id="5-y-k-di-er-ebeveynlerle-payla-n">5. Yükü diğer ebeveynlerle paylaşın</h2>
+<ul><li>☐ Bir sabah boyunca sırayla birbirinizin çocuklarına bakın.</li><li>☐ Bir parka toplu gezi düzenleyin ve atıştırmalıkları paylaşın.</li><li>☐ Yenilerini almak yerine oyuncak, kitap ve oyun değiş tokuşu yapın.</li><li>☐ Ücretsiz etkinliklerden haberdar olmak için internette yerel bir ebeveyn grubuna katılın.</li></ul>
+<h2 id="6-basit-bir-tatil-haftas-plan">6. Basit bir tatil haftası planı</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Gün</th><th scope="col">Sabah</th><th scope="col">Öğleden sonra</th></tr></thead><tbody><tr><td>Pzt</td><td>Kütüphane ziyareti</td><td>Evde çadır/kale kurmak</td></tr><tr><td>Sal</td><td>Tatil kulübü veya ücretsiz yemek programı</td><td>Parkta piknik</td></tr><tr><td>Çar</td><td>Birlikte kek/kurabiye yapmak</td><td>Scratch veya resim</td></tr><tr><td>Per</td><td>Bulma listesiyle doğa yürüyüşü</td><td>Aile bilgi yarışması</td></tr><tr><td>Cum</td><td>Ücretsiz müze</td><td>Evde film</td></tr></tbody></table></div>
+<p>Bunu çocuklarınızın yaşına ve yerel seçeneklerinize göre değiştirin.</p>
+<h2 id="7-kendinize-de-iyi-bak-n">7. Kendinize de iyi bakın</h2>
+<p>Tatiller, özellikle kısıtlı bir bütçeyle, stresli olabilir. Her günün heyecanlı geçmemesi sorun değil. Çocuklar çoğu zaman en çok basit şeyleri hatırlar.</p>
+<p>Çocuklarınızı doyurmakta zorlanıyorsanız veya bunaldığınızı hissediyorsanız, erkenden yardım isteyin. Okulunuzla, bir sosyal hizmet uzmanıyla veya ücretsiz bir yardım hattıyla konuşun. Bir yardım hattını şu adreste bulun: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> . Çocuklar da kendi ücretsiz yardım hatlarını Child Helpline International aracılığıyla bulabilir: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></p>
+<h2 id="k-sa-kontrol-listesi">Kısa kontrol listesi</h2>
+<ul><li>☐ Tatil yemek programlarını kontrol edin (İngiltere'de HAF, ABD'de yaz yemekleri ve Summer EBT)</li><li>☐ Okulunuza ve belediyenize yerelde neler olduğunu sorun</li><li>☐ Basit, toplu pişirilen yemekler ve piknikler planlayın</li><li>☐ Kütüphaneyi ve ücretsiz müzeleri ziyaret edin</li><li>☐ Ücretsiz etkinliklerle haftalık bir plan yapın</li><li>☐ Çocuk bakımını diğer ebeveynlerle paylaşın</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>GOV.UK, Holiday activities and food programme (Tatil etkinlikleri ve yemek programı) (İngiltere): <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>GOV.UK, HAF 2026-2027 rehberi (uygunluk koşulları): <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027</a></li><li>GOV.UK, Find your local council (Belediyenizi bulun): <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li><li>GOV.UK, Apply for free school meals (Ücretsiz okul yemeğine başvurun) (İngiltere): <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>USDA, Summer Food Service Program (ABD): <a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li>USDA, Summer EBT (ABD): <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>211 (United Way, ABD): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Summer Reading Challenge (Birleşik Krallık, The Reading Agency): <a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li>Scratch: <a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li>BBC Bitesize: <a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li>NASA Learning Resources: <a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/kids-fed-and-busy-free-school-holidays.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/kids-fed-and-busy-free-school-holidays.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

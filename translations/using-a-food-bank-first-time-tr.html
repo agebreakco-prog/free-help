@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak</title>
+<meta name="description" content="Herkesin yiyecek alacak parası azalabilir. İş kaybı, hastalık, geciken bir ödeme veya büyük bir fatura buna yol açabilir. Gıda bankaları ve dağıtım noktaları…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak">
+<meta property="og:description" content="Herkesin yiyecek alacak parası azalabilir. İş kaybı, hastalık, geciken bir ödeme veya büyük bir fatura buna yol açabilir. Gıda bankaları ve dağıtım noktaları…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak">
+<meta name="twitter:description" content="Herkesin yiyecek alacak parası azalabilir. İş kaybı, hastalık, geciken bir ödeme veya büyük bir fatura buna yol açabilir. Gıda bankaları ve dağıtım noktaları…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/using-a-food-bank-first-time.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/using-a-food-bank-first-time.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="i-lk-kez-bir-g-da-bankas-veya-g-da-da-t-m-noktas-kullanmak">İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak</h1>
+<p>Herkesin yiyecek alacak parası azalabilir. İş kaybı, hastalık, geciken bir ödeme veya büyük bir fatura buna yol açabilir. Gıda bankaları ve dağıtım noktaları tam da bunun için vardır. Bunlardan birini kullanmak hiç de utanılacak bir şey değildir.</p>
+<p>Bu rehber, size yakın bir yeri nasıl bulacağınızı, ilk ziyaretinizde genellikle neler olduğunu ve yanınızda ne götürmeniz gerektiğini açıklar.</p>
+<h2 id="1-g-da-bankas-m-da-t-m-noktas-m-yoksa-ba-ka-bir-ey-mi">1. Gıda bankası mı, dağıtım noktası mı, yoksa başka bir şey mi?</h2>
+<p>Kullanılan kelimeler ülkeden ülkeye değişir:</p>
+<ul><li><strong>Gıda bankası (food bank):</strong> ABD ve Kanada'da bu genellikle büyük bir depodur. Daha küçük yerel gruplara yiyecek sağlar. Birleşik Krallık ve İrlanda'da "food bank" genellikle sizin gittiğiniz yer anlamına gelir.</li><li><strong>Gıda dağıtım noktası (food pantry):</strong> Market alışverişi niteliğinde yiyecek aldığınız yerel bir yer. Genellikle bir kilise, okul veya topluluk grubu tarafından işletilir.</li><li><strong>Topluluk buzdolabı veya kileri:</strong> Herkesin alabileceği ücretsiz yiyecek; çoğu zaman hiçbir soru sorulmaz.</li><li><strong>Aşevi veya topluluk yemeği:</strong> Orada yediğiniz ücretsiz sıcak bir yemek.</li><li><strong>Yiyecek paylaşım uygulamaları:</strong> Komşular ve dükkânlar fazla yiyecekleri ücretsiz olarak verir.</li></ul>
+<h2 id="2-yak-n-n-zda-bir-tane-nas-l-bulunur">2. Yakınınızda bir tane nasıl bulunur</h2>
+<p>Şu resmî ağ arama araçlarını kullanın:</p>
+<ul><li><strong>Dünya genelinde:</strong> The Global FoodBanking Network, 50'den fazla ülkede gıda bankalarıyla çalışır. Web sitesinde üye gıda bankaları listelenir: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Avrupa:</strong> European Food Banks Federation (FEBA) (Avrupa Gıda Bankaları Federasyonu), ulusal gıda bankası ağlarını birbirine bağlar: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>ABD:</strong> Feeding America'nın posta koduna (ZIP code) göre "find your local food bank" (yerel gıda bankanızı bulun) araması vardır: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>ABD:</strong> Yerel gıda yardımı için <strong>211</strong>'i arayın veya 211'e SMS gönderin ya da <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> adresini ziyaret edin.</li><li><strong>Kanada:</strong> Food Banks Canada'nın bir gıda bankası bulma aracı vardır: <a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li><strong>Birleşik Krallık:</strong> Trussell'ın "find a food bank" (gıda bankası bulun) araması vardır: <a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li><strong>Birleşik Krallık:</strong> Independent Food Aid Network (IFAN) (Bağımsız Gıda Yardımı Ağı), bağımsız gıda bankalarını listeler: <a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li><strong>Avustralya:</strong> Foodbank Australia'nın "find food" (yiyecek bulun) araması vardır: <a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li></ul>
+<p>Yardım bulmanın başka yolları:</p>
+<ul><li>☐ Yerel belediyenize veya şehir ofisine sorun.</li><li>☐ Bir kütüphanede, okul idaresinde, ibadet yerinde veya toplum merkezinde sorun.</li><li>☐ "Gıda bankası" veya "gıda yardımı" ile birlikte şehrinizin adını aratın.</li></ul>
+<p>Not: Burada adı geçen ABD, Kanada, Birleşik Krallık ve Avustralya hizmetleri yalnızca örnektir. Ülkenizdeki resmî karşılığını bulun (gıda bankası ağı, belediyenin sosyal yardım birimi, yerel yardımlaşma kuruluşları).</p>
+<h2 id="3-sevk-belgesine-ihtiyac-n-z-var-m">3. Sevk belgesine ihtiyacınız var mı?</h2>
+<p>Bu, gıda bankasına bağlıdır.</p>
+<ul><li>Birleşik Krallık'ta Trussell ağındaki pek çok gıda bankası bir <strong>gıda kuponu</strong> kullanır. Bunu bir "sevk kuruluşundan" alırsınız. Bu kuruluş Citizens Advice, bir doktor, bir okul, bir sosyal hizmet uzmanı veya bir konut görevlisi olabilir.</li><li>Bazı bağımsız gıda bankaları ve pek çok dağıtım noktası sevk belgesi <strong>istemez</strong>.</li><li>ABD ve Kanada'daki bazı dağıtım noktaları, kendi bölgelerinde yaşamanızı ister. Bazıları gelirinizi sorar.</li></ul>
+<p>Gitmeden önce gıda bankasının web sitesine bakın veya onları arayın. Şunları sorun:</p>
+<ul><li>☐ "Sevk belgesine veya kupona ihtiyacım var mı?"</li><li>☐ "Çalışma saatleriniz nedir?"</li><li>☐ "Yanımda bir şey getirmem gerekiyor mu?"</li><li>☐ "Gelemezsem eve teslim edebilir misiniz?"</li></ul>
+<h2 id="4-yan-n-zda-ne-g-t-rmelisiniz">4. Yanınızda ne götürmelisiniz</h2>
+<p>Koşullar yerden yere değişir, bu yüzden önce kontrol edin. Çoğu zaman işe yarayan şeyler:</p>
+<ul><li>☐ Gerekiyorsa kuponunuz veya sevk kodunuz</li><li>☐ İstenirse bir kimlik belgesi veya adresinizin yazdığı bir mektup (pek çok yer bunlar olmadan da size yardım eder)</li><li>☐ Sağlam poşetler, bir sırt çantası veya bir alışveriş arabası</li><li>☐ Alerjilerinizin veya beslenme ihtiyaçlarınızın listesi (helal, vejetaryen, diyabetik, bebek maması)</li><li>☐ Size SMS gönderebilecekleri için şarjlı telefonunuz</li></ul>
+<h2 id="5-i-lk-ziyaretinizde-genellikle-neler-olur">5. İlk ziyaretinizde genellikle neler olur</h2>
+<p>Her yer farklıdır. Tipik bir ilk ziyaret şöyle olur:</p>
+<ol><li>Bir gönüllü sizi karşılar. Kısa bir süre beklemeniz gerekebilir.</li><li>Size birkaç basit soru sorarlar. Örneğin sizinle birlikte kaç kişi yaşadığı.</li><li>Bazı yerler beklerken sıcak bir içecek ve sohbet sunar.</li><li>Bir poşet veya koli yiyecek alırsınız. Ya da küçük bir dükkândaki gibi raflardan ürün seçersiniz.</li><li>Size borç danışmanlığı veya sosyal yardım kontrolü gibi başka yardımlardan da bahsedebilirler.</li></ol>
+<p>Yiyecekler genellikle konserve, makarna, pirinç, kahvaltılık gevrek, çay ve uzun ömürlü süttür. Bazı yerlerde taze meyve, ekmek, kişisel bakım ürünleri, bebek bezi ve evcil hayvan maması da bulunur.</p>
+<p>Kullanamayacağınız yiyecekleri reddedebilirsiniz. Ocağınız veya buzdolabınız yoksa değişim isteyin. Pek çok yerde yalnızca sıcak su gerektiren "su ısıtıcısı paketleri" (kettle packs) vardır.</p>
+<h2 id="6-ne-s-kl-kla-gidebilirsiniz">6. Ne sıklıkla gidebilirsiniz?</h2>
+<p>Bazı gıda bankaları ziyaret sayısını sınırlar, örneğin altı ayda birkaç kez. Bazıları ise her hafta gelmenize izin verir. Gönüllülere sorun. Sizi yargılamak için değil, plan yapmanıza yardım etmek için oradalar.</p>
+<h2 id="7-g-da-bankalar-k-sa-vadeli-bir-z-md-r">7. Gıda bankaları kısa vadeli bir çözümdür</h2>
+<p>Bir gıda bankası zor bir haftayı atlatmanıza yardım edebilir. Düşük geliri tek başına çözemez. Oradayken şunları sorun:</p>
+<ul><li>☐ Almadığınız ama hak ediyor olabileceğiniz sosyal yardımlar</li><li>☐ Ücretsiz borç veya para danışmanlığı</li><li>☐ Çocuklar için ücretsiz okul yemeği</li><li>☐ Enerji veya su faturalarına yardım</li></ul>
+<h2 id="8-di-er-cretsiz-yiyecek-se-enekleri">8. Diğer ücretsiz yiyecek seçenekleri</h2>
+<ul><li><strong>Olio</strong>, komşuların ve dükkânların fazla yiyecekleri paylaştığı ücretsiz bir uygulamadır: <a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>Pek çok şehirde topluluk buzdolapları ve "gönlünüzden ne koparsa öde" (pay as you feel) kafeleri vardır.</li><li>Dükkânlar kapanış saatine yakın genellikle fiyatları düşürür.</li></ul>
+<h2 id="kriz-i-indeyseniz">Kriz içindeyseniz</h2>
+<p>Hiç yiyeceğiniz yoksa ve baş edemeyeceğinizi hissediyorsanız, bununla tek başınıza uğraşmak zorunda değilsiniz. Ülkenizdeki ücretsiz bir yardım hattını şu adreste bulun: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> . Acil bir durumda yerel acil durum numaranızı arayın.</p>
+<h2 id="k-sa-kontrol-listesi">Kısa kontrol listesi</h2>
+<ul><li>☐ Yakınınızda bir gıda bankası veya dağıtım noktası bulun</li><li>☐ Sevk belgesi ve çalışma saatleri için arayın veya web sitesine bakın</li><li>☐ Poşet götürün ve beslenme ihtiyaçlarınızı bilin</li><li>☐ Oradayken başka yardımları da sorun</li><li>☐ Yiyecek paylaşım uygulamalarına ve topluluk buzdolaplarına göz atın</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>The Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>European Food Banks Federation (FEBA): <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America, Find your local food bank (Yerel gıda bankanızı bulun) (ABD): <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>211 (United Way, ABD): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Food Banks Canada: <a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li>Trussell, Find a food bank (Gıda bankası bulun) (Birleşik Krallık): <a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li>Independent Food Aid Network (Birleşik Krallık): <a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li>Foodbank Australia, Find food (Yiyecek bulun): <a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li><li>Olio: <a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/using-a-food-bank-first-time.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/using-a-food-bank-first-time.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

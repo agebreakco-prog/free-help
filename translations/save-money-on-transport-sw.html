@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuokoa Pesa kwenye Usafiri: Baiskeli, Pasi, Punguzo na Kuwa Salama</title>
+<meta name="description" content="Kusafiri kunaweza kula sehemu kubwa ya bajeti ndogo. Mafuta, nauli, maegesho na matengenezo hujumlika haraka. Mwongozo huu unaonyesha njia rahisi za kupunguza…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-sw.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kuokoa Pesa kwenye Usafiri: Baiskeli, Pasi, Punguzo na Kuwa Salama">
+<meta property="og:description" content="Kusafiri kunaweza kula sehemu kubwa ya bajeti ndogo. Mafuta, nauli, maegesho na matengenezo hujumlika haraka. Mwongozo huu unaonyesha njia rahisi za kupunguza…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-sw.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kuokoa Pesa kwenye Usafiri: Baiskeli, Pasi, Punguzo na Kuwa Salama">
+<meta name="twitter:description" content="Kusafiri kunaweza kula sehemu kubwa ya bajeti ndogo. Mafuta, nauli, maegesho na matengenezo hujumlika haraka. Mwongozo huu unaonyesha njia rahisi za kupunguza…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="kuokoa-pesa-kwenye-usafiri-baiskeli-pasi-punguzo-na-kuwa-sal">Kuokoa Pesa kwenye Usafiri: Baiskeli, Pasi, Punguzo na Kuwa Salama</h1>
+<p>Kusafiri kunaweza kula sehemu kubwa ya bajeti ndogo. Mafuta, nauli, maegesho na matengenezo hujumlika haraka. Mwongozo huu unaonyesha njia rahisi za kupunguza gharama na kuwa salama.</p>
+<h2 id="1-jua-unachotumia-sasa">1. Jua unachotumia sasa</h2>
+<p>Kwa wiki moja, andika kila safari na gharama yake. Jumuisha:</p>
+<ul><li>☐ Nauli za basi, treni na tramu</li><li>☐ Mafuta, maegesho na ushuru wa barabara</li><li>☐ Teksi na programu za usafiri</li><li>☐ Bima ya gari, kodi na matengenezo (gawanya gharama ya mwaka kwa 52)</li></ul>
+<p>Watu wengi hushangazwa na jumla. Sasa unajua unachoweza kuokoa.</p>
+<h2 id="2-tembea-kwa-safari-fupi">2. Tembea kwa safari fupi</h2>
+<p>Kutembea ni bure. Pia ni kuzuri kwa afya yako. World Health Organization (WHO) inapendekeza angalau dakika 150 za mazoezi ya wastani kwa wiki kwa watu wazima. Kutembea haraka kwa dakika 20 kila siku kunakukaribia lengo hilo.</p>
+<ul><li>☐ Tembea kwa safari za chini ya takriban 2 km (zaidi kidogo ya maili moja) inapokuwa salama.</li><li>☐ Shuka kwenye basi kituo kimoja mapema ikiwa kunakuweka katika eneo la nauli nafuu zaidi.</li><li>☐ Panga njia kwenye programu ya ramani ya bure. Nyingi zinaonyesha muda wa kutembea.</li></ul>
+<h2 id="3-kuendesha-baiskeli-kwa-bajeti-ndogo">3. Kuendesha baiskeli kwa bajeti ndogo</h2>
+<p>Baiskeli inaweza kuwa njia nafuu zaidi ya kusafiri kila siku.</p>
+<p>Jinsi ya kupata baiskeli kwa bei nafuu:</p>
+<ul><li>☐ Tafuta baiskeli zilizotumika kwenye tovuti za eneo lako za vitu vya bure au vya mtumba.</li><li>☐ Uliza kuhusu miradi ya baiskeli ya jamii. Mingi hutengeneza baiskeli zilizotolewa msaada na kuziuza kwa bei nafuu au kuzitoa bure.</li><li>☐ Jaribu mipango ya baiskeli za kukodisha mjini kwa safari fupi. Baadhi hutoa punguzo kwa wenye kipato kidogo au wanafunzi.</li><li><strong>Uingereza:</strong> Mpango wa Cycle to Work unawaruhusu waajiri kutoa baiskeli na vifaa vya usalama bila kodi. Unalipa kupitia mshahara wako kidogo kidogo. Muulize mwajiri wako kama anashiriki. Mwongozo: <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li></ul>
+<p>Weka gharama za matunzo chini:</p>
+<ul><li>☐ Jaza upepo matairi kila wiki moja au mbili.</li><li>☐ Weka mafuta kwenye mnyororo unapoonekana mkavu au unapolia.</li><li>☐ Jifunze kuziba pancha. Video za mwongozo za bure ni rahisi kupata.</li><li>☐ Funga fremu, si gurudumu tu, kwenye kitu imara.</li></ul>
+<p>Vikundi vya waendesha baiskeli kama European Cyclists' Federation (<a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a>) na Cycling UK (<a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a>) hushiriki vidokezo vya bure na mawasiliano ya eneo lako.</p>
+<h2 id="4-usalama-wa-baiskeli-na-barabarani">4. Usalama wa baiskeli na barabarani</h2>
+<p>Usalama kwanza. WHO inasema zaidi ya nusu ya vifo vyote barabarani ni vya watembea kwa miguu, waendesha baiskeli na waendesha pikipiki.</p>
+<ul><li>☐ Vaa kofia ngumu inayokutosha vizuri.</li><li>☐ Tumia taa za mbele na za nyuma baada ya giza na wakati wa hali mbaya ya hewa.</li><li>☐ Vaa nguo za rangi angavu au zinazoakisi mwanga.</li><li>☐ Kagua breki na matairi kabla ya kuendesha.</li><li>☐ Kaa nje ya maeneo ambayo madereva hawakuoni, hasa malori na mabasi.</li><li>☐ Kamwe usitumie simu yako unapoendesha.</li><li>☐ Jifunze sheria za barabarani za eneo lako. Nchini Great Britain (England, Scotland na Wales), soma Highway Code: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li></ul>
+<p>Usalama wa kutembea:</p>
+<ul><li>☐ Vuka kwenye vivuko vilivyowekwa alama unapoweza.</li><li>☐ Beba taa au vaa kitu kinachoakisi mwanga usiku.</li><li>☐ Mweleze mtu unayemwamini njia yako ikiwa unatembea usiku sana.</li></ul>
+<h2 id="5-usafiri-wa-umma-wa-bei-nafuu-zaidi">5. Usafiri wa umma wa bei nafuu zaidi</h2>
+<p>Tiketi za safari moja kwa kawaida ndizo njia ghali zaidi ya kusafiri. Uliza kuhusu:</p>
+<ul><li><strong>Pasi za wiki, mwezi au mwaka.</strong> Mara nyingi zinalipa baada ya safari chache kwa wiki.</li><li><strong>Kikomo cha nauli.</strong> Baadhi ya miji huacha kutoza baada ya kikomo cha siku au wiki unapogusisha kadi ileile.</li><li><strong>Tiketi za nje ya saa za msongamano.</strong> Safiri nje ya saa za msongamano ikiwa unaweza.</li><li><strong>Tiketi za kununua mapema</strong> kwa safari ndefu.</li></ul>
+<p>Mifano ya mipango halisi (angalia bei za sasa kwenye tovuti rasmi):</p>
+<ul><li><strong>Ujerumani:</strong> Deutschlandticket ni usajili wa kila mwezi wa usafiri wa umma wa ndani na wa kikanda kote Ujerumani: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li><strong>Austria:</strong> KlimaTicket Ö inagharamia usafiri wa umma kote Austria kwa mwaka mmoja. Pia kuna matoleo ya kikanda: <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li><strong>Great Britain:</strong> Railcard zinatoa punguzo la 1/3 kwa nauli nyingi za treni. Chaguo ni pamoja na 16-25 Railcard na Disabled Persons Railcard (kwa watu wenye ulemavu): <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li></ul>
+<h2 id="6-punguzo-maalum-unazoweza-kustahili">6. Punguzo maalum unazoweza kustahili</h2>
+<p>Maeneo mengi hutoa usafiri wa bei iliyopunguzwa au wa bure kwa baadhi ya makundi. Angalia kama unafaa:</p>
+<ul><li>☐ Watoto, wanafunzi na vijana</li><li>☐ Wazee</li><li>☐ Watu wenye ulemavu na, wakati mwingine, mlezi anayesafiri nao</li><li>☐ Watu wenye kipato kidogo au wanaopokea mafao fulani</li><li>☐ Watafuta kazi wanaosafiri kwenda usaili (uliza ofisi yako ya ajira)</li></ul>
+<p>Mifano:</p>
+<ul><li><strong>England:</strong> Unaweza kupata pasi ya basi ya kusafiri bure unapofikia umri wa pensheni ya serikali (State Pension age). Jijini London, unaweza kusafiri bure ndani ya London kuanzia umri wa miaka 60. Wales, Scotland na Ireland ya Kaskazini unaweza kupata pasi ya basi ya wazee ukiwa na miaka 60: <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li><strong>England:</strong> Watu wenye ulemavu wanaweza kupata pasi ya basi ya bure kutoka halmashauri yao. Scotland, Wales na Ireland ya Kaskazini zina mipango yao: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li><strong>Kwingineko:</strong> Tafuta kwenye tovuti ya usafiri ya jiji lako maneno "punguzo", "nauli iliyopunguzwa" au "nauli kwa wenye kipato kidogo".</li></ul>
+<p>Kumbuka: mipango ya Uingereza, Ujerumani na Austria iliyotajwa katika mwongozo huu ni mifano tu. Tafuta huduma rasmi inayolingana nayo katika nchi yako (kampuni ya usafiri wa umma ya jiji, mamlaka ya usafiri, au ofisi ya ustawi wa jamii).</p>
+<h2 id="7-ikiwa-unaendesha-gari">7. Ikiwa unaendesha gari</h2>
+<ul><li>☐ Shirikiana usafiri na wafanyakazi wenzako na mgawane gharama za mafuta.</li><li>☐ Linganisha bei za mafuta kwa programu ya bure kabla ya kujaza.</li><li>☐ Endesha kwa utulivu. Kufunga breki kwa ghafla na mwendo kasi hutumia mafuta zaidi.</li><li>☐ Weka matairi kwenye shinikizo sahihi la upepo.</li><li>☐ Ondoa rafu za juu ya paa na vitu vizito usivyovihitaji.</li><li>☐ Linganisha bima kila mwaka badala ya kuirefusha moja kwa moja.</li><li>☐ Jiulize kama kweli unahitaji gari. Kuliuza kunaweza kukupa pesa nyingi.</li></ul>
+<h2 id="8-epuka-makosa-ya-gharama-kubwa">8. Epuka makosa ya gharama kubwa</h2>
+<ul><li>Daima nunua tiketi. Faini za kukwepa nauli ni ghali zaidi sana kuliko nauli.</li><li>Hakikisha bei ya programu ya usafiri inaonyeshwa kabla ya kuagiza.</li><li>Nunua tiketi kutoka tovuti au programu rasmi tu. Tovuti za tiketi bandia zipo.</li></ul>
+<h2 id="orodha-fupi-ya-ukaguzi">Orodha fupi ya ukaguzi</h2>
+<ul><li>☐ Fuatilia gharama zako za usafiri kwa wiki moja</li><li>☐ Tembea kwa safari fupi inapokuwa salama</li><li>☐ Angalia baiskeli iliyotumika ya bei nafuu au mpango wa baiskeli</li><li>☐ Pata taa, kufuli na kofia ngumu</li><li>☐ Linganisha pasi na tiketi za safari moja</li><li>☐ Angalia kila punguzo maalum unaloweza kustahili</li></ul>
+<h2 id="vyanzo">Vyanzo</h2>
+<ul><li>WHO, Physical activity fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a></li><li>WHO, Road traffic injuries fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries</a></li><li>GOV.UK, Cycle to work scheme guidance: <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li><li>GOV.UK, The Highway Code: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li><li>GOV.UK, Older person's bus pass: <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li>GOV.UK, Disabled person's bus pass: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li>Railcards (Great Britain): <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li><li>Deutsche Bahn, Deutschlandticket: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li>KlimaTicket Ö (Austria): <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li>European Cyclists' Federation: <a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a></li><li>Cycling UK: <a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a></li></ul>
+<hr>
+<p>Ni bure kushiriki (CC0). Imeundwa na AI (Claude) kwa maelekezo ya Mick Paja. Taarifa za jumla, si ushauri wa kitaalamu.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/save-money-on-transport.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/save-money-on-transport.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

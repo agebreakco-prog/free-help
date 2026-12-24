@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>खोया हुआ पहचान पत्र बदलवाना, और बिना स्थायी पते के पहचान पत्र पाना</title>
+<meta name="description" content="पहचान पत्र (ID) खो जाने पर ऐसा लग सकता है जैसे सब कुछ बंद हो गया हो। नौकरी, बैंक खाते, सरकारी लाभ, घर या डॉक्टर के लिए आपको इसकी ज़रूरत पड़ सकती है। अच्छी ख़बर…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="खोया हुआ पहचान पत्र बदलवाना, और बिना स्थायी पते के पहचान पत्र पाना">
+<meta property="og:description" content="पहचान पत्र (ID) खो जाने पर ऐसा लग सकता है जैसे सब कुछ बंद हो गया हो। नौकरी, बैंक खाते, सरकारी लाभ, घर या डॉक्टर के लिए आपको इसकी ज़रूरत पड़ सकती है। अच्छी ख़बर…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<meta property="og:locale" content="hi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="खोया हुआ पहचान पत्र बदलवाना, और बिना स्थायी पते के पहचान पत्र पाना">
+<meta name="twitter:description" content="पहचान पत्र (ID) खो जाने पर ऐसा लग सकता है जैसे सब कुछ बंद हो गया हो। नौकरी, बैंक खाते, सरकारी लाभ, घर या डॉक्टर के लिए आपको इसकी ज़रूरत पड़ सकती है। अच्छी ख़बर…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">खोया हुआ पहचान पत्र बदलवाना, और बिना स्थायी पते के पहचान पत्र पाना</h1>
+<p>पहचान पत्र (ID) खो जाने पर ऐसा लग सकता है जैसे सब कुछ बंद हो गया हो। नौकरी, बैंक खाते, सरकारी लाभ, घर या डॉक्टर के लिए आपको इसकी ज़रूरत पड़ सकती है। अच्छी ख़बर यह है कि लगभग हमेशा कोई न कोई रास्ता होता है। इसमें समय लग सकता है, इसलिए जल्दी शुरू करें।</p>
+<p>हर देश में, और अक्सर हर राज्य या इलाक़े में, नियम अलग होते हैं। यह गाइड सामान्य क़दम बताती है और आपको आधिकारिक स्रोतों तक पहुँचाती है। यह किसी नतीजे का वादा नहीं कर सकती।</p>
+<h2 id="1">1. अगर आपका पहचान पत्र चोरी हुआ है, तो जल्दी क़दम उठाएँ</h2>
+<ul><li>☐ चोरी हुए पासपोर्ट या पहचान पत्र की सूचना उसे जारी करने वाले कार्यालय को दें। इससे दूसरे लोग उसका इस्तेमाल नहीं कर पाते।</li><li>☐ अगर आपके देश में ऐसा करना अपेक्षित है, तो पुलिस में चोरी की रिपोर्ट करें। एक रेफ़रेंस नंबर माँगें।</li><li>☐ अगर बैंक कार्ड भी चोरी हुए हैं, तो अपने बैंक को बताएँ।</li><li>☐ आपकी जानकारी का इस्तेमाल करने वाली धोखाधड़ी की कॉल या संदेशों से सावधान रहें।</li></ul>
+<p>अगर किसी ने आपकी पहचान का इस्तेमाल किया है, तो हमारी गाइड "After a scam or identity theft" (धोखाधड़ी या पहचान की चोरी के बाद) देखें।</p>
+<h2 id="2">2. तय करें कि पहले कौन-सा दस्तावेज़ बदलवाना है</h2>
+<p>कुछ दस्तावेज़ दूसरे दस्तावेज़ पाने में मदद करते हैं। आम क्रम यह है:</p>
+<ol><li><strong>जन्म प्रमाण पत्र</strong> (या आपके देश का नागरिक पंजीकरण रिकॉर्ड)। अक्सर यही "शुरुआती" दस्तावेज़ होता है।</li><li><strong>राष्ट्रीय पहचान पत्र, राज्य का पहचान पत्र या ड्राइविंग लाइसेंस।</strong></li><li><strong>पासपोर्ट।</strong></li><li><strong>सामाजिक सुरक्षा, टैक्स या स्वास्थ्य कार्ड के नंबर।</strong></li></ol>
+<p>कार्यालय से पूछें: "मैं कौन हूँ, यह साबित करने के लिए आप कौन-से दस्तावेज़ मानते हैं?" जवाब लिख लें।</p>
+<h2 id="3">3. वह सब इकट्ठा करें जिससे साबित हो कि आप कौन हैं</h2>
+<p>पुराने या एक्सपायर हो चुके काग़ज़ भी मदद कर सकते हैं। इन्हें ढूँढें:</p>
+<ul><li>☐ एक्सपायर हो चुका पासपोर्ट या पहचान पत्र</li><li>☐ अपने पुराने पहचान पत्र की कॉपी या फ़ोटो (अपना फ़ोन और ईमेल देखें)</li><li>☐ जन्म प्रमाण पत्र या बपतिस्मा का रिकॉर्ड</li><li>☐ किसी सरकारी कार्यालय, स्कूल, डॉक्टर या बैंक के पत्र</li><li>☐ वेतन पर्ची, टैक्स फ़ॉर्म या सरकारी लाभ के पत्र</li><li>☐ छात्र कार्ड, काम का बैज या स्वास्थ्य बीमा कार्ड</li><li>☐ कोई व्यक्ति जो आपको जानता हो और गवाह के रूप में हस्ताक्षर कर सके, अगर इसकी अनुमति हो</li></ul>
+<h2 id="4">4. शुरू करने के लिए आधिकारिक जगहें</h2>
+<p><strong>अमेरिका</strong></p>
+<ul><li>USAGov बताता है कि खोए या चोरी हुए पहचान पत्र कैसे बदलवाएँ। इसमें राज्य का पहचान पत्र, Social Security कार्ड, जन्म प्रमाण पत्र और पासपोर्ट शामिल हैं: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>जन्म प्रमाण पत्र की कॉपी उस राज्य के vital records (जन्म-मृत्यु रिकॉर्ड) कार्यालय से मिलती है जहाँ आप पैदा हुए थे: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>Social Security कार्ड: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>खोया या चोरी हुआ पासपोर्ट: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>ड्राइविंग लाइसेंस और राज्य के पहचान पत्र आपकी <strong>राज्य की मोटर वाहन एजेंसी</strong> से मिलते हैं।</li></ul>
+<p><strong>ब्रिटेन</strong></p>
+<ul><li>खोया या चोरी हुआ पासपोर्ट रद्द करें: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>खोया हुआ ड्राइविंग लाइसेंस बदलवाएँ: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>जन्म प्रमाण पत्र की कॉपी मँगवाएँ: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<p><strong>यूरोपीय संघ</strong></p>
+<ul><li>Your Europe बताता है कि EU नागरिकों के लिए यात्रा दस्तावेज़ कौन-से हैं: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>अगर EU के बाहर आपका पासपोर्ट खो जाए और वहाँ आपके देश का दूतावास न हो, तो किसी दूसरे EU देश का दूतावास मदद कर सकता है: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<p><strong>दूसरे देश</strong></p>
+<ul><li>अपनी सरकार की आधिकारिक वेबसाइट खोजें। "replace lost ID" (खोया पहचान पत्र बदलवाना) या "civil registry" (नागरिक रजिस्ट्री) देखें।</li><li>वेब पता ध्यान से जाँचें। ऐसी पैसे लेने वाली "हेल्पर" साइटों से बचें जो अतिरिक्त फ़ीस वसूलती हैं।</li></ul>
+<p><strong>विदेश में हैं या शरणार्थी हैं?</strong></p>
+<ul><li>अपने देश के दूतावास या वाणिज्य दूतावास से संपर्क करें।</li><li>शरणार्थी और शरण चाहने वाले लोग UNHCR Help पर हर देश के हिसाब से मदद पा सकते हैं: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<p>नोट: इस गाइड में अमेरिका, ब्रिटेन और EU की सेवाएँ उदाहरण हैं। अपने देश में इनकी आधिकारिक समकक्ष सेवा खोजें (नागरिक पंजीकरण या जन्म रिकॉर्ड कार्यालय, पासपोर्ट और पहचान पत्र जारी करने वाला कार्यालय, ड्राइविंग लाइसेंस कार्यालय)।</p>
+<h2 id="5">5. बिना स्थायी पते के पहचान पत्र पाना</h2>
+<p>पहचान पत्र के कई फ़ॉर्म पता माँगते हैं। अगर आप बेघर हैं, दोस्तों के यहाँ रुककर गुज़ारा कर रहे हैं या किसी आश्रय में हैं, तो यह सचमुच एक रुकावट है। इन विकल्पों के बारे में पूछना फ़ायदेमंद है:</p>
+<ul><li><strong>"केयर-ऑफ़" पते का इस्तेमाल करें।</strong> कुछ आश्रय, डे सेंटर, चैरिटी या सलाह केंद्र आपको वहाँ डाक मँगवाने देते हैं। पहले पूछ लें।</li><li><strong>किसी सहायता कर्मी से मदद माँगें।</strong> सामाजिक कार्यकर्ता, आवास अधिकारी और चैरिटी के कर्मचारी अक्सर स्थानीय नियम जानते हैं। वे एक पत्र लिख सकते हैं जिसमें पुष्टि हो कि आप कौन हैं या कहाँ रहते हैं।</li><li><strong>फ़ीस माफ़ी के बारे में पूछें।</strong> कुछ जगहें बेघर या कम आमदनी वाले लोगों के लिए पहचान पत्र की फ़ीस कम या माफ़ कर देती हैं। सीधे कार्यालय से पूछें।</li><li><strong>कार्यालय से पूछें कि वे क्या मानते हैं।</strong> कुछ कार्यालय बिजली-पानी के बिल की जगह किसी आश्रय या सहायता सेवा का पत्र मान लेते हैं।</li><li><strong>कॉपियाँ सुरक्षित रखें।</strong> दस्तावेज़ मिल जाने पर उनकी फ़ोटो लें। उन्हें किसी सुरक्षित ईमेल या क्लाउड खाते में रखें।</li></ul>
+<p>ब्रिटेन में बेघरों की चैरिटी, जैसे Crisis (<a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a>) और इंग्लैंड में Shelter (<a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a>), मुफ़्त सलाह देती हैं। अमेरिका में स्थानीय सेवाएँ ढूँढने के लिए <strong>211</strong> पर फ़ोन या SMS करें या <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> पर जाएँ।</p>
+<h2 id="6">6. अक्सर बिना पहचान पत्र के भी कुछ मदद मिल सकती है</h2>
+<p>मदद माँगने से पहले पहचान पत्र का इंतज़ार न करें। उदाहरण के लिए:</p>
+<ul><li>इंग्लैंड में NHS कहता है कि GP सर्जरी (स्थानीय डॉक्टर) में नाम दर्ज कराने के लिए आपको पहचान पत्र, पते के सबूत या इमिग्रेशन स्थिति के सबूत की ज़रूरत नहीं है: <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>कई फ़ूड बैंक, आश्रय और सलाह सेवाएँ पहले आपकी मदद करेंगी और काग़ज़ी काम बाद में निपटाएँगी।</li></ul>
+<h2 id="7">7. समय बचाने वाले सुझाव</h2>
+<ul><li>☐ हर पत्र और रसीद के लिए एक फ़ोल्डर (काग़ज़ी या डिजिटल) रखें।</li><li>☐ हर कॉल की तारीख़, नाम और रेफ़रेंस नंबर लिख लें।</li><li>☐ चीज़ें लिखित में माँगें।</li><li>☐ कॉपियाँ ले जाएँ, अपना इकलौता मूल दस्तावेज़ नहीं, जब तक मूल दस्तावेज़ ज़रूरी न हो।</li><li>☐ विनम्र रहें लेकिन लगे रहें। अगर आप अटक जाएँ, तो सुपरवाइज़र से बात करने को कहें।</li></ul>
+<h2 id="">छोटी चेकलिस्ट</h2>
+<ul><li>☐ चोरी हुए दस्तावेज़ों की रिपोर्ट करें</li><li>☐ अपना "शुरुआती" दस्तावेज़ ढूँढें (अक्सर जन्म का रिकॉर्ड)</li><li>☐ ऐसे सभी काग़ज़ इकट्ठे करें जो साबित करें कि आप कौन हैं</li><li>☐ सिर्फ़ सरकार की आधिकारिक वेबसाइटें इस्तेमाल करें</li><li>☐ केयर-ऑफ़ पते और फ़ीस माफ़ी के बारे में पूछें</li><li>☐ अभी मदद लें, पहचान पत्र आने से पहले भी</li></ul>
+<h2 id="">स्रोत</h2>
+<ul><li>USAGov, How to replace lost or stolen ID cards: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Birth certificates: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Social Security card: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Lost or stolen passports: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Cancel a lost or stolen passport: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Replace a driving licence: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Order a birth certificate: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Travel documents for EU nationals: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Consular protection outside the EU: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Register with a GP surgery (इंग्लैंड): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (ब्रिटेन): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (इंग्लैंड): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (United Way, अमेरिका): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>मुफ़्त में साझा करें (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

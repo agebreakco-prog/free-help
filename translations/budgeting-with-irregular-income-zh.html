@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收入不固定时如何做预算（零工、季节性工作和自由职业） | Free Money Help</title>
+<meta name="description" content="如果您的收入每周或每月都在变，普通的预算建议就不太适用。这个月收入不错，下个月却可能空空如也。本指南介绍一个简单的方法，帮您把收入的起伏变得平稳。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="收入不固定时如何做预算（零工、季节性工作和自由职业）">
+<meta property="og:description" content="如果您的收入每周或每月都在变，普通的预算建议就不太适用。这个月收入不错，下个月却可能空空如也。本指南介绍一个简单的方法，帮您把收入的起伏变得平稳。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="收入不固定时如何做预算（零工、季节性工作和自由职业）">
+<meta name="twitter:description" content="如果您的收入每周或每月都在变，普通的预算建议就不太适用。这个月收入不错，下个月却可能空空如也。本指南介绍一个简单的方法，帮您把收入的起伏变得平稳。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">收入不固定时如何做预算（零工、季节性工作和自由职业）</h1>
+<p>如果您的收入每周或每月都在变，普通的预算建议就不太适用。这个月收入不错，下个月却可能空空如也。本指南介绍一个简单的方法，帮您把收入的起伏变得平稳。</p>
+<h2 id="1">1. 算出您的"最低生活数字"</h2>
+<p>最低生活数字是您撑过一个月所需的最少金额。</p>
+<p>只写下必需的开支：</p>
+<ul><li>☐ 房租或房贷</li><li>☐ 能源费和水费</li><li>☐ 食物（基本的买菜钱，不含外卖）</li><li>☐ 上班的交通费</li><li>☐ 手机费</li><li>☐ 债务的最低还款额</li><li>☐ 必须购买的保险</li><li>☐ 托儿费</li><li>☐ 您将要缴纳的税款（见第 5 节）</li></ul>
+<p>把它们加起来。这就是您的最低生活数字。它是本指南中最重要的数字。</p>
+<h2 id="2">2. 查看过去的收入</h2>
+<p>收集过去 6 到 12 个月的银行流水或收款记录。</p>
+<ol><li>写下每个月进账多少。</li><li>找出您<strong>最低</strong>的那个月。</li><li>算出您的<strong>平均</strong>月收入。</li></ol>
+<p>按最低的那个月来安排开支，而不是按平均数。这样，收入好的月份就成了额外收获，而不是陷阱。</p>
+<p>如果您刚开始做这类工作，请按较低的估计来计划。宁可有惊喜，也不要钱不够用。</p>
+<h2 id="3">3. 给自己发"工资"</h2>
+<p>这是应对不固定收入的关键技巧。</p>
+<ol><li>单独开一个账户（或一个储蓄"小金库"），专门用来接收收入。把它叫做您的<strong>收入暂存账户</strong>。</li><li>每一笔工作收入都先进入暂存账户。</li><li>每月一次，把一笔固定金额转到您的日常账户。这就是您的"工资"。</li><li>刚开始时，把工资定在接近最低生活数字的水平。</li></ol>
+<p>在收入好的月份，钱会在暂存账户里积累起来。在收入差的月份，您仍然可以用存下的钱给自己发工资。</p>
+<p>许多银行应用可以免费建立小金库或子账户。请问问您的银行。</p>
+<h2 id="4">4. 一步一步建立缓冲金</h2>
+<p>缓冲金是用来应付淡季的钱。</p>
+<ul><li><strong>第 1 步：</strong> 存下一个月的最低生活数字。</li><li><strong>第 2 步：</strong> 逐步存到三个月。</li><li><strong>第 3 步：</strong> 如果您的工作是季节性的，就存够覆盖整个淡季的钱。</li></ul>
+<p>再少的钱也有用。每笔收入按固定比例（例如 10%）存起来，比存固定金额更容易。</p>
+<h2 id="5">5. 马上把交税的钱存到一边</h2>
+<p>如果您是自雇人士，税款通常不会从您的收入中直接扣除。一大笔税单可能在几个月后才到。</p>
+<ul><li>☐ 把每笔收入的一部分转入单独的税款小金库。</li><li>☐ 查看您所在国家税务部门的说明，了解应该预留多少。</li><li>☐ 了解缴税截止日期，并记在日历上。</li><li>☐ 保留工作开支的收据。其中一些可能会减少您的税款。</li></ul>
+<p>官方帮助：</p>
+<ul><li><strong>英国：</strong> GOV.UK "Working for yourself"（自雇工作）：<a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> 以及 Self Assessment（自我评估报税）：<a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>美国：</strong> IRS Gig economy tax center（美国国税局零工经济税务中心）：<a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> 以及 Estimated taxes（预估税）：<a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<p>注意：上面列出的英国和美国的官方机构只是示例。请查找您所在国家或地区的官方对应机构（国家税务部门、面向自雇人士的政府信息网站、免费的报税或理财咨询服务）。</p>
+<h2 id="6">6. 按优先顺序支出</h2>
+<p>收到钱时，请按这个顺序付款：</p>
+<ol><li>住房</li><li>能源和水</li><li>食物</li><li>税款和任何法院罚款</li><li>上班的交通费</li><li>其他债务</li><li>其他一切</li></ol>
+<p>在一些国家，拖欠住房、能源或税款的后果比拖欠其他账单更严重。</p>
+<h2 id="7">7. 为已知的大笔开支做计划</h2>
+<p>有些开支一年才来一次。忘了它们，到时就会很吃力。</p>
+<ul><li>☐ 车辆税、保险和维修</li><li>☐ 更换手机或笔记本电脑（您的工作工具）</li><li>☐ 生日和节假日</li><li>☐ 学费和学习用品</li><li>☐ 年度订阅或许可证</li></ul>
+<p>算出一年的总额，除以 12，每个月存下这笔钱。</p>
+<h2 id="8">8. 让收入本身更平稳</h2>
+<ul><li>请老客户按月支付固定费用（包月），而不是一次性的零活。</li><li>按时开发票，并礼貌地跟进。</li><li>开工前以书面形式约定清楚的付款条件。</li><li>在淡季，寻找本地的短期额外工作。</li><li>查一查工作间隙能否获得支持。一些国家为收入低或不稳定的人提供在职福利或税收抵免。</li></ul>
+<h2 id="9-20">9. 简单的每月例行事项（20 分钟）</h2>
+<ul><li>☐ 算出本月的进账总额。</li><li>☐ 把工资转到日常账户。</li><li>☐ 把税款部分转到税款小金库。</li><li>☐ 把多出来的钱放进缓冲金。</li><li>☐ 查看下个月即将到期的账单。</li><li>☐ 更新还欠您钱的人的名单。</li></ul>
+<h2 id="10">10. 如果您已经拖欠了</h2>
+<ul><li>尽早联系您欠钱的对象。请求分期还款计划。</li><li>获取免费的债务咨询。咨询是保密的。</li><li><strong>英国：</strong> StepChange：<a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> 以及 Citizens Advice（公民咨询局）预算帮助：<a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>澳大利亚：</strong> Moneysmart 预算工具：<a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>美国：</strong> 拨打或发短信到 <strong>211</strong>，或访问 <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> 获取本地帮助。</li><li>避免发薪日贷款和"快速现金"之类的产品。它们的费用通常非常高。</li></ul>
+<h2 id="">快速清单</h2>
+<ul><li>☐ 算出您的最低生活数字</li><li>☐ 找出收入最低的月份</li><li>☐ 开一个暂存账户，给自己发工资</li><li>☐ 开始建立缓冲金，哪怕很少</li><li>☐ 每笔收入都预留出交税的钱</li><li>☐ 做好 20 分钟的每月例行事项</li></ul>
+<h2 id="">资料来源</h2>
+<ul><li>GOV.UK，Working for yourself：<a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK，Self Assessment tax returns：<a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS，Gig economy tax center（美国）：<a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS，Estimated taxes（美国）：<a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity（英国）：<a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice，Budgeting（英国）：<a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart，Budgeting（澳大利亚）：<a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211（United Way，美国）：<a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>可自由分享（CC0）。由 AI（Claude）在 Mick Paja 的指导下创作。仅为一般信息，不构成专业建议。</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

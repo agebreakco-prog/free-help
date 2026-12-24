@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mengatur Anggaran dengan Penghasilan Tidak Tetap (Kerja Lepas, Musiman, dan Freelance)</title>
+<meta name="description" content="Jika bayaran Anda berubah setiap minggu atau bulan, tips anggaran biasa tidak cocok. Satu bulan bagus. Bulan berikutnya kosong. Panduan ini menunjukkan cara…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Mengatur Anggaran dengan Penghasilan Tidak Tetap (Kerja Lepas, Musiman, dan Freelance)">
+<meta property="og:description" content="Jika bayaran Anda berubah setiap minggu atau bulan, tips anggaran biasa tidak cocok. Satu bulan bagus. Bulan berikutnya kosong. Panduan ini menunjukkan cara…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<meta property="og:locale" content="id">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mengatur Anggaran dengan Penghasilan Tidak Tetap (Kerja Lepas, Musiman, dan Freelance)">
+<meta name="twitter:description" content="Jika bayaran Anda berubah setiap minggu atau bulan, tips anggaran biasa tidak cocok. Satu bulan bagus. Bulan berikutnya kosong. Panduan ini menunjukkan cara…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="mengatur-anggaran-dengan-penghasilan-tidak-tetap-kerja-lepas">Mengatur Anggaran dengan Penghasilan Tidak Tetap (Kerja Lepas, Musiman, dan Freelance)</h1>
+<p>Jika bayaran Anda berubah setiap minggu atau bulan, tips anggaran biasa tidak cocok. Satu bulan bagus. Bulan berikutnya kosong. Panduan ini menunjukkan cara sederhana untuk meratakan naik-turunnya.</p>
+<h2 id="1-temukan-angka-kebutuhan-pokok-anda">1. Temukan angka "kebutuhan pokok" Anda</h2>
+<p>Angka kebutuhan pokok adalah uang paling sedikit yang Anda perlukan untuk bertahan satu bulan.</p>
+<p>Tuliskan hanya kebutuhan penting:</p>
+<ul><li>☐ Sewa rumah atau cicilan KPR</li><li>☐ Listrik, gas, dan air</li><li>☐ Makanan (belanja dasar, bukan beli makanan jadi)</li><li>☐ Transportasi ke tempat kerja</li><li>☐ Ponsel</li><li>☐ Pembayaran minimum utang</li><li>☐ Asuransi yang wajib Anda miliki</li><li>☐ Penitipan anak</li><li>☐ Pajak yang harus Anda bayar (lihat bagian 5)</li></ul>
+<p>Jumlahkan semuanya. Inilah angka kebutuhan pokok Anda. Ini angka terpenting dalam panduan ini.</p>
+<h2 id="2-lihat-penghasilan-anda-sebelumnya">2. Lihat penghasilan Anda sebelumnya</h2>
+<p>Kumpulkan rekening koran atau catatan pembayaran Anda selama 6 sampai 12 bulan terakhir.</p>
+<ol><li>Tuliskan berapa uang yang masuk setiap bulan.</li><li>Temukan bulan <strong>terendah</strong> Anda.</li><li>Temukan bulan <strong>rata-rata</strong> Anda.</li></ol>
+<p>Rencanakan pengeluaran berdasarkan bulan terendah, bukan rata-rata. Dengan begitu, bulan yang bagus menjadi bonus, bukan jebakan.</p>
+<p>Jika Anda baru di pekerjaan ini, rencanakan dengan perkiraan rendah. Terkejut karena ternyata lebih banyak lebih baik daripada kekurangan.</p>
+<h2 id="3-bayar-diri-anda-gaji">3. Bayar diri Anda "gaji"</h2>
+<p>Inilah trik utama untuk penghasilan tidak tetap.</p>
+<ol><li>Buka rekening terpisah (atau "kantong" tabungan) khusus untuk penghasilan. Sebut saja <strong>rekening penampung</strong>.</li><li>Setiap pembayaran dari pekerjaan masuk ke rekening penampung terlebih dahulu.</li><li>Sebulan sekali, pindahkan jumlah tetap ke rekening sehari-hari Anda. Inilah "gaji" Anda.</li><li>Pada awalnya, tetapkan gaji mendekati angka kebutuhan pokok Anda.</li></ol>
+<p>Di bulan yang bagus, uang menumpuk di rekening penampung. Di bulan yang buruk, Anda tetap membayar diri sendiri dari yang sudah ditabung.</p>
+<p>Banyak aplikasi bank memungkinkan Anda membuat kantong atau sub-rekening gratis. Tanyakan ke bank Anda.</p>
+<h2 id="4-bangun-dana-cadangan-langkah-demi-langkah">4. Bangun dana cadangan, langkah demi langkah</h2>
+<p>Dana cadangan adalah uang yang menutupi bulan-bulan sepi.</p>
+<ul><li><strong>Langkah 1:</strong> Tabung satu bulan angka kebutuhan pokok Anda.</li><li><strong>Langkah 2:</strong> Tingkatkan hingga tiga bulan.</li><li><strong>Langkah 3:</strong> Jika pekerjaan Anda musiman, tabung cukup untuk menutupi seluruh musim sepi.</li></ul>
+<p>Jumlah kecil pun berarti. Menyisihkan persentase tetap dari setiap pembayaran, misalnya 10%, lebih mudah daripada jumlah tetap.</p>
+<h2 id="5-sisihkan-uang-pajak-segera">5. Sisihkan uang pajak segera</h2>
+<p>Jika Anda bekerja mandiri, pajak sering tidak dipotong dari bayaran Anda. Tagihan pajak yang besar bisa datang berbulan-bulan kemudian.</p>
+<ul><li>☐ Pindahkan sebagian dari setiap pembayaran ke kantong pajak terpisah.</li><li>☐ Periksa di kantor pajak negara Anda berapa yang harus disisihkan.</li><li>☐ Ketahui batas waktu pembayaran dan catat di kalender Anda.</li><li>☐ Simpan kuitansi biaya kerja. Sebagian bisa mengurangi pajak Anda.</li></ul>
+<p>Bantuan resmi:</p>
+<ul><li><strong>Inggris:</strong> GOV.UK "Working for yourself" (bekerja mandiri): <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> dan Self Assessment (pelaporan pajak mandiri): <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>AS:</strong> IRS Gig economy tax center (pusat pajak kerja lepas): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> dan Estimated taxes (pajak perkiraan): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<p>Catatan: layanan Inggris dan AS di panduan ini hanyalah contoh. Cari padanan resminya di negara Anda (kantor pajak nasional, layanan konsultasi pajak gratis, atau layanan nasihat keuangan pemerintah).</p>
+<h2 id="6-belanjakan-sesuai-urutan-prioritas">6. Belanjakan sesuai urutan prioritas</h2>
+<p>Saat uang masuk, bayar hal-hal dengan urutan ini:</p>
+<ol><li>Tempat tinggal</li><li>Listrik, gas, dan air</li><li>Makanan</li><li>Pajak dan denda pengadilan, jika ada</li><li>Transportasi ke tempat kerja</li><li>Utang lainnya</li><li>Semua yang lain</li></ol>
+<p>Di beberapa negara, tidak membayar tempat tinggal, energi, atau pajak berakibat lebih serius daripada tidak membayar tagihan lain.</p>
+<h2 id="7-rencanakan-biaya-besar-yang-sudah-diketahui">7. Rencanakan biaya besar yang sudah diketahui</h2>
+<p>Beberapa biaya datang setahun sekali. Biaya ini terasa berat jika Anda lupa.</p>
+<ul><li>☐ Pajak kendaraan, asuransi, dan perbaikan mobil</li><li>☐ Penggantian ponsel atau laptop (alat kerja Anda)</li><li>☐ Ulang tahun dan liburan</li><li>☐ Biaya sekolah</li><li>☐ Langganan atau lisensi tahunan</li></ul>
+<p>Jumlahkan total setahun. Bagi dengan 12. Tabung jumlah itu setiap bulan.</p>
+<h2 id="8-ratakan-penghasilannya-sendiri">8. Ratakan penghasilannya sendiri</h2>
+<ul><li>Mintalah klien tetap membayar biaya bulanan tetap (retainer), bukan per pekerjaan.</li><li>Kirim tagihan tepat waktu dan tindak lanjuti dengan sopan.</li><li>Sepakati syarat pembayaran yang jelas secara tertulis sebelum mulai.</li><li>Di bulan sepi, cari pekerjaan tambahan jangka pendek di daerah Anda.</li><li>Periksa apakah Anda bisa mendapat bantuan di antara pekerjaan. Beberapa negara memberikan tunjangan bagi pekerja atau keringanan pajak untuk penghasilan rendah atau tidak menentu.</li></ul>
+<h2 id="9-rutinitas-bulanan-sederhana-20-menit">9. Rutinitas bulanan sederhana (20 menit)</h2>
+<ul><li>☐ Jumlahkan uang yang masuk bulan ini.</li><li>☐ Pindahkan gaji Anda ke rekening sehari-hari.</li><li>☐ Pindahkan bagian pajak ke kantong pajak.</li><li>☐ Tambahkan kelebihan uang ke dana cadangan.</li><li>☐ Periksa tagihan yang akan datang bulan depan.</li><li>☐ Perbarui daftar siapa yang masih berutang kepada Anda.</li></ul>
+<h2 id="10-jika-anda-sudah-menunggak">10. Jika Anda sudah menunggak</h2>
+<ul><li>Hubungi orang yang Anda utangi sedini mungkin. Mintalah rencana cicilan.</li><li>Dapatkan nasihat utang gratis. Kerahasiaannya terjaga.</li><li><strong>Inggris:</strong> StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> dan bantuan anggaran Citizens Advice: <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>Australia:</strong> alat anggaran Moneysmart: <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>AS:</strong> Telepon atau kirim SMS ke <strong>211</strong> atau kunjungi <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> untuk bantuan setempat.</li><li>Hindari pinjaman gaji (payday loan) dan tawaran "uang cepat". Biayanya biasanya sangat tinggi.</li></ul>
+<h2 id="daftar-periksa-singkat">Daftar periksa singkat</h2>
+<ul><li>☐ Hitung angka kebutuhan pokok Anda</li><li>☐ Temukan bulan dengan penghasilan terendah</li><li>☐ Buka rekening penampung dan bayar diri Anda gaji</li><li>☐ Mulai dana cadangan, meski kecil</li><li>☐ Sisihkan uang pajak dari setiap pembayaran</li><li>☐ Lakukan rutinitas bulanan 20 menit</li></ul>
+<h2 id="sumber">Sumber</h2>
+<ul><li>GOV.UK, Working for yourself: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK, Self Assessment tax returns: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS, Gig economy tax center (AS): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS, Estimated taxes (AS): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (Inggris): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice, Budgeting (Inggris): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart, Budgeting (Australia): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way, AS): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Bebas dibagikan (CC0). Dibuat oleh AI (Claude) atas arahan Mick Paja. Informasi umum, bukan nasihat profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

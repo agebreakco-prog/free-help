@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hacer un presupuesto con ingresos irregulares (trabajo por encargo, de temporada o autónomo)</title>
+<meta name="description" content="Cuando lo que cobra cambia cada semana o cada mes, los consejos normales de presupuesto no sirven. Un mes va bien. El mes siguiente no entra nada. Esta guía…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Hacer un presupuesto con ingresos irregulares (trabajo por encargo, de temporada o autónomo)">
+<meta property="og:description" content="Cuando lo que cobra cambia cada semana o cada mes, los consejos normales de presupuesto no sirven. Un mes va bien. El mes siguiente no entra nada. Esta guía…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hacer un presupuesto con ingresos irregulares (trabajo por encargo, de temporada o autónomo)">
+<meta name="twitter:description" content="Cuando lo que cobra cambia cada semana o cada mes, los consejos normales de presupuesto no sirven. Un mes va bien. El mes siguiente no entra nada. Esta guía…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="hacer-un-presupuesto-con-ingresos-irregulares-trabajo-por-en">Hacer un presupuesto con ingresos irregulares (trabajo por encargo, de temporada o autónomo)</h1>
+<p>Cuando lo que cobra cambia cada semana o cada mes, los consejos normales de presupuesto no sirven. Un mes va bien. El mes siguiente no entra nada. Esta guía muestra una forma sencilla de suavizar los altibajos.</p>
+<h2 id="1-calcule-su-cifra-m-nima">1. Calcule su cifra "mínima"</h2>
+<p>Su cifra mínima es el dinero más pequeño que necesita para pasar un mes.</p>
+<p>Apunte solo lo esencial:</p>
+<ul><li>☐ Alquiler o hipoteca</li><li>☐ Energía y agua</li><li>☐ Comida (compra básica, no comida para llevar)</li><li>☐ Transporte al trabajo</li><li>☐ Teléfono</li><li>☐ Pagos mínimos de deudas</li><li>☐ Seguros obligatorios</li><li>☐ Cuidado de los niños</li><li>☐ Impuestos que tendrá que pagar (vea la sección 5)</li></ul>
+<p>Súmelo todo. Esta es su cifra mínima. Es la cifra más importante de esta guía.</p>
+<h2 id="2-mire-sus-ingresos-pasados">2. Mire sus ingresos pasados</h2>
+<p>Reúna sus extractos bancarios o registros de pagos de los últimos 6 a 12 meses.</p>
+<ol><li>Apunte cuánto entró cada mes.</li><li>Busque su mes <strong>más bajo</strong>.</li><li>Busque su mes <strong>medio</strong>.</li></ol>
+<p>Planifique sus gastos según el mes más bajo, no según la media. Así los meses buenos se convierten en un extra, no en una trampa.</p>
+<p>Si es nuevo en este trabajo, planifique con un cálculo bajo. Es mejor llevarse una sorpresa agradable que quedarse corto.</p>
+<h2 id="3-p-guese-un-sueldo">3. Páguese un "sueldo"</h2>
+<p>Este es el truco clave para los ingresos irregulares.</p>
+<ol><li>Abra una cuenta aparte (o un "apartado" de ahorro) solo para los ingresos. Llámela su <strong>cuenta de reserva</strong>.</li><li>Cada pago del trabajo va primero a la cuenta de reserva.</li><li>Una vez al mes, pase una cantidad fija a su cuenta del día a día. Este es su "sueldo".</li><li>Al principio, ponga el sueldo cerca de su cifra mínima.</li></ol>
+<p>En los meses buenos, el dinero se acumula en la cuenta de reserva. En los meses malos, sigue pagándose con lo ahorrado.</p>
+<p>Muchas apps de bancos permiten crear apartados o subcuentas gratis. Pregunte a su banco.</p>
+<h2 id="4-cree-un-colch-n-paso-a-paso">4. Cree un colchón, paso a paso</h2>
+<p>Su colchón es el dinero que cubre los meses flojos.</p>
+<ul><li><strong>Paso 1:</strong> Ahorre un mes de su cifra mínima.</li><li><strong>Paso 2:</strong> Llegue a tres meses.</li><li><strong>Paso 3:</strong> Si su trabajo es de temporada, ahorre lo suficiente para cubrir toda la temporada baja.</li></ul>
+<p>Hasta las cantidades pequeñas cuentan. Pasar un porcentaje fijo de cada pago, como el 10%, es más fácil que una suma fija.</p>
+<h2 id="5-aparte-el-dinero-de-los-impuestos-enseguida">5. Aparte el dinero de los impuestos enseguida</h2>
+<p>Si trabaja por cuenta propia, a menudo no le quitan los impuestos de lo que cobra. Una factura grande de impuestos puede llegar meses después.</p>
+<ul><li>☐ Pase una parte de cada pago a un apartado separado para impuestos.</li><li>☐ Consulte en la oficina de impuestos de su país cuánto debe apartar.</li><li>☐ Conozca sus fechas límite de pago y póngalas en su calendario.</li><li>☐ Guarde los recibos de los gastos del trabajo. Algunos pueden reducir sus impuestos.</li></ul>
+<p>Ayuda oficial:</p>
+<ul><li><strong>Reino Unido:</strong> GOV.UK "Working for yourself" (trabajar por cuenta propia): <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> y Self Assessment (declaración de la renta): <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>EE. UU.:</strong> IRS Gig economy tax center (impuestos del trabajo por encargo): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> y Estimated taxes (impuestos estimados): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<p>Nota: los servicios del Reino Unido y EE. UU. de esta guía son ejemplos. Busque el equivalente oficial en su país (la agencia tributaria, la información oficial para trabajadores autónomos, un servicio gratuito de asesoría sobre deudas).</p>
+<h2 id="6-gaste-por-orden-de-prioridad">6. Gaste por orden de prioridad</h2>
+<p>Cuando entre dinero, pague las cosas en este orden:</p>
+<ol><li>Vivienda</li><li>Energía y agua</li><li>Comida</li><li>Impuestos y cualquier multa judicial</li><li>Transporte al trabajo</li><li>Otras deudas</li><li>Todo lo demás</li></ol>
+<p>En algunos países, dejar de pagar la vivienda, la energía o los impuestos tiene consecuencias más graves que dejar de pagar otras facturas.</p>
+<h2 id="7-prep-rese-para-los-gastos-grandes-que-ya-conoce">7. Prepárese para los gastos grandes que ya conoce</h2>
+<p>Algunos gastos llegan una vez al año. Duelen cuando se olvidan.</p>
+<ul><li>☐ Impuesto del coche, seguro y reparaciones</li><li>☐ Cambiar el teléfono o el portátil (sus herramientas de trabajo)</li><li>☐ Cumpleaños y vacaciones</li><li>☐ Gastos escolares</li><li>☐ Suscripciones o licencias anuales</li></ul>
+<p>Sume el total del año. Divídalo entre 12. Ahorre esa cantidad cada mes.</p>
+<h2 id="8-suavice-los-propios-ingresos">8. Suavice los propios ingresos</h2>
+<ul><li>Pida a sus clientes habituales una cuota mensual fija en lugar de trabajos sueltos.</li><li>Envíe las facturas a tiempo y haga un seguimiento con educación.</li><li>Acuerde por escrito unas condiciones de pago claras antes de empezar.</li><li>En los meses flojos, busque trabajos extra cortos en su zona.</li><li>Compruebe si puede recibir ayuda entre trabajos. Algunos países ofrecen prestaciones para personas que trabajan o créditos fiscales para ingresos bajos o irregulares.</li></ul>
+<h2 id="9-una-rutina-mensual-sencilla-20-minutos">9. Una rutina mensual sencilla (20 minutos)</h2>
+<ul><li>☐ Sume lo que entró este mes.</li><li>☐ Pase su sueldo a su cuenta del día a día.</li><li>☐ Pase su parte de impuestos al apartado de impuestos.</li><li>☐ Añada lo que sobre al colchón.</li><li>☐ Revise las facturas que llegan el mes que viene.</li><li>☐ Actualice su lista de quién le debe todavía dinero.</li></ul>
+<h2 id="10-si-ya-va-con-retraso">10. Si ya va con retraso</h2>
+<ul><li>Contacte pronto con las personas a las que debe. Pida un plan de pagos.</li><li>Busque asesoría gratuita sobre deudas. Es confidencial.</li><li><strong>Reino Unido:</strong> StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> y la ayuda para presupuestos de Citizens Advice: <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>Australia:</strong> herramientas de presupuesto de Moneysmart: <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>EE. UU.:</strong> Llame o envíe un SMS al <strong>211</strong> o visite <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> para ayuda local.</li><li>Evite los préstamos rápidos (payday loans) y las ofertas de "dinero rápido". Los costes suelen ser muy altos.</li></ul>
+<h2 id="lista-r-pida">Lista rápida</h2>
+<ul><li>☐ Calcule su cifra mínima</li><li>☐ Busque su mes de ingresos más bajo</li><li>☐ Abra una cuenta de reserva y páguese un sueldo</li><li>☐ Empiece un colchón, aunque sea pequeño</li><li>☐ Aparte dinero para impuestos de cada pago</li><li>☐ Haga la rutina mensual de 20 minutos</li></ul>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li>GOV.UK, Working for yourself: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK, Self Assessment tax returns: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS, Gig economy tax center (EE. UU.): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS, Estimated taxes (EE. UU.): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (Reino Unido): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice, Budgeting (Reino Unido): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart, Budgeting (Australia): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way, EE. UU.): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mengganti Kartu Identitas yang Hilang, dan Mendapat Kartu Identitas Tanpa Alamat Tetap</title>
+<meta name="description" content="Kehilangan kartu identitas bisa terasa seperti kehilangan akses ke segalanya. Anda mungkin memerlukannya untuk pekerjaan, rekening bank, tunjangan, tempat…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Mengganti Kartu Identitas yang Hilang, dan Mendapat Kartu Identitas Tanpa Alamat Tetap">
+<meta property="og:description" content="Kehilangan kartu identitas bisa terasa seperti kehilangan akses ke segalanya. Anda mungkin memerlukannya untuk pekerjaan, rekening bank, tunjangan, tempat…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<meta property="og:locale" content="id">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mengganti Kartu Identitas yang Hilang, dan Mendapat Kartu Identitas Tanpa Alamat Tetap">
+<meta name="twitter:description" content="Kehilangan kartu identitas bisa terasa seperti kehilangan akses ke segalanya. Anda mungkin memerlukannya untuk pekerjaan, rekening bank, tunjangan, tempat…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="mengganti-kartu-identitas-yang-hilang-dan-mendapat-kartu-ide">Mengganti Kartu Identitas yang Hilang, dan Mendapat Kartu Identitas Tanpa Alamat Tetap</h1>
+<p>Kehilangan kartu identitas bisa terasa seperti kehilangan akses ke segalanya. Anda mungkin memerlukannya untuk pekerjaan, rekening bank, tunjangan, tempat tinggal, atau dokter. Kabar baiknya: hampir selalu ada jalan untuk mendapatkannya kembali. Prosesnya bisa memakan waktu, jadi mulailah lebih awal.</p>
+<p>Aturan berbeda di setiap negara, dan sering kali di setiap negara bagian atau daerah. Panduan ini memberikan langkah-langkah umum dan mengarahkan Anda ke sumber resmi. Panduan ini tidak dapat menjanjikan hasil apa pun.</p>
+<h2 id="1-jika-kartu-identitas-anda-dicuri-bertindaklah-cepat">1. Jika kartu identitas Anda dicuri, bertindaklah cepat</h2>
+<ul><li>☐ Laporkan paspor atau kartu identitas yang dicuri ke kantor yang menerbitkannya. Ini mencegah orang lain memakainya.</li><li>☐ Laporkan pencurian ke polisi jika negara Anda mengharuskannya. Mintalah nomor laporan.</li><li>☐ Beri tahu bank Anda jika kartu bank juga ikut diambil.</li><li>☐ Waspadai telepon atau pesan penipuan yang memakai data Anda.</li></ul>
+<p>Jika seseorang telah memakai identitas Anda, lihat panduan kami "After a scam or identity theft" (Setelah penipuan atau pencurian identitas).</p>
+<h2 id="2-tentukan-dokumen-mana-yang-diganti-lebih-dulu">2. Tentukan dokumen mana yang diganti lebih dulu</h2>
+<p>Sebagian dokumen membantu Anda mendapatkan dokumen lain. Urutan yang umum adalah:</p>
+<ol><li><strong>Akta kelahiran</strong> (atau catatan pencatatan sipil di negara Anda). Sering menjadi dokumen "awal".</li><li><strong>Kartu identitas nasional, kartu identitas negara bagian, atau SIM.</strong></li><li><strong>Paspor.</strong></li><li><strong>Nomor jaminan sosial, pajak, atau kartu kesehatan.</strong></li></ol>
+<p>Tanyakan ke kantornya: "Dokumen apa saja yang Anda terima untuk membuktikan siapa saya?" Tuliskan jawabannya.</p>
+<h2 id="3-kumpulkan-apa-pun-yang-membuktikan-siapa-anda">3. Kumpulkan apa pun yang membuktikan siapa Anda</h2>
+<p>Dokumen lama atau yang sudah kedaluwarsa pun bisa membantu. Carilah:</p>
+<ul><li>☐ Paspor atau kartu identitas yang sudah kedaluwarsa</li><li>☐ Salinan atau foto kartu identitas lama Anda (periksa ponsel dan email Anda)</li><li>☐ Akta kelahiran atau surat baptis</li><li>☐ Surat dari kantor pemerintah, sekolah, dokter, atau bank</li><li>☐ Slip gaji, formulir pajak, atau surat tunjangan</li><li>☐ Kartu pelajar, kartu tanda pegawai, atau kartu asuransi kesehatan</li><li>☐ Seseorang yang mengenal Anda dan bisa menandatangani sebagai saksi, jika diperbolehkan</li></ul>
+<h2 id="4-tempat-resmi-untuk-memulai">4. Tempat resmi untuk memulai</h2>
+<p><strong>Amerika Serikat</strong></p>
+<ul><li>USAGov menjelaskan cara mengganti kartu identitas yang hilang atau dicuri. Termasuk kartu identitas negara bagian, kartu Social Security, akta kelahiran, dan paspor: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>Salinan akta kelahiran didapat dari kantor catatan sipil (vital records office) di negara bagian tempat Anda lahir: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>Kartu Social Security: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>Paspor hilang atau dicuri: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>SIM dan kartu identitas negara bagian didapat dari <strong>kantor kendaraan bermotor negara bagian</strong> Anda.</li></ul>
+<p><strong>Britania Raya (Inggris)</strong></p>
+<ul><li>Batalkan paspor yang hilang atau dicuri: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>Ganti SIM yang hilang: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>Pesan salinan akta kelahiran: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<p><strong>Uni Eropa</strong></p>
+<ul><li>Your Europe menjelaskan dokumen perjalanan bagi warga Uni Eropa: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Jika Anda kehilangan paspor di luar Uni Eropa dan negara Anda tidak punya kedutaan di sana, kedutaan negara Uni Eropa lain dapat membantu: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<p><strong>Negara lain</strong></p>
+<ul><li>Cari situs web resmi pemerintah Anda. Carilah "ganti kartu identitas hilang" atau "catatan sipil".</li><li>Periksa alamat web dengan teliti. Hindari situs "pembantu" berbayar yang menarik biaya tambahan.</li></ul>
+<p><strong>Di luar negeri atau seorang pengungsi?</strong></p>
+<ul><li>Hubungi kedutaan atau konsulat negara Anda.</li><li>Pengungsi dan pencari suaka dapat menemukan bantuan per negara di UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<p>Catatan: layanan AS, Inggris, dan Uni Eropa di panduan ini hanyalah contoh. Cari padanan resminya di negara Anda (kantor catatan sipil, kantor kependudukan, atau kantor imigrasi).</p>
+<h2 id="5-mendapat-kartu-identitas-tanpa-alamat-tetap">5. Mendapat kartu identitas tanpa alamat tetap</h2>
+<p>Banyak formulir kartu identitas meminta alamat. Jika Anda tunawisma, menumpang dari rumah ke rumah, atau tinggal di tempat penampungan, ini hambatan nyata. Pilihan-pilihan ini layak ditanyakan:</p>
+<ul><li><strong>Gunakan alamat titipan (care-of).</strong> Sebagian tempat penampungan, pusat layanan siang, lembaga amal, atau pusat nasihat membolehkan Anda menerima surat di sana. Tanyakan dulu.</li><li><strong>Minta bantuan pendamping.</strong> Pekerja sosial, petugas perumahan, dan staf lembaga amal sering tahu aturan setempat. Mereka mungkin bisa menulis surat yang menyatakan siapa Anda atau di mana Anda tinggal.</li><li><strong>Tanyakan tentang pembebasan biaya.</strong> Sebagian tempat mengurangi atau membebaskan biaya kartu identitas bagi tunawisma atau orang berpenghasilan rendah. Tanyakan langsung ke kantornya.</li><li><strong>Tanyakan ke kantor apa yang mereka terima.</strong> Sebagian menerima surat dari tempat penampungan atau layanan pendampingan sebagai pengganti tagihan listrik atau air.</li><li><strong>Simpan salinan dengan aman.</strong> Setelah Anda punya dokumen, fotolah. Simpan di email atau akun cloud yang aman.</li></ul>
+<p>Di Britania Raya, lembaga amal untuk tunawisma seperti Crisis (<a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a>) dan Shelter di Inggris (England) (<a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a>) memberikan nasihat gratis. Di AS, telepon atau kirim SMS ke <strong>211</strong> atau kunjungi <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> untuk menemukan layanan setempat.</p>
+<h2 id="6-anda-sering-bisa-mendapat-bantuan-tanpa-kartu-identitas">6. Anda sering bisa mendapat bantuan tanpa kartu identitas</h2>
+<p>Jangan menunggu kartu identitas sebelum meminta bantuan. Misalnya:</p>
+<ul><li>Di Inggris (England), NHS menyatakan Anda tidak perlu kartu identitas, bukti alamat, atau bukti status imigrasi untuk mendaftar di praktik dokter umum (GP): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Banyak bank makanan, tempat penampungan, dan layanan nasihat akan membantu Anda dulu dan mengurus dokumen belakangan.</li></ul>
+<h2 id="7-tips-yang-menghemat-waktu">7. Tips yang menghemat waktu</h2>
+<ul><li>☐ Simpan satu map (kertas atau digital) untuk setiap surat dan kuitansi.</li><li>☐ Catat tanggal, nama, dan nomor referensi setiap panggilan telepon.</li><li>☐ Mintalah segala sesuatu secara tertulis.</li><li>☐ Bawa salinan, bukan satu-satunya dokumen asli Anda, kecuali dokumen asli diwajibkan.</li><li>☐ Bersikaplah sopan tetapi gigih. Mintalah berbicara dengan atasan jika Anda buntu.</li></ul>
+<h2 id="daftar-periksa-singkat">Daftar periksa singkat</h2>
+<ul><li>☐ Laporkan dokumen yang dicuri</li><li>☐ Temukan dokumen "awal" Anda (sering berupa catatan kelahiran)</li><li>☐ Kumpulkan dokumen apa pun yang membuktikan siapa Anda</li><li>☐ Gunakan hanya situs web resmi pemerintah</li><li>☐ Tanyakan tentang alamat titipan dan pembebasan biaya</li><li>☐ Dapatkan bantuan sekarang, bahkan sebelum kartu identitas Anda jadi</li></ul>
+<h2 id="sumber">Sumber</h2>
+<ul><li>USAGov, How to replace lost or stolen ID cards: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Birth certificates: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Social Security card: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Lost or stolen passports: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Cancel a lost or stolen passport: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Replace a driving licence: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Order a birth certificate: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Travel documents for EU nationals: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Consular protection outside the EU: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Register with a GP surgery (England): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (Inggris): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (England): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (United Way, AS): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Bebas dibagikan (CC0). Dibuat oleh AI (Claude) atas arahan Mick Paja. Informasi umum, bukan nasihat profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

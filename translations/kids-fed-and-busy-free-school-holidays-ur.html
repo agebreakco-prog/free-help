@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اسکول کی چھٹیوں میں بچوں کو مفت کھانا کھلانا اور مصروف رکھنا</title>
+<meta name="description" content="اسکول کی چھٹیاں خاندانوں کے لیے سال کا سب سے مہنگا وقت ہو سکتی ہیں۔ اسکول کا کھانا نہیں ملتا، اور بچے کچھ نہ کچھ کرنا چاہتے ہیں۔ یہ گائیڈ مفت کھانے کی اسکیموں،…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ur.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="اسکول کی چھٹیوں میں بچوں کو مفت کھانا کھلانا اور مصروف رکھنا">
+<meta property="og:description" content="اسکول کی چھٹیاں خاندانوں کے لیے سال کا سب سے مہنگا وقت ہو سکتی ہیں۔ اسکول کا کھانا نہیں ملتا، اور بچے کچھ نہ کچھ کرنا چاہتے ہیں۔ یہ گائیڈ مفت کھانے کی اسکیموں،…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ur.html">
+<meta property="og:locale" content="ur">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="اسکول کی چھٹیوں میں بچوں کو مفت کھانا کھلانا اور مصروف رکھنا">
+<meta name="twitter:description" content="اسکول کی چھٹیاں خاندانوں کے لیے سال کا سب سے مہنگا وقت ہو سکتی ہیں۔ اسکول کا کھانا نہیں ملتا، اور بچے کچھ نہ کچھ کرنا چاہتے ہیں۔ یہ گائیڈ مفت کھانے کی اسکیموں،…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/kids-fed-and-busy-free-school-holidays.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/kids-fed-and-busy-free-school-holidays-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/kids-fed-and-busy-free-school-holidays.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">اسکول کی چھٹیوں میں بچوں کو مفت کھانا کھلانا اور مصروف رکھنا</h1>
+<p>اسکول کی چھٹیاں خاندانوں کے لیے سال کا سب سے مہنگا وقت ہو سکتی ہیں۔ اسکول کا کھانا نہیں ملتا، اور بچے کچھ نہ کچھ کرنا چاہتے ہیں۔ یہ گائیڈ مفت کھانے کی اسکیموں، مفت سرگرمیوں اور ایسے آسان خیالات کے بارے میں ہے جن پر کچھ خرچ نہیں ہوتا۔</p>
+<p>اسکیمیں ملک کے لحاظ سے، بلکہ شہر کے لحاظ سے بھی بدلتی ہیں۔ ہمیشہ اپنی مقامی کونسل، اسکول ڈسٹرکٹ یا شہر کے دفتر سے معلوم کریں کہ آپ کے قریب کیا چل رہا ہے۔</p>
+<h2 id="1">1. چھٹیوں میں مفت کھانے کی اسکیمیں</h2>
+<p><strong>انگلینڈ: Holiday Activities and Food programme (HAF) (چھٹیوں کی سرگرمیوں اور کھانے کا پروگرام)</strong></p>
+<ul><li>HAF صحت مند کھانے کے ساتھ مفت چھٹیوں کے کلب فراہم کرتا ہے۔ اس کا خرچ حکومت دیتی ہے اور اسے مقامی کونسلیں چلاتی ہیں۔</li><li>یہ صرف انگلینڈ کے لیے ہے۔ فنڈنگ کی رہنمائی 2026 سے 2027 اور 2027 سے 2028 کے لیے شائع ہو چکی ہے۔</li><li>یہ بنیادی طور پر اسکول جانے کی عمر کے ان بچوں کے لیے ہے جنہیں سرکاری امداد کی بنیاد پر مفت اسکول کھانا ملتا ہے۔ ستمبر 2026 سے زیادہ خاندانوں کو مفت اسکول کھانا ملے گا، لیکن HAF کم آمدنی والے گروپ کے لیے ہی رہے گا، اس لیے مفت اسکول کھانا لینے والا ہر بچہ HAF حاصل نہیں کر سکتا۔ تفصیلات کونسلیں طے کرتی ہیں، اس لیے اپنی کونسل کی ویب سائٹ دیکھیں۔</li><li>سرکاری صفحہ: <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>اپنی کونسل تلاش کریں: <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li></ul>
+<p><strong>امریکہ: Summer Food Service Program اور Summer EBT</strong></p>
+<ul><li><strong>Summer Food Service Program (جسے SUN Meals بھی کہتے ہیں):</strong> 18 سال اور اس سے کم عمر بچوں کے لیے گرمیوں میں مفت کھانا اور اسنیکس۔ کھانا اہل علاقوں میں اسکولوں، پارکوں اور دوسری مقامی جگہوں پر دیا جاتا ہے۔ کچھ دیہی علاقوں میں کھانا لے جانے یا گھر پہنچانے کی سہولت ہے۔ صفحے پر جگہ تلاش کرنے کے ٹول کا لنک ہے: <a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li><strong>Summer EBT (جسے SUN Bucks بھی کہتے ہیں):</strong> گرمیوں کے لیے اسکول جانے کی عمر کے ہر اہل بچے کے لیے $120 کی راشن امداد۔ ہر ریاست اس میں شامل نہیں۔ اگر خاندان کو SNAP، TANF یا اسی طرح کی امداد ملتی ہے تو بہت سے بچے خود بخود درج ہو جاتے ہیں۔ دوسرے اپنی ریاست میں درخواست دے سکتے ہیں۔ USDA کے صفحے پر اپنی ریاست دیکھیں: <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>آپ <strong>211</strong> پر کال یا ٹیکسٹ بھی کر سکتے ہیں، یا <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> دیکھیں</li></ul>
+<p><strong>دوسرے ممالک</strong></p>
+<ul><li>اپنے بچے کے اسکول، مقامی کونسل یا شہر کے دفتر سے چھٹیوں کے کھانے یا کلبوں کے بارے میں پوچھیں۔</li><li>معلوم کریں کہ کیا آپ کے بچے تعلیمی دنوں میں مفت اسکول کھانے کے اہل ہیں۔ اس سے چھٹیوں کی مدد کا راستہ کھل سکتا ہے۔ <strong>انگلینڈ:</strong> <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a> (اسکاٹ لینڈ، ویلز اور شمالی آئرلینڈ کے اپنے طریقہ کار ہیں۔)</li><li>فوڈ بینک اور پینٹریاں بھی مدد کر سکتی ہیں۔ ہماری گائیڈ "Using a food bank or food pantry for the first time" (پہلی بار فوڈ بینک یا فوڈ پینٹری استعمال کرنا) دیکھیں۔</li></ul>
+<p>نوٹ: اس حصے میں دی گئی برطانوی اور امریکی اسکیمیں صرف مثالیں ہیں۔ اپنے ملک میں ان کا سرکاری متبادل تلاش کریں (اسکول کھانے کا پروگرام، بلدیہ کی سماجی خدمات، یا مقامی چھٹیوں کے کلب)۔</p>
+<h2 id="2">2. گھر پر سستا اور پیٹ بھرنے والا کھانا</h2>
+<ul><li>☐ خریداری سے پہلے ہفتے بھر کے آسان کھانوں کی منصوبہ بندی کریں۔</li><li>☐ پاستا ساس، سوپ یا لوبیے کا مصالحے دار سالن (chilli) زیادہ مقدار میں پکائیں۔ حصے بنا کر فریز کر دیں۔</li><li>☐ آسان اسنیکس رکھیں: کیلے، گاجریں، پاپ کارن کے دانے، جئی (اوٹس)۔</li><li>☐ بچوں کو کھانا پکانے میں مدد کرنے دیں۔ اس سے وہ مصروف رہتے ہیں اور ہنر سیکھتے ہیں۔</li><li>☐ باہر جانے والے دنوں میں کھانا خریدنے کے بجائے پکنک کا کھانا ساتھ لے جائیں۔</li><li>☐ چرچوں، مسجدوں، مندروں اور کمیونٹی سینٹرز میں چھٹیوں کے لنچ کلبوں کے بارے میں پوچھیں۔</li></ul>
+<h2 id="3">3. مفت سرگرمیاں: گھر سے باہر</h2>
+<ul><li><strong>لائبریریاں۔</strong> زیادہ تر کی رکنیت مفت ہے۔ بہت سی لائبریریاں چھٹیوں کی سرگرمیاں، دستکاری اور کہانی سنانے کے سیشن رکھتی ہیں۔ برطانیہ میں بہت سی لائبریریاں بچوں کے لیے پڑھنے کے چیلنج کرتی ہیں، جیسے Summer Reading Challenge: <a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li><strong>پارک اور کھیل کے میدان۔</strong> مفت ہیں، اور بہت سے پارکوں میں گرمیوں میں مفت تقریبات ہوتی ہیں۔</li><li><strong>عجائب گھر اور آرٹ گیلریاں۔</strong> بہت سے قومی عجائب گھر مفت ہیں۔ خاندانی ٹریل اور سرگرمی پیک تلاش کریں۔</li><li><strong>قدرت میں سیر۔</strong> ایک "ڈھونڈو فہرست" بنائیں: ایک پرندہ، ایک سرخ پتا، ایک گھونگا، جانور کی شکل کا ایک بادل۔</li><li><strong>کمیونٹی اور یوتھ سینٹرز۔</strong> مفت کھیلوں کے سیشن، چھٹیوں کے کلب اور نوجوانوں کے گروپس کے بارے میں پوچھیں۔</li><li><strong>مقامی تقریبات۔</strong> مفت تفریحی دنوں کے لیے اپنی کونسل کی ویب سائٹ اور کمیونٹی نوٹس بورڈ دیکھیں۔</li></ul>
+<p>باہر جانے والے دنوں کے لیے حفاظتی چیک لسٹ:</p>
+<ul><li>☐ اگر کوئی کھو جائے تو ملنے کی ایک جگہ طے کر لیں۔</li><li>☐ چھوٹے بچوں کی جیب میں ایک کارڈ پر اپنا فون نمبر لکھ کر رکھیں۔</li><li>☐ موسم کے مطابق پانی، سن کریم یا گرم کپڑے ساتھ لیں۔</li></ul>
+<h2 id="4">4. مفت سرگرمیاں: گھر پر</h2>
+<p>بغیر خرچ کے خیالات:</p>
+<ul><li>☐ کمبلوں اور کرسیوں سے ایک خیمہ (ڈین) بنائیں۔</li><li>☐ خاندانی ٹیلنٹ شو یا کوئز کریں۔</li><li>☐ ڈبوں اور نلکیوں سے "کباڑ کا ماڈل" بنائیں۔</li><li>☐ ایک کپ میں پھلوں، لوبیے یا دال کے بیج اگائیں۔</li><li>☐ ہر روز کتابوں، ڈرائنگ یا بورڈ گیمز کے ساتھ "بغیر اسکرین کا ایک گھنٹہ" رکھیں۔</li></ul>
+<p>آن لائن مفت سیکھنا:</p>
+<ul><li><strong>Scratch</strong> پر بچے مفت میں اپنی گیمز اور اینیمیشن بنا سکتے ہیں: <a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li><strong>BBC Bitesize</strong> پر برطانیہ کی اسکول عمروں کے لیے مفت تعلیمی گیمز اور ویڈیوز ہیں: <a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li><strong>NASA Learning Resources</strong> پر خلا اور سائنس کی مفت سرگرمیاں ہیں: <a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li></ul>
+<p>اسکرین کا وقت متوازن رکھیں۔ یقینی بنائیں کہ ایپس اور سائٹس آپ کے بچے کی عمر کے لیے مناسب ہیں۔</p>
+<h2 id="5">5. دوسرے والدین کے ساتھ بوجھ بانٹیں</h2>
+<ul><li>☐ باری باری ایک صبح کے لیے ایک دوسرے کے بچوں کو سنبھالیں۔</li><li>☐ پارک کا گروپ ٹرپ بنائیں اور اسنیکس بانٹیں۔</li><li>☐ نئے خریدنے کے بجائے کھلونے، کتابیں اور گیمز آپس میں بدلیں۔</li><li>☐ مفت تقریبات کی خبر کے لیے والدین کے کسی مقامی آن لائن گروپ میں شامل ہوں۔</li></ul>
+<h2 id="6">6. چھٹیوں کے ایک ہفتے کا آسان منصوبہ</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">دن</th><th scope="col">صبح</th><th scope="col">دوپہر</th></tr></thead><tbody><tr><td>پیر</td><td>لائبریری جانا</td><td>گھر پر خیمہ بنانا</td></tr><tr><td>منگل</td><td>چھٹیوں کا کلب یا مفت کھانے کی اسکیم</td><td>پارک میں پکنک</td></tr><tr><td>بدھ</td><td>مل کر بیکنگ</td><td>Scratch یا ڈرائنگ</td></tr><tr><td>جمعرات</td><td>ڈھونڈو فہرست کے ساتھ قدرت میں سیر</td><td>خاندانی کوئز</td></tr><tr><td>جمعہ</td><td>مفت عجائب گھر</td><td>گھر پر فلم</td></tr></tbody></table></div>
+<p>اسے اپنے بچوں کی عمر اور مقامی آپشنز کے مطابق بدل لیں۔</p>
+<h2 id="7">7. اپنا بھی خیال رکھیں</h2>
+<p>چھٹیاں تھکا دینے والی ہو سکتی ہیں، خاص طور پر تنگ بجٹ میں۔ اگر ہر دن دلچسپ نہ ہو تو کوئی بات نہیں۔ بچے اکثر سادہ چیزیں ہی سب سے زیادہ یاد رکھتے ہیں۔</p>
+<p>اگر آپ کو بچوں کو کھانا کھلانے میں مشکل ہو رہی ہے یا آپ بہت زیادہ دباؤ محسوس کر رہے ہیں تو جلدی مدد مانگیں۔ اسکول، کسی سوشل ورکر یا مفت ہیلپ لائن سے بات کریں۔ ہیلپ لائن <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> پر تلاش کریں۔ بچے Child Helpline International کے ذریعے اپنی مفت ہیلپ لائن خود تلاش کر سکتے ہیں: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></p>
+<h2 id="">فوری چیک لسٹ</h2>
+<ul><li>☐ چھٹیوں کے کھانے کی اسکیمیں دیکھیں (انگلینڈ میں HAF، امریکہ میں گرمیوں کا کھانا اور Summer EBT)</li><li>☐ اپنے اسکول اور کونسل سے پوچھیں کہ مقامی طور پر کیا چل رہا ہے</li><li>☐ آسان، زیادہ مقدار میں پکنے والے کھانوں اور پکنک کی منصوبہ بندی کریں</li><li>☐ لائبریری اور مفت عجائب گھر جائیں</li><li>☐ مفت سرگرمیوں کے ساتھ ہفتہ وار منصوبہ بنائیں</li><li>☐ بچوں کی دیکھ بھال دوسرے والدین کے ساتھ بانٹیں</li></ul>
+<h2 id="">ذرائع</h2>
+<ul><li>GOV.UK، Holiday activities and food programme (انگلینڈ): <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>GOV.UK، HAF 2026 to 2027 guidance (اہلیت): <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027</a></li><li>GOV.UK، Find your local council: <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li><li>GOV.UK، Apply for free school meals (انگلینڈ): <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>USDA، Summer Food Service Program (امریکہ): <a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li>USDA، Summer EBT (امریکہ): <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>211 (United Way، امریکہ): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Summer Reading Challenge (برطانیہ، The Reading Agency): <a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li>Scratch: <a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li>BBC Bitesize: <a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li>NASA Learning Resources: <a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li></ul>
+<hr>
+<p>مفت شیئر کریں (CC0)۔ یہ Mick Paja کی ہدایت پر AI (Claude) نے تیار کیا ہے۔ عمومی معلومات، پیشہ ورانہ مشورہ نہیں۔</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/kids-fed-and-busy-free-school-holidays.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/kids-fed-and-busy-free-school-holidays.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

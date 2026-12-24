@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>غیر مستقل آمدنی کے ساتھ بجٹ بنانا (گِگ، موسمی اور فری لانس کام)</title>
+<meta name="description" content="جب آپ کی آمدنی ہر ہفتے یا ہر مہینے بدلتی ہو تو بجٹ کے عام مشورے کام نہیں آتے۔ ایک مہینہ اچھا ہوتا ہے۔ اگلا مہینہ خالی ہوتا ہے۔ یہ گائیڈ اس اتار چڑھاؤ کو ہموار…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="غیر مستقل آمدنی کے ساتھ بجٹ بنانا (گِگ، موسمی اور فری لانس کام)">
+<meta property="og:description" content="جب آپ کی آمدنی ہر ہفتے یا ہر مہینے بدلتی ہو تو بجٹ کے عام مشورے کام نہیں آتے۔ ایک مہینہ اچھا ہوتا ہے۔ اگلا مہینہ خالی ہوتا ہے۔ یہ گائیڈ اس اتار چڑھاؤ کو ہموار…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<meta property="og:locale" content="ur">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="غیر مستقل آمدنی کے ساتھ بجٹ بنانا (گِگ، موسمی اور فری لانس کام)">
+<meta name="twitter:description" content="جب آپ کی آمدنی ہر ہفتے یا ہر مہینے بدلتی ہو تو بجٹ کے عام مشورے کام نہیں آتے۔ ایک مہینہ اچھا ہوتا ہے۔ اگلا مہینہ خالی ہوتا ہے۔ یہ گائیڈ اس اتار چڑھاؤ کو ہموار…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">غیر مستقل آمدنی کے ساتھ بجٹ بنانا (گِگ، موسمی اور فری لانس کام)</h1>
+<p>جب آپ کی آمدنی ہر ہفتے یا ہر مہینے بدلتی ہو تو بجٹ کے عام مشورے کام نہیں آتے۔ ایک مہینہ اچھا ہوتا ہے۔ اگلا مہینہ خالی ہوتا ہے۔ یہ گائیڈ اس اتار چڑھاؤ کو ہموار کرنے کا ایک آسان طریقہ بتاتی ہے۔</p>
+<h2 id="1">1. اپنا "کم از کم" نمبر معلوم کریں</h2>
+<p>آپ کا کم از کم نمبر وہ سب سے کم رقم ہے جو ایک مہینہ گزارنے کے لیے آپ کو چاہیے۔</p>
+<p>صرف ضروری چیزیں لکھیں:</p>
+<ul><li>☐ کرایہ یا رہن (مارگیج) کی قسط</li><li>☐ بجلی، گیس اور پانی</li><li>☐ کھانا (بنیادی خریداری، باہر کا کھانا نہیں)</li><li>☐ کام پر آنے جانے کا خرچ</li><li>☐ فون</li><li>☐ قرضوں کی کم از کم قسطیں</li><li>☐ وہ انشورنس جو لازمی ہے</li><li>☐ بچوں کی دیکھ بھال</li><li>☐ وہ ٹیکس جو آپ کے ذمے ہوگا (حصہ 5 دیکھیں)</li></ul>
+<p>انہیں جمع کریں۔ یہ آپ کا کم از کم نمبر ہے۔ یہ اس گائیڈ کا سب سے اہم نمبر ہے۔</p>
+<h2 id="2">2. اپنی پچھلی آمدنی دیکھیں</h2>
+<p>پچھلے 6 سے 12 مہینوں کی بینک اسٹیٹمنٹس یا ادائیگیوں کا ریکارڈ جمع کریں۔</p>
+<ol><li>لکھیں کہ ہر مہینے کتنی رقم آئی۔</li><li>اپنا <strong>سب سے کم</strong> آمدنی والا مہینہ ڈھونڈیں۔</li><li>اپنا <strong>اوسط</strong> مہینہ معلوم کریں۔</li></ol>
+<p>اپنے خرچ کی منصوبہ بندی سب سے کم آمدنی والے مہینے کے حساب سے کریں، اوسط کے حساب سے نہیں۔ اس طرح اچھے مہینے بونس بن جاتے ہیں، پھندا نہیں۔</p>
+<p>اگر آپ یہ کام نیا نیا کر رہے ہیں تو کم اندازے پر منصوبہ بنائیں۔ خوشگوار حیرت پیسے کم پڑ جانے سے بہتر ہے۔</p>
+<h2 id="3">3. خود کو "تنخواہ" دیں</h2>
+<p>غیر مستقل آمدنی کے لیے یہ سب سے اہم طریقہ ہے۔</p>
+<ol><li>صرف آمدنی کے لیے ایک الگ اکاؤنٹ (یا بچت کا "پاٹ") کھولیں۔ اسے اپنا <strong>ہولڈنگ اکاؤنٹ</strong> کہیں۔</li><li>کام سے آنے والی ہر ادائیگی پہلے ہولڈنگ اکاؤنٹ میں جائے۔</li><li>مہینے میں ایک بار ایک مقررہ رقم اپنے روزمرہ کے اکاؤنٹ میں منتقل کریں۔ یہ آپ کی "تنخواہ" ہے۔</li><li>شروع میں تنخواہ اپنے کم از کم نمبر کے قریب رکھیں۔</li></ol>
+<p>اچھے مہینوں میں ہولڈنگ اکاؤنٹ میں پیسے جمع ہوتے جاتے ہیں۔ برے مہینوں میں بھی آپ بچائی ہوئی رقم سے خود کو تنخواہ دیتے رہتے ہیں۔</p>
+<p>بہت سی بینکنگ ایپس مفت پاٹ یا ذیلی اکاؤنٹ بنانے دیتی ہیں۔ اپنے بینک سے پوچھیں۔</p>
+<h2 id="4">4. قدم بہ قدم ایک بفر (ہنگامی بچت) بنائیں</h2>
+<p>بفر وہ رقم ہے جو سست مہینوں کا خرچ پورا کرتی ہے۔</p>
+<ul><li><strong>قدم 1:</strong> اپنے کم از کم نمبر کے برابر ایک مہینے کی رقم بچائیں۔</li><li><strong>قدم 2:</strong> اسے بڑھا کر تین مہینوں تک لے جائیں۔</li><li><strong>قدم 3:</strong> اگر آپ کا کام موسمی ہے تو اتنا بچائیں کہ کام نہ ہونے کا پورا موسم گزر جائے۔</li></ul>
+<p>چھوٹی رقمیں بھی اہم ہیں۔ ہر ادائیگی کا ایک مقررہ فیصد، جیسے 10%، منتقل کرنا ایک مقررہ رقم سے آسان ہے۔</p>
+<h2 id="5">5. ٹیکس کی رقم فوراً الگ رکھیں</h2>
+<p>اگر آپ اپنا کام خود کرتے ہیں تو اکثر آپ کی آمدنی سے ٹیکس نہیں کٹتا۔ ٹیکس کا بڑا بل مہینوں بعد آ سکتا ہے۔</p>
+<ul><li>☐ ہر ادائیگی کا ایک حصہ ٹیکس کے الگ پاٹ میں منتقل کریں۔</li><li>☐ اپنے ملک کے ٹیکس دفتر سے معلوم کریں کہ کتنی رقم الگ رکھنی ہے۔</li><li>☐ ادائیگی کی آخری تاریخیں جانیں اور انہیں اپنے کیلنڈر میں لکھیں۔</li><li>☐ کام کے اخراجات کی رسیدیں سنبھال کر رکھیں۔ کچھ اخراجات آپ کا ٹیکس کم کر سکتے ہیں۔</li></ul>
+<p>سرکاری مدد:</p>
+<ul><li><strong>برطانیہ:</strong> GOV.UK "Working for yourself" (اپنا کام خود کرنا): <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> اور Self Assessment (خود تشخیصی ٹیکس ریٹرن): <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>امریکہ:</strong> IRS Gig economy tax center (گِگ کام کا ٹیکس سینٹر): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> اور Estimated taxes (تخمینی ٹیکس): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<p>نوٹ: اس حصے میں دی گئی برطانوی اور امریکی سروسز صرف مثالیں ہیں۔ اپنے ملک میں ان کا سرکاری متبادل تلاش کریں (ٹیکس دفتر، اپنا کام کرنے والوں کے لیے سرکاری رہنمائی، یا مفت مالی مشاورتی سروس)۔</p>
+<h2 id="6">6. ترجیح کے حساب سے خرچ کریں</h2>
+<p>جب پیسے آئیں تو اس ترتیب سے ادائیگی کریں:</p>
+<ol><li>رہائش</li><li>بجلی، گیس اور پانی</li><li>کھانا</li><li>ٹیکس اور کوئی بھی عدالتی جرمانے</li><li>کام پر آنے جانے کا خرچ</li><li>دوسرے قرض</li><li>باقی سب کچھ</li></ol>
+<p>کچھ ملکوں میں رہائش، بجلی گیس یا ٹیکس کی ادائیگی چھوٹ جانے کے نتائج دوسرے بلوں سے زیادہ سنگین ہوتے ہیں۔</p>
+<h2 id="7">7. پہلے سے معلوم بڑے خرچوں کی منصوبہ بندی کریں</h2>
+<p>کچھ خرچ سال میں ایک بار آتے ہیں۔ اگر آپ انہیں بھول جائیں تو تکلیف دیتے ہیں۔</p>
+<ul><li>☐ گاڑی کا ٹیکس، انشورنس اور مرمت</li><li>☐ فون یا لیپ ٹاپ بدلنا (آپ کے کام کے اوزار)</li><li>☐ سالگرہیں اور چھٹیاں</li><li>☐ اسکول کے خرچ</li><li>☐ سالانہ سبسکرپشنز یا لائسنس</li></ul>
+<p>سال بھر کا کل خرچ جمع کریں۔ اسے 12 سے تقسیم کریں۔ ہر مہینے اتنی رقم بچائیں۔</p>
+<h2 id="8">8. آمدنی کو ہی زیادہ ہموار بنائیں</h2>
+<ul><li>مستقل کلائنٹس سے ایک ایک کام کے بجائے ماہانہ مقررہ معاہدہ (ریٹینر) مانگیں۔</li><li>انوائس وقت پر بھیجیں اور شائستگی سے یاد دہانی کرائیں۔</li><li>کام شروع کرنے سے پہلے ادائیگی کی واضح شرائط تحریری طور پر طے کریں۔</li><li>سست مہینوں میں اپنے علاقے میں مختصر اضافی کام تلاش کریں۔</li><li>معلوم کریں کہ کیا آپ کو کاموں کے درمیان مدد مل سکتی ہے۔ کچھ ملک کم یا غیر مستقل آمدنی والوں کو کام کے دوران سرکاری امداد یا ٹیکس کریڈٹ دیتے ہیں۔</li></ul>
+<h2 id="9-20">9. ایک آسان ماہانہ معمول (20 منٹ)</h2>
+<ul><li>☐ اس مہینے آنے والی رقم جمع کریں۔</li><li>☐ اپنی تنخواہ روزمرہ کے اکاؤنٹ میں منتقل کریں۔</li><li>☐ ٹیکس کا حصہ ٹیکس پاٹ میں منتقل کریں۔</li><li>☐ جو کچھ زائد ہو وہ بفر میں ڈالیں۔</li><li>☐ اگلے مہینے کے آنے والے بل دیکھیں۔</li><li>☐ ان لوگوں کی فہرست اپ ڈیٹ کریں جن کے ذمے ابھی آپ کے پیسے ہیں۔</li></ul>
+<h2 id="10">10. اگر آپ پہلے ہی پیچھے رہ گئے ہیں</h2>
+<ul><li>جن کا قرض دینا ہے ان سے جلدی رابطہ کریں۔ ادائیگی کا منصوبہ مانگیں۔</li><li>قرض کے بارے میں مفت مشورہ لیں۔ یہ راز میں رہتا ہے۔</li><li><strong>برطانیہ:</strong> StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> اور Citizens Advice کی بجٹ مدد: <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>آسٹریلیا:</strong> Moneysmart کے بجٹ ٹولز: <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>امریکہ:</strong> مقامی مدد کے لیے <strong>211</strong> پر کال یا ٹیکسٹ کریں یا <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> دیکھیں۔</li><li>پے ڈے لون (payday loans) اور "فوری نقد" والی پیشکشوں سے بچیں۔ ان کا خرچ عام طور پر بہت زیادہ ہوتا ہے۔</li></ul>
+<h2 id="">فوری چیک لسٹ</h2>
+<ul><li>☐ اپنا کم از کم نمبر نکالیں</li><li>☐ اپنا سب سے کم آمدنی والا مہینہ ڈھونڈیں</li><li>☐ ہولڈنگ اکاؤنٹ کھولیں اور خود کو تنخواہ دیں</li><li>☐ بفر شروع کریں، چاہے چھوٹا ہی ہو</li><li>☐ ہر ادائیگی سے ٹیکس کی رقم الگ رکھیں</li><li>☐ 20 منٹ کا ماہانہ معمول اپنائیں</li></ul>
+<h2 id="">ذرائع</h2>
+<ul><li>GOV.UK، Working for yourself: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK، Self Assessment tax returns: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS، Gig economy tax center (امریکہ): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS، Estimated taxes (امریکہ): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (برطانیہ): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice، Budgeting (برطانیہ): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart، Budgeting (آسٹریلیا): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way، امریکہ): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>مفت شیئر کریں (CC0)۔ یہ Mick Paja کی ہدایت پر AI (Claude) نے تیار کیا ہے۔ عمومی معلومات، پیشہ ورانہ مشورہ نہیں۔</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

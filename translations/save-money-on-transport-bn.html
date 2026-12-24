@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>যাতায়াতে টাকা বাঁচানো: সাইকেল, পাস, ছাড় এবং নিরাপদ থাকা</title>
+<meta name="description" content="যাতায়াতের খরচ ছোট বাজেটের বড় একটা অংশ খেয়ে ফেলতে পারে। জ্বালানি, ভাড়া, পার্কিং আর মেরামত দ্রুত জমে যায়। এই নির্দেশিকা খরচ কমানো ও নিরাপদ থাকার সহজ উপায়…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="যাতায়াতে টাকা বাঁচানো: সাইকেল, পাস, ছাড় এবং নিরাপদ থাকা">
+<meta property="og:description" content="যাতায়াতের খরচ ছোট বাজেটের বড় একটা অংশ খেয়ে ফেলতে পারে। জ্বালানি, ভাড়া, পার্কিং আর মেরামত দ্রুত জমে যায়। এই নির্দেশিকা খরচ কমানো ও নিরাপদ থাকার সহজ উপায়…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="যাতায়াতে টাকা বাঁচানো: সাইকেল, পাস, ছাড় এবং নিরাপদ থাকা">
+<meta name="twitter:description" content="যাতায়াতের খরচ ছোট বাজেটের বড় একটা অংশ খেয়ে ফেলতে পারে। জ্বালানি, ভাড়া, পার্কিং আর মেরামত দ্রুত জমে যায়। এই নির্দেশিকা খরচ কমানো ও নিরাপদ থাকার সহজ উপায়…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/save-money-on-transport-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/save-money-on-transport.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">যাতায়াতে টাকা বাঁচানো: সাইকেল, পাস, ছাড় এবং নিরাপদ থাকা</h1>
+<p>যাতায়াতের খরচ ছোট বাজেটের বড় একটা অংশ খেয়ে ফেলতে পারে। জ্বালানি, ভাড়া, পার্কিং আর মেরামত দ্রুত জমে যায়। এই নির্দেশিকা খরচ কমানো ও নিরাপদ থাকার সহজ উপায় দেখায়।</p>
+<h2 id="1">1. এখন কত খরচ করছেন তা জানুন</h2>
+<p>এক সপ্তাহ ধরে প্রতিটি যাত্রা আর তার খরচ লিখে রাখুন। এর মধ্যে রাখুন:</p>
+<ul><li>☐ বাস, ট্রেন ও ট্রামের ভাড়া</li><li>☐ জ্বালানি, পার্কিং ও টোল</li><li>☐ ট্যাক্সি ও রাইড অ্যাপ</li><li>☐ গাড়ির বিমা, কর ও মেরামত (বছরের খরচকে 52 দিয়ে ভাগ করুন)</li></ul>
+<p>মোট অঙ্ক দেখে অনেকেই অবাক হন। এখন আপনি জানেন কতটা বাঁচাতে পারেন।</p>
+<h2 id="2">2. ছোট দূরত্ব হেঁটে যান</h2>
+<p>হাঁটা বিনামূল্যে। এটা আপনার স্বাস্থ্যের জন্যও ভালো। World Health Organization (বিশ্ব স্বাস্থ্য সংস্থা) প্রাপ্তবয়স্কদের সপ্তাহে অন্তত 150 মিনিট মাঝারি শারীরিক কাজের পরামর্শ দেয়। প্রতিদিন 20 মিনিট জোরে হাঁটলে আপনি এর কাছাকাছি পৌঁছে যান।</p>
+<ul><li>☐ নিরাপদ হলে প্রায় 2 km-এর (এক মাইলের একটু বেশি) কম দূরত্ব হেঁটে যান।</li><li>☐ এক স্টপ আগে নামলে যদি সস্তা ভাড়ার জোনে পড়েন, তাহলে এক স্টপ আগে নেমে যান।</li><li>☐ একটি বিনামূল্যের ম্যাপ অ্যাপে পথের পরিকল্পনা করুন। অনেক অ্যাপ হাঁটার সময় দেখায়।</li></ul>
+<h2 id="3">3. কম বাজেটে সাইকেল চালানো</h2>
+<p>প্রতিদিনের যাতায়াতে সাইকেল সবচেয়ে সস্তা উপায় হতে পারে।</p>
+<p>সস্তায় সাইকেল কীভাবে পাবেন:</p>
+<ul><li>☐ স্থানীয় বিনামূল্যের বা পুরোনো জিনিসের সাইটে ব্যবহৃত সাইকেল খুঁজুন।</li><li>☐ কমিউনিটি সাইকেল প্রকল্পের কথা জিজ্ঞেস করুন। অনেকে দান করা সাইকেল সারিয়ে সস্তায় বিক্রি করে বা বিনামূল্যে দিয়ে দেয়।</li><li>☐ ছোট যাত্রার জন্য শহরের বাইক-শেয়ার প্রকল্প চেষ্টা করুন। কিছু প্রকল্প কম আয়ের মানুষ বা ছাত্রদের ছাড় দেয়।</li><li><strong>যুক্তরাজ্য:</strong> Cycle to Work প্রকল্পে নিয়োগকর্তারা করমুক্তভাবে সাইকেল ও নিরাপত্তা সরঞ্জাম দিতে পারেন। আপনি সময় নিয়ে বেতন থেকে টাকা দেন। আপনার নিয়োগকর্তা এতে অংশ নেন কি না জিজ্ঞেস করুন। নির্দেশনা: <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li></ul>
+<p>চালানোর খরচ কম রাখুন:</p>
+<ul><li>☐ প্রতি এক-দুই সপ্তাহে টায়ারে হাওয়া দিন।</li><li>☐ চেইন শুকনো দেখালে বা ক্যাঁচক্যাঁচ করলে তেল দিন।</li><li>☐ পাংচার সারানো শিখুন। বিনামূল্যের ভিডিও গাইড সহজেই পাওয়া যায়।</li><li>☐ শুধু চাকা নয়, ফ্রেমটা কোনো শক্ত জিনিসের সঙ্গে তালা দিয়ে বাঁধুন।</li></ul>
+<p>European Cyclists' Federation (<a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a>) ও Cycling UK (<a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a>)-এর মতো সাইক্লিং দল বিনামূল্যে পরামর্শ ও স্থানীয় যোগাযোগ জানায়।</p>
+<h2 id="4">4. সাইকেল ও সড়ক নিরাপত্তা</h2>
+<p>নিরাপত্তা সবার আগে। WHO বলে, সড়কে সব মৃত্যুর অর্ধেকের বেশি হলেন পথচারী, সাইকেল আরোহী ও মোটরসাইকেল আরোহী।</p>
+<ul><li>☐ ঠিকমতো মাপের হেলমেট পরুন।</li><li>☐ অন্ধকারের পর ও খারাপ আবহাওয়ায় সামনে-পেছনে লাইট ব্যবহার করুন।</li><li>☐ উজ্জ্বল বা প্রতিফলক (রিফ্লেক্টিভ) পোশাক পরুন।</li><li>☐ চালানোর আগে ব্রেক ও টায়ার দেখে নিন।</li><li>☐ চালকদের ব্লাইন্ড স্পট (যেখানে তারা আপনাকে দেখতে পান না) থেকে দূরে থাকুন, বিশেষ করে লরি ও বাসের।</li><li>☐ সাইকেল চালানোর সময় কখনো ফোন ব্যবহার করবেন না।</li><li>☐ আপনার এলাকার সড়ক নিয়ম শিখুন। Great Britain-এ (গ্রেট ব্রিটেন) Highway Code পড়ুন: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li></ul>
+<p>হাঁটার নিরাপত্তা:</p>
+<ul><li>☐ সম্ভব হলে চিহ্নিত ক্রসিং দিয়ে রাস্তা পার হন।</li><li>☐ রাতে একটি টর্চ রাখুন বা প্রতিফলক কিছু পরুন।</li><li>☐ দেরিতে হাঁটলে আপনার পথের কথা বিশ্বস্ত কাউকে জানিয়ে রাখুন।</li></ul>
+<h2 id="5">5. সস্তা গণপরিবহন</h2>
+<p>একবারের টিকিট সাধারণত যাতায়াতের সবচেয়ে দামি উপায়। এগুলোর কথা জিজ্ঞেস করুন:</p>
+<ul><li><strong>সাপ্তাহিক, মাসিক বা বার্ষিক পাস।</strong> সপ্তাহে কয়েকটি যাত্রার পরই এগুলো লাভজনক হয়ে যায়।</li><li><strong>ভাড়ার সর্বোচ্চ সীমা (ক্যাপ)।</strong> কিছু শহরে একই কার্ড ট্যাপ করলে দৈনিক বা সাপ্তাহিক সীমার পর আর টাকা কাটে না।</li><li><strong>অফ-পিক টিকিট।</strong> পারলে ভিড়ের সময়ের বাইরে যাতায়াত করুন।</li><li>দূরের যাত্রার জন্য <strong>আগাম টিকিট</strong>।</li></ul>
+<p>আসল প্রকল্পের উদাহরণ (বর্তমান দাম অফিসিয়াল সাইটে দেখে নিন):</p>
+<ul><li><strong>জার্মানি:</strong> Deutschlandticket হলো সারা জার্মানিতে স্থানীয় ও আঞ্চলিক গণপরিবহনের মাসিক সাবস্ক্রিপশন: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li><strong>অস্ট্রিয়া:</strong> KlimaTicket Ö এক বছরের জন্য সারা অস্ট্রিয়ার গণপরিবহন কভার করে। এর আঞ্চলিক সংস্করণও আছে: <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li><strong>Great Britain (গ্রেট ব্রিটেন):</strong> Railcard দিয়ে অনেক রেলভাড়ায় 1/3 ছাড় পাওয়া যায়। বিকল্পের মধ্যে আছে 16-25 Railcard ও Disabled Persons Railcard (প্রতিবন্ধী ব্যক্তিদের রেলকার্ড): <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li></ul>
+<h2 id="6">6. রেয়াত: যে ছাড়গুলো আপনি পেতে পারেন</h2>
+<p>অনেক জায়গায় কিছু গোষ্ঠীকে কম ভাড়ায় বা বিনামূল্যে যাতায়াতের সুযোগ দেওয়া হয়। দেখুন আপনি এর মধ্যে পড়েন কি না:</p>
+<ul><li>☐ শিশু, ছাত্র ও তরুণ</li><li>☐ বয়স্ক মানুষ</li><li>☐ প্রতিবন্ধী মানুষ এবং, কখনো কখনো, তাদের সঙ্গে যাতায়াতকারী একজন পরিচর্যাকারী</li><li>☐ কম আয়ের মানুষ বা নির্দিষ্ট কিছু সরকারি ভাতা পাওয়া মানুষ</li><li>☐ ইন্টারভিউতে যাওয়া চাকরিপ্রার্থী (আপনার জব সেন্টার বা কর্মসংস্থান অফিসে জিজ্ঞেস করুন)</li></ul>
+<p>উদাহরণ:</p>
+<ul><li><strong>ইংল্যান্ড:</strong> State Pension (সরকারি পেনশন) পাওয়ার বয়সে পৌঁছালে আপনি বিনামূল্যে যাতায়াতের বাস পাস পেতে পারেন। London-এ (লন্ডন) 60 বছর বয়স থেকে London-এর ভেতরে বিনামূল্যে যাতায়াত করতে পারেন। Wales, Scotland ও Northern Ireland-এ (ওয়েলস, স্কটল্যান্ড ও উত্তর আয়ারল্যান্ড) 60 বছর বয়সে বয়স্কদের বাস পাস পেতে পারেন: <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li><strong>ইংল্যান্ড:</strong> প্রতিবন্ধী মানুষেরা তাদের কাউন্সিল থেকে বিনামূল্যের বাস পাস পেতে পারেন। স্কটল্যান্ড, ওয়েলস ও উত্তর আয়ারল্যান্ডের নিজস্ব প্রকল্প আছে: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li><strong>অন্য জায়গায়:</strong> আপনার শহরের পরিবহন ওয়েবসাইটে "concession" (রেয়াত), "reduced fare" (কম ভাড়া) বা "low income fare" (কম আয়ের ভাড়া) খুঁজুন।</li></ul>
+<p>দ্রষ্টব্য: এই নির্দেশিকায় যুক্তরাজ্য, জার্মানি ও অস্ট্রিয়ার প্রকল্পগুলো কেবল উদাহরণ। আপনার দেশের সরকারি সমতুল্য খুঁজে নিন (শহর বা অঞ্চলের গণপরিবহন সংস্থার পাস ও রেয়াতি টিকিট, জাতীয় রেলের ছাড়, স্থানীয় কাউন্সিলের যাতায়াত সহায়তা)।</p>
+<h2 id="7">7. আপনি যদি গাড়ি চালান</h2>
+<ul><li>☐ সহকর্মীদের সঙ্গে গাড়ি ভাগাভাগি করুন এবং জ্বালানির খরচ ভাগ করে নিন।</li><li>☐ জ্বালানি ভরার আগে একটি বিনামূল্যের অ্যাপে দাম তুলনা করুন।</li><li>☐ মসৃণভাবে চালান। হঠাৎ ব্রেক আর বেশি গতিতে বেশি জ্বালানি লাগে।</li><li>☐ টায়ারে সঠিক চাপে হাওয়া রাখুন।</li><li>☐ ছাদের র‍্যাক আর দরকার নেই এমন ভারী জিনিস সরিয়ে ফেলুন।</li><li>☐ স্বয়ংক্রিয় নবায়নের বদলে প্রতি বছর বিমার তুলনা করুন।</li><li>☐ নিজেকে জিজ্ঞেস করুন, গাড়িটা আদৌ দরকার কি না। বিক্রি করলে অনেক টাকা হাতে আসতে পারে।</li></ul>
+<h2 id="8">8. দামি ভুল এড়িয়ে চলুন</h2>
+<ul><li>সবসময় টিকিট কিনুন। বিনা টিকিটে ভ্রমণের জরিমানা ভাড়ার চেয়ে অনেক বেশি।</li><li>বুক করার আগে দেখে নিন রাইড অ্যাপে দাম দেখানো হয়েছে কি না।</li><li>শুধু অফিসিয়াল সাইট বা অ্যাপ থেকেই টিকিট কিনুন। ভুয়া টিকিট সাইটও আছে।</li></ul>
+<h2 id="">ছোট চেকলিস্ট</h2>
+<ul><li>☐ এক সপ্তাহ ধরে আপনার যাতায়াতের খরচ লিখে রাখুন</li><li>☐ নিরাপদ হলে ছোট দূরত্ব হেঁটে যান</li><li>☐ একটি সস্তা পুরোনো সাইকেল বা সাইকেল প্রকল্প খুঁজে দেখুন</li><li>☐ লাইট, তালা ও হেলমেট নিন</li><li>☐ পাস আর একবারের টিকিটের তুলনা করুন</li><li>☐ আপনি পেতে পারেন এমন প্রতিটি রেয়াত যাচাই করুন</li></ul>
+<h2 id="">সূত্র</h2>
+<ul><li>WHO, Physical activity fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a></li><li>WHO, Road traffic injuries fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries</a></li><li>GOV.UK, Cycle to work scheme guidance: <a href="https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance" rel="noopener noreferrer">https://www.gov.uk/government/publications/cycle-to-work-scheme-implementation-guidance</a></li><li>GOV.UK, The Highway Code: <a href="https://www.gov.uk/guidance/the-highway-code" rel="noopener noreferrer">https://www.gov.uk/guidance/the-highway-code</a></li><li>GOV.UK, Older person's bus pass: <a href="https://www.gov.uk/apply-for-elderly-person-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-elderly-person-bus-pass</a></li><li>GOV.UK, Disabled person's bus pass: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li>Railcards (গ্রেট ব্রিটেন): <a href="https://www.railcard.co.uk/" rel="noopener noreferrer">https://www.railcard.co.uk/</a></li><li>Deutsche Bahn, Deutschlandticket: <a href="https://www.bahn.de/angebot/regio/deutschland-ticket" rel="noopener noreferrer">https://www.bahn.de/angebot/regio/deutschland-ticket</a></li><li>KlimaTicket Ö (অস্ট্রিয়া): <a href="https://www.klimaticket.at/" rel="noopener noreferrer">https://www.klimaticket.at/</a></li><li>European Cyclists' Federation: <a href="https://www.ecf.com/" rel="noopener noreferrer">https://www.ecf.com/</a></li><li>Cycling UK: <a href="https://www.cyclinguk.org/" rel="noopener noreferrer">https://www.cyclinguk.org/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/save-money-on-transport.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/save-money-on-transport.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>অনিয়মিত আয়ে বাজেট করা (গিগ, মৌসুমি ও ফ্রিল্যান্স কাজ)</title>
+<meta name="description" content="যখন আপনার আয় প্রতি সপ্তাহে বা প্রতি মাসে বদলায়, তখন বাজেটের সাধারণ পরামর্শ খাটে না। এক মাস ভালো যায়। পরের মাস ফাঁকা। এই নির্দেশিকা ওঠানামা সমান করার একটি…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="অনিয়মিত আয়ে বাজেট করা (গিগ, মৌসুমি ও ফ্রিল্যান্স কাজ)">
+<meta property="og:description" content="যখন আপনার আয় প্রতি সপ্তাহে বা প্রতি মাসে বদলায়, তখন বাজেটের সাধারণ পরামর্শ খাটে না। এক মাস ভালো যায়। পরের মাস ফাঁকা। এই নির্দেশিকা ওঠানামা সমান করার একটি…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="অনিয়মিত আয়ে বাজেট করা (গিগ, মৌসুমি ও ফ্রিল্যান্স কাজ)">
+<meta name="twitter:description" content="যখন আপনার আয় প্রতি সপ্তাহে বা প্রতি মাসে বদলায়, তখন বাজেটের সাধারণ পরামর্শ খাটে না। এক মাস ভালো যায়। পরের মাস ফাঁকা। এই নির্দেশিকা ওঠানামা সমান করার একটি…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">অনিয়মিত আয়ে বাজেট করা (গিগ, মৌসুমি ও ফ্রিল্যান্স কাজ)</h1>
+<p>যখন আপনার আয় প্রতি সপ্তাহে বা প্রতি মাসে বদলায়, তখন বাজেটের সাধারণ পরামর্শ খাটে না। এক মাস ভালো যায়। পরের মাস ফাঁকা। এই নির্দেশিকা ওঠানামা সমান করার একটি সহজ উপায় দেখায়।</p>
+<h2 id="1">1. আপনার "ন্যূনতম প্রয়োজন"-এর অঙ্ক বের করুন</h2>
+<p>ন্যূনতম প্রয়োজনের অঙ্ক হলো এক মাস চলতে আপনার যে সবচেয়ে কম টাকা লাগে।</p>
+<p>শুধু জরুরি খরচগুলো লিখুন:</p>
+<ul><li>☐ বাড়িভাড়া বা গৃহঋণের কিস্তি</li><li>☐ বিদ্যুৎ-গ্যাস ও পানি</li><li>☐ খাবার (প্রয়োজনীয় বাজার, বাইরে থেকে আনা খাবার নয়)</li><li>☐ কাজে যাতায়াতের খরচ</li><li>☐ ফোন</li><li>☐ ঋণের ন্যূনতম কিস্তি</li><li>☐ যে বিমা আপনাকে রাখতেই হবে</li><li>☐ শিশুর দেখাশোনা</li><li>☐ যে কর আপনাকে দিতে হবে (অংশ 5 দেখুন)</li></ul>
+<p>এগুলো যোগ করুন। এটাই আপনার ন্যূনতম প্রয়োজনের অঙ্ক। এই নির্দেশিকায় এটাই সবচেয়ে গুরুত্বপূর্ণ সংখ্যা।</p>
+<h2 id="2">2. আপনার আগের আয় দেখুন</h2>
+<p>গত 6 থেকে 12 মাসের ব্যাংক স্টেটমেন্ট বা টাকা পাওয়ার রেকর্ড জোগাড় করুন।</p>
+<ol><li>প্রতি মাসে কত টাকা এসেছে লিখুন।</li><li>আপনার <strong>সবচেয়ে কম</strong> আয়ের মাস খুঁজুন।</li><li>আপনার <strong>গড়</strong> মাস বের করুন।</li></ol>
+<p>খরচের পরিকল্পনা করুন সবচেয়ে কম আয়ের মাস ধরে, গড় ধরে নয়। তখন ভালো মাসগুলো হয়ে যায় বোনাস, ফাঁদ নয়।</p>
+<p>এই কাজে নতুন হলে কম অনুমান ধরে পরিকল্পনা করুন। টাকায় টান পড়ার চেয়ে পরে খুশি হয়ে অবাক হওয়া ভালো।</p>
+<h2 id="3">3. নিজেকে একটি "বেতন" দিন</h2>
+<p>অনিয়মিত আয়ের জন্য এটাই মূল কৌশল।</p>
+<ol><li>শুধু আয়ের জন্য একটি আলাদা অ্যাকাউন্ট (বা সঞ্চয়ের "পট") খুলুন। এর নাম দিন আপনার <strong>হোল্ডিং অ্যাকাউন্ট</strong>।</li><li>কাজ থেকে আসা প্রতিটি টাকা আগে হোল্ডিং অ্যাকাউন্টে যাবে।</li><li>মাসে একবার একটি নির্দিষ্ট অঙ্ক আপনার রোজকার খরচের অ্যাকাউন্টে সরান। এটাই আপনার "বেতন"।</li><li>শুরুতে বেতনটা আপনার ন্যূনতম প্রয়োজনের অঙ্কের কাছাকাছি রাখুন।</li></ol>
+<p>ভালো মাসে হোল্ডিং অ্যাকাউন্টে টাকা জমতে থাকে। খারাপ মাসেও আপনি জমানো টাকা থেকে নিজেকে বেতন দিতে পারেন।</p>
+<p>অনেক ব্যাংকিং অ্যাপে বিনামূল্যে পট বা সাব-অ্যাকাউন্ট খোলা যায়। আপনার ব্যাংককে জিজ্ঞেস করুন।</p>
+<h2 id="4">4. ধাপে ধাপে একটি বাফার গড়ুন</h2>
+<p>বাফার হলো সেই টাকা যা মন্দা মাসগুলোর খরচ চালায়।</p>
+<ul><li><strong>ধাপ 1:</strong> আপনার ন্যূনতম প্রয়োজনের অঙ্কের এক মাসের সমান টাকা জমান।</li><li><strong>ধাপ 2:</strong> এটা বাড়িয়ে তিন মাস পর্যন্ত নিন।</li><li><strong>ধাপ 3:</strong> আপনার কাজ মৌসুমি হলে কাজহীন পুরো মৌসুম চলার মতো টাকা জমান।</li></ul>
+<p>অল্প টাকাও কাজে লাগে। প্রতিটি টাকার একটি নির্দিষ্ট শতাংশ, যেমন 10%, সরিয়ে রাখা একটি নির্দিষ্ট অঙ্কের চেয়ে সহজ।</p>
+<h2 id="5">5. করের টাকা সঙ্গে সঙ্গে আলাদা করে রাখুন</h2>
+<p>আপনি স্বনিযুক্ত হলে প্রায়ই আপনার আয় থেকে কর কেটে নেওয়া হয় না। করের বড় বিল কয়েক মাস পরে আসতে পারে।</p>
+<ul><li>☐ প্রতিটি টাকার একটি অংশ আলাদা কর-পটে সরান।</li><li>☐ কতটা আলাদা করে রাখতে হবে তা আপনার দেশের কর অফিস থেকে জেনে নিন।</li><li>☐ পরিশোধের শেষ তারিখগুলো জানুন এবং ক্যালেন্ডারে লিখে রাখুন।</li><li>☐ কাজের খরচের রসিদ রাখুন। কিছু খরচে আপনার কর কমতে পারে।</li></ul>
+<p>সরকারি সাহায্য:</p>
+<ul><li><strong>যুক্তরাজ্য:</strong> GOV.UK "Working for yourself" (নিজের কাজ করা): <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> এবং Self Assessment: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>যুক্তরাষ্ট্র:</strong> IRS Gig economy tax center: <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> এবং Estimated taxes: <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<p>দ্রষ্টব্য: এই নির্দেশিকায় যুক্তরাজ্য ও যুক্তরাষ্ট্রের সেবাগুলো কেবল উদাহরণ। আপনার দেশের সরকারি সমতুল্য খুঁজে নিন (জাতীয় কর অফিস, স্বনিযুক্তদের জন্য সরকারি তথ্য, বিনামূল্যে ঋণ বা টাকাপয়সার পরামর্শ সেবা)।</p>
+<h2 id="6">6. অগ্রাধিকারের ক্রমে খরচ করুন</h2>
+<p>টাকা এলে এই ক্রমে পরিশোধ করুন:</p>
+<ol><li>বাসস্থান (ভাড়া বা কিস্তি)</li><li>বিদ্যুৎ-গ্যাস ও পানি</li><li>খাবার</li><li>কর এবং আদালতের যেকোনো জরিমানা</li><li>কাজে যাতায়াতের খরচ</li><li>অন্য ঋণ</li><li>বাকি সবকিছু</li></ol>
+<p>কিছু দেশে বাসস্থান, বিদ্যুৎ-গ্যাস বা করের টাকা বাকি পড়লে অন্য বিল বাকি পড়ার চেয়ে বেশি গুরুতর পরিণতি হয়।</p>
+<h2 id="7">7. জানা বড় খরচগুলোর পরিকল্পনা করুন</h2>
+<p>কিছু খরচ বছরে একবার আসে। ভুলে গেলে এগুলো খুব চাপ দেয়।</p>
+<ul><li>☐ গাড়ির কর, বিমা ও মেরামত</li><li>☐ ফোন বা ল্যাপটপ বদলানো (আপনার কাজের যন্ত্রপাতি)</li><li>☐ জন্মদিন ও ছুটি</li><li>☐ স্কুলের খরচ</li><li>☐ বার্ষিক সাবস্ক্রিপশন বা লাইসেন্স</li></ul>
+<p>সারা বছরের মোট খরচ যোগ করুন। 12 দিয়ে ভাগ করুন। প্রতি মাসে সেই অঙ্ক জমান।</p>
+<h2 id="8">8. আয়টাকেই সমান করুন</h2>
+<ul><li>নিয়মিত ক্লায়েন্টদের কাছে আলাদা আলাদা কাজের বদলে মাসিক রিটেইনার (প্রতি মাসে নির্দিষ্ট টাকা) চান।</li><li>সময়মতো ইনভয়েস পাঠান এবং ভদ্রভাবে মনে করিয়ে দিন।</li><li>কাজ শুরুর আগে পরিশোধের পরিষ্কার শর্ত লিখিতভাবে ঠিক করুন।</li><li>মন্দা মাসে আপনার এলাকায় অল্প সময়ের বাড়তি কাজ খুঁজুন।</li><li>দুই কাজের মাঝে সহায়তা পেতে পারেন কি না দেখুন। কিছু দেশ কম বা অসমান আয়ের মানুষদের কাজ চলাকালীন সরকারি ভাতা বা কর ছাড় (ট্যাক্স ক্রেডিট) দেয়।</li></ul>
+<h2 id="9-20">9. মাসে একবারের সহজ রুটিন (20 মিনিট)</h2>
+<ul><li>☐ এই মাসে কত এসেছে যোগ করুন।</li><li>☐ আপনার বেতন রোজকার খরচের অ্যাকাউন্টে সরান।</li><li>☐ করের অংশ কর-পটে সরান।</li><li>☐ বাড়তি যা আছে, বাফারে যোগ করুন।</li><li>☐ আগামী মাসের আসন্ন বিলগুলো দেখুন।</li><li>☐ কারা এখনও আপনার টাকা দেয়নি, সেই তালিকা হালনাগাদ করুন।</li></ul>
+<h2 id="10">10. যদি আপনি আগে থেকেই পিছিয়ে থাকেন</h2>
+<ul><li>যাদের টাকা আপনার শোধ করা বাকি, তাদের সঙ্গে আগেভাগে যোগাযোগ করুন। কিস্তির পরিকল্পনা চান।</li><li>বিনামূল্যে ঋণ-পরামর্শ নিন। এটা গোপনীয়।</li><li><strong>যুক্তরাজ্য:</strong> StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> এবং Citizens Advice-এর বাজেট সাহায্য: <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>অস্ট্রেলিয়া:</strong> Moneysmart-এর বাজেট টুল: <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>যুক্তরাষ্ট্র:</strong> স্থানীয় সাহায্যের জন্য <strong>211</strong>-এ ফোন বা SMS করুন অথবা <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> দেখুন।</li><li>পে-ডে লোন (payday loans) আর "তাড়াতাড়ি নগদ টাকা"-র অফার এড়িয়ে চলুন। এগুলোর খরচ সাধারণত খুব বেশি।</li></ul>
+<h2 id="">ছোট চেকলিস্ট</h2>
+<ul><li>☐ আপনার ন্যূনতম প্রয়োজনের অঙ্ক বের করুন</li><li>☐ আপনার সবচেয়ে কম আয়ের মাস খুঁজুন</li><li>☐ হোল্ডিং অ্যাকাউন্ট খুলুন এবং নিজেকে বেতন দিন</li><li>☐ একটি বাফার শুরু করুন, ছোট হলেও</li><li>☐ প্রতিটি টাকা থেকে করের অংশ আলাদা করে রাখুন</li><li>☐ মাসিক 20 মিনিটের রুটিন করুন</li></ul>
+<h2 id="">সূত্র</h2>
+<ul><li>GOV.UK, Working for yourself: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK, Self Assessment tax returns: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS, Gig economy tax center (যুক্তরাষ্ট্র): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS, Estimated taxes (যুক্তরাষ্ট্র): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (যুক্তরাজ্য): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice, Budgeting (যুক্তরাজ্য): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart, Budgeting (অস্ট্রেলিয়া): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way, যুক্তরাষ্ট্র): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
