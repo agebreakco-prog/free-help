@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="24">पहले 24 घंटे: चेकलिस्ट</h2>
 <ul><li>☐ <strong>घबराएँ नहीं और अभी घर ख़ाली न करें।</strong> जल्दी घर छोड़ देने से बाद में मदद पाना मुश्किल हो सकता है।</li><li>☐ <strong>नोटिस ध्यान से पढ़ें।</strong> इनका पता लगाएँ: नोटिस किस तारीख़ को दिया गया, आपको किस तारीख़ तक घर छोड़ना है, और कारण क्या है।</li><li>☐ <strong>आख़िरी तारीख़ लिख लें</strong> और ऐसी जगह रखें जहाँ वह आपको दिखती रहे।</li><li>☐ नोटिस, लिफ़ाफ़े और बाक़ी सभी पत्रों की <strong>फ़ोटो लें</strong>।</li><li>☐ <strong>देखें कि यह किसने भेजा है।</strong> क्या यह आपके मकान मालिक, किसी एजेंट या अदालत की तरफ़ से है? अदालत का काग़ज़ ज़्यादा ज़रूरी (अर्जेंट) होता है।</li><li>☐ <strong>मुफ़्त आवास सलाह या क़ानूनी सहायता (लीगल एड) से संपर्क करें।</strong> आज ही करें, अगले हफ़्ते नहीं।</li><li>☐ <strong>हो सके तो किराया देते रहें।</strong> किराया न देने से मकान मालिक को आपको निकालने का एक नया कारण मिल सकता है।</li></ul>
 <h2 id="">समझें कि आपके पास किस तरह का काग़ज़ है</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">काग़ज़</th><th scope="col">आम तौर पर इसका मतलब</th><th scope="col">कितना ज़रूरी</th></tr></thead><tbody><tr><td>मकान मालिक का पत्र या नोटिस</td><td>मकान मालिक चाहता है कि आप चले जाएँ। यह पहला क़दम है।</td><td>इसी हफ़्ते सलाह लें</td></tr><tr><td>अदालत के काग़ज़ या समन</td><td>मकान मालिक ने अदालत से आदेश माँगा है</td><td>आज ही सलाह लें। तारीख़ न छूटने दें</td></tr><tr><td>अदालत का आदेश या फ़ैसला</td><td>जज ने फ़ैसला कर दिया है</td><td>आज ही सलाह लें। आप अब भी और समय माँग सकते हैं</td></tr><tr><td>बेलिफ़ या शेरिफ़ का नोटिस</td><td>अधिकारी तय तारीख़ पर आएँगे</td><td>बहुत ज़रूरी। अभी सलाह सेवा और अपनी काउंसिल को फ़ोन करें</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="समझें कि आपके पास किस तरह का काग़ज़ है"><table><thead><tr><th scope="col">काग़ज़</th><th scope="col">आम तौर पर इसका मतलब</th><th scope="col">कितना ज़रूरी</th></tr></thead><tbody><tr><td>मकान मालिक का पत्र या नोटिस</td><td>मकान मालिक चाहता है कि आप चले जाएँ। यह पहला क़दम है।</td><td>इसी हफ़्ते सलाह लें</td></tr><tr><td>अदालत के काग़ज़ या समन</td><td>मकान मालिक ने अदालत से आदेश माँगा है</td><td>आज ही सलाह लें। तारीख़ न छूटने दें</td></tr><tr><td>अदालत का आदेश या फ़ैसला</td><td>जज ने फ़ैसला कर दिया है</td><td>आज ही सलाह लें। आप अब भी और समय माँग सकते हैं</td></tr><tr><td>बेलिफ़ या शेरिफ़ का नोटिस</td><td>अधिकारी तय तारीख़ पर आएँगे</td><td>बहुत ज़रूरी। अभी सलाह सेवा और अपनी काउंसिल को फ़ोन करें</td></tr></tbody></table></div>
 <p>कई देशों में सिर्फ़ अदालत ही आपको घर छोड़ने पर मजबूर कर सकती है। जो मकान मालिक अदालत के आदेश के बिना आपको निकालता है, वह क़ानून तोड़ रहा हो सकता है।</p>
 <h2 id="">सलाहकार से पूछने वाले सवाल</h2>
 <ul><li>क्या यह नोटिस वैध है? क्या यह सही तरीक़े से और पर्याप्त समय देकर दिया गया था?</li><li>क्या मेरे मकान मालिक को कोई कारण बताना ज़रूरी है? क्या वह कारण सच है?</li><li>क्या मैं इसे रोक सकता/सकती हूँ या टाल सकता/सकती हूँ? जैसे, बकाया चुकाकर या भुगतान योजना से?</li><li>क्या मेरा मकान मालिक ग़लत है? जैसे, मरम्मत या जमानत राशि (डिपॉज़िट) के मामले में?</li><li>अगर मुझे घर छोड़ना ही पड़े, तो क्या काउंसिल मुझे रहने की जगह ढूँढने में मदद करेगी?</li></ul>

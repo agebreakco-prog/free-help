@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="si-vous-n-avez-pas-d-exp-rience-professionnelle">Si vous n'avez pas d'expérience professionnelle</h2>
 <p>Mettez <strong>la formation en premier</strong>, juste après votre présentation.</p>
 <p>Ensuite, montrez des compétences tirées de la vie quotidienne. Exemples :</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Ce que vous avez fait</th><th scope="col">Compétence que cela montre</th></tr></thead><tbody><tr><td>Vous vous êtes occupé de frères et sœurs plus jeunes ou d'un proche malade</td><td>Sens des responsabilités, fiabilité, patience</td></tr><tr><td>Vous avez réparé un vélo, un téléphone ou un ordinateur</td><td>Résolution de problèmes, sens pratique</td></tr><tr><td>Vous avez organisé une fête de famille ou un déplacement d'une équipe sportive</td><td>Planification, organisation</td></tr><tr><td>Vous avez vendu des objets en ligne</td><td>Relation client, gestion de l'argent</td></tr><tr><td>Vous avez aidé dans une école, une église, une mosquée, un club ou une banque alimentaire</td><td>Travail d'équipe, communication</td></tr><tr><td>Vous avez terminé une formation gratuite en ligne</td><td>Motivation personnelle, une compétence précise</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Si vous n&#x27;avez pas d&#x27;expérience professionnelle"><table><thead><tr><th scope="col">Ce que vous avez fait</th><th scope="col">Compétence que cela montre</th></tr></thead><tbody><tr><td>Vous vous êtes occupé de frères et sœurs plus jeunes ou d'un proche malade</td><td>Sens des responsabilités, fiabilité, patience</td></tr><tr><td>Vous avez réparé un vélo, un téléphone ou un ordinateur</td><td>Résolution de problèmes, sens pratique</td></tr><tr><td>Vous avez organisé une fête de famille ou un déplacement d'une équipe sportive</td><td>Planification, organisation</td></tr><tr><td>Vous avez vendu des objets en ligne</td><td>Relation client, gestion de l'argent</td></tr><tr><td>Vous avez aidé dans une école, une église, une mosquée, un club ou une banque alimentaire</td><td>Travail d'équipe, communication</td></tr><tr><td>Vous avez terminé une formation gratuite en ligne</td><td>Motivation personnelle, une compétence précise</td></tr></tbody></table></div>
 <p>Indiquez le <strong>bénévolat</strong> dans votre expérience professionnelle, comme un emploi rémunéré : rôle, lieu, dates, 2-3 points sur ce que vous avez fait.</p>
 <h2 id="si-vous-avez-un-trou-dans-votre-parcours">Si vous avez un trou dans votre parcours</h2>
 <p>Le National Careers Service dit qu'un trou n'est pas un problème en soi. On peut vous poser la question. Soyez honnête et prêt à dire ce que vous avez fait.</p>

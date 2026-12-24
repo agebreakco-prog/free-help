@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="wenn-sie-keine-berufserfahrung-haben">Wenn Sie keine Berufserfahrung haben</h2>
 <p>Setzen Sie die <strong>Bildung an den Anfang</strong>, direkt nach Ihrer Einleitung.</p>
 <p>Zeigen Sie dann Fähigkeiten aus dem Alltag. Beispiele:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Was Sie gemacht haben</th><th scope="col">Welche Fähigkeit es zeigt</th></tr></thead><tbody><tr><td>Auf jüngere Geschwister oder einen kranken Angehörigen aufgepasst</td><td>Verantwortung, Zuverlässigkeit, Geduld</td></tr><tr><td>Ein Fahrrad, Handy oder einen Computer repariert</td><td>Problemlösung, praktisches Geschick</td></tr><tr><td>Ein Familienfest oder einen Ausflug der Sportmannschaft organisiert</td><td>Planung, Organisation</td></tr><tr><td>Dinge online verkauft</td><td>Kundenservice, Umgang mit Geld</td></tr><tr><td>In einer Schule, Kirche, Moschee, einem Verein oder einer Lebensmittelbank geholfen</td><td>Teamarbeit, Kommunikation</td></tr><tr><td>Einen kostenlosen Online-Kurs abgeschlossen</td><td>Eigenmotivation, eine bestimmte Fähigkeit</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Wenn Sie keine Berufserfahrung haben"><table><thead><tr><th scope="col">Was Sie gemacht haben</th><th scope="col">Welche Fähigkeit es zeigt</th></tr></thead><tbody><tr><td>Auf jüngere Geschwister oder einen kranken Angehörigen aufgepasst</td><td>Verantwortung, Zuverlässigkeit, Geduld</td></tr><tr><td>Ein Fahrrad, Handy oder einen Computer repariert</td><td>Problemlösung, praktisches Geschick</td></tr><tr><td>Ein Familienfest oder einen Ausflug der Sportmannschaft organisiert</td><td>Planung, Organisation</td></tr><tr><td>Dinge online verkauft</td><td>Kundenservice, Umgang mit Geld</td></tr><tr><td>In einer Schule, Kirche, Moschee, einem Verein oder einer Lebensmittelbank geholfen</td><td>Teamarbeit, Kommunikation</td></tr><tr><td>Einen kostenlosen Online-Kurs abgeschlossen</td><td>Eigenmotivation, eine bestimmte Fähigkeit</td></tr></tbody></table></div>
 <p>Führen Sie <strong>Ehrenamt</strong> in Ihrer Berufserfahrung auf, genauso wie einen bezahlten Job: Rolle, Ort, Zeitraum, 2–3 Stichpunkte zu dem, was Sie gemacht haben.</p>
 <h2 id="wenn-sie-eine-l-cke-haben">Wenn Sie eine Lücke haben</h2>
 <p>Der National Careers Service sagt, dass eine Lücke an sich kein Problem ist. Vielleicht werden Sie danach gefragt. Seien Sie ehrlich und bereit zu sagen, was Sie in der Zeit gemacht haben.</p>

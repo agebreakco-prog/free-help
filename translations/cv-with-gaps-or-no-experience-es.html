@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="si-no-tienes-experiencia-laboral">Si no tienes experiencia laboral</h2>
 <p>Pon <strong>la formación primero</strong>, justo después de tu presentación.</p>
 <p>Luego muestra habilidades de la vida diaria. Ejemplos:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Lo que hiciste</th><th scope="col">Habilidad que demuestra</th></tr></thead><tbody><tr><td>Cuidaste de hermanos pequeños o de un familiar enfermo</td><td>Responsabilidad, fiabilidad, paciencia</td></tr><tr><td>Arreglaste una bici, un móvil o un ordenador</td><td>Resolución de problemas, habilidades prácticas</td></tr><tr><td>Organizaste una fiesta familiar o un viaje del equipo deportivo</td><td>Planificación, organización</td></tr><tr><td>Vendiste cosas por internet</td><td>Atención al cliente, manejo de dinero</td></tr><tr><td>Ayudaste en un colegio, una iglesia, una mezquita, un club o un banco de alimentos</td><td>Trabajo en equipo, comunicación</td></tr><tr><td>Terminaste un curso gratuito en línea</td><td>Automotivación, una habilidad concreta</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Si no tienes experiencia laboral"><table><thead><tr><th scope="col">Lo que hiciste</th><th scope="col">Habilidad que demuestra</th></tr></thead><tbody><tr><td>Cuidaste de hermanos pequeños o de un familiar enfermo</td><td>Responsabilidad, fiabilidad, paciencia</td></tr><tr><td>Arreglaste una bici, un móvil o un ordenador</td><td>Resolución de problemas, habilidades prácticas</td></tr><tr><td>Organizaste una fiesta familiar o un viaje del equipo deportivo</td><td>Planificación, organización</td></tr><tr><td>Vendiste cosas por internet</td><td>Atención al cliente, manejo de dinero</td></tr><tr><td>Ayudaste en un colegio, una iglesia, una mezquita, un club o un banco de alimentos</td><td>Trabajo en equipo, comunicación</td></tr><tr><td>Terminaste un curso gratuito en línea</td><td>Automotivación, una habilidad concreta</td></tr></tbody></table></div>
 <p>Pon el <strong>voluntariado</strong> dentro de tu experiencia laboral, igual que un trabajo pagado: puesto, lugar, fechas y 2-3 puntos con lo que hiciste.</p>
 <h2 id="si-tienes-un-hueco">Si tienes un hueco</h2>
 <p>El National Careers Service dice que un hueco no es un problema en sí. Puede que te pregunten por él. Sé sincero y prepárate para explicar qué hiciste.</p>

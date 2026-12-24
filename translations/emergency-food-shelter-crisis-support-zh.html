@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <ul><li><strong>美国：</strong> 拨打或发短信至 <strong>988</strong>（988 自杀与危机生命线）：<a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>英国和爱尔兰：</strong> Samaritans，免费拨打 <strong>116 123</strong>：<a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
 <h2 id="2">2. 找到你所在地区的"求助查询"服务</h2>
 <p>这些服务可以帮你联系当地的食物、住房、账单和其他支持：</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">地区</th><th scope="col">服务</th></tr></thead><tbody><tr><td>美国</td><td><strong>211</strong> - 拨打 211，保密：<a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>加拿大</td><td><strong>211 Canada</strong>：<a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>澳大利亚</td><td><strong>Ask Izzy</strong> - 免费搜索食物、住房、经济援助等，由非营利组织 Infoxchange 运营：<a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>其他国家</td><td>搜索"[你的城市] 求助热线 食物 住房"，或询问当地政府、市政厅、街道/社区办事处或社会服务部门</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2. 找到你所在地区的&quot;求助查询&quot;服务"><table><thead><tr><th scope="col">地区</th><th scope="col">服务</th></tr></thead><tbody><tr><td>美国</td><td><strong>211</strong> - 拨打 211，保密：<a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>加拿大</td><td><strong>211 Canada</strong>：<a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>澳大利亚</td><td><strong>Ask Izzy</strong> - 免费搜索食物、住房、经济援助等，由非营利组织 Infoxchange 运营：<a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>其他国家</td><td>搜索"[你的城市] 求助热线 食物 住房"，或询问当地政府、市政厅、街道/社区办事处或社会服务部门</td></tr></tbody></table></div>
 <h2 id="3">3. 紧急食物</h2>
 <p><strong>食物银行</strong>为有需要的人免费提供食物。它们通常通过当地的慈善机构发放。</p>
 <ul><li><strong>Global FoodBanking Network（全球食物银行网络）</strong> - 成员遍布 50 多个国家；有成员地图：<a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>欧洲食物银行联合会（FEBA）</strong> - 成员遍布 28 个欧洲国家。大多数通过当地慈善机构发放食物；在一些国家可以直接前往领取：<a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>美国：</strong> Feeding America 食物银行查询：<a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>英国：</strong> Trussell 食物银行：<a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
