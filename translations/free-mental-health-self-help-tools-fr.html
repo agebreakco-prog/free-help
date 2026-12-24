@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outils gratuits d&#x27;auto-assistance en santé mentale, fondés sur des preuves</title>
+<meta name="description" content="Quand vous vous sentez déprimé, anxieux ou stressé, il est difficile de savoir à quelles applis et à quels sites faire confiance. Ce guide liste des outils…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Outils gratuits d&#x27;auto-assistance en santé mentale, fondés sur des preuves">
+<meta property="og:description" content="Quand vous vous sentez déprimé, anxieux ou stressé, il est difficile de savoir à quelles applis et à quels sites faire confiance. Ce guide liste des outils…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Outils gratuits d&#x27;auto-assistance en santé mentale, fondés sur des preuves">
+<meta name="twitter:description" content="Quand vous vous sentez déprimé, anxieux ou stressé, il est difficile de savoir à quelles applis et à quels sites faire confiance. Ce guide liste des outils…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="outils-gratuits-d-auto-assistance-en-sant-mentale-fond-s-sur">Outils gratuits d'auto-assistance en santé mentale, fondés sur des preuves</h1>
+<p>Quand vous vous sentez déprimé, anxieux ou stressé, il est difficile de savoir à quelles applis et à quels sites faire confiance. Ce guide liste des outils gratuits proposés par des services de santé, l'Organisation mondiale de la santé (OMS), des universités et des organismes publics. Ils s'appuient sur des méthodes éprouvées comme la thérapie cognitivo-comportementale (TCC). L'auto-assistance peut bien fonctionner pour des difficultés légères à modérées. Elle ne remplace pas un médecin quand la situation est grave.</p>
+<h2 id="si-vous-tes-en-crise-en-ce-moment">Si vous êtes en crise en ce moment</h2>
+<ul><li><strong>Vous pensez à mettre fin à vos jours, ou vous êtes en danger ?</strong> Appelez maintenant le numéro d'urgence local.</li><li><strong>Trouvez une ligne d'écoute gratuite dans votre pays :</strong> findahelpline.com répertorie des lignes gratuites et confidentielles par téléphone, SMS et chat dans de nombreux pays.</li><li><strong>États-Unis :</strong> appelez le <strong>988</strong> ou envoyez-lui un SMS.</li><li><strong>Royaume-Uni et Irlande :</strong> Samaritans, appelez le <strong>116 123</strong>, gratuit, jour et nuit.</li><li>Dites aujourd'hui à une personne de confiance ce que vous ressentez.</li></ul>
+<h2 id="commencez-ici-des-outils-gratuits-d-organismes-de-sant">Commencez ici : des outils gratuits d'organismes de santé</h2>
+<h3 id="nhs-every-mind-matters-royaume-uni-accessible-partout-en-lig">NHS Every Mind Matters (Royaume-Uni, accessible partout en ligne)</h3>
+<ul><li>Répondez à 5 questions courtes pour obtenir un <strong>Mind Plan</strong> gratuit avec des conseils pour le sommeil, le stress, les inquiétudes et le moral en baisse.</li><li>Gratuit, sans inscription pour le questionnaire.</li></ul>
+<h3 id="guides-outils-et-activit-s-d-auto-assistance-du-nhs">Guides, outils et activités d'auto-assistance du NHS</h3>
+<ul><li>Des guides courts et des enregistrements audio sur la respiration, le sommeil, le moral en baisse et l'anxiété.</li><li>Essayez l'<strong>exercice de respiration contre le stress</strong>. Il dure environ 5 minutes.</li></ul>
+<h3 id="oms-faire-ce-qui-compte-en-p-riode-de-stress-doing-what-matt">OMS « Faire ce qui compte en période de stress » (Doing What Matters in Times of Stress)</h3>
+<ul><li>Un guide illustré sur le stress avec des exercices audio.</li><li>Disponible dans de nombreuses langues. Téléchargement gratuit.</li><li>Quelques minutes par jour suffisent pour pratiquer les techniques.</li></ul>
+<h2 id="cours-de-tcc-gratuits-en-ligne">Cours de TCC gratuits en ligne</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Outil</th><th scope="col">Ce que c'est</th><th scope="col">Coût</th></tr></thead><tbody><tr><td>THIS WAY UP (Australie, accessible dans le monde entier)</td><td>Cours de TCC en ligne de l'hôpital St Vincent's et de l'UNSW Sydney. Sans orientation médicale.</td><td>Certains cours sont gratuits. D'autres sont gratuits si un professionnel de santé les prescrit.</td></tr><tr><td>Living Life to the Full</td><td>Cours basé sur la TCC pour le stress, l'anxiété et le moral en baisse. Utilisé par NHS 24 en Écosse.</td><td>Cours d'initiation gratuit. Certains suppléments sont payants.</td></tr></tbody></table></div>
+<h2 id="applis-gratuites">Applis gratuites</h2>
+<ul><li><strong>PTSD Coach</strong> (ministère américain des Anciens combattants) : appli gratuite pour toute personne ayant vécu un traumatisme, y compris les membres de la famille. Elle propose des outils pour la colère, le sommeil, les inquiétudes et les flashbacks. Il existe aussi une version web pour les personnes sans smartphone.</li></ul>
+<p><strong>Vous choisissez d'autres applis ?</strong> Recherchez ces signes :</p>
+<ul><li>☐ Créée par un service de santé, une université ou une association connue</li><li>☐ Indique la méthode utilisée (par exemple la TCC) et renvoie vers des recherches</li><li>☐ Politique de confidentialité claire. Elle ne vend pas vos données.</li><li>☐ Affiche des numéros d'urgence dans l'appli</li><li>☐ Aucune pression pour payer afin de débloquer une aide « urgente »</li></ul>
+<h2 id="th-rapie-par-la-parole-gratuite">Thérapie par la parole gratuite</h2>
+<ul><li><strong>Angleterre :</strong> vous pouvez vous orienter vous-même vers <strong>NHS Talking Therapies</strong> pour l'anxiété et la dépression, sans passer d'abord par un médecin généraliste (GP). Vous devez être inscrit auprès d'un GP.</li><li><strong>Ailleurs :</strong> demandez à votre médecin, au service de soutien psychologique d'une université ou à une association locale de santé mentale s'il existe une thérapie gratuite ou à tarif selon les revenus.</li></ul>
+<p>Remarque : les services du Royaume-Uni, d'Irlande, des États-Unis et d'Australie cités ici sont des exemples. Cherchez l'équivalent officiel dans votre pays (lignes d'écoute sur findahelpline.com, centres de santé mentale publics, associations locales).</p>
+<h2 id="un-plan-d-auto-assistance-quotidien-simple">Un plan d'auto-assistance quotidien simple</h2>
+<ul><li>☐ <strong>Bougez :</strong> une marche de 10 minutes dehors.</li><li>☐ <strong>Respirez :</strong> un exercice de respiration lente.</li><li>☐ <strong>Gardez le contact :</strong> écrivez ou parlez à une personne.</li><li>☐ <strong>Faites une petite tâche</strong> que vous repoussez.</li><li>☐ <strong>Dormez :</strong> couchez-vous et levez-vous à la même heure chaque jour.</li><li>☐ <strong>Notez une inquiétude</strong> et une petite étape suivante pour y répondre.</li><li>☐ <strong>Limitez l'alcool et le défilement d'écran tard le soir.</strong> Les deux peuvent aggraver le moral.</li></ul>
+<h2 id="quand-demander-l-aide-d-un-professionnel">Quand demander l'aide d'un professionnel</h2>
+<p>Consultez un médecin ou un professionnel de santé si :</p>
+<ul><li>Vous vous sentez déprimé ou anxieux la plupart des jours depuis plus de 2 semaines</li><li>Vous avez du mal avec le travail, les études, l'alimentation ou le sommeil</li><li>Vous consommez de l'alcool ou des drogues pour tenir le coup</li><li>Vous avez des pensées de vous faire du mal</li></ul>
+<p>La dépression et l'anxiété sont fréquentes et se soignent. Selon l'OMS, il existe des traitements efficaces, notamment les thérapies par la parole et, pour certaines personnes, des médicaments.</p>
+<h2 id="liste-de-contr-le-rapide">Liste de contrôle rapide</h2>
+<ul><li>☐ J'ai enregistré la ligne de crise de mon pays trouvée sur findahelpline.com</li><li>☐ J'ai essayé le questionnaire Mind Plan du NHS</li><li>☐ J'ai téléchargé le guide de l'OMS sur le stress dans ma langue</li><li>☐ J'ai choisi un cours de TCC gratuit pour commencer</li><li>☐ J'ai prévu une petite habitude quotidienne</li><li>☐ Je sais quand consulter un médecin</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>Find A Helpline : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>NHS, Where to get urgent help for mental health : <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/</a></li><li>NHS Every Mind Matters : <a href="https://www.nhs.uk/every-mind-matters/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/</a></li><li>NHS Every Mind Matters, Get your Mind Plan : <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/</a></li><li>NHS, Guides, tools and activities : <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/</a></li><li>NHS, Breathing exercises for stress : <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/</a></li><li>NHS, Talking therapies : <a href="https://www.nhs.uk/tests-and-treatments/talking-therapies/" rel="noopener noreferrer">https://www.nhs.uk/tests-and-treatments/talking-therapies/</a></li><li>OMS, Doing What Matters in Times of Stress : <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li><li>OMS, trouble dépressif (dépression) : <a href="https://www.who.int/news-room/fact-sheets/detail/depression" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/depression</a></li><li>THIS WAY UP : <a href="https://thiswayup.org.au/" rel="noopener noreferrer">https://thiswayup.org.au/</a></li><li>Living Life to the Full : <a href="https://llttf.com/" rel="noopener noreferrer">https://llttf.com/</a></li><li>US Department of Veterans Affairs, PTSD Coach : <a href="https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp" rel="noopener noreferrer">https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-mental-health-self-help-tools.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-mental-health-self-help-tools.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zana za Bure za Kujisaidia Kuhusu Afya ya Akili Zinazoungwa Mkono na Ushahidi</title>
+<meta name="description" content="Unapojisikia huzuni, wasiwasi au msongo wa mawazo, ni vigumu kujua ni programu na tovuti zipi za kuamini. Mwongozo huu unaorodhesha zana za bure kutoka huduma…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-sw.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Zana za Bure za Kujisaidia Kuhusu Afya ya Akili Zinazoungwa Mkono na Ushahidi">
+<meta property="og:description" content="Unapojisikia huzuni, wasiwasi au msongo wa mawazo, ni vigumu kujua ni programu na tovuti zipi za kuamini. Mwongozo huu unaorodhesha zana za bure kutoka huduma…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-sw.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Zana za Bure za Kujisaidia Kuhusu Afya ya Akili Zinazoungwa Mkono na Ushahidi">
+<meta name="twitter:description" content="Unapojisikia huzuni, wasiwasi au msongo wa mawazo, ni vigumu kujua ni programu na tovuti zipi za kuamini. Mwongozo huu unaorodhesha zana za bure kutoka huduma…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="zana-za-bure-za-kujisaidia-kuhusu-afya-ya-akili-zinazoungwa-">Zana za Bure za Kujisaidia Kuhusu Afya ya Akili Zinazoungwa Mkono na Ushahidi</h1>
+<p>Unapojisikia huzuni, wasiwasi au msongo wa mawazo, ni vigumu kujua ni programu na tovuti zipi za kuamini. Mwongozo huu unaorodhesha zana za bure kutoka huduma za afya, Shirika la Afya Duniani (WHO), vyuo vikuu na mashirika ya serikali. Zinatokana na mbinu zilizothibitishwa kama tiba ya utambuzi na tabia (CBT). Kujisaidia kunaweza kufanya kazi vizuri kwa matatizo madogo hadi ya wastani. Hakuchukui nafasi ya daktari mambo yanapokuwa makubwa.</p>
+<h2 id="ikiwa-uko-katika-hali-ya-dharura-sasa-hivi">Ikiwa uko katika hali ya dharura sasa hivi</h2>
+<ul><li><strong>Unafikiria kujiua, au uko hatarini?</strong> Piga simu namba ya dharura ya eneo lako sasa.</li><li><strong>Tafuta namba ya msaada ya bure katika nchi yako:</strong> findahelpline.com inaorodhesha huduma za bure na za siri za simu, ujumbe mfupi na gumzo katika nchi nyingi.</li><li><strong>Marekani:</strong> piga simu au tuma ujumbe mfupi kwa <strong>988</strong>.</li><li><strong>Uingereza na Ireland:</strong> Samaritans, piga simu <strong>116 123</strong>, bure, mchana au usiku.</li><li>Mwambie mtu unayemwamini jinsi unavyojisikia leo.</li></ul>
+<p>Kumbuka: huduma za Marekani, Uingereza, Ireland, Australia na nchi nyingine zilizotajwa katika mwongozo huu ni mifano tu. Tafuta huduma rasmi inayolingana nayo katika nchi yako (namba ya msaada ya taifa kupitia findahelpline.com, wizara ya afya, kituo cha afya ya akili).</p>
+<h2 id="anza-hapa-zana-za-bure-kutoka-mashirika-ya-afya">Anza hapa: zana za bure kutoka mashirika ya afya</h2>
+<h3 id="nhs-every-mind-matters-uingereza-inafanya-kazi-popote-mtanda">NHS Every Mind Matters (Uingereza, inafanya kazi popote mtandaoni)</h3>
+<ul><li>Jibu maswali 5 mafupi ili upate <strong>Mind Plan</strong> ya bure yenye vidokezo kuhusu usingizi, msongo wa mawazo, wasiwasi na huzuni.</li><li>Bure, hakuna haja ya kujisajili kwa ajili ya maswali hayo.</li></ul>
+<h3 id="miongozo-zana-na-shughuli-za-kujisaidia-za-nhs">Miongozo, zana na shughuli za kujisaidia za NHS</h3>
+<ul><li>Miongozo mifupi na sauti kuhusu kupumua, usingizi, huzuni na wasiwasi.</li><li>Jaribu <strong>zoezi la kupumua kwa ajili ya msongo wa mawazo</strong>. Linachukua takriban dakika 5.</li></ul>
+<h3 id="who-doing-what-matters-in-times-of-stress-kufanya-yaliyo-muh">WHO "Doing What Matters in Times of Stress" (Kufanya Yaliyo Muhimu Wakati wa Msongo)</h3>
+<ul><li>Mwongozo wa msongo wa mawazo wenye michoro na mazoezi ya sauti.</li><li>Unapatikana katika lugha nyingi. Ni bure kupakua.</li><li>Dakika chache kwa siku zinatosha kufanya mazoezi ya ujuzi huo.</li></ul>
+<h2 id="kozi-za-bure-za-cbt-mtandaoni">Kozi za bure za CBT mtandaoni</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Zana</th><th scope="col">Ni nini</th><th scope="col">Gharama</th></tr></thead><tbody><tr><td>THIS WAY UP (Australia, inafanya kazi duniani kote)</td><td>Kozi za CBT mtandaoni kutoka St Vincent's Hospital na UNSW Sydney. Hakuna haja ya rufaa.</td><td>Baadhi ya kozi ni bure. Nyingine ni bure ikiwa mhudumu wa afya amezipendekeza.</td></tr><tr><td>Living Life to the Full</td><td>Kozi inayotokana na CBT kwa msongo wa mawazo, wasiwasi na huzuni. Inatumiwa na NHS 24 nchini Scotland.</td><td>Kozi ya kuanzia ni bure. Baadhi ya ziada zinagharimu pesa.</td></tr></tbody></table></div>
+<h2 id="programu-za-bure">Programu za bure</h2>
+<ul><li><strong>PTSD Coach</strong> (US Department of Veterans Affairs): programu ya bure kwa mtu yeyote baada ya kiwewe (trauma), wakiwemo wanafamilia. Ina zana za hasira, usingizi, wasiwasi na kumbukumbu za ghafla za tukio (flashbacks). Pia kuna toleo la tovuti kwa watu wasio na simu janja.</li></ul>
+<p><strong>Unachagua programu nyingine?</strong> Tafuta dalili hizi:</p>
+<ul><li>☐ Imetengenezwa na huduma ya afya, chuo kikuu au shirika la misaada linalojulikana</li><li>☐ Inaeleza inatumia mbinu gani (kwa mfano, CBT) na ina viungo vya utafiti</li><li>☐ Sera ya faragha iliyo wazi. Haiuzi taarifa zako.</li><li>☐ Inaonyesha namba za dharura ndani ya programu</li><li>☐ Hakuna shinikizo la kulipa ili kufungua msaada wa "dharura"</li></ul>
+<h2 id="tiba-ya-mazungumzo-ya-bure">Tiba ya mazungumzo ya bure</h2>
+<ul><li><strong>England:</strong> unaweza kujipeleka mwenyewe kwa <strong>NHS Talking Therapies</strong> kwa wasiwasi na msongo wa mawazo (depression), bila kumwona daktari wa familia (GP) kwanza. Unahitaji kuwa umesajiliwa na GP.</li><li><strong>Kwingineko:</strong> muulize daktari wako, huduma ya ushauri nasaha ya chuo kikuu, au shirika la afya ya akili la eneo lako kuhusu tiba ya bure au yenye ada inayolingana na kipato.</li></ul>
+<h2 id="mpango-rahisi-wa-kila-siku-wa-kujisaidia">Mpango rahisi wa kila siku wa kujisaidia</h2>
+<ul><li>☐ <strong>Jongea:</strong> tembea nje kwa dakika 10.</li><li>☐ <strong>Pumua:</strong> zoezi moja la kupumua taratibu.</li><li>☐ <strong>Ungana na wengine:</strong> mtumie ujumbe au ongea na mtu mmoja.</li><li>☐ <strong>Fanya kazi moja ndogo</strong> ambayo umekuwa ukiiahirisha.</li><li>☐ <strong>Lala:</strong> lala na amka saa ile ile kila siku.</li><li>☐ <strong>Andika wasiwasi mmoja</strong> na hatua moja ndogo inayofuata kuuhusu.</li><li>☐ <strong>Punguza pombe na kuperuzi simu usiku wa manane.</strong> Vyote viwili vinaweza kuzidisha hali mbaya ya hisia.</li></ul>
+<h2 id="wakati-wa-kupata-msaada-wa-kitaalamu">Wakati wa kupata msaada wa kitaalamu</h2>
+<p>Mwone daktari au mhudumu wa afya ikiwa:</p>
+<ul><li>Umejisikia huzuni au wasiwasi siku nyingi kwa zaidi ya wiki 2</li><li>Unapata shida na kazi, shule, kula au kulala</li><li>Unatumia pombe au dawa za kulevya ili kukabiliana na hali</li><li>Una mawazo ya kujidhuru</li></ul>
+<p>Msongo wa mawazo (depression) na wasiwasi ni kawaida na vinatibika. WHO inasema matibabu yenye ufanisi yapo, ikiwemo tiba za mazungumzo na, kwa baadhi ya watu, dawa.</p>
+<h2 id="orodha-fupi-ya-ukaguzi">Orodha fupi ya ukaguzi</h2>
+<ul><li>☐ Nimehifadhi namba ya dharura ya nchi yangu kutoka findahelpline.com</li><li>☐ Nimejaribu maswali ya NHS Mind Plan</li><li>☐ Nimepakua mwongozo wa WHO wa msongo wa mawazo katika lugha yangu</li><li>☐ Nimechagua kozi moja ya bure ya CBT ya kuanza</li><li>☐ Nimepanga tabia moja ndogo ya kila siku</li><li>☐ Najua wakati wa kumwona daktari</li></ul>
+<h2 id="vyanzo">Vyanzo</h2>
+<ul><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>988 Suicide and Crisis Lifeline (Marekani): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Uingereza na Ireland): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>NHS, Where to get urgent help for mental health: <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/</a></li><li>NHS Every Mind Matters: <a href="https://www.nhs.uk/every-mind-matters/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/</a></li><li>NHS Every Mind Matters, Get your Mind Plan: <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/</a></li><li>NHS, Guides, tools and activities: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/</a></li><li>NHS, Breathing exercises for stress: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/</a></li><li>NHS, Talking therapies: <a href="https://www.nhs.uk/tests-and-treatments/talking-therapies/" rel="noopener noreferrer">https://www.nhs.uk/tests-and-treatments/talking-therapies/</a></li><li>WHO, Doing What Matters in Times of Stress: <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li><li>WHO, Depressive disorder (depression): <a href="https://www.who.int/news-room/fact-sheets/detail/depression" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/depression</a></li><li>THIS WAY UP: <a href="https://thiswayup.org.au/" rel="noopener noreferrer">https://thiswayup.org.au/</a></li><li>Living Life to the Full: <a href="https://llttf.com/" rel="noopener noreferrer">https://llttf.com/</a></li><li>US Department of Veterans Affairs, PTSD Coach: <a href="https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp" rel="noopener noreferrer">https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp</a></li></ul>
+<hr>
+<p>Ni bure kushiriki (CC0). Imeundwa na AI (Claude) kwa maelekezo ya Mick Paja. Taarifa za jumla, si ushauri wa kitaalamu.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-mental-health-self-help-tools.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-mental-health-self-help-tools.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

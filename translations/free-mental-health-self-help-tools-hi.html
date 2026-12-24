@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>मानसिक स्वास्थ्य के लिए मुफ़्त, प्रमाण-आधारित सेल्फ़-हेल्प साधन</title>
+<meta name="description" content="जब आप उदास, बेचैन या तनाव में हों, तो यह जानना मुश्किल होता है कि किन ऐप्स और वेबसाइटों पर भरोसा करें। यह गाइड स्वास्थ्य सेवाओं, विश्व स्वास्थ्य संगठन (WHO)…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-hi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="मानसिक स्वास्थ्य के लिए मुफ़्त, प्रमाण-आधारित सेल्फ़-हेल्प साधन">
+<meta property="og:description" content="जब आप उदास, बेचैन या तनाव में हों, तो यह जानना मुश्किल होता है कि किन ऐप्स और वेबसाइटों पर भरोसा करें। यह गाइड स्वास्थ्य सेवाओं, विश्व स्वास्थ्य संगठन (WHO)…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-hi.html">
+<meta property="og:locale" content="hi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="मानसिक स्वास्थ्य के लिए मुफ़्त, प्रमाण-आधारित सेल्फ़-हेल्प साधन">
+<meta name="twitter:description" content="जब आप उदास, बेचैन या तनाव में हों, तो यह जानना मुश्किल होता है कि किन ऐप्स और वेबसाइटों पर भरोसा करें। यह गाइड स्वास्थ्य सेवाओं, विश्व स्वास्थ्य संगठन (WHO)…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-mental-health-self-help-tools-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-mental-health-self-help-tools.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">मानसिक स्वास्थ्य के लिए मुफ़्त, प्रमाण-आधारित सेल्फ़-हेल्प साधन</h1>
+<p>जब आप उदास, बेचैन या तनाव में हों, तो यह जानना मुश्किल होता है कि किन ऐप्स और वेबसाइटों पर भरोसा करें। यह गाइड स्वास्थ्य सेवाओं, विश्व स्वास्थ्य संगठन (WHO), विश्वविद्यालयों और सरकारी एजेंसियों के मुफ़्त साधनों की सूची देती है। ये संज्ञानात्मक व्यवहार थेरेपी (CBT) जैसे प्रमाणित तरीक़ों पर आधारित हैं। हल्की से मध्यम समस्याओं में सेल्फ़-हेल्प अच्छा काम कर सकती है। जब स्थिति गंभीर हो, तो यह डॉक्टर की जगह नहीं ले सकती।</p>
+<h2 id="">अगर आप अभी संकट में हैं</h2>
+<ul><li><strong>अपनी जान लेने के बारे में सोच रहे हैं, या ख़तरे में हैं?</strong> अभी अपना स्थानीय आपातकालीन नंबर डायल करें।</li><li><strong>अपने देश में मुफ़्त हेल्पलाइन ढूँढें:</strong> findahelpline.com कई देशों की मुफ़्त, गोपनीय फ़ोन, SMS और चैट लाइनों की सूची देता है।</li><li><strong>अमेरिका:</strong> <strong>988</strong> पर फ़ोन या SMS करें।</li><li><strong>ब्रिटेन और आयरलैंड:</strong> Samaritans, <strong>116 123</strong> पर फ़ोन करें, मुफ़्त, दिन हो या रात।</li><li>आज ही किसी भरोसेमंद व्यक्ति को बताएँ कि आप कैसा महसूस कर रहे हैं।</li></ul>
+<h2 id="">यहाँ से शुरू करें: स्वास्थ्य संस्थाओं के मुफ़्त साधन</h2>
+<h3 id="nhs-every-mind-matters">NHS Every Mind Matters (ब्रिटेन, ऑनलाइन कहीं से भी इस्तेमाल हो सकता है)</h3>
+<ul><li>5 छोटे सवालों के जवाब दें और नींद, तनाव, चिंता और उदासी के लिए सुझावों वाला मुफ़्त <strong>Mind Plan</strong> पाएँ।</li><li>मुफ़्त, क्विज़ के लिए साइन-अप की ज़रूरत नहीं।</li></ul>
+<h3 id="nhs">NHS सेल्फ़-हेल्प गाइड, साधन और गतिविधियाँ</h3>
+<ul><li>साँस लेने, नींद, उदासी और बेचैनी पर छोटी गाइड और ऑडियो।</li><li><strong>तनाव के लिए साँस का व्यायाम</strong> आज़माएँ। इसमें लगभग 5 मिनट लगते हैं।</li></ul>
+<h3 id="who-doing-what-matters-in-times-of-stress">WHO "Doing What Matters in Times of Stress" (तनाव के समय में ज़रूरी बातें)</h3>
+<ul><li>ऑडियो व्यायामों के साथ एक चित्रों वाली तनाव गाइड।</li><li>कई भाषाओं में उपलब्ध। मुफ़्त डाउनलोड।</li><li>इन कौशलों का अभ्यास करने के लिए दिन में कुछ मिनट काफ़ी हैं।</li></ul>
+<h2 id="cbt">मुफ़्त ऑनलाइन CBT कोर्स</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">साधन</th><th scope="col">यह क्या है</th><th scope="col">ख़र्च</th></tr></thead><tbody><tr><td>THIS WAY UP (ऑस्ट्रेलिया, पूरी दुनिया में काम करता है)</td><td>St Vincent's Hospital और UNSW Sydney के ऑनलाइन CBT कोर्स। किसी रेफ़रल की ज़रूरत नहीं।</td><td>कुछ कोर्स मुफ़्त। बाक़ी मुफ़्त हैं अगर कोई स्वास्थ्यकर्मी उन्हें लिखे।</td></tr><tr><td>Living Life to the Full</td><td>तनाव, बेचैनी और उदासी के लिए CBT पर आधारित कोर्स। स्कॉटलैंड में NHS 24 इसका इस्तेमाल करता है।</td><td>शुरुआती कोर्स मुफ़्त। कुछ अतिरिक्त चीज़ों के पैसे लगते हैं।</td></tr></tbody></table></div>
+<h2 id="">मुफ़्त ऐप्स</h2>
+<ul><li><strong>PTSD Coach</strong> (US Department of Veterans Affairs): सदमे (ट्रॉमा) के बाद किसी के लिए भी मुफ़्त ऐप, परिवार के सदस्यों के लिए भी। इसमें ग़ुस्से, नींद, चिंता और फ़्लैशबैक के लिए साधन हैं। बिना स्मार्टफ़ोन वाले लोगों के लिए इसका वेब संस्करण भी है।</li></ul>
+<p><strong>दूसरे ऐप चुन रहे हैं?</strong> ये संकेत देखें:</p>
+<ul><li>☐ किसी स्वास्थ्य सेवा, विश्वविद्यालय या जानी-मानी चैरिटी ने बनाया हो</li><li>☐ बताता हो कि कौन-सा तरीक़ा इस्तेमाल करता है (जैसे CBT) और शोध के लिंक देता हो</li><li>☐ साफ़ प्राइवेसी पॉलिसी हो। आपका डेटा न बेचता हो।</li><li>☐ ऐप के अंदर संकट वाले नंबर दिखाता हो</li><li>☐ "ज़रूरी" मदद अनलॉक करने के लिए पैसे देने का दबाव न हो</li></ul>
+<h2 id="">मुफ़्त टॉकिंग थेरेपी (बातचीत से इलाज)</h2>
+<ul><li><strong>इंग्लैंड:</strong> बेचैनी और डिप्रेशन के लिए आप पहले GP से मिले बिना ख़ुद को <strong>NHS Talking Therapies</strong> में रेफ़र कर सकते हैं। इसके लिए आपका किसी GP के पास पंजीकृत होना ज़रूरी है।</li><li><strong>दूसरी जगहें:</strong> मुफ़्त या आय के हिसाब से फ़ीस वाली थेरेपी के बारे में अपने डॉक्टर, विश्वविद्यालय की काउंसलिंग सेवा या किसी स्थानीय मानसिक स्वास्थ्य चैरिटी से पूछें।</li></ul>
+<p>नोट: इस गाइड में अमेरिका, ब्रिटेन, आयरलैंड और ऑस्ट्रेलिया की सेवाएँ उदाहरण हैं। अपने देश में इनकी आधिकारिक समकक्ष सेवा खोजें (संकट हेल्पलाइन, सरकारी मानसिक स्वास्थ्य सेवा, मुफ़्त काउंसलिंग)।</p>
+<h2 id="">रोज़ाना की एक आसान सेल्फ़-हेल्प योजना</h2>
+<ul><li>☐ <strong>चलें-फिरें:</strong> बाहर 10 मिनट की सैर।</li><li>☐ <strong>साँस लें:</strong> धीरे-धीरे साँस लेने का एक व्यायाम।</li><li>☐ <strong>जुड़ें:</strong> किसी एक व्यक्ति को संदेश भेजें या उससे बात करें।</li><li>☐ <strong>एक छोटा काम करें</strong> जिसे आप टालते आ रहे हैं।</li><li>☐ <strong>नींद:</strong> हर दिन एक ही समय पर सोएँ और उठें।</li><li>☐ <strong>एक चिंता लिखें</strong> और उसके लिए एक छोटा अगला क़दम भी।</li><li>☐ <strong>शराब और देर रात तक फ़ोन स्क्रॉल करना कम करें।</strong> दोनों से मन और ख़राब हो सकता है।</li></ul>
+<h2 id="">पेशेवर मदद कब लें</h2>
+<p>डॉक्टर या स्वास्थ्यकर्मी से मिलें, अगर:</p>
+<ul><li>आप 2 हफ़्ते से ज़्यादा समय से ज़्यादातर दिनों में उदास या बेचैन महसूस कर रहे हैं</li><li>आपको काम, पढ़ाई, खाने या नींद में मुश्किल हो रही है</li><li>आप हालात से निपटने के लिए शराब या नशीले पदार्थों का इस्तेमाल करते हैं</li><li>आपको ख़ुद को नुक़सान पहुँचाने के विचार आते हैं</li></ul>
+<p>डिप्रेशन और बेचैनी आम हैं और इनका इलाज हो सकता है। WHO कहता है कि असरदार इलाज मौजूद हैं, जिनमें टॉकिंग थेरेपी और, कुछ लोगों के लिए, दवाइयाँ शामिल हैं।</p>
+<h2 id="">छोटी चेकलिस्ट</h2>
+<ul><li>☐ findahelpline.com से अपने देश की संकट हेल्पलाइन सेव कर ली</li><li>☐ NHS Mind Plan क्विज़ आज़माया</li><li>☐ अपनी भाषा में WHO की तनाव गाइड डाउनलोड की</li><li>☐ शुरू करने के लिए एक मुफ़्त CBT कोर्स चुना</li><li>☐ रोज़ की एक छोटी आदत की योजना बनाई</li><li>☐ पता है कि डॉक्टर से कब मिलना है</li></ul>
+<h2 id="">स्रोत</h2>
+<ul><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>988 Suicide and Crisis Lifeline (अमेरिका): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (ब्रिटेन और आयरलैंड): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>NHS, मानसिक स्वास्थ्य के लिए तुरंत मदद कहाँ मिलेगी: <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/</a></li><li>NHS Every Mind Matters: <a href="https://www.nhs.uk/every-mind-matters/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/</a></li><li>NHS Every Mind Matters, अपना Mind Plan पाएँ: <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/</a></li><li>NHS, गाइड, साधन और गतिविधियाँ: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/</a></li><li>NHS, तनाव के लिए साँस के व्यायाम: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/</a></li><li>NHS, Talking therapies: <a href="https://www.nhs.uk/tests-and-treatments/talking-therapies/" rel="noopener noreferrer">https://www.nhs.uk/tests-and-treatments/talking-therapies/</a></li><li>WHO, Doing What Matters in Times of Stress: <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li><li>WHO, डिप्रेसिव डिसऑर्डर (डिप्रेशन): <a href="https://www.who.int/news-room/fact-sheets/detail/depression" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/depression</a></li><li>THIS WAY UP: <a href="https://thiswayup.org.au/" rel="noopener noreferrer">https://thiswayup.org.au/</a></li><li>Living Life to the Full: <a href="https://llttf.com/" rel="noopener noreferrer">https://llttf.com/</a></li><li>US Department of Veterans Affairs, PTSD Coach: <a href="https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp" rel="noopener noreferrer">https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp</a></li></ul>
+<hr>
+<p>मुफ़्त में साझा करें (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-mental-health-self-help-tools.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-mental-health-self-help-tools.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
