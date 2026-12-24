@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak zachować telefon i dostęp do internetu, gdy nie masz pieniędzy</title>
+<meta name="description" content="Bez telefonu lub internetu trudno jest składać podania o pracę, ubiegać się o świadczenia, skorzystać z pomocy lekarza albo utrzymywać kontakt z ludźmi. Ten…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak zachować telefon i dostęp do internetu, gdy nie masz pieniędzy">
+<meta property="og:description" content="Bez telefonu lub internetu trudno jest składać podania o pracę, ubiegać się o świadczenia, skorzystać z pomocy lekarza albo utrzymywać kontakt z ludźmi. Ten…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak zachować telefon i dostęp do internetu, gdy nie masz pieniędzy">
+<meta name="twitter:description" content="Bez telefonu lub internetu trudno jest składać podania o pracę, ubiegać się o świadczenia, skorzystać z pomocy lekarza albo utrzymywać kontakt z ludźmi. Ten…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-zachowa-telefon-i-dost-p-do-internetu-gdy-nie-masz-pieni">Jak zachować telefon i dostęp do internetu, gdy nie masz pieniędzy</h1>
+<p>Bez telefonu lub internetu trudno jest składać podania o pracę, ubiegać się o świadczenia, skorzystać z pomocy lekarza albo utrzymywać kontakt z ludźmi. Ten poradnik mówi o tym, jak <strong>pozostać w kontakcie</strong>, gdy kończą się pieniądze. Sposoby na obniżenie obecnego rachunku znajdziesz w naszym poradniku „Jak obniżyć koszty telefonu i internetu”.</p>
+<h2 id="krok-1-chro-sw-j-numer-telefonu">Krok 1: Chroń swój numer telefonu</h2>
+<p>Twój numer jest powiązany z twoim bankiem, świadczeniami, lekarzem i podaniami o pracę. Utrata numeru powoduje problemy.</p>
+<ul><li>☐ <strong>Przejdź na najtańszą opcję prepaid (na kartę, pay-as-you-go)</strong>, zanim operator odetnie ci usługę w ramach umowy. Wielu operatorów pozwala zachować ten sam numer przy zmianie.</li><li>☐ <strong>Dowiedz się, jak długo numer na kartę pozostaje aktywny</strong> bez doładowań. Niektórzy operatorzy zamykają numery po kilku miesiącach nieużywania. Zapytaj swojego operatora i doładuj minimalną kwotę przed upływem terminu.</li><li>☐ <strong>Jeśli masz zaległości w płatnościach</strong>, zadzwoń wcześnie do operatora i poproś o plan dla osób w trudnej sytuacji (hardship plan) albo o tańszy pakiet. Łatwiej to załatwić przed odłączeniem.</li><li>☐ <strong>Zapisz swój numer i ważne dane logowania</strong> na papierze na wypadek, gdyby telefon się zepsuł albo zgubił. Trzymaj tę kartkę w bezpiecznym miejscu w domu, nie w portfelu ani w etui telefonu.</li></ul>
+<h2 id="krok-2-bezpiecznie-korzystaj-z-bezp-atnego-wi-fi">Krok 2: Bezpiecznie korzystaj z bezpłatnego Wi-Fi</h2>
+<p><strong>Biblioteki publiczne</strong> to w wielu krajach najlepsza bezpłatna opcja. Większość oferuje bezpłatne Wi-Fi, a wiele ma też bezpłatne komputery, pomoc w drukowaniu i pracowników, którzy mogą pomóc ci korzystać z internetu. Zwykle potrzebujesz tylko bezpłatnej karty bibliotecznej.</p>
+<ul><li><strong>Anglia i Walia:</strong> GOV.UK ma usługę „Find your local library” (Znajdź swoją lokalną bibliotekę). GOV.UK zaznacza, że biblioteki oferują bezpłatny dostęp do internetu.</li><li><strong>Wszędzie:</strong> wyszukiwarka bibliotek WorldCat może pomóc ci znaleźć biblioteki w pobliżu.</li></ul>
+<p>Inne miejsca z bezpłatnym Wi-Fi:</p>
+<ul><li>Centra społeczności lokalnej (community centres) i urzędy pracy (job centres)</li><li>Niektóre kawiarnie, lokale typu fast food i centra handlowe</li><li>Niektóre środki transportu publicznego i centra miast</li></ul>
+<p><strong>Bezpieczeństwo w publicznym Wi-Fi:</strong></p>
+<ul><li>Korzystaj tylko ze stron, których adres zaczyna się od „https”</li><li>Jeśli możesz, unikaj bankowości internetowej w otwartych sieciach; do tego używaj danych mobilnych</li><li>Wyloguj się po skończeniu pracy na wspólnym komputerze</li><li>Nigdy nie zapisuj haseł na publicznym komputerze</li></ul>
+<h2 id="krok-3-korzystaj-z-telefonu-tylko-przez-wi-fi">Krok 3: Korzystaj z telefonu tylko przez Wi-Fi</h2>
+<p>Nawet bez środków na koncie telefonu smartfon podłączony do Wi-Fi nadal może bardzo wiele:</p>
+<ul><li><strong>Połączenia i wiadomości:</strong> WhatsApp, Signal, Messenger, FaceTime i podobne aplikacje działają bezpłatnie przez Wi-Fi.</li><li><strong>Połączenia przez Wi-Fi (Wi-Fi calling):</strong> Jeśli twój plan to obsługuje, zwykłe połączenia mogą przechodzić przez Wi-Fi. Sprawdź ustawienia telefonu.</li><li><strong>E-mail i aplikacje do szukania pracy</strong> działają przez Wi-Fi.</li><li><strong>Pobieraj przez Wi-Fi:</strong> mapy, rozkłady jazdy autobusów i dokumenty, których będziesz potrzebować później.</li></ul>
+<p><strong>Wskazówka:</strong> Zapytaj swój bank, lekarza i urząd ds. świadczeń, czy mogą kontaktować się z tobą przez e-mail lub aplikację, a nie tylko SMS-em.</p>
+<h2 id="krok-4-zdob-d-bezp-atne-dane-bezp-atn-kart-sim-albo-urz-dzen">Krok 4: Zdobądź bezpłatne dane, bezpłatną kartę SIM albo urządzenie</h2>
+<p>Niektóre programy dają bezpłatne dane lub urządzenia. Większość działa przez lokalne organizacje, a nie bezpośrednio.</p>
+<h3 id="wielka-brytania">Wielka Brytania</h3>
+<ul><li><strong>National Databank (Good Things Foundation):</strong> bezpłatne dane mobilne na kartach SIM dla osób w wieku 18+ z gospodarstw domowych o niskich dochodach, które nie mogą korzystać z internetu albo nie stać ich na doładowanie. Dostajesz je w lokalnym punkcie społecznościowym (community hub). Skorzystaj z mapy „Find support near you” (Znajdź wsparcie w pobliżu).</li><li><strong>National Device Bank (Good Things Foundation):</strong> odnowione laptopy, telefony i tablety dla osób bez odpowiedniego urządzenia, również wydawane przez lokalne punkty (hubs). Zapotrzebowanie jest duże, więc urządzenie nie jest gwarantowane.</li></ul>
+<h3 id="stany-zjednoczone">Stany Zjednoczone</h3>
+<ul><li><strong>Lifeline:</strong> miesięczna zniżka do $9.25 na telefon lub internet (do $34.25 na terenach plemiennych, Tribal lands), jeśli twój dochód nie przekracza 135% federalnego progu ubóstwa (federal poverty guidelines) albo jeśli uczestniczysz w programach takich jak SNAP lub Medicaid.</li><li><strong>EveryoneOn:</strong> wpisz swój kod pocztowy (ZIP code), żeby znaleźć w pobliżu przystępny cenowo internet, tanie komputery i zajęcia z umiejętności cyfrowych.</li></ul>
+<h3 id="inne-kraje">Inne kraje</h3>
+<ul><li>Zapytaj w lokalnej bibliotece, urzędzie pracy, ośrodku pomocy społecznej albo w organizacji charytatywnej zajmującej się włączeniem cyfrowym: „Czy macie bezpłatne karty SIM, dane albo urządzenia?”</li><li>Wyszukaj: „[twój kraj] bezpłatna karta SIM niskie dochody” albo „[twój kraj] włączenie cyfrowe”.</li><li>Sprawdź na stronie krajowego regulatora telekomunikacji, czy są oficjalne programy dla osób o niskich dochodach.</li></ul>
+<h2 id="krok-5-tanie-sposoby-na-zdobycie-telefonu">Krok 5: Tanie sposoby na zdobycie telefonu</h2>
+<ul><li>Zapytaj przyjaciół lub rodzinę o stary telefon, którego już nie używają. Telefon sprzed kilku lat wystarczy do połączeń, wiadomości i aplikacji do szukania pracy.</li><li>Sprawdź bezpłatne grupy oddawania rzeczy (Freecycle, Buy Nothing, Freegle). Zobacz nasz poradnik o zdobywaniu bezpłatnych używanych rzeczy.</li><li>Kup telefon odnowiony lub używany od sprzedawcy, który daje krótką gwarancję.</li><li>Zanim zaczniesz używać telefonu z drugiej ręki, sprawdź, czy nie jest zablokowany w innej sieci lub na innym koncie, i przywróć ustawienia fabryczne.</li></ul>
+<h2 id="krok-6-gdy-w-og-le-nie-masz-telefonu">Krok 6: Gdy w ogóle nie masz telefonu</h2>
+<ul><li><strong>Biblioteki i centra społeczności lokalnej</strong> pozwalają korzystać z komputerów do e-maili i formularzy.</li><li><strong>Urzędy pracy i punkty porad</strong> często mogą pozwolić ci wykonać niezbędne połączenia.</li><li><strong>Załóż bezpłatne konto e-mail.</strong> To punkt kontaktowy, który działa z każdego komputera.</li><li><strong>Powiedz instytucjom, że nie masz telefonu.</strong> Poproś, żeby zamiast tego pisały do ciebie listownie lub e-mailem.</li><li><strong>Nagły wypadek:</strong> W UE <strong>112</strong> to bezpłatny numer alarmowy. Sprawdź swój lokalny numer alarmowy i dowiedz się, gdzie jest najbliższy telefon, z którego da się skorzystać.</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Mam już najtańszą opcję prepaid, a mój numer jest zachowany</li><li>☐ Wiem, jak długo mój numer pozostaje aktywny bez doładowania</li><li>☐ Mam bezpłatną kartę biblioteczną i wiem, gdzie jest bezpłatne Wi-Fi</li><li>☐ Aplikacje do bezpłatnych połączeń i połączenia przez Wi-Fi ustawione</li><li>☐ Pytanie o bezpłatne karty SIM, dane lub urządzenia zadane w mojej okolicy</li><li>☐ Mój numer i najważniejsze dane logowania zapisane na papierze</li><li>☐ Instytucje poproszone o kontakt ze mną także przez e-mail</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>GOV.UK, Znajdź swoją lokalną bibliotekę (Anglia i Walia): <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>WorldCat, Znajdź bibliotekę: <a href="https://search.worldcat.org/libraries" rel="noopener noreferrer">https://search.worldcat.org/libraries</a></li><li>Good Things Foundation, National Databank (Wielka Brytania): <a href="https://www.goodthingsfoundation.org/our-services/national-databank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-databank/</a></li><li>Good Things Foundation, National Device Bank (Wielka Brytania): <a href="https://www.goodthingsfoundation.org/our-services/national-device-bank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-device-bank/</a></li><li>Good Things Foundation, Znajdź wsparcie w pobliżu (mapa): <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>USAC, Lifeline (USA): <a href="https://www.usac.org/lifeline/" rel="noopener noreferrer">https://www.usac.org/lifeline/</a></li><li>EveryoneOn (USA): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li><li>Komisja Europejska, numer alarmowy 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/keep-phone-and-internet-access-when-broke.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/keep-phone-and-internet-access-when-broke.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
