@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : S&#x27;occuper d&#x27;un proche : répit, soutien et épuisement</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : S&#x27;occuper d&#x27;un proche : répit, soutien et épuisement">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : S&#x27;occuper d&#x27;un proche : répit, soutien et épuisement">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-carers-looking-after-family-member.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-carers-looking-after-family-member-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-carers-looking-after-family-member.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-s-occuper-d-un-proche-r-pit-soutien-et-puisement">FALC : S'occuper d'un proche : répit, soutien et épuisement</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="Une lumière d&#x27;urgence" width="48" height="48"></p>
+<p>Vous arrive-t-il de penser à vous faire du mal ?</p>
+<p>Ou à faire du mal à la personne que vous aidez ?</p>
+<p><strong>Demandez de l'aide maintenant.</strong></p>
+<p><strong>Appelez votre numéro d'urgence.</strong></p>
+<p>Ou trouvez une <strong>ligne d'écoute de crise</strong> gratuite :</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Vous vous occupez d'une personne malade, <strong>handicapée</strong> ou âgée ?</p>
+<p>Cela peut être un conjoint, un parent, un enfant ou un ami.</p>
+<p>Alors vous êtes un <strong>aidant</strong>.</p>
+<p>Dans certains pays, on dit aussi <strong>proche aidant</strong>.</p>
+<p>Beaucoup d'aidants ne se voient pas ainsi.</p>
+<p>Mais mettre un nom sur ce rôle aide.</p>
+<p>Cela ouvre la porte au soutien.</p>
+<p>Ce guide parle de 3 choses :</p>
+<ol><li>Prendre une pause. Cela s'appelle le <strong>répit</strong>.</li><li>Trouver des groupes d'aidants.</li><li>Repérer tôt l'<strong>épuisement</strong>.</li></ol>
+<p>Le soutien et les <strong>prestations</strong> sont différents dans chaque pays.</p>
+<p>Alors regardez aussi les sources officielles de votre pays.</p>
+<h2 id="1-premi-res-tapes-pour-tout-aidant">1. Premières étapes pour tout aidant</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ Dites à votre médecin que vous êtes aidant.</li><li>Demandez-lui de le noter dans votre dossier.</li><li>☐ Demandez une <strong>évaluation de l'aidant</strong> ou un bilan de vos besoins.</li><li>Demandez à votre <strong>mairie</strong>, à votre ville ou à votre service de santé.</li><li>Faites-le si votre pays en propose une.</li><li>☐ Demandez aussi une <strong>évaluation</strong> de la personne que vous aidez.</li><li>Elle peut peut-être avoir de l'aide à domicile.</li><li>Ou du <strong>matériel</strong>, ou des <strong>services de jour</strong>.</li><li>☐ Renseignez-vous sur les paiements ou prestations pour aidants dans votre pays.</li><li>☐ Votre employeur a-t-il une <strong>politique</strong> pour les aidants ?</li><li>Par exemple : un congé d'aidant ou du <strong>travail flexible</strong>.</li><li>Renseignez-vous.</li><li>☐ Notez les choses importantes au même endroit :</li><li>les médicaments</li><li>les médecins</li><li>les contacts en cas d'urgence</li></ul>
+<h2 id="2-prendre-une-pause-le-r-pit">2. Prendre une pause : le répit</h2>
+<p><img class="er-icon" src="../easy-read-icons/bed.svg" alt="Un lit" width="48" height="48"></p>
+<p>Le <strong>répit</strong>, c'est quand quelqu'un d'autre s'occupe de la personne pendant un temps.</p>
+<p>Alors vous pouvez vous reposer.</p>
+<p>Cela peut être quelques heures ou une journée.</p>
+<p>Ou cela peut être une semaine ou plus.</p>
+<p><strong>Types fréquents :</strong></p>
+<ul><li><strong>Garde à domicile :</strong></li><li>Une personne formée reste avec la personne que vous aidez.</li><li>Elle reste à la maison.</li><li><strong>Accueil de jour :</strong></li><li>La personne passe la journée dans un centre.</li><li>Il y a des activités là-bas.</li><li><strong>Séjours courts :</strong></li><li>Un court séjour en <strong>maison de retraite</strong>.</li><li>Ou un court séjour dans un autre <strong>établissement d'hébergement</strong>.</li><li><strong>Famille et amis :</strong></li><li>Une personne de confiance prend le relais à des moments réguliers.</li><li><strong>Plans d'urgence :</strong></li><li>Un plan écrit qui dit qui prend le relais.</li><li>C'est pour le cas où vous tombez malade d'un coup.</li></ul>
+<p><strong>Où en savoir plus :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> le <strong>NHS</strong> explique les pauses et le répit pour les aidants.</li><li>Il explique comment les obtenir.</li><li><a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/</a></li><li><strong>Royaume-Uni :</strong> le NHS explique aussi le soutien et les prestations pour les aidants.</li><li><a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/</a></li><li><strong>États-Unis :</strong> l'ARCH National Respite Network.</li><li>Il vous aide à trouver des services de répit.</li><li>Il explique comment payer le répit.</li><li><a href="https://archrespite.org/" rel="noopener noreferrer">https://archrespite.org/</a></li></ul>
+<p><strong>Conseil :</strong> prendre une pause, ce n'est pas <strong>égoïste</strong>.</p>
+<p>Cela vous aide à continuer à aider plus longtemps.</p>
+<h2 id="3-groupes-d-aidants">3. Groupes d'aidants</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="Deux amis" width="48" height="48"></p>
+<p>Ces groupes donnent des informations et des conseils.</p>
+<p>Ils donnent aussi du <strong>soutien entre pairs</strong>.</p>
+<p>Beaucoup sont gratuits.</p>
+<ul><li><strong>Eurocarers (Europe) :</strong></li><li>La voix européenne des <strong>aidants informels</strong>.</li><li>Il peut vous orienter vers des groupes membres dans beaucoup de pays.</li><li><a href="https://eurocarers.org/" rel="noopener noreferrer">https://eurocarers.org/</a></li><li><strong>Carers UK :</strong></li><li>Des conseils sur les droits, l'argent et l'aide pratique.</li><li><a href="https://www.carersuk.org/help-and-advice/" rel="noopener noreferrer">https://www.carersuk.org/help-and-advice/</a></li><li><strong>Family Caregiver Alliance (États-Unis) :</strong></li><li>Des guides sur les gestes d'aidant, le <strong>bien-être</strong> et les services.</li><li><a href="https://www.caregiver.org/" rel="noopener noreferrer">https://www.caregiver.org/</a></li><li><strong>Alzheimer's Association :</strong></li><li>Pour les personnes qui s'occupent d'une personne atteinte de <strong>démence</strong>.</li><li><a href="https://www.alz.org/help-support/caregiving" rel="noopener noreferrer">https://www.alz.org/help-support/caregiving</a></li><li><strong>Partout :</strong></li><li>Cherchez « [votre pays] association d'aidants ».</li><li>Ou demandez à votre médecin ou aux <strong>services sociaux</strong> de votre région.</li></ul>
+<h2 id="4-puisement-conna-tre-les-signes-d-alerte">4. Épuisement : connaître les signes d'alerte</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="Un panneau d&#x27;avertissement" width="48" height="48"></p>
+<p>L'<strong>épuisement</strong> des aidants est très fréquent.</p>
+<p>La Cleveland Clinic dit que des études montrent ceci :</p>
+<p>Plus de 60 % des aidants ont des signes d'épuisement.</p>
+<p>Les signes ressemblent à ceux du <strong>stress</strong> et de la <strong>dépression</strong> :</p>
+<ul><li>☐ Être épuisé dans son corps et dans ses émotions.</li><li>☐ S'éloigner de ses amis et de sa famille.</li><li>☐ Ne plus avoir envie des choses qu'on aimait avant.</li><li>☐ Se sentir sans espoir ou impuissant.</li><li>☐ Des changements dans l'envie de manger.</li><li>☐ Des changements de poids.</li><li>☐ Dormir beaucoup plus ou beaucoup moins.</li><li>☐ Avoir du mal à se concentrer.</li><li>☐ Tomber malade plus souvent.</li><li>☐ Être vite agacé, frustré ou en colère contre les autres.</li></ul>
+<p>Vous cochez plusieurs cases ?</p>
+<p>Alors parlez à votre médecin.</p>
+<p>Vous avez peut-être besoin de plus d'aide ou d'une pause.</p>
+<p><strong>Vous arrive-t-il de penser à vous faire du mal ?</strong></p>
+<p><strong>Ou à faire du mal à la personne que vous aidez ?</strong></p>
+<p>Demandez de l'aide maintenant.</p>
+<p>Appelez votre numéro d'urgence.</p>
+<p>Ou trouvez une ligne d'écoute de crise gratuite sur <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></p>
+<h2 id="5-petites-habitudes-de-chaque-jour-qui-aident">5. Petites habitudes de chaque jour qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<ul><li><strong>Acceptez l'aide.</strong></li><li>Gardez une liste de petites tâches que d'autres peuvent faire.</li><li>Par exemple : les courses, un repas, une visite d'1 heure.</li><li><strong>Protégez votre santé.</strong></li><li>Allez à vos propres rendez-vous chez le médecin et le dentiste.</li><li><strong>Bougez un peu.</strong></li><li>Une marche de 10 minutes, ça compte.</li><li><strong>Dormez.</strong></li><li>Votre sommeil est coupé la nuit ?</li><li>Demandez s'il existe un soutien de nuit.</li><li><strong>Parlez.</strong></li><li>Un <strong>groupe de soutien</strong> pour aidants peut être une bouée de sauvetage.</li><li>Il peut être en ligne ou en personne.</li><li><strong>Prévoyez 1 chose pour vous.</strong></li><li>Chaque semaine, faites 1 chose rien que pour vous.</li></ul>
+<h2 id="6-argent-et-travail">6. Argent et travail</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="De l&#x27;argent" width="48" height="48"></p>
+<ul><li>☐ Renseignez-vous sur les prestations pour aidants dans votre pays.</li><li>Ou les <strong>allocations</strong> ou les <strong>crédits d'impôt</strong>.</li><li>☐ Demandez s'il existe des <strong>réductions</strong> pour la personne que vous aidez.</li><li>Demandez aussi s'il existe des services gratuits pour elle.</li><li>☐ Parlez d'horaires flexibles avec votre employeur.</li><li>Certains pays donnent aux aidants le droit légal de le demander.</li><li>☐ L'argent manque beaucoup ?</li><li>Demandez des conseils gratuits sur les dettes ou les prestations.</li></ul>
+<h2 id="7-pr-voir-l-avenir">7. Prévoir l'avenir</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="Un calendrier" width="48" height="48"></p>
+<ul><li>☐ Écrivez un plan d'aide d'urgence.</li><li>Partagez-le.</li><li>☐ Parlez avec la personne que vous aidez.</li><li>Demandez-lui ce qu'elle souhaite pour l'avenir.</li><li>☐ Renseignez-vous sur les moyens légaux de prendre des décisions pour elle.</li><li>C'est pour le cas où elle perd sa <strong>capacité</strong> à décider.</li><li>Demandez des conseils juridiques gratuits quand c'est possible.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ Dites à votre médecin que vous êtes aidant.</li><li>☐ Demandez une évaluation de l'aidant.</li><li>☐ Prévoyez 1 pause, même courte.</li><li>☐ Rejoignez 1 association ou 1 groupe d'aidants.</li><li>☐ Vérifiez les signes d'épuisement une fois par mois.</li><li>☐ Écrivez un plan d'urgence.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Ligne d'écoute de crise :</strong> un service gratuit pour parler quand on est en crise.</li><li><strong>Handicapé :</strong> avoir un problème de santé qui rend la vie de tous les jours plus difficile.</li><li><strong>Aidant</strong> ou <strong>proche aidant :</strong> une personne qui s'occupe de quelqu'un.</li><li><strong>Répit :</strong> une pause dans l'aide.</li><li><strong>Épuisement :</strong> être à bout à cause de trop de stress pendant trop longtemps.</li><li><strong>Prestations :</strong> de l'argent ou de l'aide du gouvernement.</li><li><strong>Évaluation :</strong> un bilan de l'aide dont une personne a besoin.</li><li><strong>Mairie :</strong> le bureau de votre administration locale.</li><li><strong>Matériel :</strong> des outils ou des objets qui aident pour les soins.</li><li><strong>Services de jour :</strong> des soins ou des activités pendant la journée.</li><li><strong>Politique :</strong> les règles d'une entreprise.</li><li><strong>Travail flexible :</strong> changer quand ou où vous travaillez.</li><li><strong>Maison de retraite :</strong> un lieu où des personnes vivent et reçoivent des soins.</li><li><strong>Établissement d'hébergement :</strong> un lieu où des personnes restent et reçoivent des soins.</li><li><strong>NHS :</strong> le service de santé au Royaume-Uni.</li><li><strong>Égoïste :</strong> penser seulement à soi.</li><li><strong>Soutien entre pairs :</strong> l'aide de personnes qui vivent la même situation.</li><li><strong>Aidant informel :</strong> un membre de la famille ou un ami qui aide. Ce n'est pas son métier.</li><li><strong>Bien-être :</strong> rester en bonne santé dans son corps et dans sa tête.</li><li><strong>Démence :</strong> une maladie qui rend la mémoire et la pensée moins bonnes.</li><li><strong>Services sociaux :</strong> un bureau public qui aide les gens.</li><li><strong>Stress :</strong> se sentir inquiet et sous pression.</li><li><strong>Dépression :</strong> se sentir très triste ou vide pendant longtemps.</li><li><strong>Groupe de soutien :</strong> un groupe de personnes qui s'aident entre elles.</li><li><strong>Allocation :</strong> de l'argent versé régulièrement pour aider.</li><li><strong>Crédit d'impôt :</strong> de l'argent ou une aide sur les impôts du gouvernement.</li><li><strong>Réduction :</strong> un prix plus bas.</li><li><strong>Capacité :</strong> pouvoir prendre ses propres décisions.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>NHS, pauses et répit pour les aidants : <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/</a></li><li>NHS, soutien et prestations pour les aidants : <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/</a></li><li>ARCH National Respite Network (États-Unis) : <a href="https://archrespite.org/" rel="noopener noreferrer">https://archrespite.org/</a></li><li>Eurocarers : <a href="https://eurocarers.org/" rel="noopener noreferrer">https://eurocarers.org/</a></li><li>Carers UK : <a href="https://www.carersuk.org/help-and-advice/" rel="noopener noreferrer">https://www.carersuk.org/help-and-advice/</a></li><li>Family Caregiver Alliance : <a href="https://www.caregiver.org/" rel="noopener noreferrer">https://www.caregiver.org/</a></li><li>Alzheimer's Association : <a href="https://www.alz.org/help-support/caregiving" rel="noopener noreferrer">https://www.alz.org/help-support/caregiving</a></li><li>Cleveland Clinic, épuisement de l'aidant : <a href="https://my.clevelandclinic.org/health/diseases/9225-caregiver-burnout" rel="noopener noreferrer">https://my.clevelandclinic.org/health/diseases/9225-caregiver-burnout</a></li><li>Find A Helpline : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Si vous pensez à vous faire du mal ou à faire du mal à la personne que vous aidez, demandez de l'aide maintenant : appelez votre numéro d'urgence. Ceci est une version FALC (facile à lire et à comprendre) de : S'occuper d'un proche : répit, soutien et signes d'épuisement</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you think about hurting yourself or the person you care for, get help now: call your emergency number. This is an Easy Read version of: Caring for a Family Member: Breaks, Support and Burnout Warning Signs English version: free-help/guides/easy-read-carers-looking-after-family-member.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-carers-looking-after-family-member.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
