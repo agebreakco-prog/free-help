@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مفت خط لکھنے والا ٹول</title>
+<meta name="description" content="بھرنے والے سانچوں کے ساتھ مفت خط لکھنے والا ٹول: قرض دینے والے کو قسطوں کی پیشکش، مالک مکان سے مرمت کی درخواست، بل کی پوری تفصیل مانگنا، نوکری کی درخواست کا فالو اپ۔ کاپی یا پرنٹ کریں۔ آف لائن چلتا ہے۔">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}th,td{text-align:right}td.num,th.num{text-align:left}.alert{border-left:0;border-right:4px solid var(--warn)}.level-high{border-left-width:0;border-right-width:6px}.skip{left:auto;right:8px}input[type=number],input[type=url],input[type=email],input[type=tel]{direction:ltr;text-align:right}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="مفت خط لکھنے والا ٹول">
+<meta property="og:description" content="بھرنے والے سانچوں کے ساتھ مفت خط لکھنے والا ٹول: قرض دینے والے کو قسطوں کی پیشکش، مالک مکان سے مرمت کی درخواست، بل کی پوری تفصیل مانگنا، نوکری کی درخواست کا فالو اپ۔ کاپی یا پرنٹ کریں۔ آف لائن چلتا ہے۔">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<meta property="og:locale" content="ur">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="مفت خط لکھنے والا ٹول">
+<meta name="twitter:description" content="بھرنے والے سانچوں کے ساتھ مفت خط لکھنے والا ٹول: قرض دینے والے کو قسطوں کی پیشکش، مالک مکان سے مرمت کی درخواست، بل کی پوری تفصیل مانگنا، نوکری کی درخواست کا فالو اپ۔ کاپی یا پرنٹ کریں۔ آف لائن چلتا ہے۔">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/letter-writer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">سیدھا مواد پر جائیں</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="مین"><a href="../../index.html#h-tools">ٹولز</a> &middot; <a href="../../index.html#h-guides">گائیڈز</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>خط لکھنے والا ٹول</h1>
+<p class="lead">ایک خط چنیں، خانے بھریں، پھر کاپی، پرنٹ یا محفوظ کریں۔ خالی خانے [بریکٹ] میں دکھتے ہیں تاکہ آپ دیکھ سکیں کیا رہ گیا ہے۔</p>
+
+<div class="card noprint">
+<label for="tpl">آپ کو کون سا خط چاہیے؟</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>آپ کی معلومات</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">اس خط کے خانے مٹائیں</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">آپ کا لیٹر</h2>
+<label class="noprint" for="out">کاپی کرنے سے پہلے آپ یہاں متن بدل بھی سکتے ہیں۔ <span class="hint">(اوپر کے خانے بدلنے پر یہاں کی تبدیلیاں محفوظ نہیں رہتیں۔)</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">خط کاپی کریں</button>
+<button type="button" class="ghost" id="print">پرنٹ کریں</button>
+<button type="button" class="ghost" id="dl">ٹیکسٹ فائل کی شکل میں محفوظ کریں</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>ہمیشہ مفت۔ Mick Paja کی ہدایت پر AI (Claude) نے بنایا۔ مالی یا قانونی مشورہ نہیں۔</strong></p><p>کوئی سائن اپ نہیں، کوئی اشتہار نہیں، کوئی ٹریکنگ نہیں۔ آپ کا ڈیٹا آپ کے براؤزر میں ہی رہتا ہے۔</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'آپ کا پورا نام'},
+ {k:'myaddress',l:'آپ کا پتا',t:'area'},
+ {k:'mycontact',l:'آپ کا فون یا ای میل',h:'اختیاری'},
+ {k:'date',l:'تاریخ',h:'مثلاً 24 دسمبر 2026'}
+];
+var T={
+ payplan:{
+  title:'قرض دینے والے کو قسطوں کی پیشکش کریں',
+  help:'ایسے بل یا قرض کے لیے جسے آپ پورا ادا نہیں کر سکتے۔ کرایہ، کھانا اور بلوں کے بعد جتنا واقعی دے سکیں، اتنی رقم کی پیشکش کریں۔',
+  fields:[
+   {k:'to',l:'آپ کس کو لکھ رہے ہیں؟',h:'کمپنی یا شخص کا نام'},
+   {k:'toaddress',l:'ان کا پتا',t:'area',h:'اختیاری'},
+   {k:'ref',l:'اکاؤنٹ یا ریفرنس نمبر'},
+   {k:'owed',l:'واجب الادا رقم',h:'مثلاً Rs 64,000'},
+   {k:'reason',l:'آپ ابھی پوری رقم کیوں ادا نہیں کر سکتے',t:'area',h:'ایک دو جملے، مثلاً نومبر میں میری نوکری چلی گئی'},
+   {k:'offer',l:'آپ ہر مہینے کتنا دے سکتے ہیں',h:'مثلاً Rs 4,000'},
+   {k:'start',l:'پہلی ادائیگی کی تاریخ',h:'مثلاً 15 جنوری 2027'},
+   {k:'review',l:'آپ منصوبے پر دوبارہ غور کب کریں گے',h:'مثلاً 6 مہینے بعد'}
+  ],
+  body:function(f){return [
+   'بحوالہ: اکاؤنٹ نمبر {ref}','',
+   'محترم {to}،','',
+   'میں اوپر دیے گئے اکاؤنٹ پر واجب الادا {owed} کی رقم کے بارے میں لکھ رہا/رہی ہوں۔','',
+   'میں اپنا قرض ادا کرنا چاہتا/چاہتی ہوں، لیکن ایک ساتھ پوری رقم ادا نہیں کر سکتا/سکتی۔ {reason}','',
+   'میں نے اپنی آمدنی اور ضروری خرچوں کو غور سے دیکھا ہے۔ میں ہر مہینے {offer} دے سکتا/سکتی ہوں، {start} سے شروع کر کے۔ میں اس انتظام پر {review} دوبارہ غور کرنا چاہوں گا/گی، یا میری صورتحال بدلنے پر اس سے پہلے۔','',
+   'براہ کرم:',
+   '- تحریری طور پر تصدیق کریں کہ آپ یہ قسطوں کا منصوبہ قبول کرتے ہیں،',
+   '- جب تک میں منصوبے پر عمل کروں، آگے کا سود اور چارجز روک دیں یا کم کر دیں، اور',
+   '- وصولی کی کوئی بھی کارروائی روک دیں۔','',
+   'ضرورت ہو تو میں اپنی آمدنی اور خرچ کی تفصیل دے سکتا/سکتی ہوں۔','',
+   'آپ کی مدد کا شکریہ۔ براہ کرم اوپر دیے گئے پتے پر تحریری جواب دیں۔','',
+   'مخلص،','','{myname}'
+  ];},
+  tips:'خط کی ایک کاپی اپنے پاس رکھیں۔ جتنا دے سکیں اس سے زیادہ کی پیشکش نہ کریں: ٹوٹ جانے والے منصوبے سے چھوٹا مگر نبھنے والا منصوبہ بہتر ہے۔ مفت قرض مشاورتی ادارے مناسب رقم طے کرنے میں مدد کر سکتے ہیں۔'
+ },
+ repair:{
+  title:'مالک مکان سے مرمت کی درخواست کریں',
+  help:'سیلن، پھپھوندی، خراب ہیٹر یا گیزر، پانی ٹپکنے یا خراب تالوں جیسے مسائل کے لیے۔ لکھ کر دینے سے ریکارڈ رہتا ہے کہ آپ نے کب بتایا۔',
+  fields:[
+   {k:'to',l:'مالک مکان یا پراپرٹی ایجنٹ کا نام'},
+   {k:'toaddress',l:'ان کا پتا',t:'area',h:'اختیاری'},
+   {k:'property',l:'کرائے کے گھر کا پتا',t:'area',h:'اگر آپ کے پتے جیسا ہی ہے تو خالی چھوڑ دیں'},
+   {k:'problem',l:'مسئلہ کیا ہے؟',t:'area',h:'مثلاً گیزر کام نہیں کرتا اور گرم پانی یا ہیٹنگ نہیں ہے'},
+   {k:'since',l:'کب سے؟',h:'مثلاً 10 دسمبر 2026'},
+   {k:'effect',l:'اس کا آپ پر کیا اثر پڑ رہا ہے؟',t:'area',h:'اختیاری، مثلاً میرے بچے کو دمہ ہے اور فلیٹ بہت ٹھنڈا ہے'},
+   {k:'told',l:'کیا آپ نے انہیں پہلے بتایا تھا؟ کیسے اور کب؟',h:'اختیاری، مثلاً 12 دسمبر کو فون پر'},
+   {k:'deadline',l:'مرمت کب تک ہو جانی چاہیے؟',h:'مثلاً 7 دن کے اندر، یا ہیٹنگ بند ہو تو 24 گھنٹے کے اندر'},
+   {k:'access',l:'کوئی کب آ سکتا ہے؟',h:'مثلاً ہفتے کے دنوں میں دوپہر 3 بجے کے بعد'}
+  ],
+  body:function(f){return [
+   'بحوالہ: {property} پر مرمت کی ضرورت','',
+   'محترم {to}،','',
+   'میں آپ سے کرائے پر لیے گئے گھر میں مرمت کروانے کے لیے لکھ رہا/رہی ہوں۔','',
+   'مسئلہ: {problem}','',
+   'یہ {since} سے شروع ہوا۔'+(f.effect?' {effect}':''),
+   f.told?'میں نے یہ مسئلہ پہلے {told} بتایا تھا، لیکن ابھی تک ٹھیک نہیں ہوا۔':'',
+   '',
+   'براہ کرم اس کی مرمت {deadline} کروائیں۔ کوئی {access} آ سکتا ہے۔ وقت طے کرنے کے لیے براہ کرم مجھ سے رابطہ کریں۔','',
+   'میں نے مسئلے کی تصویریں لے لی ہیں اور اس خط کی کاپی رکھی ہے۔','',
+   'براہ کرم تحریری طور پر بتائیں کہ مرمت کب ہوگی۔','',
+   'مخلص،','','{myname}'
+  ];},
+  tips:'تاریخ والی تصویریں لیں۔ انتظار کے دوران کرایہ دیتے رہیں، اور تمام خطوں اور پیغامات کی کاپیاں رکھیں۔ اگر مسئلہ خطرناک ہو (گیس کی بو، سردی میں ہیٹنگ بند، بجلی کی خرابی) تو فوراً مالک مکان، گیس یا بجلی کمپنی کے ایمرجنسی نمبر پر کال کریں۔ آپ کی مقامی بلدیہ یا کرایہ داروں کی مشاورتی سروس آپ کو آپ کے حقوق بتا سکتی ہے۔'
+ },
+ billbreakdown:{
+  title:'بل کی پوری تفصیل مانگیں',
+  help:'جب بل توقع سے زیادہ ہو یا آپ چارجز نہ سمجھ پائیں۔ بہت سے لوگ غلطیوں والے بل بھر دیتے ہیں۔',
+  fields:[
+   {k:'to',l:'کمپنی کا نام'},
+   {k:'toaddress',l:'ان کا پتا',t:'area',h:'اختیاری'},
+   {k:'ref',l:'اکاؤنٹ یا کسٹمر نمبر'},
+   {k:'billdate',l:'بل کی تاریخ',h:'مثلاً 1 دسمبر 2026'},
+   {k:'amount',l:'بل کی رقم',h:'مثلاً Rs 31,250'},
+   {k:'concern',l:'کیا غلط یا غیر واضح لگتا ہے؟',t:'area',h:'مثلاً بل معمول سے دوگنا ہے اور اس میں اندازے والی میٹر ریڈنگ ہے'},
+   {k:'reading',l:'آپ کی اپنی میٹر ریڈنگ اور تاریخ',h:'اختیاری، بجلی، گیس یا پانی کے بل کے لیے'}
+  ],
+  body:function(f){return [
+   'بحوالہ: اکاؤنٹ نمبر {ref}، بل کی تاریخ {billdate}','',
+   'محترم {to}،','',
+   'مجھے {billdate} کی تاریخ کا {amount} کا بل ملا ہے۔ {concern}','',
+   'براہ کرم مجھے اس بل کی پوری، مد وار تفصیل بھیجیں، جس میں یہ ہو:',
+   '- ہر چارج اور وہ کس چیز کا ہے،',
+   '- ہر چارج کن تاریخوں کا ہے،',
+   '- ہر رقم کیسے نکالی گئی (میٹر ریڈنگ سمیت، اور یہ کہ وہ اندازے والی ہیں یا اصل)، اور',
+   '- کوئی بھی فیس، سود یا تاخیر کے چارجز، اور وہ کیوں لگائے گئے۔',
+   f.reading?'\nدی گئی تاریخ پر میری اپنی میٹر ریڈنگ {reading} ہے۔ ضرورت ہو تو براہ کرم اسی سے بل درست کریں۔':'',
+   '',
+   'یہ تفصیل ملنے تک میں اس رقم کو متنازع سمجھتا/سمجھتی ہوں۔ جب تک میرا سوال حل نہیں ہوتا، براہ کرم چارجز شامل نہ کریں اور اکاؤنٹ وصولی کے لیے نہ بھیجیں۔','',
+   'براہ کرم تحریری جواب دیں۔','',
+   'مخلص،','','{myname}'
+  ];},
+  tips:'بل کا جو حصہ آپ کو درست لگتا ہے، وہ بھرتے رہیں۔ یہ خط بھیجنے کی تاریخ لکھ لیں۔ اگر کمپنی جواب نہ دے یا آپ جواب سے متفق نہ ہوں تو ان کا شکایت کا طریقہ اپنائیں، پھر اپنے ملک میں اس شعبے کے مفت محتسب (ombudsman) یا ریگولیٹر سے رابطہ کریں۔'
+ },
+ jobfollow:{
+  title:'نوکری کی درخواست کا فالو اپ',
+  help:'درخواست یا انٹرویو کے تقریباً 1-2 ہفتے بعد بھیجیں۔ شائستہ اور مختصر خط سب سے اچھا ہوتا ہے۔',
+  fields:[
+   {k:'to',l:'شخص یا ٹیم کا نام',h:'مثلاً محترمہ پٹیل، یا بھرتی ٹیم'},
+   {k:'company',l:'کمپنی کا نام'},
+   {k:'role',l:'عہدے کا نام'},
+   {k:'applied',l:'آپ نے کب درخواست دی یا انٹرویو دیا؟',h:'مثلاً 10 دسمبر کو'},
+   {k:'stage',l:'کیا ہوا؟',t:'select',o:['میں نے درخواست دی','میرا انٹرویو ہوا']},
+   {k:'strength',l:'ایک وجہ کہ آپ اس کام کے لیے مناسب کیوں ہیں',t:'area',h:'مثلاً کسٹمر سروس میں میرا تین سال کا تجربہ'}
+  ],
+  body:function(f){var iv=f.stage==='میرا انٹرویو ہوا';return [
+   'موضوع: {role} کے عہدے کے لیے میری درخواست پر فالو اپ','',
+   'محترم {to}،','',
+   iv?'{company} میں {role} کے عہدے کے بارے میں بات کرنے کے لیے {applied} مجھ سے ملنے کا ایک بار پھر شکریہ۔ ٹیم کے بارے میں مزید جان کر اچھا لگا۔':'میں نے {company} میں {role} کے عہدے کے لیے {applied} درخواست دی تھی، اور میں اپنی درخواست کی صورتحال جاننا چاہتا/چاہتی تھا/تھی۔',
+   '',
+   'مجھے اس عہدے میں اب بھی بہت دلچسپی ہے۔ میرے خیال میں {strength} اس کام کو اچھی طرح کرنے میں میری مدد کرے گا۔','',
+   iv?'کیا آپ بتا سکتے ہیں کہ فیصلہ کب تک ہوگا، یا آپ کو مجھ سے کچھ اور چاہیے؟':'کیا آپ بتا سکتے ہیں کہ آپ کو مجھ سے مزید کوئی معلومات چاہیے، اور آپ امیدواروں سے کب رابطہ کریں گے؟',
+   '','آپ کے وقت کا شکریہ۔','',
+   'نیک تمناؤں کے ساتھ،','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'ایک فالو اپ بھیجیں، پھر دوسرا مختصر پیغام بھیجنے سے پہلے ایک دو ہفتے اور انتظار کریں۔ اگر جواب "نہیں" ہو تو شائستگی سے رائے (فیڈبیک) مانگنا ٹھیک ہے۔'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='میں نے درخواست دی';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>مشورے:</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('کیا اس خط کے خانے مٹا دیں؟ آپ کا نام اور پتا باقی رہے گا۔'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('کاپی ہو گیا۔');}catch(e){flash('متن منتخب کر کے خود کاپی کریں۔');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('کاپی ہو گیا۔');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

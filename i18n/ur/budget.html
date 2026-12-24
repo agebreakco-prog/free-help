@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ماہانہ بجٹ پلانر</title>
+<meta name="description" content="مفت ماہانہ بجٹ پلانر، جو بتاتا ہے کہ پیسے کم ہوں تو پہلے کیا کم کریں۔ کوئی سائن اپ نہیں، آف لائن چلتا ہے، آپ کے نمبر آپ کے ڈیوائس پر ہی رہتے ہیں۔">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+.prio-essential{color:var(--accent);font-weight:600}
+.prio-important{font-weight:600}
+.prio-nice{color:var(--warn);font-weight:600}
+#expenses td input,#expenses td select{min-height:40px;padding:6px 8px}
+#expenses td:nth-child(1){min-width:140px}
+#expenses td:nth-child(2){min-width:95px}
+#expenses td:nth-child(3){min-width:130px}
+ol.cut li{margin:6px 0}
+th,td{text-align:right}td.num,th.num{text-align:left}.alert{border-left:0;border-right:4px solid var(--warn)}.level-high{border-left-width:0;border-right-width:6px}.skip{left:auto;right:8px}input[type=number],input[type=url],input[type=email],input[type=tel]{direction:ltr;text-align:right}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="ماہانہ بجٹ پلانر">
+<meta property="og:description" content="مفت ماہانہ بجٹ پلانر، جو بتاتا ہے کہ پیسے کم ہوں تو پہلے کیا کم کریں۔ کوئی سائن اپ نہیں، آف لائن چلتا ہے، آپ کے نمبر آپ کے ڈیوائس پر ہی رہتے ہیں۔">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<meta property="og:locale" content="ur">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ماہانہ بجٹ پلانر">
+<meta name="twitter:description" content="مفت ماہانہ بجٹ پلانر، جو بتاتا ہے کہ پیسے کم ہوں تو پہلے کیا کم کریں۔ کوئی سائن اپ نہیں، آف لائن چلتا ہے، آپ کے نمبر آپ کے ڈیوائس پر ہی رہتے ہیں۔">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/budget.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/budget.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/budget.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/budget.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/budget.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/budget.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/budget.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/budget.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/budget.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/budget.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/budget.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/budget.html">
+</head>
+<body>
+<a class="skip" href="#main">سیدھا مواد پر جائیں</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="مین"><a href="../../index.html#h-tools">ٹولز</a> &middot; <a href="../../index.html#h-guides">گائیڈز</a> &middot; <a href="../../budget.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>ماہانہ بجٹ پلانر</h1>
+<p class="lead">لکھیں کہ کتنا پیسہ آتا ہے اور کتنا جاتا ہے۔ پلانر دکھاتا ہے کہ کتنا بچتا ہے اور پہلے کیا کم کرنا ہے۔ آپ کے نمبر صرف اسی ڈیوائس پر رہتے ہیں۔</p>
+
+<section class="card" aria-labelledby="h-income">
+<h2 id="h-income">1. ہر مہینے آنے والا پیسہ</h2>
+<div class="row">
+<div><label for="currency">کرنسی کا نشان <span class="hint">(مثلاً Rs، $، €)</span></label><input id="currency" maxlength="4" value="Rs"></div>
+<div><label for="income">ہاتھ میں آنے والی تنخواہ <span class="hint">(ٹیکس کٹنے کے بعد)</span></label><input id="income" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="income2">دوسری آمدنی <span class="hint">(سرکاری امداد، سائیڈ کام، گھر والوں کی مدد)</span></label><input id="income2" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-exp">
+<h2 id="h-exp">2. ہر مہینے جانے والا پیسہ</h2>
+<p class="muted">ہر خرچ پر نشان لگائیں: <span class="prio-essential">دینا ضروری</span> (گھر، بجلی گیس، کھانا، ضروری قرض)، <span class="prio-important">اہم</span> (کام کرنے یا صحت مند رہنے میں مدد کرتا ہے)، <span class="prio-nice">رک سکتا ہے</span> (ہو تو اچھا)۔ جو خرچ سال میں ایک بار ہوتے ہیں، انہیں 12 سے تقسیم کریں۔</p>
+<div class="tablewrap">
+<table id="expenses" class="stack">
+<thead><tr><th scope="col">کیا</th><th scope="col" class="num">رقم</th><th scope="col">قسم</th><th scope="col"><span class="sr">ہٹائیں</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions">
+<button type="button" id="add">+ خرچ شامل کریں</button>
+<button type="button" class="ghost" id="examples">عام خرچ بھریں</button>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-res">
+<h2 id="h-res">3. آپ کا نتیجہ</h2>
+<div class="stats">
+<div class="stat"><div class="lbl">آمدنی</div><div class="big" id="sIn">0</div></div>
+<div class="stat"><div class="lbl">خرچ</div><div class="big" id="sOut">0</div></div>
+<div class="stat"><div class="lbl">باقی بچت</div><div class="big" id="sLeft">0</div></div>
+</div>
+<p id="verdict" class="note" style="margin-top:12px" aria-live="polite"></p>
+<h3>پیسہ کہاں جاتا ہے</h3>
+<div class="tablewrap"><table><thead><tr><th scope="col">قسم</th><th scope="col" class="num">رقم</th><th scope="col" class="num">آمدنی کا حصہ</th></tr></thead><tbody id="split"></tbody></table></div>
+</section>
+
+<section class="card" aria-labelledby="h-cut">
+<h2 id="h-cut">4. پہلے کیا کم کریں</h2>
+<p class="muted">اوپر سے شروع کریں۔ پہلے "رک سکتا ہے" والے خرچ آتے ہیں، سب سے بڑے پہلے، پھر "اہم" خرچ۔ "دینا ضروری" والے خرچ اس فہرست میں کبھی نہیں ہوتے۔ انہیں کم کرنے کے لیے نیچے دیے گئے مشورے دیکھیں۔</p>
+<ol class="cut" id="cutlist"></ol>
+<p id="cutsum"></p>
+</section>
+
+<section class="card" aria-labelledby="h-tips">
+<h2 id="h-tips">ضروری خرچ کم کرنے کے طریقے</h2>
+<ul>
+<li><strong>قسط چھوٹنے سے پہلے کمپنی سے بات کریں۔</strong> بجلی، پانی، فون کمپنیاں اور بلدیہ یا ٹیکس دفتر اکثر قسطوں میں ادائیگی یا مشکل وقت کے لیے رعایت دیتے ہیں۔ پوچھیں: "کیا آپ کے پاس مشکل حالات کے لیے کوئی اسکیم یا سستا پیکج ہے؟"</li>
+<li><strong>دیکھیں کہ آپ کو کون سی مدد مل سکتی ہے۔</strong> کئی ملکوں میں حکومت یا فلاحی ادارے مفت امداد کیلکولیٹر چلاتے ہیں۔ ان سے اکثر ایسی مدد کا پتا چلتا ہے جس کے بارے میں لوگ نہیں جانتے تھے۔</li>
+<li><strong>فون اور انٹرنیٹ:</strong> سستا یا رعایتی پیکج مانگیں، یا کنٹریکٹ ختم ہونے پر صرف سم والا پیکج لیں۔</li>
+<li><strong>کھانا:</strong> ہفتے کا کھانا پہلے سے طے کریں، فہرست لے کر خریداری کریں، دکان کے اپنے سستے برانڈ آزمائیں، اور ضرورت ہو تو فوڈ بینک یا مفت دسترخوان دیکھیں۔ ان سے مدد لینے میں کوئی شرم کی بات نہیں۔</li>
+<li><strong>قرض:</strong> ہر قرض پر کم از کم قسط ضرور بھریں۔ مفت، غیر منافع بخش قرض مشاورتی سروسز آپ کی طرف سے قرض دینے والوں سے بات کر سکتی ہیں۔ قرض میں مدد کے بدلے فیس لینے والی کمپنیوں سے ہوشیار رہیں۔</li>
+<li><strong>سبسکرپشنز:</strong> اپنی بینک اسٹیٹمنٹ میں وہ ادائیگیاں دیکھیں جو آپ بھول گئے تھے، اور انہیں بند کریں۔</li>
+</ul>
+<p class="muted">یہ عام معلومات ہیں، مالی مشورہ نہیں۔ اپنی صورتحال کے بارے میں مشورے کے لیے اپنے ملک میں کسی مفت، غیر منافع بخش مالی یا قرض مشاورتی سروس سے رابطہ کریں۔</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">آپ کا ڈیٹا</h2>
+<p class="muted">سب کچھ صرف اسی براؤزر میں محفوظ ہوتا ہے۔ کچھ بھی کہیں نہیں بھیجا جاتا۔ آپ فائل کی شکل میں کاپی محفوظ کر سکتے ہیں یا صفحہ پرنٹ کر سکتے ہیں۔</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">پرنٹ کریں</button>
+<button type="button" class="ghost" id="exportBtn">کاپی محفوظ کریں (فائل)</button>
+<label class="btn ghost" style="margin:0">کاپی کھولیں<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearBtn">سب مٹائیں</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>ہمیشہ مفت۔ Mick Paja کی ہدایت پر AI (Claude) نے بنایا۔ مالی مشورہ نہیں۔</strong></p><p>کوئی سائن اپ نہیں، کوئی اشتہار نہیں، کوئی ٹریکنگ نہیں۔ آپ کا ڈیٹا آپ کے براؤزر میں ہی رہتا ہے۔</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.budget.v1';
+var PRIO={essential:'دینا ضروری',important:'اہم',nice:'رک سکتا ہے'};
+var EXAMPLES=[['کرایہ یا ہوم لون کی قسط','essential'],['بجلی، گیس اور ہیٹنگ','essential'],['پانی','essential'],['کھانا اور راشن','essential'],['پراپرٹی ٹیکس یا مقامی ٹیکس','essential'],['قرض کی کم از کم قسطیں','essential'],['کام یا اسکول آنے جانے کا کرایہ','important'],['فون','important'],['انٹرنیٹ','important'],['انشورنس','important'],['دوا اور صحت','important'],['بچوں کی دیکھ بھال','important'],['کپڑے','important'],['اسٹریمنگ اور سبسکرپشنز','nice'],['باہر کھانا اور ٹیک اوے','nice'],['باہر چائے، کافی اور اسنیکس','nice'],['شوق اور گھومنا پھرنا','nice'],['تحفے','nice']];
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)return s;}catch(e){}return {currency:'Rs',income:'',income2:'',items:[]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){var c=state.currency||'';var s=Math.abs(n).toLocaleString('ur-PK',{minimumFractionDigits:2,maximumFractionDigits:2});return (n<0?'-':'')+c+s;}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function renderRows(){
+ var tb=document.querySelector('#expenses tbody');tb.innerHTML='';
+ state.items.forEach(function(it,i){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td data-label="کیا"><label class="sr" for="n'+i+'">خرچ کا نام</label><input id="n'+i+'" value="'+esc(it.name)+'" placeholder="نام"></td>'+
+  '<td data-label="ہر مہینے کی رقم"><label class="sr" for="a'+i+'">رقم: '+esc(it.name||'یہ خرچ')+'</label><input id="a'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(it.amount)+'" placeholder="0"></td>'+
+  '<td data-label="قسم"><label class="sr" for="p'+i+'">قسم</label><select id="p'+i+'">'+Object.keys(PRIO).map(function(k){return '<option value="'+k+'"'+(it.prio===k?' selected':'')+'>'+PRIO[k]+'</option>';}).join('')+'</select></td>'+
+  '<td><button type="button" class="small ghost" aria-label="ہٹائیں: '+esc(it.name||'خرچ')+'">ہٹائیں</button></td>';
+  tr.querySelector('#n'+i).addEventListener('input',function(e){it.name=e.target.value;update();});
+  tr.querySelector('#a'+i).addEventListener('input',function(e){it.amount=e.target.value;update();});
+  tr.querySelector('#p'+i).addEventListener('change',function(e){it.prio=e.target.value;update();});
+  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();var bs=document.querySelectorAll('#expenses tbody button');(bs[Math.min(i,bs.length-1)]||$('add')).focus();});
+  tb.appendChild(tr);
+ });
+}
+function update(){
+ save();
+ var inc=num(state.income)+num(state.income2);
+ var tot={essential:0,important:0,nice:0};
+ state.items.forEach(function(it){tot[it.prio]=(tot[it.prio]||0)+num(it.amount);});
+ var out=tot.essential+tot.important+tot.nice,left=inc-out;
+ $('sIn').textContent=money(inc);$('sOut').textContent=money(out);$('sLeft').textContent=money(left);
+ var v=$('verdict');
+ if(!inc&&!out){v.className='note';v.textContent='نتیجہ دیکھنے کے لیے اپنی آمدنی اور خرچ بھریں۔';}
+ else if(left>=0){v.className='note';v.textContent='آپ کے پاس ہر مہینے '+money(left)+' بچتے ہیں۔ ہو سکے تو اچانک آنے والے خرچوں کے لیے کچھ الگ رکھیں، تھوڑی رقم بھی مدد کرتی ہے۔';}
+ else{v.className='alert';v.textContent='آپ کو ہر مہینے '+money(-left)+' کی کمی ہے۔ نیچے کی فہرست دکھاتی ہے کہ پہلے کیا کم کرنا ہے۔'+(tot.essential>inc?' آپ کے صرف "دینا ضروری" والے خرچ ہی آپ کی آمدنی سے زیادہ ہیں، اس لیے باقی خرچ کم کرنا کافی نہیں ہوگا۔ براہ کرم نیچے دیے گئے مشورے دیکھیں اور کسی مفت مالی یا قرض مشاورتی سروس سے رابطہ کریں۔':'');}
+ $('split').innerHTML=Object.keys(PRIO).map(function(k){return '<tr><td>'+PRIO[k]+'</td><td class="num">'+money(tot[k])+'</td><td class="num">'+(inc?Math.round(tot[k]/inc*100)+'%':'-')+'</td></tr>';}).join('');
+ var cut=state.items.filter(function(it){return it.prio!=='essential'&&num(it.amount)>0;}).sort(function(a,b){if(a.prio!==b.prio)return a.prio==='nice'?-1:1;return num(b.amount)-num(a.amount);});
+ var cl=$('cutlist');
+ if(!cut.length){cl.innerHTML='<li class="muted">ابھی کم کرنے کو کچھ نہیں۔ "اہم" یا "رک سکتا ہے" والے خرچ شامل کریں۔</li>';$('cutsum').textContent='';return;}
+ var need=left<0?-left:0,run=0,covered=-1;
+ cl.innerHTML=cut.map(function(it,i){run+=num(it.amount);if(need&&covered<0&&run>=need)covered=i;return '<li><strong>'+esc(it.name||'بغیر نام کا خرچ')+'</strong>: '+money(num(it.amount))+' <span class="prio-'+it.prio+'">('+PRIO[it.prio]+')</span>'+(need?' <span class="muted">· اب تک بچت '+money(run)+'</span>':'')+'</li>';}).join('');
+ if(need){$('cutsum').innerHTML=covered>=0?'<strong>پہلی '+(covered+1)+'</strong>'+(covered?' چیزوں':' چیز')+' کو کم کرنے یا روکنے سے آپ کی '+money(need)+' کی کمی پوری ہو جائے گی۔ ہر خرچ پورا بند کرنا ضروری نہیں: کئی خرچ آدھے کرنے سے بھی کام چل جاتا ہے۔':'اس فہرست کا سب کچھ کم کرنے پر بھی '+money(need)+'کی کمی پوری نہیں ہوگی۔ براہ کرم نیچے دیے گئے مشورے دیکھیں۔';}
+ else $('cutsum').textContent='ابھی آپ کے پاس پیسوں کی کمی نہیں ہے۔ اگر حالات تنگ ہوں تو یہ فہرست بتاتی ہے کہ پہلے کہاں دیکھنا ہے۔';
+}
+function bind(id,key){var el=$(id);el.value=state[key]||'';el.addEventListener('input',function(){state[key]=el.value;update();});}
+bind('currency','currency');bind('income','income');bind('income2','income2');
+if(!state.currency){state.currency='Rs';$('currency').value='Rs';}
+$('add').addEventListener('click',function(){state.items.push({name:'',amount:'',prio:'important'});renderRows();update();var ins=document.querySelectorAll('#expenses tbody tr:last-child input');if(ins[0])ins[0].focus();});
+$('examples').addEventListener('click',function(){var have={};state.items.forEach(function(i){have[i.name]=1;});EXAMPLES.forEach(function(e){if(!have[e[0]])state.items.push({name:e[0],amount:'',prio:e[1]});});renderRows();update();});
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-budget.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.items))throw 0;state=s;['currency','income','income2'].forEach(function(k){$(k).value=state[k]||'';});renderRows();update();}catch(err){alert('یہ فائل پڑھی نہیں جا سکی۔ براہ کرم اسی صفحے سے محفوظ کی گئی فائل منتخب کریں۔');}};r.readAsText(f);e.target.value='';});
+$('clearBtn').addEventListener('click',function(){if(!confirm('کیا اس ڈیوائس سے بجٹ کے سارے نمبر مٹا دیں؟'))return;state={currency:state.currency||'Rs',income:'',income2:'',items:[]};['income','income2'].forEach(function(k){$(k).value='';});renderRows();update();});
+if(!state.items.length){EXAMPLES.forEach(function(e){state.items.push({name:e[0],amount:'',prio:e[1]});});}
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
