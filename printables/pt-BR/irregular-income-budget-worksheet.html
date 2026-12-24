@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orçamento com renda variável</title>
+<meta name="description" content="Planilha para imprimir e preencher: orçamento para renda variável, sazonal ou de autônomo, com mês mínimo, reserva e contas prioritárias.">
+<style>
+@page { margin: 12mm; }
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+html, body { background: #fff; color: #000; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 12.5pt; line-height: 1.32; margin: 0 auto; max-width: 186mm; padding: 16px; }
+h1 { font-size: 21pt; margin: 0 0 4px; line-height: 1.15; }
+.sub { font-size: 12pt; margin: 0 0 8px; }
+h2 { font-size: 13.5pt; margin: 9px 0 3px; border-bottom: 2px solid #000; padding-bottom: 1px; }
+p { margin: 3px 0; }
+ul, ol { margin: 2px 0 2px 0; padding-left: 20px; }
+li { margin: 1px 0; }
+ul.box { list-style: none; padding-left: 1.4em; }
+ul.box li::before { content: "\2610"; display: inline-block; width: 1.4em; margin-left: -1.4em; font-size: 1.1em; }
+.cols { display: flex; gap: 14px; }
+.cols > div { flex: 1; min-width: 0; }
+table { width: 100%; border-collapse: collapse; margin: 3px 0; }
+th, td { border: 1px solid #000; padding: 3px 5px; text-align: left; vertical-align: top; font-size: 11.5pt; }
+th { background: #eee; }
+td.blank { height: 26px; }
+.line { border-bottom: 1px solid #000; height: 26px; }
+.big { font-size: 14pt; font-weight: bold; }
+.note { border: 2px solid #000; padding: 5px 8px; margin: 6px 0; }
+.more { margin-top: 8px; font-weight: bold; font-size: 12pt; }
+footer { margin-top: 4px; font-size: 9.5pt; border-top: 1px solid #000; padding-top: 3px; }
+@media print {
+  body { padding: 0; max-width: none; }
+  th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h2, table, .note { break-inside: avoid; }
+}
+@media screen and (max-width: 600px) { .cols { display: block; } body { font-size: 12pt; } }
+body { font-size: 12pt; line-height: 1.28; } h2 { margin: 7px 0 2px; } td.blank { height: 23px; } .line { height: 23px; } th, td { padding: 2px 5px; } h1 { font-size: 18pt; } .sub { font-size: 11.5pt; }
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/printables/pt-BR/irregular-income-budget-worksheet.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Orçamento com renda variável">
+<meta property="og:description" content="Planilha para imprimir e preencher: orçamento para renda variável, sazonal ou de autônomo, com mês mínimo, reserva e contas prioritárias.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/printables/pt-BR/irregular-income-budget-worksheet.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Orçamento com renda variável">
+<meta name="twitter:description" content="Planilha para imprimir e preencher: orçamento para renda variável, sazonal ou de autônomo, com mês mínimo, reserva e contas prioritárias.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/printables/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/printables/ar/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/printables/bn/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/printables/de/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/printables/es/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/printables/fr/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/printables/hi/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/printables/id/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/printables/pt-BR/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/printables/ru/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/printables/sw/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/printables/tr/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/printables/ur/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/printables/zh/irregular-income-budget-worksheet.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/printables/irregular-income-budget-worksheet.html">
+</head>
+<body>
+<main>
+<h1>Planilha de orçamento para renda variável</h1>
+<p class="sub">Sua renda muda todo mês? Planeje pelo seu mês <b>mais fraco</b>, não pela média. Os meses bons viram um extra, não uma armadilha.</p>
+<div class="cols"><div>
+<h2>1. Meu mês mínimo (só o essencial)</h2>
+<table><tr><th>Gasto essencial</th><th style="width:34%">Por mês</th></tr>
+<tr><td>Aluguel ou financiamento da casa</td><td></td></tr>
+<tr><td>Luz, gás e água</td><td></td></tr>
+<tr><td>Comida (compras básicas)</td><td></td></tr>
+<tr><td>Transporte para o trabalho</td><td></td></tr>
+<tr><td>Celular</td><td></td></tr>
+<tr><td>Pagamentos mínimos de dívidas</td><td></td></tr>
+<tr><td>Seguros indispensáveis</td><td></td></tr>
+<tr><td>Cuidado dos filhos</td><td></td></tr>
+<tr><td>Impostos que vou ter que pagar</td><td></td></tr>
+<tr><td><b>Total mínimo</b></td><td></td></tr></table>
+<h2>2. Minha renda passada (últimos 6-12 meses)</h2>
+<table><tr><td>Mês mais fraco</td><td style="width:34%"></td></tr><tr><td>Mês médio</td><td></td></tr></table>
+<p>Começou agora nesse trabalho? Use uma estimativa baixa.</p>
+<h2>3. Meu "salário" mensal</h2>
+<p>Todo pagamento do trabalho vai primeiro para uma <b>conta de reserva</b>. Uma vez por mês, passo um salário fixo (perto do meu total mínimo) para minha conta do dia a dia.</p>
+<table><tr><td>Meu salário</td><td style="width:34%"></td></tr><tr><td>Parte de cada pagamento para impostos (%)</td><td></td></tr></table>
+</div><div>
+<h2>4. Minha reserva, passo a passo</h2>
+<table><tr><th>Meta</th><th style="width:34%">Valor</th></tr>
+<tr><td>Passo 1: 1 mês mínimo</td><td></td></tr>
+<tr><td>Passo 2: 3 meses</td><td></td></tr>
+<tr><td>Passo 3 (sazonal): toda a baixa temporada</td><td></td></tr>
+<tr><td>Guardado até agora</td><td></td></tr></table>
+<p>Dica: separe uma parte fixa de cada pagamento, por exemplo 10%.</p>
+<h2>5. Pague as contas nesta ordem</h2>
+<p>1. Moradia &nbsp;2. Luz, gás e água &nbsp;3. Comida &nbsp;4. Impostos e multas judiciais &nbsp;5. Transporte para o trabalho &nbsp;6. Outras dívidas &nbsp;7. Todo o resto</p>
+<h2>6. Gastos grandes do ano</h2>
+<table><tr><th>Gasto (carro, ferramentas, escola, aniversários...)</th><th style="width:30%">Por ano</th></tr>
+<tr><td class="blank"></td><td></td></tr>
+<tr><td>Total ÷ 12 = guardar todo mês</td><td></td></tr></table>
+<h2>7. Rotina mensal (20 min)</h2>
+<ul class="box"><li>Somar o que entrou; passar o salário + a parte dos impostos</li><li>Colocar o que sobrar na reserva</li><li>Ver as contas do próximo mês; atualizar quem me deve dinheiro</li></ul>
+</div></div>
+<div class="note"><b>Já está com contas atrasadas?</b> Fale cedo com quem você deve e peça um parcelamento. Orientação gratuita e confidencial sobre dívidas: Reino Unido StepChange ou Citizens Advice; EUA ligue ou mande SMS para <b>211</b>; Austrália Moneysmart. Outros países: procure o serviço oficial equivalente. Evite empréstimos rápidos (payday) e ofertas de "dinheiro fácil".</div>
+<p class="more">Mais ajuda gratuita: agebreakco-prog.github.io/free-help</p>
+<footer>Livre para copiar e compartilhar (CC0). Criado por IA (Claude) a pedido de Mick Paja. Informação geral, não é orientação profissional.</footer>
+</main>
+</body>
+</html>

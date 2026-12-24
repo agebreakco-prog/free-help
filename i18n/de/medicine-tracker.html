@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medikamenten-Tracker</title>
+<meta name="description" content="Kostenloser Tracker für Medikamente und Termine. Liste deine Medikamente und Zeiten auf, hak Einnahmen ab, druck eine Wochentabelle aus und speichere Erinnerungen in deinem Kalender. Ohne Anmeldung, funktioniert offline.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+.days{display:flex;flex-wrap:wrap;gap:4px 8px;border:0;padding:0;margin:0}
+.days label{display:inline-flex;align-items:center;gap:3px;font-weight:400;margin:0;font-size:.9rem}
+.days input,ul.checks input,td input[type=checkbox]{width:22px;height:22px;min-height:22px;padding:0;accent-color:var(--accent)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+ul.checks input:checked+label{color:var(--muted)}
+.chart th,.chart td{text-align:center;padding:4px 3px}
+.chart th:first-child,.chart td:first-child{text-align:left}
+.chart button.cell{min-height:40px;min-width:40px;width:100%;padding:2px;background:transparent;color:var(--ink);border:1px solid var(--line);font-size:1.15rem}
+.chart button.cell[aria-pressed=true]{background:var(--ok-bg);border-color:var(--accent);color:var(--accent)}
+.chart td.off{color:var(--muted)}
+.chart th.today{background:var(--ok-bg)}
+.past td{color:var(--muted)}
+@media print{.chart button.cell{border:1px solid #000;min-height:26px;color:#000;background:#fff!important}#chartcard{border:none}.chart{font-size:10pt}}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/de/medicine-tracker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Medikamenten-Tracker">
+<meta property="og:description" content="Kostenloser Tracker für Medikamente und Termine. Liste deine Medikamente und Zeiten auf, hak Einnahmen ab, druck eine Wochentabelle aus und speichere Erinnerungen in deinem Kalender. Ohne Anmeldung, funktioniert offline.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/de/medicine-tracker.html">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Medikamenten-Tracker">
+<meta name="twitter:description" content="Kostenloser Tracker für Medikamente und Termine. Liste deine Medikamente und Zeiten auf, hak Einnahmen ab, druck eine Wochentabelle aus und speichere Erinnerungen in deinem Kalender. Ohne Anmeldung, funktioniert offline.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/medicine-tracker.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/medicine-tracker.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/medicine-tracker.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/medicine-tracker.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/medicine-tracker.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/medicine-tracker.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/medicine-tracker.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/medicine-tracker.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/medicine-tracker.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/medicine-tracker.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/medicine-tracker.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/medicine-tracker.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/medicine-tracker.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/medicine-tracker.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/medicine-tracker.html">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Hauptmenü"><a href="../../index.html#h-tools">Werkzeuge</a> &middot; <a href="../../index.html#h-guides">Ratgeber</a> &middot; <a href="../../medicine-tracker.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1 class="noprint">Medikamente und Termine im Blick</h1>
+<p class="lead noprint">Führ eine Liste deiner Medikamente und wann du sie nimmst, hak jede Einnahme ab, druck eine Wochentabelle aus und speichere Erinnerungen für Medikamente und Termine im Kalender deines Handys.</p>
+<p class="alert"><strong>Dieses Werkzeug gibt keine medizinischen Ratschläge. Halte dich immer an deinen Arzt oder Apotheker.</strong> Es zeigt nur, was du eingibst. Ändere, überspringe oder verdopple keine Dosis wegen dieser Tabelle. Wenn du eine Dosis vergisst oder unsicher bist, frag deinen Apotheker. Im Notfall ruf deine örtliche Notrufnummer an.</p>
+<p class="note noprint">Deine Liste wird nur in diesem Browser auf diesem Gerät gespeichert. Nichts wird irgendwohin gesendet.</p>
+
+<div class="card noprint">
+<h2 id="h-meds">Medikamente</h2>
+<p class="hint">Zeiten: gib eine oder mehrere ein, zum Beispiel <strong>8:00, 20:00</strong> oder <strong>8.00, 14.00, 22.00</strong>. Entferne den Haken bei Tagen, an denen du es nicht nimmst.</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-meds"><thead><tr><th>Medikament</th><th>Dosis</th><th>Zeiten</th><th>Tage</th><th>Hinweise</th><th>Beginn / Ende <span class="hint">(optional)</span></th><th><span class="sr">Entfernen</span></th></tr></thead><tbody id="meds"></tbody></table></div>
+<div class="actions"><button type="button" id="addMed">Medikament hinzufügen</button><button type="button" class="ghost" id="example">Beispiel zeigen</button><button type="button" class="danger" id="clear">Alles löschen</button></div>
+</div>
+
+<div class="card noprint">
+<h2>Heute</h2>
+<p id="todayTitle" class="muted"></p>
+<ul class="checks" id="today" aria-label="Einnahmen für heute"></ul>
+<p id="nextDose" aria-live="polite"></p>
+</div>
+
+<div class="card noprint">
+<h2 id="h-appts">Termine</h2>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-appts"><thead><tr><th>Was / wer</th><th>Datum</th><th>Uhrzeit</th><th>Ort</th><th>Erinnere mich</th><th>Notizen / Fragen, die du stellen willst</th><th><span class="sr">Entfernen</span></th></tr></thead><tbody id="appts"></tbody></table></div>
+<div class="actions"><button type="button" id="addAppt">Termin hinzufügen</button></div>
+</div>
+
+<div class="card noprint">
+<h2>Erinnerungen im Kalender deines Handys</h2>
+<p>Speichere eine Datei und öffne sie dann auf deinem Handy oder Computer, um die Erinnerungen zu Google Calendar, Apple Calendar or Outlook hinzuzufügen.</p>
+<div class="actions"><button type="button" id="icsMeds">Medikamenten-Erinnerungen speichern (.ics)</button><button type="button" id="icsAppts">Termin-Erinnerungen speichern (.ics)</button></div>
+<p id="icsMsg" class="hint" aria-live="polite"></p>
+<p class="hint">Kalender-Erinnerungen können verpasst werden (Handy aus, lautlos). Viele Handys haben auch eine eingebaute Medikamenten-Erinnerung; deine Apotheke kann dir andere Hilfen empfehlen, zum Beispiel eine Tablettenbox.</p>
+</div>
+
+<div class="card" id="chartcard">
+<div class="row noprint">
+<div><label for="week">Woche ab (wähl einen beliebigen Tag der Woche)</label><input id="week" type="date"></div>
+<div class="fit"><button type="button" class="ghost" id="prevW">&larr; Vorherige Woche</button></div>
+<div class="fit"><button type="button" class="ghost" id="nextW">Nächste Woche &rarr;</button></div>
+</div>
+<h2 id="chartTitle">Wochentabelle</h2>
+<label for="who" class="noprint">Name auf der gedruckten Tabelle <span class="hint">(optional)</span></label><input id="who" class="noprint" autocomplete="name">
+<p id="whoLine"></p>
+<div class="tablewrap"><table class="chart" id="chart"><caption class="sr">Medikamententabelle für die Woche. Tippe auf ein Kästchen, um eine Dosis als genommen zu markieren.</caption><thead></thead><tbody></tbody></table></div>
+<p class="hint">&#10003; = genommen. Leeres Kästchen = fällig. "-" = an diesem Tag nicht fällig. Tippe auf ein Kästchen, um den Haken zu setzen oder zu entfernen.</p>
+<h3>Medikamentenliste</h3>
+<div id="medlist"></div>
+<h3>Kommende Termine</h3>
+<div id="apptlist"></div>
+<p class="hint">Gibt keine medizinischen Ratschläge; halte dich an deinen Arzt/Apotheker.</p>
+<div class="actions noprint"><button type="button" id="print">Tabelle drucken</button></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Für immer kostenlos. Erstellt von KI (Claude) im Auftrag von Mick Paja. Keine Finanz-, Rechts- oder medizinische Beratung.</strong></p><p>Keine Anmeldung, keine Werbung, kein Tracking. Deine Daten bleiben in deinem Browser.</p></div></footer>
+<script>
+var __L='de-DE';function __f(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):m;});}function __pl(n,f){var c='other';try{c=new Intl.PluralRules(__L).select(n);}catch(e){}return f[c]!==undefined?f[c]:f.other;}function __fd(d,o){try{return new Intl.DateTimeFormat(__L,o).format(d);}catch(e){return d.toISOString().slice(0,10);}}function __u(y,m,d){return new Date(Date.UTC(y,m,d));}function __dr(y,m,a,b){var o={day:'numeric',month:'short',timeZone:'UTC'};if(a===b)return __fd(__u(y,m,a),o);if(/^zh/.test(__L))return __fd(__u(y,m,a),o)+'–'+__fd(__u(y,m,b),o);try{return new Intl.DateTimeFormat(__L,o).formatRange(__u(y,m,a),__u(y,m,b));}catch(e){return a+'-'+__fd(__u(y,m,b),o);}}
+(function(){
+'use strict';
+var KEY='fh-medtrack-v1';
+var WD=['Mo','Di','Mi','Do','Fr','Sa','So'],WDL=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
+var MON=['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.','Okt.','Nov.','Dez.'];
+var REM={'':'Keine Erinnerung','15':'15 Minuten vorher','60':'1 Stunde vorher','120':'2 Stunden vorher','1440':'1 Tag vorher','2880':'2 Tage vorher'};
+var state={meds:[],appts:[],log:{},week:'',who:''};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.meds)&&Array.isArray(s.appts)){for(var k in s)state[k]=s[k];if(!state.log||typeof state.log!=='object')state.log={};}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function pad(n){return (n<10?'0':'')+n;}
+function newId(){return 'm'+Date.now().toString(36)+Math.floor(Math.random()*1e6).toString(36);}
+// "8, 20:30, 9am, 1.15 pm" -> {times:['08:00','09:00','13:15','20:30'], bad:[]}
+function parseTimes(str){
+  var times=[],bad=[];
+  String(str||'').split(/[,;\/]|\s+and\s+/i).forEach(function(p){
+    p=p.trim().toLowerCase();if(!p)return;
+    var m=/^(\d{1,2})(?:[:.h](\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)?$/.exec(p);
+    if(!m){bad.push(p);return;}
+    var h=+m[1],mi=m[2]?+m[2]:0,ap=m[3]?m[3].charAt(0):'';
+    if(mi>59||(ap&&(h<1||h>12))||h>23){bad.push(p);return;}
+    if(ap==='p'&&h<12)h+=12;if(ap==='a'&&h===12)h=0;
+    var t=pad(h)+':'+pad(mi);if(times.indexOf(t)<0)times.push(t);
+  });
+  times.sort();return {times:times,bad:bad};
+}
+function parseIso(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null;}
+function isoOf(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x;}
+function wdIdx(d){return (d.getDay()+6)%7;} // 0=Mon
+function mondayOf(d){return addDays(d,-wdIdx(d));}
+function niceDate(d){return __fd(d,{weekday:'short',day:'numeric',month:'short'});}
+// is medicine due on date d?
+function dueOn(m,d){
+  if(m.days&&m.days.length===7&&!m.days[wdIdx(d)])return false;
+  var s=parseIso(m.start),e=parseIso(m.end),iso=isoOf(d);
+  if(s&&iso<isoOf(s))return false;if(e&&iso>isoOf(e))return false;
+  return true;
+}
+function logKey(id,iso,t){return id+'|'+iso+'|'+t;}
+function dosesOn(d){
+  var out=[];state.meds.forEach(function(m){if(!m.name||!dueOn(m,d))return;parseTimes(m.times).times.forEach(function(t){out.push({m:m,t:t,key:logKey(m.id,isoOf(d),t)});});});
+  out.sort(function(a,b){return a.t<b.t?-1:a.t>b.t?1:0;});return out;
+}
+function blankMed(){return {id:newId(),name:'',dose:'',times:'',days:[1,1,1,1,1,1,1],how:'',start:'',end:''};}
+function blankAppt(){return {id:newId(),what:'',date:'',time:'',place:'',remind:'1440',notes:''};}
+var $=function(id){return document.getElementById(id);};
+// ---------- editors ----------
+function renderMeds(){
+  var tb=$('meds');tb.innerHTML='';
+  state.meds.forEach(function(m,i){
+    var lab='Medikament '+(i+1),tr=document.createElement('tr'),pt=parseTimes(m.times);
+    if(!m.days||m.days.length!==7)m.days=[1,1,1,1,1,1,1];
+    tr.innerHTML='<td data-label="Medikament"><input aria-label="'+lab+' Name" data-k="name" value="'+esc(m.name)+'" placeholder="Wie auf der Packung"></td>'+
+      '<td data-label="Dosis"><input aria-label="'+lab+' Dosis" data-k="dose" value="'+esc(m.dose)+'" placeholder="z. B. 1 Tablette, 5 ml"></td>'+
+      '<td data-label="Zeiten"><input aria-label="'+lab+' Zeiten" aria-describedby="tm'+i+'" data-k="times" value="'+esc(m.times)+'" placeholder="8:00, 20:00"><span class="hint" id="tm'+i+'" aria-live="polite">'+timesHint(pt)+'</span></td>'+
+      '<td data-label="Tage"><fieldset class="days"><legend class="sr">'+lab+' Tage</legend>'+WD.map(function(w,j){return '<label><input type="checkbox" data-day="'+j+'"'+(m.days[j]?' checked':'')+' aria-label="'+lab+' am '+WDL[j]+'">'+w+'</label>';}).join('')+'</fieldset></td>'+
+      '<td data-label="Hinweise"><input aria-label="'+lab+' Hinweise" data-k="how" value="'+esc(m.how)+'" placeholder="z. B. zum Essen"></td>'+
+      '<td data-label="Beginn / Ende"><input type="date" aria-label="'+lab+' Startdatum" data-k="start" value="'+esc(m.start)+'"><input type="date" aria-label="'+lab+' Enddatum" data-k="end" value="'+esc(m.end)+'" style="margin-top:4px"></td>'+
+      '<td><button type="button" class="small danger" data-del aria-label="Entfernen: '+lab+'">Entfernen</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){
+      el.addEventListener(el.type==='date'?'change':'input',function(){m[el.getAttribute('data-k')]=el.value;if(el.getAttribute('data-k')==='times')$('tm'+i).innerHTML=timesHint(parseTimes(el.value));save();renderViews();});
+    });
+    tr.querySelectorAll('[data-day]').forEach(function(el){el.addEventListener('change',function(){m.days[+el.getAttribute('data-day')]=el.checked?1:0;save();renderViews();});});
+    tr.querySelector('[data-del]').addEventListener('click',function(){if(m.name&&!confirm(__f('{name} entfernen?',{name:m.name})))return;state.meds.splice(i,1);save();renderMeds();renderViews();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('addMed')).focus();});
+    tb.appendChild(tr);
+  });
+}
+function timesHint(pt){
+  if(pt.bad.length)return '<span style="color:var(--warn)">Nicht verstanden: '+esc(pt.bad.join(', '))+'</span>';
+  return pt.times.length?'Gelesen als: '+pt.times.join(', '):'';
+}
+function renderAppts(){
+  var tb=$('appts');tb.innerHTML='';
+  state.appts.forEach(function(a,i){
+    var lab='Termin '+(i+1),tr=document.createElement('tr');
+    tr.innerHTML='<td data-label="Was / wer"><input aria-label="'+lab+' was oder wer" data-k="what" value="'+esc(a.what)+'" placeholder="z. B. Zahnarzt"></td>'+
+      '<td data-label="Datum"><input type="date" aria-label="'+lab+' Datum" data-k="date" value="'+esc(a.date)+'"></td>'+
+      '<td data-label="Uhrzeit"><input type="time" aria-label="'+lab+' Uhrzeit" data-k="time" value="'+esc(a.time)+'"></td>'+
+      '<td data-label="Ort"><input aria-label="'+lab+' Ort" data-k="place" value="'+esc(a.place)+'"></td>'+
+      '<td data-label="Erinnere mich"><select aria-label="'+lab+' Erinnerung" data-k="remind">'+Object.keys(REM).map(function(k){return '<option value="'+k+'"'+(String(a.remind)===k?' selected':'')+'>'+REM[k]+'</option>';}).join('')+'</select></td>'+
+      '<td data-label="Notizen"><input aria-label="'+lab+' Notizen" data-k="notes" value="'+esc(a.notes)+'"></td>'+
+      '<td><button type="button" class="small danger" data-del aria-label="Entfernen: '+lab+'">Entfernen</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){el.addEventListener(el.tagName==='SELECT'||el.type==='date'||el.type==='time'?'change':'input',function(){a[el.getAttribute('data-k')]=el.value;save();renderViews();});});
+    tr.querySelector('[data-del]').addEventListener('click',function(){state.appts.splice(i,1);save();renderAppts();renderViews();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('addAppt')).focus();});
+    tb.appendChild(tr);
+  });
+}
+// ---------- views ----------
+function now(){return new Date();}
+function apptDate(a){var d=parseIso(a.date);if(!d)return null;var m=/^(\d{2}):(\d{2})/.exec(a.time||'');if(m)d.setHours(+m[1],+m[2]);return d;}
+function upcoming(){
+  var n=now(),today=isoOf(n);
+  return state.appts.filter(function(a){return a.date&&parseIso(a.date)&&a.date>=today;}).sort(function(x,y){return (x.date+(x.time||'')).localeCompare(y.date+(y.time||''));});
+}
+function weekStart(){var d=parseIso(state.week)||now();return mondayOf(d);}
+function renderViews(){
+  var n=now(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  // today list
+  $('todayTitle').textContent=__fd(today,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  var ds=dosesOn(today),ul=$('today');ul.innerHTML='';
+  if(!ds.length)ul.innerHTML='<li class="muted">Heute keine Einnahmen. Füg oben ein Medikament mit Namen und Zeiten hinzu.</li>';
+  ds.forEach(function(x,i){
+    var li=document.createElement('li'),cid='td'+i;
+    li.innerHTML='<input type="checkbox" id="'+cid+'"'+(state.log[x.key]?' checked':'')+'><label for="'+cid+'"><strong>'+x.t+'</strong> '+esc(x.m.name)+(x.m.dose?', '+esc(x.m.dose):'')+(x.m.how?' <span class="hint">('+esc(x.m.how)+')</span>':'')+(state.log[x.key]?' <span class="hint">- genommen</span>':'')+'</label>';
+    li.querySelector('input').addEventListener('change',function(){toggle(x.key,this.checked);renderViews();var el=$(cid);if(el)el.focus();});
+    ul.appendChild(li);
+  });
+  var hm=pad(n.getHours())+':'+pad(n.getMinutes()),nx=ds.filter(function(x){return !state.log[x.key]&&x.t>=hm;})[0],missed=ds.filter(function(x){return !state.log[x.key]&&x.t<hm;});
+  $('nextDose').innerHTML=(nx?__f('Als Nächstes: <strong>{name} um {t}</strong>. ',{name:esc(nx.m.name),t:nx.t}):'')+(missed.length?'<span class="muted">Von vorhin heute noch nicht abgehakt: '+missed.map(function(x){return esc(x.m.name)+' '+x.t;}).join(', ')+'. Wenn du eine Dosis vergessen hast, frag deinen Apotheker, was zu tun ist.</span>':'');
+  // weekly chart
+  var ws=weekStart(),days=[];for(var k=0;k<7;k++)days.push(addDays(ws,k));
+  $('chartTitle').textContent='Wochentabelle: '+niceDate(days[0])+' - '+__fd(days[6],{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  $('whoLine').textContent=state.who?'Name: '+state.who:'';
+  $('chart').querySelector('thead').innerHTML='<tr><th scope="col">Medikament und Uhrzeit</th>'+days.map(function(d){return '<th scope="col"'+(isoOf(d)===isoOf(today)?' class="today" aria-current="date"':'')+'>'+WD[wdIdx(d)]+'<br>'+d.getDate()+'</th>';}).join('')+'</tr>';
+  var rows='';
+  state.meds.forEach(function(m){
+    if(!m.name)return;
+    parseTimes(m.times).times.forEach(function(t){
+      rows+='<tr><th scope="row">'+esc(m.name)+(m.dose?' <span class="hint">'+esc(m.dose)+'</span>':'')+'<br>'+t+'</th>';
+      days.forEach(function(d){
+        if(!dueOn(m,d)){rows+='<td class="off"><span aria-hidden="true">-</span><span class="sr">nicht fällig</span></td>';return;}
+        var key=logKey(m.id,isoOf(d),t),on=!!state.log[key];
+        rows+='<td><button type="button" class="cell" data-key="'+esc(key)+'" aria-pressed="'+on+'" aria-label="'+esc(m.name)+' '+t+' '+__fd(d,{weekday:'long',day:'numeric',month:'long'})+'">'+(on?'&#10003;':'')+'</button></td>';
+      });
+      rows+='</tr>';
+    });
+  });
+  $('chart').querySelector('tbody').innerHTML=rows||'<tr><td colspan="8" class="muted">Füg ein Medikament mit Namen und Zeiten hinzu, um die Tabelle zu sehen.</td></tr>';
+  $('chart').querySelectorAll('button.cell').forEach(function(b){b.addEventListener('click',function(){var key=b.getAttribute('data-key'),on=!state.log[key];toggle(key,on);b.setAttribute('aria-pressed',String(on));b.innerHTML=on?'&#10003;':'';renderToday();});});
+  // med list
+  var ml=state.meds.filter(function(m){return m.name;});
+  $('medlist').innerHTML=ml.length?'<div class="tablewrap"><table><thead><tr><th>Medikament</th><th>Dosis</th><th>Zeiten</th><th>Tage</th><th>Hinweise</th></tr></thead><tbody>'+ml.map(function(m){var dd=m.days&&m.days.length===7&&m.days.indexOf(0)>=0?WD.filter(function(w,j){return m.days[j];}).join(', '):'Jeden Tag';return '<tr><td>'+esc(m.name)+'</td><td>'+esc(m.dose)+'</td><td>'+esc(parseTimes(m.times).times.join(', '))+'</td><td>'+(dd||'Keine')+(m.end?__f(' (bis {date})',{date:esc(m.end)}):'')+'</td><td>'+esc(m.how)+'</td></tr>';}).join('')+'</tbody></table></div>':'<p class="muted">Noch keine Medikamente.</p>';
+  var up=upcoming();
+  $('apptlist').innerHTML=up.length?'<ul>'+up.map(function(a){var d=parseIso(a.date),diff=Math.round((d-today)/864e5);return '<li><strong>'+__fd(d,{weekday:'short',day:'numeric',month:'short',year:'numeric'})+(a.time?' '+esc(a.time):'')+'</strong>: '+esc(a.what||'Termin')+(a.place?', '+esc(a.place):'')+' <span class="hint">('+(diff===0?'heute':diff===1?'morgen':__f(__pl(diff,{one:'in {n} Tag',other:'in {n} Tagen'}),{n:diff}))+')</span>'+(a.notes?'<br><span class="hint">'+esc(a.notes)+'</span>':'')+'</li>';}).join('')+'</ul>':'<p class="muted">Keine kommenden Termine.</p>';
+}
+function renderToday(){renderViews();}
+function toggle(key,on){if(on)state.log[key]=1;else delete state.log[key];pruneLog();save();}
+function pruneLog(){var cut=isoOf(addDays(now(),-120));Object.keys(state.log).forEach(function(k){var d=k.split('|')[1];if(d<cut)delete state.log[k];});}
+// ---------- ics ----------
+function icsEsc(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');}
+function fold(line){var out='',cur='',bytes=0;for(var i=0;i<line.length;i++){var ch=line[i],cp=line.charCodeAt(i);if(cp>=0xD800&&cp<=0xDBFF&&i+1<line.length){ch+=line[++i];}var b=unescape(encodeURIComponent(ch)).length;if(bytes+b>74){out+=cur+'\r\n ';cur='';bytes=1;}cur+=ch;bytes+=b;}return out+cur;}
+function stamp(){var d=new Date();return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+'T'+pad(d.getUTCHours())+pad(d.getUTCMinutes())+pad(d.getUTCSeconds())+'Z';}
+function local(d){return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'T'+pad(d.getHours())+pad(d.getMinutes())+'00';}
+function head(name){return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free money help tools//'+name+'//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];}
+function finish(L){L.push('END:VCALENDAR');return L.map(fold).join('\r\n')+'\r\n';}
+function uid(){return Math.random().toString(36).slice(2,12)+'@free-medicine-tracker';}
+function buildMedIcs(){
+  var L=head('Medicine tracker'),ds=stamp(),count=0,n=now(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  state.meds.forEach(function(m){
+    if(!m.name)return;
+    var days=m.days&&m.days.length===7?m.days:[1,1,1,1,1,1,1];if(days.indexOf(1)<0&&days.indexOf(true)<0)return;
+    var s=parseIso(m.start),first=s&&s>today?s:today,e=parseIso(m.end);
+    if(e&&e<first)return;
+    var guard=0;while(!days[wdIdx(first)]&&guard++<7)first=addDays(first,1);
+    var every=days.every(function(x){return x;});
+    var rule=every?'FREQ=DAILY':'FREQ=WEEKLY;BYDAY='+['MO','TU','WE','TH','FR','SA','SU'].filter(function(c,j){return days[j];}).join(',');
+    if(e)rule+=';UNTIL='+e.getFullYear()+pad(e.getMonth()+1)+pad(e.getDate())+'T235959';
+    parseTimes(m.times).times.forEach(function(t){
+      var st=new Date(first.getFullYear(),first.getMonth(),first.getDate(),+t.slice(0,2),+t.slice(3)),en=new Date(st.getTime()+10*60000);
+      var title='Medikament: '+m.name+(m.dose?' ('+m.dose+')':'');
+      L.push('BEGIN:VEVENT','UID:'+uid(),'DTSTAMP:'+ds,'DTSTART:'+local(st),'DTEND:'+local(en),'RRULE:'+rule,'SUMMARY:'+icsEsc(title),'DESCRIPTION:'+icsEsc((m.how?m.how+'. ':'')+'Erinnerung aus deiner Medikamentenliste. Halte dich an deinen Arzt oder Apotheker.'),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(title),'TRIGGER:PT0M','END:VALARM','END:VEVENT');
+      count++;
+    });
+  });
+  return {text:finish(L),count:count};
+}
+function buildApptIcs(){
+  var L=head('Appointment tracker'),ds=stamp(),count=0;
+  upcoming().forEach(function(a){
+    var d=parseIso(a.date);if(!d)return;
+    var title=a.what||'Termin';
+    L.push('BEGIN:VEVENT','UID:'+uid(),'DTSTAMP:'+ds);
+    if(/^\d{2}:\d{2}/.test(a.time||'')){var st=apptDate(a),en=new Date(st.getTime()+60*60000);L.push('DTSTART:'+local(st),'DTEND:'+local(en));}
+    else{var nd=addDays(d,1);L.push('DTSTART;VALUE=DATE:'+local(d).slice(0,8),'DTEND;VALUE=DATE:'+local(nd).slice(0,8));}
+    L.push('SUMMARY:'+icsEsc(title));
+    if(a.place)L.push('LOCATION:'+icsEsc(a.place));
+    if(a.notes)L.push('DESCRIPTION:'+icsEsc(a.notes));
+    if(a.remind){var mins=parseInt(a.remind,10);var trig=/^\d{2}:\d{2}/.test(a.time||'')?'-PT'+mins+'M':(mins>=1440?'-PT'+(mins-540)+'M':'PT9H');L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('Erinnerung: '+title),'TRIGGER:'+trig,'END:VALARM');}
+    L.push('END:VEVENT');count++;
+  });
+  return {text:finish(L),count:count};
+}
+function download(name,text){try{var blob=new Blob([text],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);return true;}catch(e){return false;}}
+// ---------- wire up ----------
+load();
+state.meds.forEach(function(m){if(!m.id)m.id=newId();});
+if(!state.meds.length)state.meds=[blankMed()];
+if(!state.appts.length)state.appts=[blankAppt()];
+$('week').value=state.week||isoOf(now());$('who').value=state.who||'';
+$('week').addEventListener('change',function(){if(parseIso(this.value)){state.week=this.value;save();renderViews();}});
+function shiftW(k){var d=addDays(weekStart(),7*k);state.week=isoOf(d);$('week').value=state.week;save();renderViews();}
+$('prevW').addEventListener('click',function(){shiftW(-1);});
+$('nextW').addEventListener('click',function(){shiftW(1);});
+$('who').addEventListener('input',function(){state.who=this.value;save();$('whoLine').textContent=state.who?'Name: '+state.who:'';});
+$('addMed').addEventListener('click',function(){state.meds.push(blankMed());save();renderMeds();renderViews();var r=$('meds').querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});
+$('addAppt').addEventListener('click',function(){state.appts.push(blankAppt());save();renderAppts();renderViews();var r=$('appts').querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});
+$('clear').addEventListener('click',function(){if(!confirm('Alle Medikamente, Termine und Haken entfernen?'))return;state.meds=[blankMed()];state.appts=[blankAppt()];state.log={};save();renderMeds();renderAppts();renderViews();});
+$('example').addEventListener('click',function(){
+  var t=now(),d1=addDays(t,3),d2=addDays(t,10);
+  state.meds=[{id:newId(),name:'Beispieltablette A',dose:'1 Tablette',times:'8:00, 20:00',days:[1,1,1,1,1,1,1],how:'zum Essen',start:'',end:''},{id:newId(),name:'Beispiel-Vitamin',dose:'1 Kapsel',times:'9:00',days:[1,0,1,0,1,0,0],how:'',start:'',end:''}];
+  state.appts=[{id:newId(),what:'Arzttermin zur Kontrolle',date:isoOf(d1),time:'10:30',place:'Gesundheitszentrum',remind:'1440',notes:'Nach Folgerezept fragen'},{id:newId(),what:'Rezept abholen',date:isoOf(d2),time:'',place:'Apotheke',remind:'1440',notes:''}];
+  save();renderMeds();renderAppts();renderViews();
+});
+$('print').addEventListener('click',function(){window.print();});
+$('icsMeds').addEventListener('click',function(){var r=buildMedIcs();$('icsMsg').textContent=!r.count?'Füg zuerst ein Medikament mit Namen und Zeiten hinzu.':(download('medicine-reminders.ics',r.text)?__f(__pl(r.count,{one:'{n} wiederkehrende Medikamenten-Erinnerung gespeichert. Öffne die Datei, um sie zu deinem Kalender hinzuzufügen.',other:'{n} wiederkehrende Medikamenten-Erinnerungen gespeichert. Öffne die Datei, um sie zu deinem Kalender hinzuzufügen.'}),{n:r.count}):'Leider konnte dein Browser die Datei nicht speichern.');});
+$('icsAppts').addEventListener('click',function(){var r=buildApptIcs();$('icsMsg').textContent=!r.count?'Füg zuerst einen kommenden Termin mit Datum hinzu.':(download('appointment-reminders.ics',r.text)?__f(__pl(r.count,{one:'{n} Termin gespeichert. Öffne die Datei, um ihn zu deinem Kalender hinzuzufügen.',other:'{n} Termine gespeichert. Öffne die Datei, um sie zu deinem Kalender hinzuzufügen.'}),{n:r.count}):'Leider konnte dein Browser die Datei nicht speichern.');});
+renderMeds();renderAppts();renderViews();
+window.__fh={parseTimes:parseTimes,dueOn:dueOn,dosesOn:dosesOn,buildMedIcs:buildMedIcs,buildApptIcs:buildApptIcs,state:function(){return state;},render:function(){renderMeds();renderAppts();renderViews();}};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>应急计划制作工具</title>
+<meta name="description" content="免费家庭应急计划制作工具。联系人、集合地点、药物和过敏、证件和应急包清单、宠物。打印出来是一份简短的计划。无需注册，可离线使用。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input[type=checkbox]{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+ul.checks button{flex:0 0 auto}
+.progress{font-weight:600}
+#plan{font-size:.95rem}
+#plan h2{margin-top:.2em}
+#plan h3{border-bottom:2px solid var(--accent);padding-bottom:2px;margin:1em 0 .4em}
+#plan table{font-size:.92rem}
+#plan th,#plan td{padding:4px 5px}
+#plan .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 20px}
+#plan ul{margin:.2em 0;padding-left:1.2em}
+#plan .box{display:inline-block;width:.9em;height:.9em;border:1.5px solid currentColor;margin-right:6px;vertical-align:-1px;text-align:center;line-height:.8em;font-size:.9em}
+.privacy{font-size:.92rem}
+@media print{
+ body{font-size:10pt}
+ #plancard{border:none;padding:0;margin:0}
+ #plan{font-size:9.5pt}
+ #plan h3{font-size:11pt;margin:.6em 0 .25em;break-after:avoid}
+ #plan .sec{break-inside:avoid}
+ #plan .grid{grid-template-columns:1fr 1fr;gap:2px 16px}
+ #plan th,#plan td{padding:2px 4px}
+ #plan a{color:#000}
+ #plan .box{border-color:#000}
+}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/emergency-plan.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="应急计划制作工具">
+<meta property="og:description" content="免费家庭应急计划制作工具。联系人、集合地点、药物和过敏、证件和应急包清单、宠物。打印出来是一份简短的计划。无需注册，可离线使用。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/emergency-plan.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="应急计划制作工具">
+<meta name="twitter:description" content="免费家庭应急计划制作工具。联系人、集合地点、药物和过敏、证件和应急包清单、宠物。打印出来是一份简短的计划。无需注册，可离线使用。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/emergency-plan.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/emergency-plan.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/emergency-plan.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/emergency-plan.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/emergency-plan.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/emergency-plan.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/emergency-plan.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/emergency-plan.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/emergency-plan.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/emergency-plan.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/emergency-plan.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/emergency-plan.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/emergency-plan.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/emergency-plan.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/emergency-plan.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../emergency-plan.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1 class="noprint">应急计划制作工具</h1>
+<p class="lead noprint">为你的家庭做一份简单的计划：打给谁、在哪里集合、药物和过敏、重要证件、应急包和你的宠物。打印成 1-2 页，在家里、包里和你信任的人那里各放一份。</p>
+<p class="alert noprint"><strong>现在有危险吗？</strong> 请拨打你当地的紧急电话。如果想找人倾诉，可以在这里查找你所在国家的免费求助热线： <a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.</p>
+<p class="note noprint privacy">这份计划包含私人信息。它只保存在这台设备的这个浏览器里。在共用电脑上，请使用"全部清除"。</p>
+<p class="noprint progress" id="progress" aria-live="polite"></p>
+
+<div class="card noprint">
+<h2>1. 基本信息</h2>
+<div class="row">
+<div><label for="b-title">计划名称</label><input id="b-title" data-b="title" placeholder="例如：张家"></div>
+<div><label for="b-address">家庭住址 <span class="hint">（选填）</span></label><input id="b-address" data-b="address" autocomplete="street-address"></div>
+</div>
+<div class="row">
+<div><label for="b-emerg">你所在地的紧急电话</label><input id="b-emerg" data-b="emerg" inputmode="tel" placeholder="e.g. 911, 112, 999, 000"></div>
+<div><label for="b-doctor">医生或诊所（名称和电话）</label><input id="b-doctor" data-b="doctor"></div>
+<div><label for="b-pharmacy">药店（名称和电话）</label><input id="b-pharmacy" data-b="pharmacy"></div>
+</div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-people">2. 家庭成员</h2>
+<p class="hint">按标签上写的填写药名和剂量。写上对药物、食物和蚊虫叮咬的过敏，以及轮椅、助听器或氧气等需要。</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-people"><thead><tr><th>名称</th><th>手机</th><th>药物</th><th>过敏</th><th>其他需要</th><th><span class="sr">删除</span></th></tr></thead><tbody id="people"></tbody></table></div>
+<div class="actions"><button type="button" id="add-people">添加成员</button></div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-contacts">3. 紧急联系人</h2>
+<p class="hint">至少添加一位住在其他城镇或地区的人。灾难发生后，本地线路繁忙时，长途电话或短信往往更容易打通。家里每个人都可以告诉这个人自己是安全的。</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-contacts"><thead><tr><th>名称</th><th>他们是谁</th><th>手机费</th><th>住在外地？</th><th><span class="sr">删除</span></th></tr></thead><tbody id="contacts"></tbody></table></div>
+<div class="actions"><button type="button" id="add-contacts">添加联系人</button></div>
+</div>
+
+<div class="card noprint">
+<h2>4. 集合地点</h2>
+<div class="row">
+<div><label for="b-meetNear">家附近 <span class="hint">（例如：如果发生火灾，邻居家的大门口）</span></label><input id="b-meetNear" data-b="meetNear"></div>
+<div><label for="b-meetArea">你所在的地区 <span class="hint">（例如：图书馆、学校、宗教场所）</span></label><input id="b-meetArea" data-b="meetArea"></div>
+<div><label for="b-meetFar">城外 <span class="hint">（如果你必须离开这个地区）</span></label><input id="b-meetFar" data-b="meetFar"></div>
+</div>
+<label for="b-children">孩子：学校或托儿安排 <span class="hint">（如果你去不了，谁去接他们）</span></label><textarea id="b-children" data-b="children"></textarea>
+<h3>关掉家里的总开关</h3>
+<div class="row">
+<div><label for="b-water">水总阀在</label><input id="b-water" data-b="water" placeholder="例如：厨房水槽下面"></div>
+<div><label for="b-power">电闸 / 保险丝盒在</label><input id="b-power" data-b="power"></div>
+<div><label for="b-gas">燃气总阀在 <span class="hint">（如果你家有燃气）</span></label><input id="b-gas" data-b="gas"></div>
+</div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-docs">5. 重要证件</h2>
+<p class="hint">勾选你有副本的证件。把纸质副本放进防水袋，放在应急包里；照片或扫描件存在安全的地方，确保用别的手机也能拿到。</p>
+<ul class="checks" id="docs" aria-labelledby="h-docs"></ul>
+<label for="b-docsWhere">副本放在哪里</label><input id="b-docsWhere" data-b="docsWhere" placeholder="例如：门厅柜子里的蓝色文件夹，另外安阿姨那里也有一份">
+</div>
+
+<div class="card noprint">
+<h2 id="h-bag">6. 应急包</h2>
+<p class="hint">一个几分钟内就能拿起来带走的包。勾选已经装好的东西。</p>
+<ul class="checks" id="bag" aria-labelledby="h-bag"></ul>
+<div class="row">
+<div><label for="newBag">添加你自己的物品</label><input id="newBag" placeholder="例如：备用眼镜"></div>
+<div class="fit"><button type="button" id="addBag">添加物品</button></div>
+</div>
+<label for="b-bagWhere">应急包放在哪里</label><input id="b-bagWhere" data-b="bagWhere">
+</div>
+
+<div class="card noprint">
+<h2 id="h-pets">7. 宠物</h2>
+<p class="hint">很多紧急避难所不接收宠物。提前想好你的宠物可以待在哪里（朋友、家人、允许带宠物的酒店）。</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-pets"><thead><tr><th>名称</th><th>动物</th><th>芯片 / 牌号</th><th>兽医（名称和电话）</th><th>食物和药物</th><th><span class="sr">删除</span></th></tr></thead><tbody id="pets"></tbody></table></div>
+<div class="actions"><button type="button" id="add-pets">添加宠物</button></div>
+<label for="b-petPlace">宠物可以待在哪里</label><input id="b-petPlace" data-b="petPlace">
+</div>
+
+<div class="card noprint">
+<h2>8. 其他备注</h2>
+<label for="b-notes">其他任何事 <span class="hint">（例如：备用钥匙放在邻居家、怎么去上班）</span></label><textarea id="b-notes" data-b="notes"></textarea>
+<div class="actions"><button type="button" id="print">打印计划</button><button type="button" class="ghost" id="copy">复制为文本</button><button type="button" class="danger" id="clear">全部清除</button></div>
+<p id="msg" class="hint" aria-live="polite"></p>
+</div>
+
+<div class="card" id="plancard">
+<h2 class="noprint">你的计划（预览）</h2>
+<div id="plan"></div>
+</div>
+
+<div class="card noprint">
+<h2>帮你做更多计划的官方资源</h2>
+<ul>
+<li><a href="https://www.ready.gov/plan" rel="noopener">Ready.gov：制定计划</a> （美国政府）</li>
+<li><a href="https://www.ready.gov/kit" rel="noopener">Ready.gov：准备应急包</a> （美国政府）</li>
+<li><a href="https://www.ready.gov/pets" rel="noopener">Ready.gov：为宠物做好准备</a> （美国政府）</li>
+<li><a href="https://beready.campaign.gov.uk/" rel="noopener">Prepare：为紧急情况做好准备</a> （英国政府）</li>
+<li><a href="https://www.redcross.org.au/prepare/" rel="noopener">澳大利亚红十字会：做好准备</a></li>
+<li><a href="https://preparecenter.org/" rel="noopener">全球备灾中心（Global Disaster Preparedness Center）</a> （IFRC 红十字与红新月会的参考中心）</li>
+<li><a href="https://findahelpline.com/" rel="noopener">Find a Helpline</a>：许多国家的免费、保密求助热线</li>
+</ul>
+<p class="hint">你当地的政府、城市或国家民防机构可能也有针对你所在地区的计划（洪水、风暴、地震）。请优先听从他们的建议。</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下创建。不构成财务、法律或医疗建议。</strong></p><p>仅为一般信息。请听从你当地紧急服务部门的指示。无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+var __L='zh-Hans-CN';function __f(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):m;});}function __pl(n,f){var c='other';try{c=new Intl.PluralRules(__L).select(n);}catch(e){}return f[c]!==undefined?f[c]:f.other;}function __fd(d,o){try{return new Intl.DateTimeFormat(__L,o).format(d);}catch(e){return d.toISOString().slice(0,10);}}function __u(y,m,d){return new Date(Date.UTC(y,m,d));}function __dr(y,m,a,b){var o={day:'numeric',month:'short',timeZone:'UTC'};if(a===b)return __fd(__u(y,m,a),o);if(/^zh/.test(__L))return __fd(__u(y,m,a),o)+'–'+__fd(__u(y,m,b),o);try{return new Intl.DateTimeFormat(__L,o).formatRange(__u(y,m,a),__u(y,m,b));}catch(e){return a+'-'+__fd(__u(y,m,b),o);}}
+(function(){
+'use strict';
+var KEY='fh-emergplan-v1';
+var DOCS=[['id','身份证、护照、驾照'],['birth','出生、结婚和收养证明'],['ins','保险单（房屋、健康、汽车、人寿）'],['med','药物清单、处方和病历'],['bank','银行和银行卡的联系电话（不是密码）'],['home','租房合同、房贷或房产文件'],['benefit','补助、养老金或税务信件'],['photos','每个人和每只宠物的近照'],['pet','宠物疫苗和芯片记录'],['keys','备用房门和车钥匙']];
+var BAG=[['water','水：每人每天约 4 升（一加仑），准备好几天的量'],['food','能放得住的食物（罐头、干货），够吃好几天，再加一个开罐器'],['meds','至少一周的药物，附一份处方复印件'],['firstaid','急救包'],['torch','手电筒和备用电池'],['radio','电池或手摇收音机'],['charger','手机充电器和充满电的充电宝'],['cash','一些小面额现金和硬币'],['copies','装在防水袋里的重要证件副本'],['clothes','保暖衣物、雨衣、结实的鞋子、毯子'],['hygiene','卫生用品：肥皂、湿巾、卫生巾、卫生纸'],['masks','防尘口罩'],['whistle','求救用的哨子'],['glasses','备用眼镜、助听器电池、其他辅助用品'],['baby','婴儿或儿童用品（尿布、奶粉、安抚玩具），如有需要'],['pet','宠物粮、水、牵引绳或宠物箱、药物'],['list','一份打印好的本计划和联系电话']];
+var LISTS={
+  people:{noun:'成员',cols:[['name','名称'],['phone','手机','tel'],['meds','药物'],['allergy','过敏'],['needs','其他需要']]},
+  contacts:{noun:'联系人',cols:[['name','名称'],['who','他们是谁'],['phone','手机费','tel'],['far','住在外地？','check']]},
+  pets:{noun:'宠物',cols:[['name','名称'],['kind','动物'],['chip','芯片 / 牌号'],['vet','兽医（名称和电话）'],['care','食物和药物']]}
+};
+function fresh(){return {b:{},people:[{}],contacts:[{}],pets:[],docs:{},bag:{},custom:[]};}
+var state=fresh();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s.b==='object'&&Array.isArray(s.people)){var f=fresh();for(var k in f)if(s[k]!==undefined)f[k]=s[k];state=f;}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function filled(o){return Object.keys(o||{}).some(function(k){return o[k]!==''&&o[k]!==false&&o[k]!==undefined;});}
+var $=function(id){return document.getElementById(id);};
+function renderList(name){
+  var cfg=LISTS[name],tb=$(name);tb.innerHTML='';
+  state[name].forEach(function(row,i){
+    var tr=document.createElement('tr'),lab=cfg.noun+' '+(i+1),h='';
+    cfg.cols.forEach(function(c){
+      if(c[2]==='check')h+='<td data-label="'+c[1]+'"><input type="checkbox" style="width:24px;height:24px;min-height:24px" aria-label="'+lab+': '+c[1]+'" data-k="'+c[0]+'"'+(row[c[0]]?' checked':'')+'></td>';
+      else h+='<td data-label="'+c[1]+'"><input aria-label="'+lab+' '+c[1].toLocaleLowerCase(__L)+'" data-k="'+c[0]+'"'+(c[2]==='tel'?' type="tel" inputmode="tel"':'')+' value="'+esc(row[c[0]])+'"></td>';
+    });
+    h+='<td><button type="button" class="small danger" data-del aria-label="删除 '+lab+'">删除</button></td>';
+    tr.innerHTML=h;
+    tr.querySelectorAll('[data-k]').forEach(function(el){
+      el.addEventListener(el.type==='checkbox'?'change':'input',function(){row[el.getAttribute('data-k')]=el.type==='checkbox'?el.checked:el.value;save();renderPlan();});
+    });
+    tr.querySelector('[data-del]').addEventListener('click',function(){state[name].splice(i,1);save();renderList(name);renderPlan();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('add-'+name)).focus();});
+    tb.appendChild(tr);
+  });
+}
+function renderChecks(id,items,store,removable){
+  var ul=$(id);ul.innerHTML='';
+  items.forEach(function(it,i){
+    var li=document.createElement('li'),cid=id+'-'+it[0];
+    li.innerHTML='<input type="checkbox" id="'+cid+'"'+(state[store][it[0]]?' checked':'')+'><label for="'+cid+'">'+esc(it[1])+'</label>'+(removable&&it.custom?'<button type="button" class="small danger" aria-label="删除 '+esc(it[1])+'">删除</button>':'');
+    li.querySelector('input').addEventListener('change',function(){state[store][it[0]]=this.checked;save();renderPlan();});
+    var del=li.querySelector('button');
+    if(del)del.addEventListener('click',function(){state.custom=state.custom.filter(function(c){return c.id!==it[0];});delete state.bag[it[0]];save();renderChecks('bag',bagItems(),'bag',true);renderPlan();$('newBag').focus();});
+    ul.appendChild(li);
+  });
+}
+function bagItems(){return BAG.concat(state.custom.map(function(c){var a=[c.id,c.text];a.custom=true;return a;}));}
+function sectionsDone(){
+  var b=state.b,s=[
+    ['基本信息',!!(b.emerg||b.doctor||b.pharmacy)],
+    ['家庭成员',state.people.some(function(p){return p.name;})],
+    ['联系人',state.contacts.some(function(c){return c.name&&c.phone;})],
+    ['集合地点',!!(b.meetNear||b.meetArea||b.meetFar)],
+    ['证件',DOCS.some(function(d){return state.docs[d[0]];})||!!b.docsWhere],
+    ['应急包',bagItems().some(function(d){return state.bag[d[0]];})],
+    ['宠物',state.pets.some(function(p){return p.name;})||!!b.petPlace]
+  ];
+  return s;
+}
+function buildPlan(){
+  var b=state.b,h='',t;
+  h+='<h2>'+esc(b.title||'家庭应急计划')+'</h2>';
+  h+='<p><strong>紧急电话： '+esc(b.emerg||'__________')+'</strong>'+(b.address?' &nbsp;|&nbsp; 住址： '+esc(b.address):'')+'</p>';
+  var people=state.people.filter(filled);
+  h+='<div class="sec"><h3>成员、药物和过敏</h3>';
+  if(people.length){h+='<table><thead><tr><th>姓名</th><th>电话</th><th>药物</th><th>过敏</th><th>其他需要</th></tr></thead><tbody>'+people.map(function(p){return '<tr><td>'+esc(p.name)+'</td><td>'+esc(p.phone)+'</td><td>'+esc(p.meds||'-')+'</td><td>'+esc(p.allergy||'-')+'</td><td>'+esc(p.needs||'-')+'</td></tr>';}).join('')+'</tbody></table>';}
+  else h+='<p class="muted">还没有添加成员。</p>';
+  if(b.doctor||b.pharmacy)h+='<p>'+(b.doctor?'医生： '+esc(b.doctor):'')+(b.doctor&&b.pharmacy?' &nbsp;|&nbsp; ':'')+(b.pharmacy?'药店： '+esc(b.pharmacy):'')+'</p>';
+  h+='</div>';
+  var cs=state.contacts.filter(filled);
+  h+='<div class="sec"><h3>紧急联系人</h3>';
+  if(cs.length)h+='<table><thead><tr><th>姓名</th><th>关系</th><th>电话</th></tr></thead><tbody>'+cs.map(function(c){return '<tr><td>'+esc(c.name)+(c.far?' <strong>（外地联系人：每个人都向这里报平安）</strong>':'')+'</td><td>'+esc(c.who)+'</td><td>'+esc(c.phone)+'</td></tr>';}).join('')+'</tbody></table>';
+  else h+='<p class="muted">还没有添加联系人。</p>';
+  h+='</div>';
+  h+='<div class="sec"><h3>我们在哪里集合</h3><div class="grid"><div>家附近：<strong>'+esc(b.meetNear||'-')+'</strong></div><div>我们地区：<strong>'+esc(b.meetArea||'-')+'</strong></div><div>城外：<strong>'+esc(b.meetFar||'-')+'</strong></div></div>';
+  if(b.children)h+='<p>孩子： '+esc(b.children)+'</p>';
+  if(b.water||b.power||b.gas)h+='<p>总开关： '+[b.water?'水 - '+esc(b.water):'',b.power?'电 - '+esc(b.power):'',b.gas?'燃气 - '+esc(b.gas):''].filter(Boolean).join('; ')+'</p>';
+  h+='</div>';
+  h+='<div class="grid"><div class="sec"><h3>证件（副本）</h3><ul style="list-style:none;padding:0">'+DOCS.map(function(d){var c=!!state.docs[d[0]];return '<li><span class="box" aria-hidden="true">'+(c?'&#10003;':'')+'</span>'+esc(d[1])+'<span class="sr">'+(c?' （有副本）':' （还没有）')+'</span></li>';}).join('')+'</ul>'+(b.docsWhere?'<p>存放地点： '+esc(b.docsWhere)+'</p>':'')+'</div>';
+  h+='<div class="sec"><h3>应急包</h3><ul style="list-style:none;padding:0">'+bagItems().map(function(d){var c=!!state.bag[d[0]];return '<li><span class="box" aria-hidden="true">'+(c?'&#10003;':'')+'</span>'+esc(d[1])+'<span class="sr">'+(c?' （已装好）':' （还没有）')+'</span></li>';}).join('')+'</ul>'+(b.bagWhere?'<p>应急包存放地点： '+esc(b.bagWhere)+'</p>':'')+'</div></div>';
+  var pets=state.pets.filter(filled);
+  if(pets.length||b.petPlace){h+='<div class="sec"><h3>宠物</h3>';if(pets.length)h+='<table><thead><tr><th>名字</th><th>动物</th><th>芯片 / 牌号</th><th>兽医</th><th>食物和药物</th></tr></thead><tbody>'+pets.map(function(p){return '<tr><td>'+esc(p.name)+'</td><td>'+esc(p.kind)+'</td><td>'+esc(p.chip)+'</td><td>'+esc(p.vet)+'</td><td>'+esc(p.care)+'</td></tr>';}).join('')+'</tbody></table>';if(b.petPlace)h+='<p>宠物可以待在： '+esc(b.petPlace)+'</p>';h+='</div>';}
+  if(b.notes)h+='<div class="sec"><h3>备注</h3><p style="white-space:pre-wrap">'+esc(b.notes)+'</p></div>';
+  t=new Date();
+  h+='<p class="muted" style="font-size:.85em;margin-top:1em">更新于 '+t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)+'。请每 6 个月检查一次这份计划。求助热线：findahelpline.com。用一个由 AI（Claude）在 Mick Paja 的指导下创建的免费工具制作。仅为一般信息，不构成专业建议。</p>';
+  return h;
+}
+function planText(){
+  var tmp=document.createElement('div');tmp.innerHTML=buildPlan();
+  tmp.querySelectorAll('.sr').forEach(function(e){e.remove();});
+  tmp.querySelectorAll('.box').forEach(function(e){e.textContent=e.textContent?'[x] ':'[ ] ';});
+  tmp.querySelectorAll('h2,h3').forEach(function(e){e.textContent='\n'+e.textContent.toLocaleUpperCase(__L)+'\n';});
+  tmp.querySelectorAll('tr').forEach(function(tr){var cells=[].map.call(tr.children,function(c){return c.textContent.trim();});tr.textContent=cells.join(' | ')+'\n';});
+  [].slice.call(tmp.querySelectorAll('li,p,div.grid>div')).reverse().forEach(function(e){e.appendChild(document.createTextNode('\n'));});
+  return tmp.textContent.replace(/\n{3,}/g,'\n\n').trim()+'\n';
+}
+function renderPlan(){
+  $('plan').innerHTML=buildPlan();
+  var s=sectionsDone(),n=s.filter(function(x){return x[1];}).length,todo=s.filter(function(x){return !x[1];}).map(function(x){return x[0];});
+  $('progress').textContent=__f('已开始 {n}/{total} 个部分',{n:n,total:s.length})+(todo.length?__f('。还没做：{list}。',{list:todo.join('、')}):'。做得好——打印出来，并分享一份副本。');
+}
+function renderAll(){
+  document.querySelectorAll('[data-b]').forEach(function(el){el.value=state.b[el.getAttribute('data-b')]||'';});
+  renderList('people');renderList('contacts');renderList('pets');
+  renderChecks('docs',DOCS,'docs',false);renderChecks('bag',bagItems(),'bag',true);renderPlan();
+}
+load();
+document.querySelectorAll('[data-b]').forEach(function(el){el.addEventListener('input',function(){state.b[el.getAttribute('data-b')]=el.value;save();renderPlan();});});
+Object.keys(LISTS).forEach(function(name){$('add-'+name).addEventListener('click',function(){state[name].push({});save();renderList(name);var r=$(name).querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});});
+function addBag(){var v=$('newBag').value.trim();if(!v)return;state.custom.push({id:'c'+Date.now().toString(36)+Math.floor(Math.random()*1e4),text:v});$('newBag').value='';save();renderChecks('bag',bagItems(),'bag',true);renderPlan();$('newBag').focus();}
+$('addBag').addEventListener('click',addBag);
+$('newBag').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addBag();}});
+$('print').addEventListener('click',function(){renderPlan();window.print();});
+$('copy').addEventListener('click',function(){
+  var txt=planText(),m=$('msg');
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}ta.remove();m.textContent=ok?'已复制。把它粘贴到笔记里，或发消息给你信任的人。':'无法复制。请选中计划预览，手动复制。';}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){m.textContent='已复制。把它粘贴到笔记里，或发消息给你信任的人。';},fallback);else fallback();
+});
+$('clear').addEventListener('click',function(){if(!confirm('要从这个浏览器中删除这份计划里的所有内容吗？'))return;state=fresh();try{localStorage.removeItem(KEY);}catch(e){}renderAll();$('msg').textContent='计划已清除。';});
+renderAll();
+window.__fh={state:function(){return state;},buildPlan:buildPlan,planText:planText,sectionsDone:sectionsDone};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

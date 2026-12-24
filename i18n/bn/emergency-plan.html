@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>জরুরি পরিকল্পনা তৈরির টুল</title>
+<meta name="description" content="পরিবারের জরুরি পরিকল্পনা তৈরির বিনামূল্যের টুল। যোগাযোগ, দেখা করার জায়গা, ওষুধ ও অ্যালার্জি, কাগজপত্র আর জরুরি ব্যাগের চেকলিস্ট, পোষা প্রাণী। ছোট একটি পরিকল্পনা হিসেবে প্রিন্ট হয়। কোনো সাইন-আপ নেই, অফলাইনেও চলে।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input[type=checkbox]{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+ul.checks button{flex:0 0 auto}
+.progress{font-weight:600}
+#plan{font-size:.95rem}
+#plan h2{margin-top:.2em}
+#plan h3{border-bottom:2px solid var(--accent);padding-bottom:2px;margin:1em 0 .4em}
+#plan table{font-size:.92rem}
+#plan th,#plan td{padding:4px 5px}
+#plan .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 20px}
+#plan ul{margin:.2em 0;padding-left:1.2em}
+#plan .box{display:inline-block;width:.9em;height:.9em;border:1.5px solid currentColor;margin-right:6px;vertical-align:-1px;text-align:center;line-height:.8em;font-size:.9em}
+.privacy{font-size:.92rem}
+@media print{
+ body{font-size:10pt}
+ #plancard{border:none;padding:0;margin:0}
+ #plan{font-size:9.5pt}
+ #plan h3{font-size:11pt;margin:.6em 0 .25em;break-after:avoid}
+ #plan .sec{break-inside:avoid}
+ #plan .grid{grid-template-columns:1fr 1fr;gap:2px 16px}
+ #plan th,#plan td{padding:2px 4px}
+ #plan a{color:#000}
+ #plan .box{border-color:#000}
+}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/bn/emergency-plan.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="জরুরি পরিকল্পনা তৈরির টুল">
+<meta property="og:description" content="পরিবারের জরুরি পরিকল্পনা তৈরির বিনামূল্যের টুল। যোগাযোগ, দেখা করার জায়গা, ওষুধ ও অ্যালার্জি, কাগজপত্র আর জরুরি ব্যাগের চেকলিস্ট, পোষা প্রাণী। ছোট একটি পরিকল্পনা হিসেবে প্রিন্ট হয়। কোনো সাইন-আপ নেই, অফলাইনেও চলে।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/bn/emergency-plan.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="জরুরি পরিকল্পনা তৈরির টুল">
+<meta name="twitter:description" content="পরিবারের জরুরি পরিকল্পনা তৈরির বিনামূল্যের টুল। যোগাযোগ, দেখা করার জায়গা, ওষুধ ও অ্যালার্জি, কাগজপত্র আর জরুরি ব্যাগের চেকলিস্ট, পোষা প্রাণী। ছোট একটি পরিকল্পনা হিসেবে প্রিন্ট হয়। কোনো সাইন-আপ নেই, অফলাইনেও চলে।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/emergency-plan.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/emergency-plan.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/emergency-plan.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/emergency-plan.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/emergency-plan.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/emergency-plan.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/emergency-plan.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/emergency-plan.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/emergency-plan.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/emergency-plan.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/emergency-plan.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/emergency-plan.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/emergency-plan.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/emergency-plan.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/emergency-plan.html">
+</head>
+<body>
+<a class="skip" href="#main">সরাসরি মূল লেখায় যান</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="মূল"><a href="../../index.html#h-tools">টুল</a> &middot; <a href="../../index.html#h-guides">গাইড</a> &middot; <a href="../../emergency-plan.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1 class="noprint">জরুরি পরিকল্পনা তৈরি করুন</h1>
+<p class="lead noprint">আপনার পরিবারের জন্য একটি সহজ পরিকল্পনা বানান: কাকে ফোন করবেন, কোথায় দেখা করবেন, ওষুধ ও অ্যালার্জি, দরকারি কাগজপত্র, একটি জরুরি ব্যাগ আর আপনার পোষা প্রাণী। এটি 1-2 পাতায় প্রিন্ট করুন এবং একটি কপি বাসায়, আপনার ব্যাগে আর কোনো বিশ্বস্ত মানুষের কাছে রাখুন।</p>
+<p class="alert noprint"><strong>এই মুহূর্তে বিপদে আছেন?</strong> আপনার স্থানীয় জরুরি নম্বরে ফোন করুন। কারও সাথে কথা বলতে চাইলে, আপনার দেশের বিনামূল্যের হেল্পলাইন এখানে খুঁজুন: <a href="https://findahelpline.com/" rel="noopener">findahelpline.com</a>.</p>
+<p class="note noprint privacy">এই পরিকল্পনায় ব্যক্তিগত তথ্য আছে। এটি শুধু এই ডিভাইসের এই ব্রাউজারে সেভ হয়। শেয়ার করা কম্পিউটারে "সব মুছে ফেলুন" ব্যবহার করুন।</p>
+<p class="noprint progress" id="progress" aria-live="polite"></p>
+
+<div class="card noprint">
+<h2>1. মূল তথ্য</h2>
+<div class="row">
+<div><label for="b-title">পরিকল্পনার নাম</label><input id="b-title" data-b="title" placeholder="যেমন রহমান পরিবার"></div>
+<div><label for="b-address">বাসার ঠিকানা <span class="hint">(ঐচ্ছিক)</span></label><input id="b-address" data-b="address" autocomplete="street-address"></div>
+</div>
+<div class="row">
+<div><label for="b-emerg">আপনার এলাকার জরুরি নম্বর</label><input id="b-emerg" data-b="emerg" inputmode="tel" placeholder="e.g. 911, 112, 999, 000"></div>
+<div><label for="b-doctor">ডাক্তার বা ক্লিনিক (নাম ও ফোন)</label><input id="b-doctor" data-b="doctor"></div>
+<div><label for="b-pharmacy">ফার্মেসি (নাম ও ফোন)</label><input id="b-pharmacy" data-b="pharmacy"></div>
+</div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-people">2. পরিবারের মানুষ</h2>
+<p class="hint">ওষুধের নাম আর ডোজ লেবেলে যেমন আছে তেমন লিখুন। ওষুধ, খাবার আর পোকার কামড়ে অ্যালার্জি লিখুন, আর হুইলচেয়ার, শোনার যন্ত্র বা অক্সিজেনের মতো জিনিসও।</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-people"><thead><tr><th>নাম</th><th>মোবাইল ফোন</th><th>ওষুধ</th><th>অ্যালার্জি</th><th>অন্য প্রয়োজন</th><th><span class="sr">সরান</span></th></tr></thead><tbody id="people"></tbody></table></div>
+<div class="actions"><button type="button" id="add-people">মানুষ যোগ করুন</button></div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-contacts">3. জরুরি যোগাযোগ</h2>
+<p class="hint">অন্তত একজন মানুষ যোগ করুন যিনি অন্য শহর বা এলাকায় থাকেন। দুর্যোগের পরে, স্থানীয় লাইন ব্যস্ত থাকলেও দূরের কল বা মেসেজ প্রায়ই পৌঁছায়। পরিবারের সবাই এই মানুষটিকে জানাতে পারেন যে তারা নিরাপদ।</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-contacts"><thead><tr><th>নাম</th><th>তিনি কে</th><th>ফোন</th><th>এলাকার বাইরে থাকেন?</th><th><span class="sr">সরান</span></th></tr></thead><tbody id="contacts"></tbody></table></div>
+<div class="actions"><button type="button" id="add-contacts">যোগাযোগ যোগ করুন</button></div>
+</div>
+
+<div class="card noprint">
+<h2>4. দেখা করার জায়গা</h2>
+<div class="row">
+<div><label for="b-meetNear">বাসার কাছে <span class="hint">(যেমন প্রতিবেশীর গেট, যদি আগুন লাগে)</span></label><input id="b-meetNear" data-b="meetNear"></div>
+<div><label for="b-meetArea">আপনার এলাকায় <span class="hint">(যেমন লাইব্রেরি, স্কুল, উপাসনালয়)</span></label><input id="b-meetArea" data-b="meetArea"></div>
+<div><label for="b-meetFar">শহরের বাইরে <span class="hint">(যদি আপনাকে এলাকা ছাড়তে হয়)</span></label><input id="b-meetFar" data-b="meetFar"></div>
+</div>
+<label for="b-children">শিশু: স্কুল বা শিশুযত্ন কেন্দ্রের পরিকল্পনা <span class="hint">(আপনি না পারলে কে তাদের আনবে)</span></label><textarea id="b-children" data-b="children"></textarea>
+<h3>বাসায় জিনিস বন্ধ করা</h3>
+<div class="row">
+<div><label for="b-water">পানি বন্ধের ভালভ এখানে</label><input id="b-water" data-b="water" placeholder="যেমন রান্নাঘরের সিঙ্কের নিচে"></div>
+<div><label for="b-power">বিদ্যুতের সুইচ / ফিউজ বক্স এখানে</label><input id="b-power" data-b="power"></div>
+<div><label for="b-gas">গ্যাস বন্ধের ভালভ এখানে <span class="hint">(যদি আপনার গ্যাস থাকে)</span></label><input id="b-gas" data-b="gas"></div>
+</div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-docs">5. দরকারি কাগজপত্র</h2>
+<p class="hint">যেগুলোর কপি আপনার কাছে আছে সেগুলোতে টিক দিন। কাগজের কপি জরুরি ব্যাগে একটি পানিরোধী প্যাকেটে রাখুন, আর ছবি বা স্ক্যান এমন নিরাপদ জায়গায় রাখুন যেখানে অন্য ফোন থেকেও পৌঁছানো যায়।</p>
+<ul class="checks" id="docs" aria-labelledby="h-docs"></ul>
+<label for="b-docsWhere">কপিগুলো কোথায় রাখা আছে</label><input id="b-docsWhere" data-b="docsWhere" placeholder="যেমন বারান্দার আলমারিতে নীল ফোল্ডার, আর খালার কাছে">
+</div>
+
+<div class="card noprint">
+<h2 id="h-bag">6. জরুরি ব্যাগ (গো-ব্যাগ)</h2>
+<p class="hint">এমন একটি ব্যাগ যা নিয়ে কয়েক মিনিটের মধ্যে বেরিয়ে যেতে পারেন। যা আগে থেকেই ভরা আছে তাতে টিক দিন।</p>
+<ul class="checks" id="bag" aria-labelledby="h-bag"></ul>
+<div class="row">
+<div><label for="newBag">নিজের জিনিস যোগ করুন</label><input id="newBag" placeholder="যেমন বাড়তি চশমা"></div>
+<div class="fit"><button type="button" id="addBag">জিনিস যোগ করুন</button></div>
+</div>
+<label for="b-bagWhere">জরুরি ব্যাগ কোথায় রাখা আছে</label><input id="b-bagWhere" data-b="bagWhere">
+</div>
+
+<div class="card noprint">
+<h2 id="h-pets">7. পোষা প্রাণী</h2>
+<p class="hint">অনেক জরুরি আশ্রয়কেন্দ্র পোষা প্রাণী রাখে না। আগে থেকেই জেনে নিন আপনার পোষা প্রাণী কোথায় থাকতে পারে (বন্ধু, পরিবার, পোষা প্রাণী রাখা যায় এমন হোটেল)।</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-pets"><thead><tr><th>নাম</th><th>প্রাণী</th><th>মাইক্রোচিপ / ট্যাগ নম্বর</th><th>পশু ডাক্তার (নাম ও ফোন)</th><th>খাবার ও ওষুধ</th><th><span class="sr">সরান</span></th></tr></thead><tbody id="pets"></tbody></table></div>
+<div class="actions"><button type="button" id="add-pets">পোষা প্রাণী যোগ করুন</button></div>
+<label for="b-petPlace">পোষা প্রাণী কোথায় থাকতে পারে</label><input id="b-petPlace" data-b="petPlace">
+</div>
+
+<div class="card noprint">
+<h2>8. অন্য নোট</h2>
+<label for="b-notes">আর কিছু <span class="hint">(যেমন প্রতিবেশীর কাছে বাড়তি চাবি, কাজে কীভাবে পৌঁছাবেন)</span></label><textarea id="b-notes" data-b="notes"></textarea>
+<div class="actions"><button type="button" id="print">পরিকল্পনা প্রিন্ট করুন</button><button type="button" class="ghost" id="copy">লেখা হিসেবে কপি করুন</button><button type="button" class="danger" id="clear">সব মুছে ফেলুন</button></div>
+<p id="msg" class="hint" aria-live="polite"></p>
+</div>
+
+<div class="card" id="plancard">
+<h2 class="noprint">আপনার পরিকল্পনা (প্রিভিউ)</h2>
+<div id="plan"></div>
+</div>
+
+<div class="card noprint">
+<h2>আরও পরিকল্পনার জন্য সরকারি সাহায্য</h2>
+<ul>
+<li><a href="https://www.ready.gov/plan" rel="noopener">Ready.gov: Make a plan</a> (মার্কিন সরকার)</li>
+<li><a href="https://www.ready.gov/kit" rel="noopener">Ready.gov: Build a kit</a> (মার্কিন সরকার)</li>
+<li><a href="https://www.ready.gov/pets" rel="noopener">Ready.gov: Prepare your pets</a> (মার্কিন সরকার)</li>
+<li><a href="https://beready.campaign.gov.uk/" rel="noopener">Prepare: be ready for emergencies</a> (যুক্তরাজ্য সরকার)</li>
+<li><a href="https://www.redcross.org.au/prepare/" rel="noopener">Australian Red Cross: Get prepared</a></li>
+<li><a href="https://preparecenter.org/" rel="noopener">Global Disaster Preparedness Center</a> (IFRC রেড ক্রস রেড ক্রিসেন্টের একটি রেফারেন্স কেন্দ্র)</li>
+<li><a href="https://findahelpline.com/" rel="noopener">Find a Helpline</a>: অনেক দেশে বিনামূল্যের, গোপনীয় হেল্পলাইন</li>
+</ul>
+<p class="hint">আপনার স্থানীয় পৌরসভা, শহর বা জাতীয় দুর্যোগ ব্যবস্থাপনা সংস্থারও আপনার এলাকার জন্য পরিকল্পনা থাকতে পারে (বন্যা, ঝড়, ভূমিকম্প)। আগে তাদের পরামর্শ মানুন।</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>চিরকাল বিনামূল্যে। Mick Paja-র নির্দেশে AI (Claude) দিয়ে তৈরি। আর্থিক, আইনি বা চিকিৎসা পরামর্শ নয়।</strong></p><p>শুধু সাধারণ তথ্য। আপনার স্থানীয় জরুরি সেবার নির্দেশ মেনে চলুন। কোনো সাইন-আপ নেই, কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকিং নেই। আপনার ডেটা আপনার ব্রাউজারেই থাকে।</p></div></footer>
+<script>
+var __L='bn-BD-u-nu-latn';function __f(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):m;});}function __pl(n,f){var c='other';try{c=new Intl.PluralRules(__L).select(n);}catch(e){}return f[c]!==undefined?f[c]:f.other;}function __fd(d,o){try{return new Intl.DateTimeFormat(__L,o).format(d);}catch(e){return d.toISOString().slice(0,10);}}function __u(y,m,d){return new Date(Date.UTC(y,m,d));}function __dr(y,m,a,b){var o={day:'numeric',month:'short',timeZone:'UTC'};if(a===b)return __fd(__u(y,m,a),o);if(/^zh/.test(__L))return __fd(__u(y,m,a),o)+'–'+__fd(__u(y,m,b),o);try{return new Intl.DateTimeFormat(__L,o).formatRange(__u(y,m,a),__u(y,m,b));}catch(e){return a+'-'+__fd(__u(y,m,b),o);}}
+(function(){
+'use strict';
+var KEY='fh-emergplan-v1';
+var DOCS=[['id','পরিচয়পত্র, পাসপোর্ট, ড্রাইভিং লাইসেন্স'],['birth','জন্ম, বিয়ে ও দত্তক নেওয়ার সনদ'],['ins','বিমা পলিসি (বাসা, স্বাস্থ্য, গাড়ি, জীবন)'],['med','ওষুধের তালিকা, প্রেসক্রিপশন আর চিকিৎসার কাগজপত্র'],['bank','ব্যাংক আর কার্ডের যোগাযোগ নম্বর (PIN নয়)'],['home','ভাড়ার চুক্তি, বাড়ির ঋণ বা সম্পত্তির কাগজ'],['benefit','ভাতা, পেনশন বা করের চিঠি'],['photos','প্রত্যেক মানুষ আর পোষা প্রাণীর সাম্প্রতিক ছবি'],['pet','পোষা প্রাণীর টিকা আর মাইক্রোচিপের কাগজ'],['keys','বাসা আর গাড়ির বাড়তি চাবি']];
+var BAG=[['water','পানি: প্রতিজনের জন্য প্রতিদিন প্রায় 4 লিটার (এক গ্যালন), কয়েক দিনের জন্য'],['food','কয়েক দিন টেকে এমন খাবার (টিনের, শুকনো), আর টিন খোলার যন্ত্র'],['meds','অন্তত এক সপ্তাহের ওষুধ, প্রেসক্রিপশনের কপিসহ'],['firstaid','ফার্স্ট এইড বক্স'],['torch','টর্চ আর বাড়তি ব্যাটারি'],['radio','ব্যাটারি বা হাতল ঘোরানো রেডিও'],['charger','ফোনের চার্জার আর চার্জ করা পাওয়ার ব্যাংক'],['cash','ছোট নোট আর কয়েনে কিছু নগদ টাকা'],['copies','পানিরোধী প্যাকেটে দরকারি কাগজপত্রের কপি'],['clothes','গরম কাপড়, রেইনকোট, মজবুত জুতা, কম্বল'],['hygiene','পরিচ্ছন্নতার জিনিস: সাবান, ওয়াইপস, স্যানিটারি প্যাড, টয়লেট পেপার'],['masks','ধুলার মাস্ক'],['whistle','সাহায্যের জন্য ডাকার বাঁশি'],['glasses','বাড়তি চশমা, শোনার যন্ত্রের ব্যাটারি, অন্য সহায়ক জিনিস'],['baby','দরকার হলে শিশুর জিনিস (ডায়াপার, ফর্মুলা দুধ, প্রিয় খেলনা)'],['pet','পোষা প্রাণীর খাবার, পানি, দড়ি বা খাঁচা, ওষুধ'],['list','এই পরিকল্পনা আর যোগাযোগ নম্বরের একটি প্রিন্ট করা কপি']];
+var LISTS={
+  people:{noun:'মানুষ',cols:[['name','নাম'],['phone','মোবাইল ফোন','tel'],['meds','ওষুধ'],['allergy','অ্যালার্জি'],['needs','অন্য প্রয়োজন']]},
+  contacts:{noun:'যোগাযোগ',cols:[['name','নাম'],['who','তিনি কে'],['phone','ফোন','tel'],['far','এলাকার বাইরে থাকেন?','check']]},
+  pets:{noun:'পোষা প্রাণী',cols:[['name','নাম'],['kind','প্রাণী'],['chip','মাইক্রোচিপ / ট্যাগ নম্বর'],['vet','পশু ডাক্তার (নাম ও ফোন)'],['care','খাবার ও ওষুধ']]}
+};
+function fresh(){return {b:{},people:[{}],contacts:[{}],pets:[],docs:{},bag:{},custom:[]};}
+var state=fresh();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s.b==='object'&&Array.isArray(s.people)){var f=fresh();for(var k in f)if(s[k]!==undefined)f[k]=s[k];state=f;}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function filled(o){return Object.keys(o||{}).some(function(k){return o[k]!==''&&o[k]!==false&&o[k]!==undefined;});}
+var $=function(id){return document.getElementById(id);};
+function renderList(name){
+  var cfg=LISTS[name],tb=$(name);tb.innerHTML='';
+  state[name].forEach(function(row,i){
+    var tr=document.createElement('tr'),lab=cfg.noun+' '+(i+1),h='';
+    cfg.cols.forEach(function(c){
+      if(c[2]==='check')h+='<td data-label="'+c[1]+'"><input type="checkbox" style="width:24px;height:24px;min-height:24px" aria-label="'+lab+': '+c[1]+'" data-k="'+c[0]+'"'+(row[c[0]]?' checked':'')+'></td>';
+      else h+='<td data-label="'+c[1]+'"><input aria-label="'+lab+' '+c[1].toLocaleLowerCase(__L)+'" data-k="'+c[0]+'"'+(c[2]==='tel'?' type="tel" inputmode="tel"':'')+' value="'+esc(row[c[0]])+'"></td>';
+    });
+    h+='<td><button type="button" class="small danger" data-del aria-label="সরান: '+lab+'">সরান</button></td>';
+    tr.innerHTML=h;
+    tr.querySelectorAll('[data-k]').forEach(function(el){
+      el.addEventListener(el.type==='checkbox'?'change':'input',function(){row[el.getAttribute('data-k')]=el.type==='checkbox'?el.checked:el.value;save();renderPlan();});
+    });
+    tr.querySelector('[data-del]').addEventListener('click',function(){state[name].splice(i,1);save();renderList(name);renderPlan();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('add-'+name)).focus();});
+    tb.appendChild(tr);
+  });
+}
+function renderChecks(id,items,store,removable){
+  var ul=$(id);ul.innerHTML='';
+  items.forEach(function(it,i){
+    var li=document.createElement('li'),cid=id+'-'+it[0];
+    li.innerHTML='<input type="checkbox" id="'+cid+'"'+(state[store][it[0]]?' checked':'')+'><label for="'+cid+'">'+esc(it[1])+'</label>'+(removable&&it.custom?'<button type="button" class="small danger" aria-label="সরান: '+esc(it[1])+'">সরান</button>':'');
+    li.querySelector('input').addEventListener('change',function(){state[store][it[0]]=this.checked;save();renderPlan();});
+    var del=li.querySelector('button');
+    if(del)del.addEventListener('click',function(){state.custom=state.custom.filter(function(c){return c.id!==it[0];});delete state.bag[it[0]];save();renderChecks('bag',bagItems(),'bag',true);renderPlan();$('newBag').focus();});
+    ul.appendChild(li);
+  });
+}
+function bagItems(){return BAG.concat(state.custom.map(function(c){var a=[c.id,c.text];a.custom=true;return a;}));}
+function sectionsDone(){
+  var b=state.b,s=[
+    ['মূল তথ্য',!!(b.emerg||b.doctor||b.pharmacy)],
+    ['মানুষ',state.people.some(function(p){return p.name;})],
+    ['যোগাযোগ',state.contacts.some(function(c){return c.name&&c.phone;})],
+    ['দেখা করার জায়গা',!!(b.meetNear||b.meetArea||b.meetFar)],
+    ['কাগজপত্র',DOCS.some(function(d){return state.docs[d[0]];})||!!b.docsWhere],
+    ['জরুরি ব্যাগ',bagItems().some(function(d){return state.bag[d[0]];})],
+    ['পোষা প্রাণী',state.pets.some(function(p){return p.name;})||!!b.petPlace]
+  ];
+  return s;
+}
+function buildPlan(){
+  var b=state.b,h='',t;
+  h+='<h2>'+esc(b.title||'পরিবারের জরুরি পরিকল্পনা')+'</h2>';
+  h+='<p><strong>জরুরি নম্বর: '+esc(b.emerg||'__________')+'</strong>'+(b.address?' &nbsp;|&nbsp; বাসা: '+esc(b.address):'')+'</p>';
+  var people=state.people.filter(filled);
+  h+='<div class="sec"><h3>মানুষ, ওষুধ ও অ্যালার্জি</h3>';
+  if(people.length){h+='<table><thead><tr><th>নাম</th><th>ফোন</th><th>ওষুধ</th><th>অ্যালার্জি</th><th>অন্য প্রয়োজন</th></tr></thead><tbody>'+people.map(function(p){return '<tr><td>'+esc(p.name)+'</td><td>'+esc(p.phone)+'</td><td>'+esc(p.meds||'-')+'</td><td>'+esc(p.allergy||'-')+'</td><td>'+esc(p.needs||'-')+'</td></tr>';}).join('')+'</tbody></table>';}
+  else h+='<p class="muted">এখনো কোনো মানুষ যোগ করা হয়নি।</p>';
+  if(b.doctor||b.pharmacy)h+='<p>'+(b.doctor?'ডাক্তার: '+esc(b.doctor):'')+(b.doctor&&b.pharmacy?' &nbsp;|&nbsp; ':'')+(b.pharmacy?'ফার্মেসি: '+esc(b.pharmacy):'')+'</p>';
+  h+='</div>';
+  var cs=state.contacts.filter(filled);
+  h+='<div class="sec"><h3>জরুরি যোগাযোগ</h3>';
+  if(cs.length)h+='<table><thead><tr><th>নাম</th><th>কে</th><th>ফোন</th></tr></thead><tbody>'+cs.map(function(c){return '<tr><td>'+esc(c.name)+(c.far?' <strong>(এলাকার বাইরে: সবাই এখানে খবর দেবে)</strong>':'')+'</td><td>'+esc(c.who)+'</td><td>'+esc(c.phone)+'</td></tr>';}).join('')+'</tbody></table>';
+  else h+='<p class="muted">এখনো কোনো যোগাযোগ যোগ করা হয়নি।</p>';
+  h+='</div>';
+  h+='<div class="sec"><h3>আমরা কোথায় দেখা করব</h3><div class="grid"><div>বাসার কাছে: <strong>'+esc(b.meetNear||'-')+'</strong></div><div>আমাদের এলাকায়: <strong>'+esc(b.meetArea||'-')+'</strong></div><div>শহরের বাইরে: <strong>'+esc(b.meetFar||'-')+'</strong></div></div>';
+  if(b.children)h+='<p>শিশু: '+esc(b.children)+'</p>';
+  if(b.water||b.power||b.gas)h+='<p>বন্ধের ভালভ/সুইচ: '+[b.water?'পানি - '+esc(b.water):'',b.power?'বিদ্যুৎ - '+esc(b.power):'',b.gas?'গ্যাস - '+esc(b.gas):''].filter(Boolean).join('; ')+'</p>';
+  h+='</div>';
+  h+='<div class="grid"><div class="sec"><h3>কাগজপত্র (কপি)</h3><ul style="list-style:none;padding:0">'+DOCS.map(function(d){var c=!!state.docs[d[0]];return '<li><span class="box" aria-hidden="true">'+(c?'&#10003;':'')+'</span>'+esc(d[1])+'<span class="sr">'+(c?' (কপি আছে)':' (এখনো নয়)')+'</span></li>';}).join('')+'</ul>'+(b.docsWhere?'<p>যেখানে রাখা: '+esc(b.docsWhere)+'</p>':'')+'</div>';
+  h+='<div class="sec"><h3>জরুরি ব্যাগ</h3><ul style="list-style:none;padding:0">'+bagItems().map(function(d){var c=!!state.bag[d[0]];return '<li><span class="box" aria-hidden="true">'+(c?'&#10003;':'')+'</span>'+esc(d[1])+'<span class="sr">'+(c?' (ভরা হয়েছে)':' (এখনো নয়)')+'</span></li>';}).join('')+'</ul>'+(b.bagWhere?'<p>ব্যাগ যেখানে রাখা: '+esc(b.bagWhere)+'</p>':'')+'</div></div>';
+  var pets=state.pets.filter(filled);
+  if(pets.length||b.petPlace){h+='<div class="sec"><h3>পোষা প্রাণী</h3>';if(pets.length)h+='<table><thead><tr><th>নাম</th><th>প্রাণী</th><th>চিপ / ট্যাগ</th><th>পশু ডাক্তার</th><th>খাবার ও ওষুধ</th></tr></thead><tbody>'+pets.map(function(p){return '<tr><td>'+esc(p.name)+'</td><td>'+esc(p.kind)+'</td><td>'+esc(p.chip)+'</td><td>'+esc(p.vet)+'</td><td>'+esc(p.care)+'</td></tr>';}).join('')+'</tbody></table>';if(b.petPlace)h+='<p>পোষা প্রাণী থাকতে পারে: '+esc(b.petPlace)+'</p>';h+='</div>';}
+  if(b.notes)h+='<div class="sec"><h3>নোট</h3><p style="white-space:pre-wrap">'+esc(b.notes)+'</p></div>';
+  t=new Date();
+  h+='<p class="muted" style="font-size:.85em;margin-top:1em">হালনাগাদ: '+t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)+'। প্রতি 6 মাসে এই পরিকল্পনাটি দেখে নিন। হেল্পলাইন: findahelpline.com। Mick Paja-র নির্দেশে AI (Claude) দিয়ে তৈরি একটি বিনামূল্যের টুলে বানানো। সাধারণ তথ্য, পেশাদার পরামর্শ নয়।</p>';
+  return h;
+}
+function planText(){
+  var tmp=document.createElement('div');tmp.innerHTML=buildPlan();
+  tmp.querySelectorAll('.sr').forEach(function(e){e.remove();});
+  tmp.querySelectorAll('.box').forEach(function(e){e.textContent=e.textContent?'[x] ':'[ ] ';});
+  tmp.querySelectorAll('h2,h3').forEach(function(e){e.textContent='\n'+e.textContent.toLocaleUpperCase(__L)+'\n';});
+  tmp.querySelectorAll('tr').forEach(function(tr){var cells=[].map.call(tr.children,function(c){return c.textContent.trim();});tr.textContent=cells.join(' | ')+'\n';});
+  [].slice.call(tmp.querySelectorAll('li,p,div.grid>div')).reverse().forEach(function(e){e.appendChild(document.createTextNode('\n'));});
+  return tmp.textContent.replace(/\n{3,}/g,'\n\n').trim()+'\n';
+}
+function renderPlan(){
+  $('plan').innerHTML=buildPlan();
+  var s=sectionsDone(),n=s.filter(function(x){return x[1];}).length,todo=s.filter(function(x){return !x[1];}).map(function(x){return x[0];});
+  $('progress').textContent=__f('{total}টির মধ্যে {n}টি অংশ শুরু হয়েছে',{n:n,total:s.length})+(todo.length?__f('। এখনো বাকি: {list}।',{list:todo.join(',')}):'। খুব ভালো - এটি প্রিন্ট করুন আর একটি কপি কোনো বিশ্বস্ত মানুষকে দিন।');
+}
+function renderAll(){
+  document.querySelectorAll('[data-b]').forEach(function(el){el.value=state.b[el.getAttribute('data-b')]||'';});
+  renderList('people');renderList('contacts');renderList('pets');
+  renderChecks('docs',DOCS,'docs',false);renderChecks('bag',bagItems(),'bag',true);renderPlan();
+}
+load();
+document.querySelectorAll('[data-b]').forEach(function(el){el.addEventListener('input',function(){state.b[el.getAttribute('data-b')]=el.value;save();renderPlan();});});
+Object.keys(LISTS).forEach(function(name){$('add-'+name).addEventListener('click',function(){state[name].push({});save();renderList(name);var r=$(name).querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});});
+function addBag(){var v=$('newBag').value.trim();if(!v)return;state.custom.push({id:'c'+Date.now().toString(36)+Math.floor(Math.random()*1e4),text:v});$('newBag').value='';save();renderChecks('bag',bagItems(),'bag',true);renderPlan();$('newBag').focus();}
+$('addBag').addEventListener('click',addBag);
+$('newBag').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addBag();}});
+$('print').addEventListener('click',function(){renderPlan();window.print();});
+$('copy').addEventListener('click',function(){
+  var txt=planText(),m=$('msg');
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}ta.remove();m.textContent=ok?'কপি হয়েছে। এটি কোনো নোটে বা কোনো বিশ্বস্ত মানুষকে মেসেজে পেস্ট করুন।':'কপি করা যায়নি। পরিকল্পনার প্রিভিউ সিলেক্ট করে নিজে কপি করুন।';}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){m.textContent='কপি হয়েছে। এটি কোনো নোটে বা কোনো বিশ্বস্ত মানুষকে মেসেজে পেস্ট করুন।';},fallback);else fallback();
+});
+$('clear').addEventListener('click',function(){if(!confirm('এই ব্রাউজার থেকে এই পরিকল্পনার সব তথ্য মুছে ফেলবেন?'))return;state=fresh();try{localStorage.removeItem(KEY);}catch(e){}renderAll();$('msg').textContent='পরিকল্পনা মুছে ফেলা হয়েছে।';});
+renderAll();
+window.__fh={state:function(){return state;},buildPlan:buildPlan,planText:planText,sectionsDone:sectionsDone};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

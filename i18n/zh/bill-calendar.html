@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>账单日历</title>
+<meta name="description" content="免费账单日历。输入你的账单和发薪日，看看哪一周要花钱，看看你能否负担得起某样东西，打印当月日历，并把提醒保存到你的日历。无需注册，可离线使用。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+.cal{table-layout:fixed}
+.cal th{text-align:center}
+.cal td{height:86px;font-size:.86rem;padding:4px;border:1px solid var(--line)}
+.cal td.empty{background:var(--bg)}
+.cal td.today{outline:3px solid var(--accent);outline-offset:-3px}
+.cal .d{font-weight:700;display:block}
+.cal .out{color:var(--warn);display:block}
+.cal .in{color:var(--accent);display:block}
+.cal .bal{color:var(--muted);display:block;font-size:.8rem}
+.cal .bal.neg{color:var(--warn);font-weight:700}
+.neg{color:var(--warn);font-weight:700}
+.yes{background:var(--ok-bg);border-left:4px solid var(--accent);border-radius:6px;padding:10px 12px}
+@media (max-width:640px){.cal td{height:auto;min-height:60px;font-size:.78rem;padding:2px}.cal .bal{display:none}.cal th{font-size:.8rem;padding:4px 0}}
+@media print{.cal td{height:70px;font-size:9pt}.cal .bal{display:block}a{color:#000}}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/zh/bill-calendar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="账单日历">
+<meta property="og:description" content="免费账单日历。输入你的账单和发薪日，看看哪一周要花钱，看看你能否负担得起某样东西，打印当月日历，并把提醒保存到你的日历。无需注册，可离线使用。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/zh/bill-calendar.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="账单日历">
+<meta name="twitter:description" content="免费账单日历。输入你的账单和发薪日，看看哪一周要花钱，看看你能否负担得起某样东西，打印当月日历，并把提醒保存到你的日历。无需注册，可离线使用。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/bill-calendar.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/bill-calendar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/bill-calendar.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/bill-calendar.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/bill-calendar.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/bill-calendar.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/bill-calendar.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/bill-calendar.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/bill-calendar.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/bill-calendar.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/bill-calendar.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/bill-calendar.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/bill-calendar.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/bill-calendar.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/bill-calendar.html">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="主菜单"><a href="../../index.html#h-tools">工具</a> &middot; <a href="../../index.html#h-guides">指南</a> &middot; <a href="../../bill-calendar.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>账单日历</h1>
+<p class="lead">输入你的账单和发薪的日子。看看哪一周要花钱，看看你能否负担得起某样东西，打印当月日历，并把提醒保存到你的手机日历。</p>
+
+<div class="card noprint">
+<div class="row">
+<div><label for="cur">货币符号 <span class="hint">（选填）</span></label><input id="cur" maxlength="4" placeholder="e.g. £, $, €"></div>
+<div><label for="bal">你今天有多少钱 <span class="hint">（选填，算上今天已经进出的钱之后）</span></label><input id="bal" inputmode="decimal" placeholder="e.g. 350"></div>
+</div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-bills">账单</h2>
+<p class="hint">房租、话费、电费燃气费、贷款、订阅。设在 29、30 或 31 号的"每月"账单，在较短的月份会移到当月最后一天。</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-bills"><thead><tr><th>账单</th><th>金额</th><th>多久一次</th><th>什么时候</th><th><span class="sr">删除</span></th></tr></thead><tbody id="bills"></tbody></table></div>
+<div class="actions"><button type="button" id="addBill">添加账单</button><button type="button" class="ghost" id="example">看个例子</button><button type="button" class="danger" id="clear">全部清除</button></div>
+</div>
+
+<div class="card noprint">
+<h2 id="h-income">进账</h2>
+<p class="hint">工资、补助、养老金、子女抚养费。填实际到账的金额。</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-income"><thead><tr><th>收入</th><th>金额</th><th>多久一次</th><th>什么时候</th><th><span class="sr">删除</span></th></tr></thead><tbody id="income"></tbody></table></div>
+<div class="actions"><button type="button" id="addInc">添加收入</button></div>
+</div>
+
+<div class="card noprint">
+<h2>我负担得起吗？</h2>
+<div class="row">
+<div><label for="affAmt">要花多少钱？</label><input id="affAmt" inputmode="decimal" placeholder="e.g. 60"></div>
+<div><label for="affDate">你打算哪天付？</label><input id="affDate" type="date"></div>
+<div class="fit"><button type="button" id="affBtn">检查</button></div>
+</div>
+<p class="hint">从"你今天有多少钱"开始算，再加上你付款后 6 周内的收入，减去这段时间的账单。</p>
+<div id="affOut" aria-live="polite"></div>
+</div>
+
+<div class="card" id="monthcard">
+<div class="row noprint">
+<div><label for="month">显示哪个月</label><input id="month" type="month"></div>
+<div class="fit"><button type="button" class="ghost" id="prev" aria-label="上个月">&larr; 上个月</button></div>
+<div class="fit"><button type="button" class="ghost" id="next" aria-label="下个月">下个月 &rarr;</button></div>
+</div>
+<h2 id="monthTitle">月份</h2>
+<div class="stats" id="stats"></div>
+<h3>按周查看</h3>
+<div class="tablewrap"><table id="weeks"><thead><tr><th>周</th><th class="num">支出</th><th class="num">进账</th><th>到期账单</th></tr></thead><tbody></tbody></table></div>
+<h3>日历</h3>
+<div class="tablewrap"><table class="cal" id="cal"><caption class="sr">本月账单和收入日历</caption><thead><tr><th scope="col" abbr="Monday">周一</th><th scope="col" abbr="Tuesday">周二</th><th scope="col" abbr="Wednesday">周三</th><th scope="col" abbr="Thursday">周四</th><th scope="col" abbr="Friday">周五</th><th scope="col" abbr="Saturday">周六</th><th scope="col" abbr="Sunday">周日</th></tr></thead><tbody></tbody></table></div>
+<p class="hint">红色 = 支出的钱。绿色 = 进账的钱。灰色小数字 = 当天结束时剩下的钱（只有填了"你今天有多少钱"才会显示）。</p>
+<div class="actions noprint"><button type="button" id="print">打印本月</button></div>
+</div>
+
+<div class="card noprint">
+<h2>手机日历里的提醒</h2>
+<p>保存一个文件，为每笔账单设置重复提醒。在手机或电脑上打开它，就能把提醒添加到 Google Calendar, Apple Calendar or Outlook。</p>
+<div class="row">
+<div><label for="remDays">提醒我</label><select id="remDays"><option value="0">当天（9:00）</option><option value="1">提前 1 天（9:00）</option><option value="2" selected>提前 2 天（9:00）</option><option value="3">提前 3 天（9:00）</option><option value="7">提前 1 周（9:00）</option></select></div>
+<div class="fit"><button type="button" id="ics">保存提醒（.ics）</button></div>
+</div>
+<p id="icsMsg" class="hint" aria-live="polite"></p>
+</div>
+
+<div class="card noprint">
+<h2>小贴士</h2>
+<ul>
+<li>如果某一周的支出比其他周多很多，可以请公司改一下到期日。很多公司只要你开口，都愿意把日期改到离你发薪日更近的时候。</li>
+<li>先付最重要的账单：住房、水电燃气、市政税或房产税，以及可能让你失去房子或财物的债务。</li>
+<li>如果你付不起某笔账单，请在到期日之前联系那家公司。他们常常会提供分期还款计划。</li>
+</ul>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>永久免费。由 AI（Claude）在 Mick Paja 的指导下创建。不构成财务、法律或医疗建议。</strong></p><p>无需注册，无广告，无追踪。你的数据只留在你的浏览器里。</p></div></footer>
+<script>
+var __L='zh-Hans-CN';function __f(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):m;});}function __pl(n,f){var c='other';try{c=new Intl.PluralRules(__L).select(n);}catch(e){}return f[c]!==undefined?f[c]:f.other;}function __fd(d,o){try{return new Intl.DateTimeFormat(__L,o).format(d);}catch(e){return d.toISOString().slice(0,10);}}function __u(y,m,d){return new Date(Date.UTC(y,m,d));}function __dr(y,m,a,b){var o={day:'numeric',month:'short',timeZone:'UTC'};if(a===b)return __fd(__u(y,m,a),o);if(/^zh/.test(__L))return __fd(__u(y,m,a),o)+'–'+__fd(__u(y,m,b),o);try{return new Intl.DateTimeFormat(__L,o).formatRange(__u(y,m,a),__u(y,m,b));}catch(e){return a+'-'+__fd(__u(y,m,b),o);}}
+(function(){
+'use strict';
+var KEY='fh-billcal-v1';
+var WD=['星期一','星期二','星期三','星期四','星期五','星期六','星期日'];
+var MON=['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+var KINDS={monthly:'每月',weekly:'每周',biweekly:'每 2 周',once:'一次'};
+var state={cur:'¥',bal:'',bills:[],income:[],month:'',remDays:'2'};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.bills)&&Array.isArray(s.income)){for(var k in s)state[k]=s[k];}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){if(v===null||v===undefined)return NaN;v=String(v).replace(/[^\d.,\-]/g,'').replace(',','.').trim();if(v==='')return NaN;return Number(v);}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function money(v){var neg=v<0;return (neg?'-':'')+(state.cur||'')+Math.abs(v).toLocaleString(__L,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function pad(n){return (n<10?'0':'')+n;}
+function iso(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d);}
+function parseIso(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');if(!m)return null;return {y:+m[1],m:+m[2]-1,d:+m[3]};}
+function dayNum(y,m,d){return Math.round(Date.UTC(y,m,d)/864e5);}
+function fromDayNum(n){var dt=new Date(n*864e5);return {y:dt.getUTCFullYear(),m:dt.getUTCMonth(),d:dt.getUTCDate()};}
+function dim(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate();}
+function isoWd(y,m,d){var w=new Date(Date.UTC(y,m,d)).getUTCDay();return w===0?7:w;} // 1=Mon..7=Sun
+function todayParts(){var t=new Date();return {y:t.getFullYear(),m:t.getMonth(),d:t.getDate()};}
+// days in month (y,m) on which item falls
+function occurrences(it,y,m){
+  var out=[],n=dim(y,m),d;
+  if(it.kind==='monthly'){d=parseInt(it.when,10);if(d>=1&&d<=31)out.push(Math.min(d,n));}
+  else if(it.kind==='weekly'){var w=parseInt(it.when,10);if(w>=1&&w<=7)for(d=1;d<=n;d++)if(isoWd(y,m,d)===w)out.push(d);}
+  else if(it.kind==='biweekly'){var s=parseIso(it.when);if(s){var s0=dayNum(s.y,s.m,s.d);for(d=1;d<=n;d++){var k=dayNum(y,m,d)-s0;if(k>=0&&k%14===0)out.push(d);}}}
+  else if(it.kind==='once'){var o=parseIso(it.when);if(o&&o.y===y&&o.m===m&&o.d<=n)out.push(o.d);}
+  return out;
+}
+function valid(it){return num(it.amount)>0;}
+// events per day number between a and b inclusive: {dn:{out:[],in:[]}}
+function eventsBetween(a,b){
+  var ev={},s=fromDayNum(a),e=fromDayNum(b),y=s.y,m=s.m;
+  function add(list,key){list.forEach(function(it){if(!valid(it))return;occurrences(it,y,m).forEach(function(d){var dn=dayNum(y,m,d);if(dn<a||dn>b)return;(ev[dn]=ev[dn]||{out:[],in:[]})[key].push(it);});});}
+  while(y<e.y||(y===e.y&&m<=e.m)){add(state.bills,'out');add(state.income,'in');m++;if(m>11){m=0;y++;}}
+  return ev;
+}
+function dayTotal(ev,dn,key){var x=ev[dn];if(!x)return 0;return x[key].reduce(function(s,it){return s+num(it.amount);},0);}
+// can I afford: returns {ok, low, lowDn, end, nextInc}
+function afford(amount,dateStr,startBal,todayDn){
+  var p=parseIso(dateStr);if(!p)return null;
+  var pd=dayNum(p.y,p.m,p.d);if(pd<todayDn)pd=todayDn;
+  var end=pd+42,ev=eventsBetween(todayDn+1,end),bal=startBal,low=Infinity,lowDn=pd,nextInc=null;
+  for(var dn=todayDn;dn<=end;dn++){
+    if(dn>todayDn){bal+=dayTotal(ev,dn,'in')-dayTotal(ev,dn,'out');}
+    if(dn===pd)bal-=amount;
+    if(dn>pd&&nextInc===null&&dayTotal(ev,dn,'in')>0)nextInc=dn;
+    if(dn>=pd&&bal<low){low=bal;lowDn=dn;}
+  }
+  return {ok:low>=0,low:low,lowDn:lowDn,end:bal,nextInc:nextInc,pd:pd};
+}
+function fmtDn(dn){var p=fromDayNum(dn);return __fd(__u(p.y,p.m,p.d),{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});}
+function whenText(it){
+  if(it.kind==='monthly')return '每月 '+(it.when||'?');
+  if(it.kind==='weekly')return WD[(parseInt(it.when,10)||1)-1];
+  return it.when||'?';
+}
+// ---------- list editors ----------
+function blank(kind){return {name:'',amount:'',kind:kind||'monthly',when:kind==='weekly'?'5':'1'};}
+function whenField(it,label,id){
+  if(it.kind==='monthly'){var o='';for(var d=1;d<=31;d++)o+='<option value="'+d+'"'+(String(it.when)===String(d)?' selected':'')+'>'+__f('每月 {d} 号',{d:d})+'</option>';return '<select id="'+id+'" aria-label="'+label+' 的每月日期" data-k="when">'+o+'</select>';}
+  if(it.kind==='weekly')return '<select id="'+id+'" aria-label="'+label+' 的星期几" data-k="when">'+WD.map(function(w,i){return '<option value="'+(i+1)+'"'+(String(it.when)===String(i+1)?' selected':'')+'>'+w+'</option>';}).join('')+'</select>';
+  return '<input id="'+id+'" type="date" aria-label="'+label+(it.kind==='biweekly'?' 的首次日期':' 的日期')+'" data-k="when" value="'+esc(parseIso(it.when)?it.when:'')+'">';
+}
+function renderList(listName,tbodyId,noun){
+  var tb=document.getElementById(tbodyId),list=state[listName];tb.innerHTML='';
+  list.forEach(function(it,i){
+    var lab=noun+' '+(i+1),tr=document.createElement('tr');
+    var kopts=Object.keys(KINDS).map(function(k){return '<option value="'+k+'"'+(it.kind===k?' selected':'')+'>'+KINDS[k]+'</option>';}).join('');
+    tr.innerHTML='<td data-label="名称"><input aria-label="'+lab+' 的名称" data-k="name" value="'+esc(it.name)+'" placeholder="'+(listName==='bills'?'例如：房租':'例如：工资')+'"></td>'+
+      '<td data-label="金额"><input aria-label="'+lab+' 的金额" data-k="amount" inputmode="decimal" value="'+esc(it.amount)+'" placeholder="0.00"></td>'+
+      '<td data-label="多久一次"><select aria-label="'+lab+' 的频率" data-k="kind">'+kopts+'</select></td>'+
+      '<td data-label="什么时候">'+whenField(it,lab,tbodyId+'-w'+i)+'</td>'+
+      '<td><button type="button" class="small danger" data-del aria-label="删除 '+lab+'">删除</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){
+      var k=el.getAttribute('data-k');
+      el.addEventListener(el.tagName==='SELECT'||el.type==='date'?'change':'input',function(){
+        it[k]=el.value;
+        if(k==='kind'){it.when=it.kind==='monthly'?'1':it.kind==='weekly'?'5':'';save();renderList(listName,tbodyId,noun);var f=document.querySelector('#'+tbodyId+' tr:nth-child('+(i+1)+') [data-k="kind"]');if(f)f.focus();}
+        else save();
+        update();
+      });
+    });
+    tr.querySelector('[data-del]').addEventListener('click',function(){list.splice(i,1);save();renderList(listName,tbodyId,noun);update();var bs=document.querySelectorAll('#'+tbodyId+' [data-del]');(bs[Math.min(i,bs.length-1)]||document.getElementById(listName==='bills'?'addBill':'addInc')).focus();});
+    tb.appendChild(tr);
+  });
+}
+function renderAll(){renderList('bills','bills','账单');renderList('income','income','收入');update();}
+// ---------- month view ----------
+function curMonth(){var m=/^(\d{4})-(\d{2})$/.exec(state.month||'');if(m)return {y:+m[1],m:+m[2]-1};var t=todayParts();return {y:t.y,m:t.m};}
+function monthData(y,m,todayDn,startBal){
+  var n=dim(y,m),a=dayNum(y,m,1),b=dayNum(y,m,n),ev=eventsBetween(a,b),days=[],balAt={};
+  var hasBal=!isNaN(startBal);
+  if(hasBal&&b>=todayDn){
+    var ev2=eventsBetween(todayDn+1,b),bal=startBal;
+    for(var dn=todayDn;dn<=b;dn++){if(dn>todayDn)bal+=dayTotal(ev2,dn,'in')-dayTotal(ev2,dn,'out');if(dn>=a)balAt[dn]=bal;}
+  }
+  for(var d=1;d<=n;d++){var dn2=a+d-1;days.push({d:d,dn:dn2,out:dayTotal(ev,dn2,'out'),inn:dayTotal(ev,dn2,'in'),bills:ev[dn2]?ev[dn2].out:[],incs:ev[dn2]?ev[dn2].in:[],bal:balAt.hasOwnProperty(dn2)?balAt[dn2]:null});}
+  // weeks Mon-Sun
+  var weeks=[],cur=null;
+  days.forEach(function(x){var w=isoWd(y,m,x.d);if(!cur||w===1){cur={from:x.d,to:x.d,out:0,inn:0,bills:[]};weeks.push(cur);}cur.to=x.d;cur.out+=x.out;cur.inn+=x.inn;x.bills.forEach(function(it){cur.bills.push((it.name||'账单')+' ('+x.d+')');});});
+  var totOut=days.reduce(function(s,x){return s+x.out;},0),totIn=days.reduce(function(s,x){return s+x.inn;},0);
+  var low=null;days.forEach(function(x){if(x.bal!==null&&(low===null||x.bal<low.bal))low=x;});
+  return {days:days,weeks:weeks,totOut:totOut,totIn:totIn,low:low};
+}
+function update(){
+  var cm=curMonth(),t=todayParts(),todayDn=dayNum(t.y,t.m,t.d),sb=num(state.bal);
+  var md=monthData(cm.y,cm.m,todayDn,sb);
+  document.getElementById('monthTitle').textContent=__fd(__u(cm.y,cm.m,1),{month:'long',year:'numeric',timeZone:'UTC'});
+  var heavy=md.weeks.reduce(function(a,w){return !a||w.out>a.out?w:a;},null);
+  var st='<div class="stat"><div class="lbl">本月账单</div><div class="big">'+money(md.totOut)+'</div></div>'+
+    '<div class="stat"><div class="lbl">本月进账</div><div class="big">'+money(md.totIn)+'</div></div>'+
+    '<div class="stat"><div class="lbl">付完账单剩下</div><div class="big'+(md.totIn-md.totOut<0?' neg':'')+'">'+money(md.totIn-md.totOut)+'</div></div>';
+  if(heavy&&heavy.out>0)st+='<div class="stat"><div class="lbl">支出最多的一周</div><div class="big">'+__dr(cm.y,cm.m,heavy.from,heavy.to)+'</div><div class="lbl">'+money(heavy.out)+' 支出</div></div>';
+  if(md.low)st+='<div class="stat"><div class="lbl">本月最低余额</div><div class="big'+(md.low.bal<0?' neg':'')+'">'+money(md.low.bal)+'</div><div class="lbl">'+__f('在 {date}',{date:__fd(__u(cm.y,cm.m,md.low.d),{day:'numeric',month:'short',timeZone:'UTC'})})+'</div></div>';
+  document.getElementById('stats').innerHTML=st;
+  document.querySelector('#weeks tbody').innerHTML=md.weeks.map(function(w){return '<tr><td>'+__dr(cm.y,cm.m,w.from,w.to)+'</td><td class="num">'+money(w.out)+'</td><td class="num">'+money(w.inn)+'</td><td>'+(w.bills.length?esc(w.bills.join(', ')):'<span class="muted">无</span>')+'</td></tr>';}).join('');
+  var html='<tr>',first=isoWd(cm.y,cm.m,1),col=1;
+  for(;col<first;col++)html+='<td class="empty"></td>';
+  md.days.forEach(function(x){
+    if(col>7){html+='</tr><tr>';col=1;}
+    var c='';x.bills.forEach(function(it){c+='<span class="out">-'+esc(it.name||'账单')+' '+money(num(it.amount))+'</span>';});
+    x.incs.forEach(function(it){c+='<span class="in">+'+esc(it.name||'收入')+' '+money(num(it.amount))+'</span>';});
+    if(x.bal!==null)c+='<span class="bal'+(x.bal<0?' neg':'')+'">剩余： '+money(x.bal)+'</span>';
+    html+='<td'+(x.dn===todayDn?' class="today" aria-current="date"':'')+'><span class="d">'+x.d+'<span class="sr"> '+MON[cm.m]+'</span></span>'+c+'</td>';col++;
+  });
+  for(;col<=7;col++)html+='<td class="empty"></td>';
+  document.querySelector('#cal tbody').innerHTML=html+'</tr>';
+}
+// ---------- ics ----------
+function icsEsc(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');}
+function fold(line){var out='',cur='',bytes=0;for(var i=0;i<line.length;i++){var ch=line[i],cp=line.charCodeAt(i);if(cp>=0xD800&&cp<=0xDBFF&&i+1<line.length){ch+=line[++i];}var b=unescape(encodeURIComponent(ch)).length;if(bytes+b>74){out+=cur+'\r\n ';cur='';bytes=1;}cur+=ch;bytes+=b;}return out+cur;}
+function stamp(){var d=new Date();return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+'T'+pad(d.getUTCHours())+pad(d.getUTCMinutes())+pad(d.getUTCSeconds())+'Z';}
+function ymd(p){return p.y+pad(p.m+1)+pad(p.d);}
+function buildIcs(remDays){
+  var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free money help tools//Bill calendar//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'],ds=stamp(),t=todayParts(),count=0;
+  var trig=remDays>0?'-PT'+(remDays*24-9)+'H':'PT9H';
+  state.bills.forEach(function(it,i){
+    if(!valid(it))return;
+    var start,rule=null,c=state.cur||'';
+    if(it.kind==='monthly'){var d=parseInt(it.when,10);if(!(d>=1&&d<=31))return;
+      // first occurrence on or after today
+      var y=t.y,m=t.m;if(Math.min(d,dim(y,m))<t.d){m++;if(m>11){m=0;y++;}}start={y:y,m:m,d:Math.min(d,dim(y,m))};
+      rule=d<=28?'FREQ=MONTHLY;BYMONTHDAY='+d:'FREQ=MONTHLY;BYMONTHDAY='+[28,29,30,31].filter(function(x){return x<=d;}).join(',')+';BYSETPOS=-1';}
+    else if(it.kind==='weekly'){var w=parseInt(it.when,10);if(!(w>=1&&w<=7))return;var dn=dayNum(t.y,t.m,t.d),fp=fromDayNum(dn);while(isoWd(fp.y,fp.m,fp.d)!==w){dn++;fp=fromDayNum(dn);}start=fromDayNum(dn);rule='FREQ=WEEKLY;BYDAY='+['MO','TU','WE','TH','FR','SA','SU'][w-1];}
+    else if(it.kind==='biweekly'){start=parseIso(it.when);if(!start)return;rule='FREQ=WEEKLY;INTERVAL=2';}
+    else {start=parseIso(it.when);if(!start)return;}
+    var end=fromDayNum(dayNum(start.y,start.m,start.d)+1),title=(it.name||'账单')+' 到期： '+c+num(it.amount).toFixed(2);
+    L.push('BEGIN:VEVENT','UID:bill-'+i+'-'+ymd(start)+'-'+Math.random().toString(36).slice(2,10)+'@free-bill-calendar','DTSTAMP:'+ds,'DTSTART;VALUE=DATE:'+ymd(start),'DTEND;VALUE=DATE:'+ymd(end));
+    if(rule)L.push('RRULE:'+rule);
+    L.push('SUMMARY:'+icsEsc(title),'DESCRIPTION:'+icsEsc(__f('来自你的账单日历的提醒。请支付{name}（{amt}）。',{name:(it.name||'这笔账单'),amt:c+num(it.amount).toFixed(2)})),'TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(title),'TRIGGER:'+trig,'END:VALARM','END:VEVENT');
+    count++;
+  });
+  L.push('END:VCALENDAR');
+  return {text:L.map(fold).join('\r\n')+'\r\n',count:count};
+}
+function download(name,text,type){
+  try{var blob=new Blob([text],{type:type}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);return true;}catch(e){return false;}
+}
+// ---------- wire up ----------
+load();
+var t0=todayParts();
+if(!state.bills.length)state.bills=[blank('monthly')];
+if(!state.income.length)state.income=[blank('monthly')];
+var $=function(id){return document.getElementById(id);};
+$('cur').value=state.cur||'';$('bal').value=state.bal||'';$('remDays').value=state.remDays||'2';
+$('month').value=state.month||(t0.y+'-'+pad(t0.m+1));
+$('affDate').value=iso(t0.y,t0.m,t0.d);
+$('cur').addEventListener('input',function(){state.cur=this.value;save();update();});
+$('bal').addEventListener('input',function(){state.bal=this.value;save();update();});
+$('remDays').addEventListener('change',function(){state.remDays=this.value;save();});
+$('month').addEventListener('change',function(){if(/^\d{4}-\d{2}$/.test(this.value)){state.month=this.value;save();update();}});
+function shift(k){var c=curMonth(),m=c.m+k,y=c.y;if(m<0){m=11;y--;}if(m>11){m=0;y++;}state.month=y+'-'+pad(m+1);$('month').value=state.month;save();update();}
+$('prev').addEventListener('click',function(){shift(-1);});
+$('next').addEventListener('click',function(){shift(1);});
+$('addBill').addEventListener('click',function(){state.bills.push(blank('monthly'));save();renderAll();var r=document.querySelectorAll('#bills tr');if(r.length)r[r.length-1].querySelector('input').focus();});
+$('addInc').addEventListener('click',function(){state.income.push(blank('monthly'));save();renderAll();var r=document.querySelectorAll('#income tr');if(r.length)r[r.length-1].querySelector('input').focus();});
+$('clear').addEventListener('click',function(){if(!confirm('删除所有账单和收入？'))return;state.bills=[blank('monthly')];state.income=[blank('monthly')];state.bal='';$('bal').value='';save();renderAll();});
+$('example').addEventListener('click',function(){
+  state.bills=[{name:'房租',amount:'650',kind:'monthly',when:'1'},{name:'手机费',amount:'15',kind:'monthly',when:'8'},{name:'电费燃气费',amount:'70',kind:'monthly',when:'15'},{name:'宽带',amount:'25',kind:'monthly',when:'20'},{name:'买菜',amount:'50',kind:'weekly',when:'6'}];
+  state.income=[{name:'工资',amount:'560',kind:'biweekly',when:iso(t0.y,t0.m,Math.min(5,dim(t0.y,t0.m)))}];
+  if(!state.bal){state.bal='300';$('bal').value='300';}
+  save();renderAll();
+});
+$('affBtn').addEventListener('click',function(){
+  var out=$('affOut'),amt=num($('affAmt').value),sb=num(state.bal),t=todayParts();
+  if(!(amt>0)){out.innerHTML='<p class="alert">请输入要花多少钱。</p>';return;}
+  if(isNaN(sb)){out.innerHTML='<p class="alert">请先在顶部填写"你今天有多少钱"。</p>';$('bal').focus();return;}
+  var r=afford(amt,$('affDate').value||iso(t.y,t.m,t.d),sb,dayNum(t.y,t.m,t.d));
+  if(!r){out.innerHTML='<p class="alert">请选择一个日期。</p>';return;}
+  var nx=r.nextInc!==null?__f(' 在那之后，你的下一笔进账在 {date}。',{date:fmtDn(r.nextInc)}):'';
+  if(r.ok)out.innerHTML=__f('<p class="yes"><strong>可以，看起来负担得起。</strong>在 {date} 付 {amt}、再付完账单后，未来 6 周你的最低余额将是 {low}（{lowdate}）。',{amt:money(amt),date:fmtDn(r.pd),low:money(r.low),lowdate:fmtDn(r.lowDn)})+nx+'</p>'+(r.low<amt*0.5?'<p class="hint">这样剩下应付意外的钱就不多了。可以考虑等到发薪日之后再买。</p>':'');
+  else out.innerHTML=__f('<p class="alert"><strong>现在不行。</strong>到 {date} 扣账单时，你会差 {amt}。',{amt:money(-r.low),date:fmtDn(r.lowDn)})+nx+' 试试晚一点的日期、更便宜的选择，或者问问能不能把某笔账单改期。</p>';
+});
+$('print').addEventListener('click',function(){window.print();});
+$('ics').addEventListener('click',function(){
+  var r=buildIcs(parseInt(state.remDays,10)||0),msg=$('icsMsg');
+  if(!r.count){msg.textContent='请先添加至少一笔填了金额的账单。';return;}
+  var ok=download('bill-reminders.ics',r.text,'text/calendar');
+  msg.textContent=ok?__f(__pl(r.count,{other:'已保存一个包含 {n} 个账单提醒的文件。打开它即可添加到你的日历。'}),{n:r.count}):'抱歉，你的浏览器无法保存这个文件。';
+});
+renderAll();
+window.__fh={occurrences:occurrences,afford:afford,monthData:monthData,buildIcs:buildIcs,dayNum:dayNum,state:function(){return state;},fold:fold};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

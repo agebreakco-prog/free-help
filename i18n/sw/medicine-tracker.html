@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="sw" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kifuatiliaji cha Dawa</title>
+<meta name="description" content="Kifuatiliaji cha dawa na miadi bure. Orodhesha dawa zako na saa zake, weka tiki kwa dozi, chapisha chati ya wiki na hifadhi vikumbusho kwenye kalenda yako. Hakuna kujisajili, kinafanya kazi bila intaneti.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+.days{display:flex;flex-wrap:wrap;gap:4px 8px;border:0;padding:0;margin:0}
+.days label{display:inline-flex;align-items:center;gap:3px;font-weight:400;margin:0;font-size:.9rem}
+.days input,ul.checks input,td input[type=checkbox]{width:22px;height:22px;min-height:22px;padding:0;accent-color:var(--accent)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+ul.checks input:checked+label{color:var(--muted)}
+.chart th,.chart td{text-align:center;padding:4px 3px}
+.chart th:first-child,.chart td:first-child{text-align:left}
+.chart button.cell{min-height:40px;min-width:40px;width:100%;padding:2px;background:transparent;color:var(--ink);border:1px solid var(--line);font-size:1.15rem}
+.chart button.cell[aria-pressed=true]{background:var(--ok-bg);border-color:var(--accent);color:var(--accent)}
+.chart td.off{color:var(--muted)}
+.chart th.today{background:var(--ok-bg)}
+.past td{color:var(--muted)}
+@media print{.chart button.cell{border:1px solid #000;min-height:26px;color:#000;background:#fff!important}#chartcard{border:none}.chart{font-size:10pt}}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/sw/medicine-tracker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kifuatiliaji cha Dawa">
+<meta property="og:description" content="Kifuatiliaji cha dawa na miadi bure. Orodhesha dawa zako na saa zake, weka tiki kwa dozi, chapisha chati ya wiki na hifadhi vikumbusho kwenye kalenda yako. Hakuna kujisajili, kinafanya kazi bila intaneti.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/sw/medicine-tracker.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kifuatiliaji cha Dawa">
+<meta name="twitter:description" content="Kifuatiliaji cha dawa na miadi bure. Orodhesha dawa zako na saa zake, weka tiki kwa dozi, chapisha chati ya wiki na hifadhi vikumbusho kwenye kalenda yako. Hakuna kujisajili, kinafanya kazi bila intaneti.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/medicine-tracker.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/medicine-tracker.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/medicine-tracker.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/medicine-tracker.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/medicine-tracker.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/medicine-tracker.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/medicine-tracker.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/medicine-tracker.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/medicine-tracker.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/medicine-tracker.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/medicine-tracker.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/medicine-tracker.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/medicine-tracker.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/medicine-tracker.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/medicine-tracker.html">
+</head>
+<body>
+<a class="skip" href="#main">Ruka hadi maudhui</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Kuu"><a href="../../index.html#h-tools">Zana</a> &middot; <a href="../../index.html#h-guides">Miongozo</a> &middot; <a href="../../medicine-tracker.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1 class="noprint">Kifuatiliaji cha dawa na miadi</h1>
+<p class="lead noprint">Weka orodha ya dawa zako na wakati wa kuzinywa, weka tiki kwa kila dozi, chapisha chati ya wiki, na hifadhi vikumbusho vya dawa na miadi kwenye kalenda ya simu yako.</p>
+<p class="alert"><strong>Zana hii haitoi ushauri wa kitabibu. Daima fuata maelekezo ya daktari wako au mfamasia wako.</strong> Inaonyesha tu unachoandika. Usibadilishe dozi, usiiruke wala usiizidishe mara mbili kwa sababu ya chati hii. Ukikosa dozi au huna uhakika, muulize mfamasia wako. Wakati wa dharura, piga namba ya dharura ya eneo lako.</p>
+<p class="note noprint">Orodha yako inahifadhiwa tu kwenye kivinjari hiki katika kifaa hiki. Hakuna kinachotumwa popote.</p>
+
+<div class="card noprint">
+<h2 id="h-meds">Dawa</h2>
+<p class="hint">Saa: andika moja au zaidi, kwa mfano <strong>8:00, 20:00</strong> au <strong>7.30, 13:00, 21:00</strong>. Ondoa tiki kwa siku ambazo huinywi.</p>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-meds"><thead><tr><th>Dawa</th><th>Dozi</th><th>Saa</th><th>Siku</th><th>Maelekezo</th><th>Kuanza / kuisha <span class="hint">(si lazima)</span></th><th><span class="sr">Ondoa</span></th></tr></thead><tbody id="meds"></tbody></table></div>
+<div class="actions"><button type="button" id="addMed">Ongeza dawa</button><button type="button" class="ghost" id="example">Onyesha mfano</button><button type="button" class="danger" id="clear">Futa zote</button></div>
+</div>
+
+<div class="card noprint">
+<h2>Leo</h2>
+<p id="todayTitle" class="muted"></p>
+<ul class="checks" id="today" aria-label="Dozi za leo"></ul>
+<p id="nextDose" aria-live="polite"></p>
+</div>
+
+<div class="card noprint">
+<h2 id="h-appts">Miadi</h2>
+<div class="tablewrap"><table class="stack" aria-labelledby="h-appts"><thead><tr><th>Nini / nani</th><th>Tarehe</th><th>Saa</th><th>Mahali</th><th>Nikumbushe</th><th>Maelezo / maswali ya kuuliza</th><th><span class="sr">Ondoa</span></th></tr></thead><tbody id="appts"></tbody></table></div>
+<div class="actions"><button type="button" id="addAppt">Ongeza miadi</button></div>
+</div>
+
+<div class="card noprint">
+<h2>Vikumbusho kwenye kalenda ya simu yako</h2>
+<p>Hifadhi faili, kisha ifungue kwenye simu au kompyuta yako ili kuongeza vikumbusho kwenye Google Calendar, Apple Calendar or Outlook.</p>
+<div class="actions"><button type="button" id="icsMeds">Hifadhi vikumbusho vya dawa (.ics)</button><button type="button" id="icsAppts">Hifadhi vikumbusho vya miadi (.ics)</button></div>
+<p id="icsMsg" class="hint" aria-live="polite"></p>
+<p class="hint">Vikumbusho vya kalenda vinaweza kukosekana (simu imezimwa, hali ya kimya). Simu nyingi pia zina kikumbusho cha dawa kilichojengwa ndani; mfamasia wako anaweza kupendekeza vifaa vingine kama kisanduku cha kupangia vidonge.</p>
+</div>
+
+<div class="card" id="chartcard">
+<div class="row noprint">
+<div><label for="week">Wiki inayoanza (chagua siku yoyote katika wiki)</label><input id="week" type="date"></div>
+<div class="fit"><button type="button" class="ghost" id="prevW">&larr; Wiki iliyopita</button></div>
+<div class="fit"><button type="button" class="ghost" id="nextW">Wiki ijayo &rarr;</button></div>
+</div>
+<h2 id="chartTitle">Chati ya wiki</h2>
+<label for="who" class="noprint">Jina kwenye chati iliyochapishwa <span class="hint">(si lazima)</span></label><input id="who" class="noprint" autocomplete="name">
+<p id="whoLine"></p>
+<div class="tablewrap"><table class="chart" id="chart"><caption class="sr">Chati ya dawa ya wiki. Bonyeza kisanduku kuweka alama kwamba dozi imenywewa.</caption><thead></thead><tbody></tbody></table></div>
+<p class="hint">&#10003; = imenywewa. Kisanduku kitupu = inatakiwa. "-" = haitakiwi siku hiyo. Bonyeza kisanduku kuweka au kuondoa tiki.</p>
+<h3>Orodha ya dawa</h3>
+<div id="medlist"></div>
+<h3>Miadi ijayo</h3>
+<div id="apptlist"></div>
+<p class="hint">Haitoi ushauri wa kitabibu; fuata maelekezo ya daktari/mfamasia wako.</p>
+<div class="actions noprint"><button type="button" id="print">Chapisha chati</button></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Bure milele. Imetengenezwa na AI (Claude) kwa maelekezo ya Mick Paja. Si ushauri wa kifedha, wa kisheria wala wa kitabibu.</strong></p><p>Hakuna kujisajili, hakuna matangazo, hakuna ufuatiliaji. Data yako inabaki kwenye kivinjari chako.</p></div></footer>
+<script>
+var __L='sw-KE';function __f(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return Object.prototype.hasOwnProperty.call(o,k)?String(o[k]):m;});}function __pl(n,f){var c='other';try{c=new Intl.PluralRules(__L).select(n);}catch(e){}return f[c]!==undefined?f[c]:f.other;}function __fd(d,o){try{return new Intl.DateTimeFormat(__L,o).format(d);}catch(e){return d.toISOString().slice(0,10);}}function __u(y,m,d){return new Date(Date.UTC(y,m,d));}function __dr(y,m,a,b){var o={day:'numeric',month:'short',timeZone:'UTC'};if(a===b)return __fd(__u(y,m,a),o);if(/^zh/.test(__L))return __fd(__u(y,m,a),o)+'–'+__fd(__u(y,m,b),o);try{return new Intl.DateTimeFormat(__L,o).formatRange(__u(y,m,a),__u(y,m,b));}catch(e){return a+'-'+__fd(__u(y,m,b),o);}}
+(function(){
+'use strict';
+var KEY='fh-medtrack-v1';
+var WD=['Jtt','Jnn','Jtn','Alh','Iju','Jms','Jpl'],WDL=['Jumatatu','Jumanne','Jumatano','Alhamisi','Ijumaa','Jumamosi','Jumapili'];
+var MON=['Jan','Feb','Mac','Apr','Mei','Jun','Jul','Ago','Sep','Okt','Nov','Des'];
+var REM={'':'Bila kikumbusho','15':'Dakika 15 kabla','60':'Saa 1 kabla','120':'Saa 2 kabla','1440':'Siku 1 kabla','2880':'Siku 2 kabla'};
+var state={meds:[],appts:[],log:{},week:'',who:''};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.meds)&&Array.isArray(s.appts)){for(var k in s)state[k]=s[k];if(!state.log||typeof state.log!=='object')state.log={};}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s===undefined||s===null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function pad(n){return (n<10?'0':'')+n;}
+function newId(){return 'm'+Date.now().toString(36)+Math.floor(Math.random()*1e6).toString(36);}
+// "8, 20:30, 9am, 1.15 pm" -> {times:['08:00','09:00','13:15','20:30'], bad:[]}
+function parseTimes(str){
+  var times=[],bad=[];
+  String(str||'').split(/[,;\/]|\s+and\s+/i).forEach(function(p){
+    p=p.trim().toLowerCase();if(!p)return;
+    var m=/^(\d{1,2})(?:[:.h](\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)?$/.exec(p);
+    if(!m){bad.push(p);return;}
+    var h=+m[1],mi=m[2]?+m[2]:0,ap=m[3]?m[3].charAt(0):'';
+    if(mi>59||(ap&&(h<1||h>12))||h>23){bad.push(p);return;}
+    if(ap==='p'&&h<12)h+=12;if(ap==='a'&&h===12)h=0;
+    var t=pad(h)+':'+pad(mi);if(times.indexOf(t)<0)times.push(t);
+  });
+  times.sort();return {times:times,bad:bad};
+}
+function parseIso(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null;}
+function isoOf(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x;}
+function wdIdx(d){return (d.getDay()+6)%7;} // 0=Mon
+function mondayOf(d){return addDays(d,-wdIdx(d));}
+function niceDate(d){return __fd(d,{weekday:'short',day:'numeric',month:'short'});}
+// is medicine due on date d?
+function dueOn(m,d){
+  if(m.days&&m.days.length===7&&!m.days[wdIdx(d)])return false;
+  var s=parseIso(m.start),e=parseIso(m.end),iso=isoOf(d);
+  if(s&&iso<isoOf(s))return false;if(e&&iso>isoOf(e))return false;
+  return true;
+}
+function logKey(id,iso,t){return id+'|'+iso+'|'+t;}
+function dosesOn(d){
+  var out=[];state.meds.forEach(function(m){if(!m.name||!dueOn(m,d))return;parseTimes(m.times).times.forEach(function(t){out.push({m:m,t:t,key:logKey(m.id,isoOf(d),t)});});});
+  out.sort(function(a,b){return a.t<b.t?-1:a.t>b.t?1:0;});return out;
+}
+function blankMed(){return {id:newId(),name:'',dose:'',times:'',days:[1,1,1,1,1,1,1],how:'',start:'',end:''};}
+function blankAppt(){return {id:newId(),what:'',date:'',time:'',place:'',remind:'1440',notes:''};}
+var $=function(id){return document.getElementById(id);};
+// ---------- editors ----------
+function renderMeds(){
+  var tb=$('meds');tb.innerHTML='';
+  state.meds.forEach(function(m,i){
+    var lab='Dawa '+(i+1),tr=document.createElement('tr'),pt=parseTimes(m.times);
+    if(!m.days||m.days.length!==7)m.days=[1,1,1,1,1,1,1];
+    tr.innerHTML='<td data-label="Dawa"><input aria-label="'+lab+' (jina)" data-k="name" value="'+esc(m.name)+'" placeholder="Kama ilivyo kwenye lebo"></td>'+
+      '<td data-label="Dozi"><input aria-label="'+lab+' (dozi)" data-k="dose" value="'+esc(m.dose)+'" placeholder="mf. kidonge 1, ml 5"></td>'+
+      '<td data-label="Saa"><input aria-label="'+lab+' (saa)" aria-describedby="tm'+i+'" data-k="times" value="'+esc(m.times)+'" placeholder="8:00, 20:00"><span class="hint" id="tm'+i+'" aria-live="polite">'+timesHint(pt)+'</span></td>'+
+      '<td data-label="Siku"><fieldset class="days"><legend class="sr">'+lab+' (siku)</legend>'+WD.map(function(w,j){return '<label><input type="checkbox" data-day="'+j+'"'+(m.days[j]?' checked':'')+' aria-label="'+lab+' siku ya '+WDL[j]+'">'+w+'</label>';}).join('')+'</fieldset></td>'+
+      '<td data-label="Maelekezo"><input aria-label="'+lab+' (maelekezo)" data-k="how" value="'+esc(m.how)+'" placeholder="mf. pamoja na chakula"></td>'+
+      '<td data-label="Kuanza / kuisha"><input type="date" aria-label="'+lab+' (tarehe ya kuanza)" data-k="start" value="'+esc(m.start)+'"><input type="date" aria-label="'+lab+' (tarehe ya kuisha)" data-k="end" value="'+esc(m.end)+'" style="margin-top:4px"></td>'+
+      '<td><button type="button" class="small danger" data-del aria-label="Ondoa '+lab+'">Ondoa</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){
+      el.addEventListener(el.type==='date'?'change':'input',function(){m[el.getAttribute('data-k')]=el.value;if(el.getAttribute('data-k')==='times')$('tm'+i).innerHTML=timesHint(parseTimes(el.value));save();renderViews();});
+    });
+    tr.querySelectorAll('[data-day]').forEach(function(el){el.addEventListener('change',function(){m.days[+el.getAttribute('data-day')]=el.checked?1:0;save();renderViews();});});
+    tr.querySelector('[data-del]').addEventListener('click',function(){if(m.name&&!confirm(__f('Uondoe {name}?',{name:m.name})))return;state.meds.splice(i,1);save();renderMeds();renderViews();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('addMed')).focus();});
+    tb.appendChild(tr);
+  });
+}
+function timesHint(pt){
+  if(pt.bad.length)return '<span style="color:var(--warn)">Haikueleweka: '+esc(pt.bad.join(', '))+'</span>';
+  return pt.times.length?'Inasomeka kama: '+pt.times.join(', '):'';
+}
+function renderAppts(){
+  var tb=$('appts');tb.innerHTML='';
+  state.appts.forEach(function(a,i){
+    var lab='Miadi '+(i+1),tr=document.createElement('tr');
+    tr.innerHTML='<td data-label="Nini / nani"><input aria-label="'+lab+' (nini au nani)" data-k="what" value="'+esc(a.what)+'" placeholder="mf. Daktari wa meno"></td>'+
+      '<td data-label="Tarehe"><input type="date" aria-label="'+lab+' (tarehe)" data-k="date" value="'+esc(a.date)+'"></td>'+
+      '<td data-label="Saa"><input type="time" aria-label="'+lab+' (saa)" data-k="time" value="'+esc(a.time)+'"></td>'+
+      '<td data-label="Mahali"><input aria-label="'+lab+' (mahali)" data-k="place" value="'+esc(a.place)+'"></td>'+
+      '<td data-label="Nikumbushe"><select aria-label="'+lab+' (kikumbusho)" data-k="remind">'+Object.keys(REM).map(function(k){return '<option value="'+k+'"'+(String(a.remind)===k?' selected':'')+'>'+REM[k]+'</option>';}).join('')+'</select></td>'+
+      '<td data-label="Maelezo"><input aria-label="'+lab+' (maelezo)" data-k="notes" value="'+esc(a.notes)+'"></td>'+
+      '<td><button type="button" class="small danger" data-del aria-label="Ondoa '+lab+'">Ondoa</button></td>';
+    tr.querySelectorAll('[data-k]').forEach(function(el){el.addEventListener(el.tagName==='SELECT'||el.type==='date'||el.type==='time'?'change':'input',function(){a[el.getAttribute('data-k')]=el.value;save();renderViews();});});
+    tr.querySelector('[data-del]').addEventListener('click',function(){state.appts.splice(i,1);save();renderAppts();renderViews();var bs=tb.querySelectorAll('[data-del]');(bs[Math.min(i,bs.length-1)]||$('addAppt')).focus();});
+    tb.appendChild(tr);
+  });
+}
+// ---------- views ----------
+function now(){return new Date();}
+function apptDate(a){var d=parseIso(a.date);if(!d)return null;var m=/^(\d{2}):(\d{2})/.exec(a.time||'');if(m)d.setHours(+m[1],+m[2]);return d;}
+function upcoming(){
+  var n=now(),today=isoOf(n);
+  return state.appts.filter(function(a){return a.date&&parseIso(a.date)&&a.date>=today;}).sort(function(x,y){return (x.date+(x.time||'')).localeCompare(y.date+(y.time||''));});
+}
+function weekStart(){var d=parseIso(state.week)||now();return mondayOf(d);}
+function renderViews(){
+  var n=now(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  // today list
+  $('todayTitle').textContent=__fd(today,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  var ds=dosesOn(today),ul=$('today');ul.innerHTML='';
+  if(!ds.length)ul.innerHTML='<li class="muted">Hakuna dozi leo. Ongeza dawa yenye jina na saa hapo juu.</li>';
+  ds.forEach(function(x,i){
+    var li=document.createElement('li'),cid='td'+i;
+    li.innerHTML='<input type="checkbox" id="'+cid+'"'+(state.log[x.key]?' checked':'')+'><label for="'+cid+'"><strong>'+x.t+'</strong> '+esc(x.m.name)+(x.m.dose?', '+esc(x.m.dose):'')+(x.m.how?' <span class="hint">('+esc(x.m.how)+')</span>':'')+(state.log[x.key]?' <span class="hint">- imenywewa</span>':'')+'</label>';
+    li.querySelector('input').addEventListener('change',function(){toggle(x.key,this.checked);renderViews();var el=$(cid);if(el)el.focus();});
+    ul.appendChild(li);
+  });
+  var hm=pad(n.getHours())+':'+pad(n.getMinutes()),nx=ds.filter(function(x){return !state.log[x.key]&&x.t>=hm;})[0],missed=ds.filter(function(x){return !state.log[x.key]&&x.t<hm;});
+  $('nextDose').innerHTML=(nx?__f('Inayofuata: <strong>{name} saa {t}</strong>. ',{name:esc(nx.m.name),t:nx.t}):'')+(missed.length?'<span class="muted">Bado hazijawekewa tiki kutoka mapema leo: '+missed.map(function(x){return esc(x.m.name)+' '+x.t;}).join(', ')+'. Ikiwa umekosa dozi, muulize mfamasia wako ufanye nini.</span>':'');
+  // weekly chart
+  var ws=weekStart(),days=[];for(var k=0;k<7;k++)days.push(addDays(ws,k));
+  $('chartTitle').textContent='Chati ya wiki: '+niceDate(days[0])+' - '+__fd(days[6],{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  $('whoLine').textContent=state.who?'Jina: '+state.who:'';
+  $('chart').querySelector('thead').innerHTML='<tr><th scope="col">Dawa na saa</th>'+days.map(function(d){return '<th scope="col"'+(isoOf(d)===isoOf(today)?' class="today" aria-current="date"':'')+'>'+WD[wdIdx(d)]+'<br>'+d.getDate()+'</th>';}).join('')+'</tr>';
+  var rows='';
+  state.meds.forEach(function(m){
+    if(!m.name)return;
+    parseTimes(m.times).times.forEach(function(t){
+      rows+='<tr><th scope="row">'+esc(m.name)+(m.dose?' <span class="hint">'+esc(m.dose)+'</span>':'')+'<br>'+t+'</th>';
+      days.forEach(function(d){
+        if(!dueOn(m,d)){rows+='<td class="off"><span aria-hidden="true">-</span><span class="sr">haitakiwi</span></td>';return;}
+        var key=logKey(m.id,isoOf(d),t),on=!!state.log[key];
+        rows+='<td><button type="button" class="cell" data-key="'+esc(key)+'" aria-pressed="'+on+'" aria-label="'+esc(m.name)+' '+t+' '+__fd(d,{weekday:'long',day:'numeric',month:'long'})+'">'+(on?'&#10003;':'')+'</button></td>';
+      });
+      rows+='</tr>';
+    });
+  });
+  $('chart').querySelector('tbody').innerHTML=rows||'<tr><td colspan="8" class="muted">Ongeza dawa yenye jina na saa ili kuona chati.</td></tr>';
+  $('chart').querySelectorAll('button.cell').forEach(function(b){b.addEventListener('click',function(){var key=b.getAttribute('data-key'),on=!state.log[key];toggle(key,on);b.setAttribute('aria-pressed',String(on));b.innerHTML=on?'&#10003;':'';renderToday();});});
+  // med list
+  var ml=state.meds.filter(function(m){return m.name;});
+  $('medlist').innerHTML=ml.length?'<div class="tablewrap"><table><thead><tr><th>Dawa</th><th>Dozi</th><th>Saa</th><th>Siku</th><th>Maelekezo</th></tr></thead><tbody>'+ml.map(function(m){var dd=m.days&&m.days.length===7&&m.days.indexOf(0)>=0?WD.filter(function(w,j){return m.days[j];}).join(', '):'Kila siku';return '<tr><td>'+esc(m.name)+'</td><td>'+esc(m.dose)+'</td><td>'+esc(parseTimes(m.times).times.join(', '))+'</td><td>'+(dd||'Hakuna')+(m.end?__f(' (hadi {date})',{date:esc(m.end)}):'')+'</td><td>'+esc(m.how)+'</td></tr>';}).join('')+'</tbody></table></div>':'<p class="muted">Bado hakuna dawa.</p>';
+  var up=upcoming();
+  $('apptlist').innerHTML=up.length?'<ul>'+up.map(function(a){var d=parseIso(a.date),diff=Math.round((d-today)/864e5);return '<li><strong>'+__fd(d,{weekday:'short',day:'numeric',month:'short',year:'numeric'})+(a.time?' '+esc(a.time):'')+'</strong>: '+esc(a.what||'Miadi')+(a.place?', '+esc(a.place):'')+' <span class="hint">('+(diff===0?'leo':diff===1?'kesho':__f(__pl(diff,{one:'baada ya siku {n}',other:'baada ya siku {n}'}),{n:diff}))+')</span>'+(a.notes?'<br><span class="hint">'+esc(a.notes)+'</span>':'')+'</li>';}).join('')+'</ul>':'<p class="muted">Hakuna miadi ijayo.</p>';
+}
+function renderToday(){renderViews();}
+function toggle(key,on){if(on)state.log[key]=1;else delete state.log[key];pruneLog();save();}
+function pruneLog(){var cut=isoOf(addDays(now(),-120));Object.keys(state.log).forEach(function(k){var d=k.split('|')[1];if(d<cut)delete state.log[k];});}
+// ---------- ics ----------
+function icsEsc(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');}
+function fold(line){var out='',cur='',bytes=0;for(var i=0;i<line.length;i++){var ch=line[i],cp=line.charCodeAt(i);if(cp>=0xD800&&cp<=0xDBFF&&i+1<line.length){ch+=line[++i];}var b=unescape(encodeURIComponent(ch)).length;if(bytes+b>74){out+=cur+'\r\n ';cur='';bytes=1;}cur+=ch;bytes+=b;}return out+cur;}
+function stamp(){var d=new Date();return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+'T'+pad(d.getUTCHours())+pad(d.getUTCMinutes())+pad(d.getUTCSeconds())+'Z';}
+function local(d){return d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'T'+pad(d.getHours())+pad(d.getMinutes())+'00';}
+function head(name){return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free money help tools//'+name+'//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH'];}
+function finish(L){L.push('END:VCALENDAR');return L.map(fold).join('\r\n')+'\r\n';}
+function uid(){return Math.random().toString(36).slice(2,12)+'@free-medicine-tracker';}
+function buildMedIcs(){
+  var L=head('Medicine tracker'),ds=stamp(),count=0,n=now(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  state.meds.forEach(function(m){
+    if(!m.name)return;
+    var days=m.days&&m.days.length===7?m.days:[1,1,1,1,1,1,1];if(days.indexOf(1)<0&&days.indexOf(true)<0)return;
+    var s=parseIso(m.start),first=s&&s>today?s:today,e=parseIso(m.end);
+    if(e&&e<first)return;
+    var guard=0;while(!days[wdIdx(first)]&&guard++<7)first=addDays(first,1);
+    var every=days.every(function(x){return x;});
+    var rule=every?'FREQ=DAILY':'FREQ=WEEKLY;BYDAY='+['MO','TU','WE','TH','FR','SA','SU'].filter(function(c,j){return days[j];}).join(',');
+    if(e)rule+=';UNTIL='+e.getFullYear()+pad(e.getMonth()+1)+pad(e.getDate())+'T235959';
+    parseTimes(m.times).times.forEach(function(t){
+      var st=new Date(first.getFullYear(),first.getMonth(),first.getDate(),+t.slice(0,2),+t.slice(3)),en=new Date(st.getTime()+10*60000);
+      var title='Dawa: '+m.name+(m.dose?' ('+m.dose+')':'');
+      L.push('BEGIN:VEVENT','UID:'+uid(),'DTSTAMP:'+ds,'DTSTART:'+local(st),'DTEND:'+local(en),'RRULE:'+rule,'SUMMARY:'+icsEsc(title),'DESCRIPTION:'+icsEsc((m.how?m.how+'. ':'')+'Kikumbusho kutoka orodha yako ya dawa. Fuata maelekezo ya daktari wako au mfamasia wako.'),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(title),'TRIGGER:PT0M','END:VALARM','END:VEVENT');
+      count++;
+    });
+  });
+  return {text:finish(L),count:count};
+}
+function buildApptIcs(){
+  var L=head('Appointment tracker'),ds=stamp(),count=0;
+  upcoming().forEach(function(a){
+    var d=parseIso(a.date);if(!d)return;
+    var title=a.what||'Miadi';
+    L.push('BEGIN:VEVENT','UID:'+uid(),'DTSTAMP:'+ds);
+    if(/^\d{2}:\d{2}/.test(a.time||'')){var st=apptDate(a),en=new Date(st.getTime()+60*60000);L.push('DTSTART:'+local(st),'DTEND:'+local(en));}
+    else{var nd=addDays(d,1);L.push('DTSTART;VALUE=DATE:'+local(d).slice(0,8),'DTEND;VALUE=DATE:'+local(nd).slice(0,8));}
+    L.push('SUMMARY:'+icsEsc(title));
+    if(a.place)L.push('LOCATION:'+icsEsc(a.place));
+    if(a.notes)L.push('DESCRIPTION:'+icsEsc(a.notes));
+    if(a.remind){var mins=parseInt(a.remind,10);var trig=/^\d{2}:\d{2}/.test(a.time||'')?'-PT'+mins+'M':(mins>=1440?'-PT'+(mins-540)+'M':'PT9H');L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+icsEsc('Kikumbusho: '+title),'TRIGGER:'+trig,'END:VALARM');}
+    L.push('END:VEVENT');count++;
+  });
+  return {text:finish(L),count:count};
+}
+function download(name,text){try{var blob=new Blob([text],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);return true;}catch(e){return false;}}
+// ---------- wire up ----------
+load();
+state.meds.forEach(function(m){if(!m.id)m.id=newId();});
+if(!state.meds.length)state.meds=[blankMed()];
+if(!state.appts.length)state.appts=[blankAppt()];
+$('week').value=state.week||isoOf(now());$('who').value=state.who||'';
+$('week').addEventListener('change',function(){if(parseIso(this.value)){state.week=this.value;save();renderViews();}});
+function shiftW(k){var d=addDays(weekStart(),7*k);state.week=isoOf(d);$('week').value=state.week;save();renderViews();}
+$('prevW').addEventListener('click',function(){shiftW(-1);});
+$('nextW').addEventListener('click',function(){shiftW(1);});
+$('who').addEventListener('input',function(){state.who=this.value;save();$('whoLine').textContent=state.who?'Jina: '+state.who:'';});
+$('addMed').addEventListener('click',function(){state.meds.push(blankMed());save();renderMeds();renderViews();var r=$('meds').querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});
+$('addAppt').addEventListener('click',function(){state.appts.push(blankAppt());save();renderAppts();renderViews();var r=$('appts').querySelectorAll('tr');r[r.length-1].querySelector('input').focus();});
+$('clear').addEventListener('click',function(){if(!confirm('Uondoe dawa, miadi na tiki zote?'))return;state.meds=[blankMed()];state.appts=[blankAppt()];state.log={};save();renderMeds();renderAppts();renderViews();});
+$('example').addEventListener('click',function(){
+  var t=now(),d1=addDays(t,3),d2=addDays(t,10);
+  state.meds=[{id:newId(),name:'Kidonge cha mfano A',dose:'kidonge 1',times:'8:00, 20:00',days:[1,1,1,1,1,1,1],how:'pamoja na chakula',start:'',end:''},{id:newId(),name:'Vitamini ya mfano',dose:'kapsuli 1',times:'9:00',days:[1,0,1,0,1,0,0],how:'',start:'',end:''}];
+  state.appts=[{id:newId(),what:'Uchunguzi kwa daktari',date:isoOf(d1),time:'10:30',place:'Kituo cha afya',remind:'1440',notes:'Uliza kuhusu kurudiwa kwa dawa ulizoandikiwa'},{id:newId(),what:'Chukua dawa ulizoandikiwa',date:isoOf(d2),time:'',place:'Duka la dawa',remind:'1440',notes:''}];
+  save();renderMeds();renderAppts();renderViews();
+});
+$('print').addEventListener('click',function(){window.print();});
+$('icsMeds').addEventListener('click',function(){var r=buildMedIcs();$('icsMsg').textContent=!r.count?'Kwanza ongeza dawa yenye jina na saa.':(download('medicine-reminders.ics',r.text)?__f(__pl(r.count,{one:'Kikumbusho {n} cha dawa kinachojirudia kimehifadhiwa. Fungua faili ili kukiongeza kwenye kalenda yako.',other:'Vikumbusho {n} vya dawa vinavyojirudia vimehifadhiwa. Fungua faili ili kuviongeza kwenye kalenda yako.'}),{n:r.count}):'Samahani, kivinjari chako hakikuweza kuhifadhi faili.');});
+$('icsAppts').addEventListener('click',function(){var r=buildApptIcs();$('icsMsg').textContent=!r.count?'Kwanza ongeza miadi ijayo yenye tarehe.':(download('appointment-reminders.ics',r.text)?__f(__pl(r.count,{one:'Miadi {n} imehifadhiwa. Fungua faili ili kuiongeza kwenye kalenda yako.',other:'Miadi {n} imehifadhiwa. Fungua faili ili kuiongeza kwenye kalenda yako.'}),{n:r.count}):'Samahani, kivinjari chako hakikuweza kuhifadhi faili.');});
+renderMeds();renderAppts();renderViews();
+window.__fh={parseTimes:parseTimes,dueOn:dueOn,dosesOn:dosesOn,buildMedIcs:buildMedIcs,buildApptIcs:buildApptIcs,state:function(){return state;},render:function(){renderMeds();renderAppts();renderViews();}};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
