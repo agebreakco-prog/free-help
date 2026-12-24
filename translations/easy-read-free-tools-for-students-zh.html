@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>易读版：学生免费工具 | Free Money Help</title>
+<meta name="description" content="请查找您所在国家的官方服务。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="易读版：学生免费工具">
+<meta property="og:description" content="请查找您所在国家的官方服务。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="易读版：学生免费工具">
+<meta name="twitter:description" content="请查找您所在国家的官方服务。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-tools-for-students.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-tools-for-students.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">易读版：学生免费工具</h1>
+<p><strong>注意：</strong> 本指南中美国、英国、加拿大、澳大利亚和其他国家的服务只是示例。</p>
+<p>请查找您所在国家的官方服务。</p>
+<h2 id="">本指南的用途</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="信息标志" width="48" height="48"></p>
+<p>当学生要花很多钱。</p>
+<p>光是<strong>教材</strong>就可能很贵。</p>
+<p>但是有一个好消息。</p>
+<p>许多非常好的学习工具是完全免费而且<strong>合法</strong>的。</p>
+<p>本指南列出了您可以信任的免费工具。</p>
+<p>它们帮助您：</p>
+<ul><li>规划时间</li><li>获得教材</li><li>借书</li><li>学习</li><li>写作</li></ul>
+<h2 id="1">1. 免费规划您的时间</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="一本日历" width="48" height="48"></p>
+<p>一个简单的计划就很好。</p>
+<p>它比一个您从来不用的完美计划更好。</p>
+<p><strong>工具</strong></p>
+<ul><li><strong>Google Calendar（Google 日历）</strong>。</li><li>有 Google <strong>账户</strong>就可以免费使用。</li><li>或者您手机上已经有的日历。</li><li>一本纸质记事本。</li><li>或者一份可以打印的免费每周计划表。</li><li>一个带待办清单的笔记<strong>应用</strong>。</li></ul>
+<p><strong>怎样规划您的一周</strong></p>
+<ul><li>☐ 把每个<strong>截止日期</strong>和考试日期写进日历。</li><li>一知道就马上写。</li><li>☐ 在每个截止日期前加一个<strong>提醒</strong>。</li><li>提前 1 周提醒 1 次。</li><li>提前 2 天提醒 1 次。</li><li>☐ 像安排约会一样，定好固定的学习时间。</li><li>例如：周一/周三/周五 18:00-19:30。</li><li>☐ 把大任务分成小步骤。</li><li>例如，"写论文"变成：</li><li>"找 5 个资料来源"</li><li>"写提纲"</li><li>"写开头"</li><li>☐ 每天晚上，选出第二天最重要的 3 件事。</li><li>☐ 留出空闲时间。</li><li>休息能让学习效果更好。</li></ul>
+<p><strong>番茄工作法：</strong></p>
+<ol><li>学习 25 分钟。</li><li>然后休息 5 分钟。</li><li>做完 4 轮以后，休息长一点的时间。</li></ol>
+<p>任何手机<strong>计时器</strong>都可以用。</p>
+<h2 id="2">2. 免费教材</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="一本书" width="48" height="48"></p>
+<p>这些都是合法的。</p>
+<p>买教材之前，先看看这些。</p>
+<ul><li><strong>OpenStax</strong>（openstax.org）</li><li>莱斯大学（Rice University）的免费教材。</li><li>它是一个<strong>非营利</strong>项目。</li><li>这些书经过<strong>同行评审</strong>，而且是<strong>开放许可</strong>的。</li><li>科目包括数学、科学、社会科学、商科等等。</li><li>可以在线阅读，或者免费下载 <strong>PDF</strong>。</li><li>也有便宜的纸质版。</li><li><strong>Open Textbook Library（开放教材图书馆）</strong></li><li>来自明尼苏达大学 / 开放教育网络（Open Education Network）。</li><li>超过 1,900 本开放教材。</li><li>您可以免费下载、使用和分享。</li><li><strong>Project Gutenberg（古登堡计划）</strong></li><li>大约 80,000 本免费<strong>电子书</strong>。</li><li>大多数是比较老的经典作品。</li><li>它们的<strong>版权</strong>已经结束了。</li><li>非常适合<strong>文学</strong>课程。</li><li><strong>Open Library</strong></li><li>它由非营利组织 Internet Archive（互联网档案馆）运营。</li><li>免费在线借阅数百万本电子书。</li></ul>
+<p><strong>小提示</strong></p>
+<ul><li>问问老师，能不能用旧<strong>版本</strong>的教材或开放教材。</li><li>可以用吗？</li><li>通常是可以的。</li><li>买书之前，先看看学校或大学的图书馆。</li><li>许多图书馆有课程用书。</li><li>避开<strong>盗版网站</strong>。</li><li>它们可能带有<strong>恶意软件</strong>。</li><li>使用它们可能会违法。</li></ul>
+<h2 id="3">3. 图书馆借书证是您的"超能力"</h2>
+<p><img class="er-icon" src="../easy-read-icons/id-card.svg" alt="一张身份证" width="48" height="48"></p>
+<p>公共图书馆借书证是免费的。</p>
+<p>它能让您使用成千上万本电子书和<strong>有声书</strong>。</p>
+<ul><li><strong>Libby</strong>（OverDrive 出品）</li><li>从您的公共图书馆借电子书和有声书。</li><li>这个应用是免费的。</li><li>没有<strong>订阅费</strong>。</li><li>没有<strong>逾期罚款</strong>。</li><li>您只需要一张借书证。</li><li>有些图书馆让您在应用里直接办证。</li><li><strong>Hoopla</strong></li><li>只有您的图书馆提供它，您才能使用。</li><li>用借书证免费<strong>在线播放</strong>或下载。</li><li>电子书、有声书、漫画、电影和音乐。</li><li><strong>WorldCat</strong>（search.worldcat.org）</li><li>搜索图书馆<strong>目录</strong>。</li><li>找到您附近哪些图书馆有某本书。</li></ul>
+<p>图书馆通常还提供：</p>
+<ul><li>免费 <strong>Wi-Fi</strong></li><li>电脑</li><li>打印</li><li>有时要付一点钱。</li><li>安静的学习地方</li><li><strong>图书馆员</strong>的帮助</li></ul>
+<p>图书馆员是查找<strong>资料来源</strong>的专家。</p>
+<p>去问他们。</p>
+<h2 id="4">4. 学习和复习的工具</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="一台电脑" width="48" height="48"></p>
+<p><strong>复习</strong>是指考试前再学一遍。</p>
+<ul><li><strong>Anki</strong></li><li>一个<strong>记忆卡片</strong>应用。</li><li>它使用<strong>间隔重复</strong>法。</li><li>它会更常给您看难记的卡片。</li><li>电脑版是免费的。</li><li>安卓版 AnkiDroid 是免费的。</li><li>通过 AnkiWeb <strong>同步</strong>是免费的。</li><li>官方 iPhone 应用叫 AnkiMobile。它要付费。</li><li><strong>Khan Academy（可汗学院）</strong></li><li>免费的练习题和讲解。</li><li>它特别适合数学和科学。</li><li><strong>Desmos</strong></li><li>一个免费的在线<strong>绘图计算器</strong>。</li><li><strong>Wolfram|Alpha</strong></li><li>它回答数学和科学问题，并显示结果。</li><li>一步一步的解题过程需要付费套餐。</li></ul>
+<p><strong>有效的复习方法</strong></p>
+<ul><li>☐ 自己测试自己，不要只是再读一遍。</li><li>合上书。</li><li>写下您记得的内容。</li><li>☐ 把学习分散到很多天。</li><li>这样做，不要在考试前一晚<strong>临时抱佛脚</strong>。</li><li>☐ 大声讲解这个知识点。</li><li>就像您在教一个朋友一样。</li><li>☐ 限时做<strong>往年试卷</strong>。</li></ul>
+<h2 id="5">5. 写作和查找信息的工具</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="一份纸质文件" width="48" height="48"></p>
+<ul><li><strong>Google Docs</strong> 或 <strong>Microsoft 365 网页版</strong></li><li>免费的在线<strong>文字处理</strong>。</li><li>您需要一个免费账户。</li><li><strong>LibreOffice</strong></li><li>一套免费的办公软件。</li><li>您把它安装在自己的电脑上。</li><li>它可以<strong>离线</strong>使用。</li><li><strong>Zotero</strong></li><li>一个免费工具，用来收集和整理您的资料来源。</li><li>它帮您<strong>引用</strong>资料。</li><li>它可以按 APA 和 Harvard 等格式生成<strong>参考文献列表</strong>。</li><li>它可以在 Windows、Mac、Linux、iOS 和 Android 上使用。</li><li><strong>Google Scholar（谷歌学术）</strong></li><li>搜索<strong>学术论文</strong>和书籍。</li><li><strong>Overleaf</strong></li><li>一个免费的在线 <strong>LaTeX</strong> <strong>编辑器</strong>。</li><li>许多人用它写数学和科学文章。</li></ul>
+<p><strong>关于 AI 工具：</strong></p>
+<p>许多学校对使用 AI 有规定。</p>
+<p>在任何<strong>作业</strong>中使用 AI 之前，请先查看课程规定。</p>
+<p>用 AI 来讲解一个知识点很多时候是允许的。</p>
+<p>把 AI 写的作业当作自己的交上去，通常是不允许的。</p>
+<h2 id="6">6. 省钱检查清单</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="一份检查清单" width="48" height="48"></p>
+<ul><li>☐ 买书之前，我会先找开放教材。</li><li>☐ 我会办一张公共图书馆借书证。</li><li>☐ 我会安装 Libby。</li><li>☐ 我会问学校有没有免费<strong>软件</strong>。</li><li>许多学校为学生免费提供 Microsoft 365 或其他工具。</li><li>☐ 我会找交通和手机套餐的学生优惠。</li><li>☐ 我会买二手书。</li><li>☐ 课程结束后，我会把书卖掉。</li><li>☐ 我会<strong>备份</strong>我的作业。</li><li>使用<strong>云存储</strong>或 <strong>U 盘</strong>。</li><li>这样我就永远不会丢失论文。</li></ul>
+<h2 id="">难懂的词</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="一本书" width="48" height="48"></p>
+<ul><li><strong>教材：</strong> 上课用的书。</li><li><strong>合法：</strong> 法律允许的。</li><li><strong>账户：</strong> 您在网站或应用上的个人空间。您要登录才能使用。</li><li><strong>应用：</strong> 手机或平板电脑上的软件。</li><li><strong>截止日期：</strong> 您可以交作业的最后一天。</li><li><strong>提醒：</strong> 告诉您某件事快到了的消息。</li><li><strong>计时器：</strong> 倒数计时的钟。</li><li><strong>非营利：</strong> 不以赚钱为目的的组织。</li><li><strong>同行评审：</strong> 由其他专家检查过。</li><li><strong>开放许可：</strong> 允许您使用和分享。</li><li><strong>PDF：</strong> 一种电脑文件。</li><li><strong>电子书：</strong> 在屏幕上读的书。</li><li><strong>版权：</strong> 控制谁可以复制一本书的权利。</li><li><strong>文学：</strong> 书、诗歌和戏剧。</li><li><strong>版本：</strong> 一本书的一个版次。</li><li><strong>盗版网站：</strong> 未经允许分享书或电影的网站。</li><li><strong>恶意软件：</strong> 可能伤害您设备的坏软件。</li><li><strong>有声书：</strong> 用耳朵听的书。</li><li><strong>订阅费：</strong> 为了使用某样东西，一次又一次地付钱。</li><li><strong>逾期罚款：</strong> 东西还晚了要付的钱。</li><li><strong>在线播放：</strong> 在网上看或听。</li><li><strong>目录：</strong> 一个图书馆所有书的清单。</li><li><strong>Wi-Fi：</strong> 不用网线的互联网。</li><li><strong>图书馆员：</strong> 在图书馆工作的人。</li><li><strong>资料来源：</strong> 信息是从哪里来的。</li><li><strong>复习：</strong> 考试前再学一遍。</li><li><strong>记忆卡片：</strong> 一面写着问题的卡片。答案在另一面。</li><li><strong>间隔重复：</strong> 隔的时间越来越长，再复习一遍。</li><li><strong>同步：</strong> 让您所有的设备上都有相同的卡片。</li><li><strong>绘图计算器：</strong> 会画图的计算器。</li><li><strong>临时抱佛脚：</strong> 在很短的时间里学很多东西。</li><li><strong>往年试卷：</strong> 以前的考试卷。</li><li><strong>文字处理：</strong> 在电脑上写文档。</li><li><strong>离线：</strong> 不用互联网。</li><li><strong>引用：</strong> 说明您的信息是从哪里来的。</li><li><strong>参考文献列表：</strong> 您的资料来源的清单。</li><li><strong>学术论文：</strong> 研究人员写的文章。</li><li><strong>编辑器：</strong> 写文字和修改文字的软件。</li><li><strong>LaTeX：</strong> 一种写文档的方式，常常用来写数学内容。</li><li><strong>作业：</strong> 课程要求您必须完成的功课。</li><li><strong>软件：</strong> 电脑程序。</li><li><strong>备份：</strong> 多保存的一份副本。</li><li><strong>云存储：</strong> 把文件保存在互联网上。</li><li><strong>U 盘：</strong> 插到电脑上保存文件的小东西。</li></ul>
+<h2 id="">链接</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="一台电脑" width="48" height="48"></p>
+<ul><li>OpenStax：<a href="https://openstax.org/" rel="noopener noreferrer">https://openstax.org/</a></li><li>OpenStax 科目：<a href="https://openstax.org/subjects" rel="noopener noreferrer">https://openstax.org/subjects</a></li><li>Open Textbook Library：<a href="https://open.umn.edu/opentextbooks" rel="noopener noreferrer">https://open.umn.edu/opentextbooks</a></li><li>Project Gutenberg：<a href="https://www.gutenberg.org/" rel="noopener noreferrer">https://www.gutenberg.org/</a></li><li>Open Library：<a href="https://openlibrary.org/" rel="noopener noreferrer">https://openlibrary.org/</a></li><li>Libby（OverDrive）：<a href="https://www.overdrive.com/apps/libby" rel="noopener noreferrer">https://www.overdrive.com/apps/libby</a></li><li>Libby 网页版：<a href="https://libbyapp.com/" rel="noopener noreferrer">https://libbyapp.com/</a></li><li>Hoopla：<a href="https://www.hoopladigital.com/" rel="noopener noreferrer">https://www.hoopladigital.com/</a></li><li>WorldCat：<a href="https://search.worldcat.org/" rel="noopener noreferrer">https://search.worldcat.org/</a></li><li>Anki：<a href="https://apps.ankiweb.net/" rel="noopener noreferrer">https://apps.ankiweb.net/</a></li><li>Khan Academy：<a href="https://www.khanacademy.org/" rel="noopener noreferrer">https://www.khanacademy.org/</a></li><li>Desmos 计算器：<a href="https://www.desmos.com/calculator" rel="noopener noreferrer">https://www.desmos.com/calculator</a></li><li>Wolfram|Alpha：<a href="https://www.wolframalpha.com/" rel="noopener noreferrer">https://www.wolframalpha.com/</a></li><li>Google Calendar：<a href="https://calendar.google.com/" rel="noopener noreferrer">https://calendar.google.com/</a></li><li>Google Docs：<a href="https://workspace.google.com/products/docs/" rel="noopener noreferrer">https://workspace.google.com/products/docs/</a></li><li>Microsoft 365 网页版：<a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>LibreOffice：<a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Zotero：<a href="https://www.zotero.org/" rel="noopener noreferrer">https://www.zotero.org/</a></li><li>Google Scholar：<a href="https://scholar.google.com/" rel="noopener noreferrer">https://scholar.google.com/</a></li><li>Overleaf：<a href="https://www.overleaf.com/" rel="noopener noreferrer">https://www.overleaf.com/</a></li></ul>
+<h2 id="">信息来源</h2>
+<p>本易读版指南只使用完整指南中的事实。</p>
+<p>它遵循 <strong>Inclusion Europe</strong> 的易读规则。</p>
+<p>这些规则叫作"Information for all"（人人可读的信息）。</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>可自由分享（CC0）。由人工智能（Claude）按照 Mick Paja 的指示创作。一般信息，不是专业建议。这是以下指南的易读版：学生免费工具：时间规划、教材、图书馆和学习应用</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Tools for Students: Planning, Textbooks, Libraries and Study Apps English version: free-help/guides/easy-read-free-tools-for-students.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-tools-for-students.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toleo Rahisi Kusoma: Jifunze Kutumia Kompyuta na Simu Janja Bure</title>
+<meta name="description" content="Tafuta huduma rasmi katika nchi yako.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-sw.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Toleo Rahisi Kusoma: Jifunze Kutumia Kompyuta na Simu Janja Bure">
+<meta property="og:description" content="Tafuta huduma rasmi katika nchi yako.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-sw.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Toleo Rahisi Kusoma: Jifunze Kutumia Kompyuta na Simu Janja Bure">
+<meta name="twitter:description" content="Tafuta huduma rasmi katika nchi yako.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="toleo-rahisi-kusoma-jifunze-kutumia-kompyuta-na-simu-janja-b">Toleo Rahisi Kusoma: Jifunze Kutumia Kompyuta na Simu Janja Bure</h1>
+<p><strong>Kumbuka:</strong> huduma za Marekani, Uingereza, Kanada, Australia na nchi nyingine katika mwongozo huu ni mifano.</p>
+<p>Tafuta huduma rasmi katika nchi yako.</p>
+<h2 id="mwongozo-huu-ni-wa-nini">Mwongozo huu ni wa nini</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Alama ya taarifa" width="48" height="48"></p>
+<p>Hujachelewa kamwe kujifunza.</p>
+<p>Huhitaji kuwa "hodari wa teknolojia".</p>
+<p>Unahitaji tu <strong>uvumilivu</strong> na masomo machache ya bure.</p>
+<p>Mwongozo huu ni kwa:</p>
+<ul><li>watu wanaoanza tu</li><li>wazee</li><li>yeyote anayewasaidia</li></ul>
+<h2 id="utakachoweza-kufanya">Utakachoweza kufanya</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Orodha ya kukagua" width="48" height="48"></p>
+<p>Jizoeze kidogo kidogo, kwa wiki chache.</p>
+<p>Baada ya hapo, watu wengi wanaweza:</p>
+<ul><li>Kutuma barua pepe na jumbe.</li><li>Kupiga <strong>simu za video</strong>.</li><li>Kutafuta kwenye intaneti na kusoma habari.</li><li>Kujaza fomu za mtandaoni.</li><li>Kwa mfano: kwa <strong>mafao</strong>, miadi na maombi ya kazi.</li><li>Kutumia <strong>benki mtandaoni</strong> na kununua mtandaoni kwa usalama.</li><li>Kutambua <strong>utapeli</strong>.</li><li>Kulinda <strong>akaunti</strong> zao.</li></ul>
+<h2 id="hatua-ya-1-anza-na-masomo-ya-bure-mtandaoni">Hatua ya 1: Anza na masomo ya bure mtandaoni</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Kompyuta" width="48" height="48"></p>
+<p>Tovuti hizi ni za bure.</p>
+<p>Zimetengenezwa kwa watu wanaoanza tu.</p>
+<ul><li><strong>LearnFree</strong></li><li>Jina lake la zamani lilikuwa GCFGlobal au GCF LearnFree.</li><li>Masomo ya bure yenye picha na video.</li><li>Unajifunza kwa kasi yako mwenyewe.</li><li>Mahali pazuri pa kuanzia:</li><li>Computers 101.</li><li>Sehemu za kompyuta.</li><li>Kutumia <strong>kipanya</strong> (mouse).</li><li>Computer Basics (misingi ya kompyuta).</li><li>Android Basics. Hii ni kwa simu za <strong>Android</strong>.</li><li>Internet Safety (usalama mtandaoni).</li><li>Pia kuna Windows Basics, somo la kuandika kwa kibodi, Word na Excel.</li><li><strong>DigitalLearn.org</strong></li><li>Kozi za bure.</li><li>Unajifunza kwa kasi yako mwenyewe.</li><li>Zinajenga ujuzi wako na <strong>kujiamini</strong> mtandaoni.</li><li><strong>Learn My Way (Uingereza)</strong></li><li>Masomo ya bure mtandaoni kwa watu wanaoanza tu.</li><li>Yanajumuisha jinsi ya kutumia intaneti.</li><li><strong>Digital Unite</strong></li><li>Miongozo ya bure kuhusu teknolojia.</li><li>Kozi fupi za bure, kama "Stay Safe Online".</li><li><strong>Applied Digital Skills (Google)</strong></li><li>Masomo ya video ya bure kuhusu ujuzi muhimu wa kompyuta.</li><li>Kwa mfano: nyaraka na kutafuta kazi.</li></ul>
+<p><strong>Dokezo:</strong></p>
+<p>Fanya somo 1 fupi kwa siku.</p>
+<p>Lifanye kwa dakika 15 hadi 20.</p>
+<p>Zoeza ulichojifunza mara moja.</p>
+<h2 id="hatua-ya-2-pata-msaada-wa-bure-kutoka-kwa-mtu-halisi">Hatua ya 2: Pata msaada wa bure kutoka kwa mtu halisi</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="Marafiki wawili" width="48" height="48"></p>
+<p>Watu wengi hujifunza haraka zaidi wakiwa na mtu kando yao.</p>
+<ul><li><strong>Maktaba za umma:</strong></li><li>Nyingi huendesha madarasa ya bure ya kompyuta.</li><li>Au huendesha vipindi vya msaada vya bure.</li><li>Kuna msaidizi 1 kwa mwanafunzi 1.</li><li>Uliza mezani.</li><li><strong>Uingereza, wazee:</strong></li><li><strong>Age UK</strong> ina miongozo ya bure mtandaoni.</li><li>Miongozo hiyo inahusu barua pepe, WhatsApp, simu za video na benki mtandaoni.</li><li>Matawi mengi ya Age UK hutoa msaada wa kompyuta.</li><li>Age UK Advice Line (simu ya ushauri): <strong>0800 678 1602</strong>.</li><li>Ni bure.</li><li>Iko wazi 8am hadi 7pm (saa 2 asubuhi hadi saa 1 usiku) kila siku.</li><li><strong>Uingereza, kila mtu:</strong></li><li><strong>Good Things Foundation</strong> ina ramani inayoitwa "Find support near you".</li><li>Inaonyesha <strong>vituo vya jamii</strong> vya eneo lako.</li><li>Vinasaidia kwa ujuzi wa kompyuta.</li><li><strong>Marekani, umri wa miaka 60 au zaidi:</strong></li><li><strong>Senior Planet from AARP</strong> ina madarasa ya bure ya teknolojia mubashara.</li><li>Ni mtandaoni, kwa video au kwa simu.</li><li>Baadhi ni ana kwa ana.</li><li>Simu: <strong>888-713-3495</strong>.</li><li><strong>Marekani, kila mtu:</strong></li><li><strong>EveryoneOn</strong> inakusaidia kupata madarasa ya ujuzi wa kompyuta.</li><li>Unatafuta kwa <strong>ZIP code</strong>.</li><li><strong>Popote:</strong></li><li>Uliza kwenye vituo vya jamii.</li><li>Uliza kwenye vyuo vya <strong>elimu ya watu wazima</strong>.</li><li>Uliza kwenye <strong>nyumba za ibada</strong>.</li><li>Uliza kwenye ofisi za kazi.</li><li>Tafuta "[mji wako] darasa la bure la kompyuta".</li><li><strong>Familia na marafiki:</strong></li><li>Muombe ndugu kijana akae nawe.</li><li>Fanyeni hivi saa 1 kwa wiki.</li><li>Muombe akuache ubonyeze vitufe wewe mwenyewe.</li></ul>
+<h2 id="hatua-ya-3-zoeza-misingi-kwa-mpangilio-huu">Hatua ya 3: Zoeza misingi kwa mpangilio huu</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Orodha ya kukagua" width="48" height="48"></p>
+<p>Nenda polepole.</p>
+<p>Weka alama kwenye kila kimoja unapoweza kukifanya peke yako.</p>
+<p><strong>Kompyuta</strong></p>
+<ul><li>☐ Kuiwasha na kuizima kwa usalama.</li><li>☐ Kutumia kipanya au <strong>touchpad</strong>.</li><li>Kubofya, kubofya mara mbili na <strong>kusogeza</strong> juu na chini.</li><li>☐ Kuandika sentensi fupi na kurekebisha kosa.</li><li>☐ Kufungua <strong>kivinjari</strong> na kutafuta kitu.</li><li>☐ Kufungua akaunti ya barua pepe ya bure na kutuma barua pepe.</li><li>☐ <strong>Kuambatisha</strong> picha au nyaraka kwenye barua pepe.</li><li>☐ Kuhifadhi faili na kuipata tena.</li></ul>
+<p><strong>Simu janja</strong></p>
+<ul><li>☐ Kufungua simu.</li><li>☐ Kufanya maandishi yawe makubwa.</li><li>Angalia kwenye Settings, Display au Accessibility.</li><li>☐ Kupiga na kupokea simu.</li><li>☐ Kuongeza namba ya mtu.</li><li>☐ Kutuma ujumbe mfupi na picha.</li><li>☐ Kuunganisha na <strong>Wi-Fi</strong>.</li><li>☐ Kuweka <strong>programu</strong> ya bure kwenye simu.</li><li>Ipate kutoka duka rasmi la programu.</li><li>☐ Kupiga simu ya video.</li><li>☐ <strong>Kusasisha</strong> simu inapoomba.</li></ul>
+<h2 id="hatua-ya-4-fanya-teknolojia-iwe-rahisi-kutumia">Hatua ya 4: Fanya teknolojia iwe rahisi kutumia</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Simu ya mkononi" width="48" height="48"></p>
+<ul><li>Kuza maandishi na <strong>aikoni</strong> kwenye Settings.</li><li>Je, kuandika ni kugumu?</li><li>Basi washa <strong>kuandika kwa sauti</strong>.</li><li>Hiki ni <strong>kipaza sauti</strong> kwenye kibodi.</li><li>Je, vidole vyako havigusi kwa usahihi kwenye <strong>skrini ya kugusa</strong>?</li><li>Basi tumia <strong>kalamu ya skrini</strong> (stylus).</li><li>Je, macho yako hayaoni vizuri?</li><li>Basi washa <strong>kisoma skrini</strong> au <strong>kikuza</strong>.</li><li>Andika hatua kwenye karatasi kwa maneno yako mwenyewe.</li></ul>
+<h2 id="hatua-ya-5-kuwa-salama-tangu-siku-ya-1">Hatua ya 5: Kuwa salama tangu siku ya 1</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="Ngao" width="48" height="48"></p>
+<ul><li><strong>Kamwe usishiriki nywila au misimbo inayotumwa kwa ujumbe mfupi.</strong></li><li>Hata kwa mtu anayesema anatoka benki yako.</li><li>Benki haziombi hizi.</li><li><strong>Usiamini jumbe za haraka mara moja.</strong></li><li>Kwa mfano: "Akaunti yako imefungwa".</li><li>Au "Umeshinda zawadi".</li><li>Au "Lipa sasa".</li><li>Zifunge.</li><li>Wasiliana na kampuni kwa kutumia namba unayoiamini.</li><li><strong>Tumia nywila tofauti</strong> kwa barua pepe na benki.</li><li>Je, inakusaidia?</li><li>Basi ziandike kwenye daftari unalolitunza nyumbani.</li><li><strong>Washa uthibitishaji wa hatua mbili</strong> kwa barua pepe yako.</li><li><strong>Sakinisha masasisho.</strong></li><li>Yanarekebisha matatizo ya usalama.</li></ul>
+<p>Tazama mwongozo wetu kuhusu usalama mtandaoni kwa ndugu wazee kwa maelezo zaidi.</p>
+<h2 id="mahali-pa-kujizoeza-ikiwa-huna-kompyuta">Mahali pa kujizoeza ikiwa huna kompyuta</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="Mahali kwenye ramani" width="48" height="48"></p>
+<ul><li>Maktaba za umma zina kompyuta na Wi-Fi ya bure.</li><li>Vituo vya jamii.</li><li>Vituo vya elimu ya watu wazima.</li><li>Baadhi ya <strong>mashirika ya hisani</strong> hutoa vifaa vya bure au <strong>vilivyokarabatiwa</strong>.</li><li>Tazama mwongozo wetu kuhusu kubaki na simu na intaneti.</li></ul>
+<h2 id="madokezo-kwa-wanaosaidia">Madokezo kwa wanaosaidia</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Moyo" width="48" height="48"></p>
+<ul><li>Mwache mwanafunzi ashike kipanya au simu.</li><li>Eleza jambo 1 kwa wakati.</li><li>Rudia bila kuonyesha kuchoka.</li><li>Epuka <strong>lugha ya kitaalamu</strong>.</li><li>Sema "kitufe chenye mshale".</li><li>Usiseme "aikoni ya back".</li><li>Sherehekea mafanikio madogo.</li></ul>
+<h2 id="orodha-ya-kukagua">Orodha ya kukagua</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Orodha ya kukagua" width="48" height="48"></p>
+<ul><li>☐ Nilichagua kozi 1 ya bure: LearnFree, DigitalLearn au Learn My Way.</li><li>☐ Nilipata darasa la eneo langu au msaidizi.</li><li>☐ Niliweka muda wa kujizoeza kwa dakika 15 kila siku.</li><li>☐ Nilikuza maandishi kwenye simu au kompyuta yangu.</li><li>☐ Nilifungua akaunti ya barua pepe.</li><li>☐ Nilijifunza kanuni za usalama.</li></ul>
+<h2 id="maneno-magumu">Maneno magumu</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Kitabu" width="48" height="48"></p>
+<ul><li><strong>Uvumilivu:</strong> kuwa mtulivu jambo linapochukua muda.</li><li><strong>Simu ya video:</strong> simu ambayo mnaweza kuonana.</li><li><strong>Mafao:</strong> pesa au msaada unaoweza kuomba.</li><li><strong>Benki mtandaoni:</strong> kutumia benki yako kwenye intaneti.</li><li><strong>Utapeli:</strong> hila ya kuchukua pesa yako au taarifa zako.</li><li><strong>Akaunti:</strong> nafasi yako mwenyewe kwenye tovuti au programu. Unaingia ndani yake.</li><li><strong>Kipanya:</strong> kifaa kidogo unachosogeza ili kuonyesha kwenye skrini.</li><li><strong>Android:</strong> aina ya mfumo wa simu.</li><li><strong>Kujiamini:</strong> kuwa na uhakika kwamba unaweza kufanya jambo.</li><li><strong>Kituo cha jamii:</strong> mahali pa karibu ambapo watu wanaweza kupata msaada.</li><li><strong>ZIP code:</strong> namba ya posta ya Marekani.</li><li><strong>Elimu ya watu wazima:</strong> madarasa kwa watu wazima.</li><li><strong>Nyumba ya ibada:</strong> kanisa, msikiti, hekalu au jengo lingine la dini.</li><li><strong>Touchpad:</strong> sehemu bapa kwenye kompyuta ndogo inayosogeza kiashiria.</li><li><strong>Kusogeza:</strong> kwenda juu au chini kwenye skrini.</li><li><strong>Kivinjari:</strong> programu unayotumia kuangalia tovuti.</li><li><strong>Kuambatisha:</strong> kuongeza faili kwenye barua pepe.</li><li><strong>Wi-Fi:</strong> intaneti bila waya.</li><li><strong>Programu (app):</strong> programu kwenye simu au tableti.</li><li><strong>Kusasisha:</strong> kuweka toleo jipya zaidi.</li><li><strong>Aikoni:</strong> picha ndogo kwenye skrini.</li><li><strong>Kuandika kwa sauti:</strong> unaongea na simu inaandika.</li><li><strong>Kipaza sauti:</strong> sehemu inayopokea sauti yako.</li><li><strong>Skrini ya kugusa:</strong> skrini unayoigusa ili kuitumia.</li><li><strong>Kalamu ya skrini:</strong> kalamu ya skrini ya kugusa.</li><li><strong>Kisoma skrini:</strong> kifaa kinasoma skrini kwa sauti.</li><li><strong>Kikuza:</strong> kufanya vitu kwenye skrini viwe vikubwa zaidi.</li><li><strong>Uthibitishaji wa hatua mbili:</strong> ukaguzi wa ziada unapoingia.</li><li><strong>Shirika la hisani:</strong> kikundi kinachosaidia watu.</li><li><strong>Kilichokarabatiwa:</strong> kilichotumika, kisha kikarekebishwa.</li><li><strong>Lugha ya kitaalamu:</strong> maneno magumu ambayo wataalamu tu wanatumia.</li></ul>
+<h2 id="viungo">Viungo</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Kompyuta" width="48" height="48"></p>
+<ul><li>LearnFree (zamani GCFGlobal): <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li>LearnFree, Computers 101: <a href="https://www.learnfree.org/explore/computers-101" rel="noopener noreferrer">https://www.learnfree.org/explore/computers-101</a></li><li>LearnFree, Computer Basics: <a href="https://www.learnfree.org/series/computer-basics" rel="noopener noreferrer">https://www.learnfree.org/series/computer-basics</a></li><li>LearnFree, Android Basics: <a href="https://www.learnfree.org/series/android-basics" rel="noopener noreferrer">https://www.learnfree.org/series/android-basics</a></li><li>LearnFree, Internet Safety: <a href="https://www.learnfree.org/series/internet-safety" rel="noopener noreferrer">https://www.learnfree.org/series/internet-safety</a></li><li>DigitalLearn.org: <a href="https://www.digitallearn.org/" rel="noopener noreferrer">https://www.digitallearn.org/</a></li><li>Learn My Way (Uingereza): <a href="https://www.learnmyway.com/" rel="noopener noreferrer">https://www.learnmyway.com/</a></li><li>Digital Unite, Free technology guides: <a href="https://www.digitalunite.com/technology-guides" rel="noopener noreferrer">https://www.digitalunite.com/technology-guides</a></li><li>Applied Digital Skills (Google): <a href="https://applieddigitalskills.withgoogle.com/" rel="noopener noreferrer">https://applieddigitalskills.withgoogle.com/</a></li><li>Age UK, Technology and internet: <a href="https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/</a></li><li>Good Things Foundation, Find support near you: <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>Senior Planet from AARP (Marekani): <a href="https://seniorplanet.org/" rel="noopener noreferrer">https://seniorplanet.org/</a></li><li>EveryoneOn (Marekani): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li></ul>
+<h2 id="habari-hii-inatoka-wapi">Habari hii inatoka wapi</h2>
+<p>Mwongozo huu wa Rahisi Kusoma unatumia tu ukweli kutoka kwa mwongozo kamili.</p>
+<p>Unafuata sheria za Rahisi Kusoma za <strong>Inclusion Europe</strong>.</p>
+<p>Sheria zao zinaitwa "Information for all" (Habari kwa wote).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Ni bure kushiriki (CC0). Imeundwa na AI (Claude) kwa maelekezo ya Mick Paja. Taarifa za jumla, si ushauri wa kitaalamu. Hili ni toleo rahisi kusoma la: Kujifunza Kutumia Kompyuta na Simu Janja Bure</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Learning to Use a Computer and Smartphone for Free English version: free-help/guides/easy-read-learn-computer-and-smartphone-free.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-learn-computer-and-smartphone-free.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

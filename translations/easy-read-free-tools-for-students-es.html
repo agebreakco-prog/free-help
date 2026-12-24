@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectura Fácil: Herramientas gratuitas para estudiantes</title>
+<meta name="description" content="Busque el servicio oficial de su país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Lectura Fácil: Herramientas gratuitas para estudiantes">
+<meta property="og:description" content="Busque el servicio oficial de su país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lectura Fácil: Herramientas gratuitas para estudiantes">
+<meta name="twitter:description" content="Busque el servicio oficial de su país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-tools-for-students.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-tools-for-students-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-tools-for-students.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="lectura-f-cil-herramientas-gratuitas-para-estudiantes">Lectura Fácil: Herramientas gratuitas para estudiantes</h1>
+<p><strong>Nota:</strong> los servicios de EE. UU., Reino Unido, Canadá, Australia y otros países en esta guía son ejemplos.</p>
+<p>Busque el servicio oficial de su país.</p>
+<h2 id="para-qu-sirve-esta-gu-a">Para qué sirve esta guía</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un cartel de información" width="48" height="48"></p>
+<p>Ser estudiante cuesta mucho dinero.</p>
+<p>Los <strong>libros de texto</strong>, por sí solos, pueden costar mucho.</p>
+<p>Pero hay una buena noticia.</p>
+<p>Muchas herramientas de estudio muy buenas son totalmente gratis y <strong>legales</strong>.</p>
+<p>Esta guía muestra herramientas gratuitas en las que puede confiar.</p>
+<p>Le ayudan a:</p>
+<ul><li>planificar su tiempo</li><li>conseguir libros de texto</li><li>tomar libros prestados</li><li>estudiar</li><li>escribir</li></ul>
+<h2 id="1-planifique-su-tiempo-gratis">1. Planifique su tiempo gratis</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="Un calendario" width="48" height="48"></p>
+<p>Un plan sencillo es bueno.</p>
+<p>Es mejor que un plan perfecto que nunca usa.</p>
+<p><strong>Herramientas</strong></p>
+<ul><li><strong>Google Calendar</strong>.</li><li>Es gratis con una <strong>cuenta</strong> de Google.</li><li>O el calendario que ya tiene en su teléfono.</li><li>Una agenda de papel.</li><li>O un planificador semanal gratuito que puede imprimir.</li><li>Una <strong>app</strong> de notas con una lista de tareas.</li></ul>
+<p><strong>Cómo planificar su semana</strong></p>
+<ul><li>☐ Escriba cada <strong>fecha de entrega</strong> y cada fecha de examen en su calendario.</li><li>Hágalo en cuanto la reciba.</li><li>☐ Añada un <strong>recordatorio</strong> antes de cada fecha de entrega.</li><li>1 recordatorio 1 semana antes.</li><li>1 recordatorio 2 días antes.</li><li>☐ Ponga horas fijas para estudiar, como si fueran citas.</li><li>Por ejemplo: lunes/miércoles/viernes 18:00-19:30.</li><li>☐ Divida las tareas grandes en pasos pequeños.</li><li>Por ejemplo, "Redacción" se convierte en:</li><li>"buscar 5 fuentes"</li><li>"hacer un esquema"</li><li>"escribir la introducción"</li><li>☐ Cada noche, elija las 3 tareas más importantes para el día siguiente.</li><li>☐ Deje tiempo libre.</li><li>Descansar hace que el estudio funcione mejor.</li></ul>
+<p><strong>El método Pomodoro:</strong></p>
+<ol><li>Estudie durante 25 minutos.</li><li>Después haga una pausa de 5 minutos.</li><li>Después de 4 rondas, haga una pausa más larga.</li></ol>
+<p>Sirve cualquier <strong>temporizador</strong> del teléfono.</p>
+<h2 id="2-libros-de-texto-gratis">2. Libros de texto gratis</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un libro" width="48" height="48"></p>
+<p>Estos son legales.</p>
+<p>Mírelos antes de comprar un libro de texto.</p>
+<ul><li><strong>OpenStax</strong> (openstax.org)</li><li>Libros de texto gratis de la Universidad Rice.</li><li>Es un proyecto <strong>sin ánimo de lucro</strong>.</li><li>Los libros están <strong>revisados por expertos</strong> y tienen <strong>licencia abierta</strong>.</li><li>Hay temas como matemáticas, ciencias, ciencias sociales, empresa y más.</li><li>Léalos en internet o descargue un <strong>PDF</strong> gratis.</li><li>También hay copias impresas a bajo precio.</li><li><strong>Open Textbook Library</strong></li><li>De la Universidad de Minnesota / Open Education Network.</li><li>Más de 1.900 libros de texto abiertos.</li><li>Puede descargarlos, usarlos y compartirlos gratis.</li><li><strong>Project Gutenberg</strong></li><li>Unos 80.000 <strong>libros electrónicos</strong> gratis.</li><li>La mayoría son clásicos antiguos.</li><li>Sus <strong>derechos de autor</strong> ya terminaron.</li><li>Muy buenos para cursos de <strong>literatura</strong>.</li><li><strong>Open Library</strong></li><li>La dirige la organización sin ánimo de lucro Internet Archive.</li><li>Tome prestados gratis millones de libros digitales en internet.</li></ul>
+<p><strong>Consejos</strong></p>
+<ul><li>Pregunte a su profesor por una <strong>edición</strong> anterior o por un libro de texto abierto.</li><li>¿Se puede usar?</li><li>Muchas veces sí.</li><li>Mire en la biblioteca de su escuela o universidad antes de comprar.</li><li>Muchas bibliotecas tienen los libros de los cursos.</li><li>Evite las <strong>webs piratas</strong>.</li><li>Pueden traer <strong>malware</strong>.</li><li>Usarlas puede ir contra la ley.</li></ul>
+<h2 id="3-su-carn-de-biblioteca-es-un-superpoder">3. Su carné de biblioteca es un superpoder</h2>
+<p><img class="er-icon" src="../easy-read-icons/id-card.svg" alt="Un carné de identidad" width="48" height="48"></p>
+<p>Un carné de biblioteca pública es gratis.</p>
+<p>Le puede dar acceso a miles de libros electrónicos y <strong>audiolibros</strong>.</p>
+<ul><li><strong>Libby</strong> (de OverDrive)</li><li>Tome prestados libros electrónicos y audiolibros de su biblioteca pública.</li><li>La app es gratis.</li><li>No hay <strong>suscripción</strong>.</li><li>No hay <strong>multas por retraso</strong>.</li><li>Solo necesita un carné de biblioteca.</li><li>Algunas bibliotecas le dejan sacar el carné dentro de la app.</li><li><strong>Hoopla</strong></li><li>Puede usarlo solo si su biblioteca lo ofrece.</li><li><strong>Vea o escuche en línea</strong> o descargue gratis con su carné de biblioteca.</li><li>Libros electrónicos, audiolibros, cómics, películas y música.</li><li><strong>WorldCat</strong> (search.worldcat.org)</li><li>Busque en los <strong>catálogos</strong> de bibliotecas.</li><li>Descubra qué bibliotecas cerca de usted tienen un libro.</li></ul>
+<p>Las bibliotecas también ofrecen muchas veces:</p>
+<ul><li><strong>wifi</strong> gratis</li><li>ordenadores</li><li>impresión</li><li>A veces esto cuesta un poco.</li><li>lugares tranquilos para estudiar</li><li>ayuda de los <strong>bibliotecarios</strong></li></ul>
+<p>Los bibliotecarios son expertos en encontrar <strong>fuentes</strong>.</p>
+<p>Pregúnteles.</p>
+<h2 id="4-herramientas-para-estudiar-y-repasar">4. Herramientas para estudiar y repasar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordenador" width="48" height="48"></p>
+<p><strong>Repasar</strong> significa estudiar otra vez antes de un examen.</p>
+<ul><li><strong>Anki</strong></li><li>Una app de <strong>tarjetas de memoria</strong>.</li><li>Usa la <strong>repetición espaciada</strong>.</li><li>Le muestra más a menudo las tarjetas difíciles.</li><li>La versión para ordenador es gratis.</li><li>AnkiDroid para Android es gratis.</li><li><strong>Sincronizar</strong> con AnkiWeb es gratis.</li><li>La app oficial para iPhone se llama AnkiMobile. Hay que pagarla.</li><li><strong>Khan Academy</strong></li><li>Ejercicios de práctica y explicaciones gratis.</li><li>Es especialmente buena para matemáticas y ciencias.</li><li><strong>Desmos</strong></li><li>Una <strong>calculadora gráfica</strong> gratis en internet.</li><li><strong>Wolfram|Alpha</strong></li><li>Responde preguntas de matemáticas y ciencias y muestra resultados.</li><li>Las soluciones paso a paso necesitan un plan de pago.</li></ul>
+<p><strong>Formas de repasar que funcionan</strong></p>
+<ul><li>☐ Hágase preguntas a usted mismo en lugar de volver a leer.</li><li>Cierre el libro.</li><li>Escriba lo que recuerda.</li><li>☐ Reparta su estudio en muchos días.</li><li>Hágalo en lugar de <strong>darse un atracón</strong> de estudio la noche anterior.</li><li>☐ Explique el tema en voz alta.</li><li>Hágalo como si se lo enseñara a un amigo.</li><li>☐ Haga <strong>exámenes de años anteriores</strong> con un tiempo límite.</li></ul>
+<h2 id="5-herramientas-para-escribir-y-buscar-informaci-n">5. Herramientas para escribir y buscar información</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="Un documento de papel" width="48" height="48"></p>
+<ul><li><strong>Google Docs</strong> o <strong>Microsoft 365 para la web</strong></li><li><strong>Procesador de textos</strong> gratis en internet.</li><li>Necesita una cuenta gratuita.</li><li><strong>LibreOffice</strong></li><li>Un grupo gratuito de programas de oficina.</li><li>Usted lo instala en su ordenador.</li><li>Funciona <strong>sin conexión</strong>.</li><li><strong>Zotero</strong></li><li>Una herramienta gratuita para reunir y ordenar sus fuentes.</li><li>Le ayuda a <strong>citarlas</strong>.</li><li>Hace <strong>listas de referencias</strong> en estilos como APA y Harvard.</li><li>Funciona en Windows, Mac, Linux, iOS y Android.</li><li><strong>Google Scholar</strong></li><li>Busque <strong>artículos académicos</strong> y libros.</li><li><strong>Overleaf</strong></li><li>Un <strong>editor</strong> gratuito en internet para <strong>LaTeX</strong>.</li><li>Muchas personas lo usan para escribir sobre matemáticas y ciencias.</li></ul>
+<p><strong>Sobre las herramientas de IA:</strong></p>
+<p>Muchas escuelas tienen normas sobre el uso de la IA.</p>
+<p>Mire las normas de su curso antes de usar la IA para cualquier <strong>tarea</strong>.</p>
+<p>Usarla para que le explique un tema muchas veces está permitido.</p>
+<p>Entregar como propio un trabajo escrito por la IA normalmente no está permitido.</p>
+<h2 id="6-lista-de-comprobaci-n-para-ahorrar-dinero">6. Lista de comprobación para ahorrar dinero</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Una lista de comprobación" width="48" height="48"></p>
+<ul><li>☐ Busco un libro de texto abierto antes de comprar.</li><li>☐ Saco un carné de biblioteca pública.</li><li>☐ Instalo Libby.</li><li>☐ Pregunto en mi escuela por <strong>software</strong> gratis.</li><li>Muchas dan a los estudiantes Microsoft 365 u otras herramientas gratis.</li><li>☐ Busco descuentos para estudiantes en transporte y planes de teléfono.</li><li>☐ Compro libros usados.</li><li>☐ Vendo mis libros cuando termina el curso.</li><li>☐ Hago una <strong>copia de seguridad</strong> de mis trabajos.</li><li>Use el <strong>almacenamiento en la nube</strong> o una <strong>memoria USB</strong>.</li><li>Así nunca pierdo una redacción.</li></ul>
+<h2 id="palabras-dif-ciles">Palabras difíciles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un libro" width="48" height="48"></p>
+<ul><li><strong>Libro de texto:</strong> un libro que usa para un curso.</li><li><strong>Legal:</strong> permitido por la ley.</li><li><strong>Cuenta:</strong> su propio espacio en una página web o una app. Usted entra en ella.</li><li><strong>App:</strong> un programa en un teléfono o una tableta.</li><li><strong>Fecha de entrega:</strong> el último día en que puede entregar un trabajo.</li><li><strong>Recordatorio:</strong> un mensaje que le avisa de que algo se acerca.</li><li><strong>Temporizador:</strong> un reloj que cuenta hacia atrás.</li><li><strong>Sin ánimo de lucro:</strong> un grupo que no intenta ganar dinero.</li><li><strong>Revisado por expertos:</strong> comprobado por otros expertos.</li><li><strong>Con licencia abierta:</strong> tiene permiso para usarlo y compartirlo.</li><li><strong>PDF:</strong> un tipo de archivo de ordenador.</li><li><strong>Libro electrónico:</strong> un libro que lee en una pantalla.</li><li><strong>Derechos de autor:</strong> el derecho a decidir quién copia un libro.</li><li><strong>Literatura:</strong> libros, poemas y obras de teatro.</li><li><strong>Edición:</strong> una versión de un libro.</li><li><strong>Web pirata:</strong> una página web que comparte libros o películas sin permiso.</li><li><strong>Malware:</strong> software malo que puede dañar su dispositivo.</li><li><strong>Audiolibro:</strong> un libro que se escucha.</li><li><strong>Suscripción:</strong> pagar una y otra vez para usar algo.</li><li><strong>Multa por retraso:</strong> dinero que paga si devuelve algo tarde.</li><li><strong>Ver o escuchar en línea:</strong> ver o escuchar por internet.</li><li><strong>Catálogo:</strong> una lista de todos los libros que tiene una biblioteca.</li><li><strong>Wifi:</strong> internet sin cable.</li><li><strong>Bibliotecario:</strong> una persona que trabaja en una biblioteca.</li><li><strong>Fuente:</strong> de dónde viene la información.</li><li><strong>Repasar:</strong> estudiar otra vez antes de un examen.</li><li><strong>Tarjeta de memoria:</strong> una tarjeta con una pregunta en 1 lado. La respuesta está en el otro.</li><li><strong>Repetición espaciada:</strong> volver a mirar las cosas después de pausas cada vez más largas.</li><li><strong>Sincronizar:</strong> tener las mismas tarjetas en todos sus dispositivos.</li><li><strong>Calculadora gráfica:</strong> una calculadora que dibuja gráficos.</li><li><strong>Darse un atracón de estudio:</strong> estudiar mucho en muy poco tiempo.</li><li><strong>Exámenes de años anteriores:</strong> exámenes antiguos.</li><li><strong>Procesador de textos:</strong> escribir documentos en un ordenador.</li><li><strong>Sin conexión:</strong> sin internet.</li><li><strong>Citar:</strong> decir de dónde viene su información.</li><li><strong>Lista de referencias:</strong> una lista de sus fuentes.</li><li><strong>Artículo académico:</strong> un texto escrito por investigadores.</li><li><strong>Editor:</strong> un programa para escribir y cambiar textos.</li><li><strong>LaTeX:</strong> una forma de escribir documentos, muchas veces con matemáticas.</li><li><strong>Tarea:</strong> un trabajo que tiene que hacer para su curso.</li><li><strong>Software:</strong> programas de ordenador.</li><li><strong>Copia de seguridad:</strong> una copia extra.</li><li><strong>Almacenamiento en la nube:</strong> guardar archivos en internet.</li><li><strong>Memoria USB:</strong> una cosa pequeña que conecta para guardar archivos.</li></ul>
+<h2 id="enlaces">Enlaces</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordenador" width="48" height="48"></p>
+<ul><li>OpenStax: <a href="https://openstax.org/" rel="noopener noreferrer">https://openstax.org/</a></li><li>Temas de OpenStax: <a href="https://openstax.org/subjects" rel="noopener noreferrer">https://openstax.org/subjects</a></li><li>Open Textbook Library: <a href="https://open.umn.edu/opentextbooks" rel="noopener noreferrer">https://open.umn.edu/opentextbooks</a></li><li>Project Gutenberg: <a href="https://www.gutenberg.org/" rel="noopener noreferrer">https://www.gutenberg.org/</a></li><li>Open Library: <a href="https://openlibrary.org/" rel="noopener noreferrer">https://openlibrary.org/</a></li><li>Libby (OverDrive): <a href="https://www.overdrive.com/apps/libby" rel="noopener noreferrer">https://www.overdrive.com/apps/libby</a></li><li>App web de Libby: <a href="https://libbyapp.com/" rel="noopener noreferrer">https://libbyapp.com/</a></li><li>Hoopla: <a href="https://www.hoopladigital.com/" rel="noopener noreferrer">https://www.hoopladigital.com/</a></li><li>WorldCat: <a href="https://search.worldcat.org/" rel="noopener noreferrer">https://search.worldcat.org/</a></li><li>Anki: <a href="https://apps.ankiweb.net/" rel="noopener noreferrer">https://apps.ankiweb.net/</a></li><li>Khan Academy: <a href="https://www.khanacademy.org/" rel="noopener noreferrer">https://www.khanacademy.org/</a></li><li>Calculadora Desmos: <a href="https://www.desmos.com/calculator" rel="noopener noreferrer">https://www.desmos.com/calculator</a></li><li>Wolfram|Alpha: <a href="https://www.wolframalpha.com/" rel="noopener noreferrer">https://www.wolframalpha.com/</a></li><li>Google Calendar: <a href="https://calendar.google.com/" rel="noopener noreferrer">https://calendar.google.com/</a></li><li>Google Docs: <a href="https://workspace.google.com/products/docs/" rel="noopener noreferrer">https://workspace.google.com/products/docs/</a></li><li>Microsoft 365 para la web: <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Zotero: <a href="https://www.zotero.org/" rel="noopener noreferrer">https://www.zotero.org/</a></li><li>Google Scholar: <a href="https://scholar.google.com/" rel="noopener noreferrer">https://scholar.google.com/</a></li><li>Overleaf: <a href="https://www.overleaf.com/" rel="noopener noreferrer">https://www.overleaf.com/</a></li></ul>
+<h2 id="de-d-nde-viene-esta-informaci-n">De dónde viene esta información</h2>
+<p>Esta guía en Lectura Fácil usa solo datos de la guía completa.</p>
+<p>Sigue las reglas de Lectura Fácil de <strong>Inclusion Europe</strong>.</p>
+<p>Sus reglas se llaman "Information for all" (Información para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional. Esta es una versión en Lectura Fácil de: Herramientas gratuitas para estudiantes: planificación, libros de texto, bibliotecas y apps de estudio</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Tools for Students: Planning, Textbooks, Libraries and Study Apps English version: free-help/guides/easy-read-free-tools-for-students.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-tools-for-students.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

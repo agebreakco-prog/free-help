@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Écrire un CV avec des trous ou sans expérience</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Écrire un CV avec des trous ou sans expérience">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Écrire un CV avec des trous ou sans expérience">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cv-with-gaps-or-no-experience.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cv-with-gaps-or-no-experience-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cv-with-gaps-or-no-experience.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-crire-un-cv-avec-des-trous-ou-sans-exp-rience">FALC : Écrire un CV avec des trous ou sans expérience</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Un <strong>CV</strong> est une liste de votre travail et de vos compétences.</p>
+<p>Vous l'envoyez quand vous demandez un emploi.</p>
+<p>Un <strong>trou</strong> est une période où vous n'aviez pas d'emploi.</p>
+<p>Un trou dans votre parcours professionnel, c'est normal.</p>
+<p>Ne pas encore avoir d'expérience, c'est normal aussi.</p>
+<p>Beaucoup de gens perdent leur emploi.</p>
+<p>Beaucoup de gens tombent malades ou s'occupent de leur famille.</p>
+<p>Beaucoup de gens changent de pays ou font des études.</p>
+<p>Un bon CV montre ce que vous <strong>savez</strong> faire.</p>
+<p>Il ne montre pas seulement où vous avez été payé.</p>
+<p>Ce guide fonctionne dans la plupart des pays.</p>
+<p>Les règles du CV sont différentes dans chaque pays.</p>
+<p>Lisez « Différences entre pays » plus bas.</p>
+<h2 id="avant-de-commencer">Avant de commencer</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="Une loupe" width="48" height="48"></p>
+<ol><li>Trouvez 2-3 <strong>offres d'emploi</strong> qui vous intéressent. Une offre d'emploi présente un emploi.</li><li>Soulignez les compétences et les mots qui reviennent.</li><li>Faites la liste de tout ce que vous avez fait ces 5 dernières années.</li></ol>
+<ul><li>Emplois.</li><li><strong>Bénévolat</strong>. C'est un travail gratuit pour aider les autres.</li><li>Aide à un proche.</li><li>Formations.</li><li>Loisirs.</li><li>Projets.</li><li>Coups de main à des amis ou à la famille.</li></ul>
+<p>Vous allez faire correspondre votre liste aux offres.</p>
+<h2 id="les-parties-d-un-cv">Les parties d'un CV</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="Un document papier" width="48" height="48"></p>
+<p>Le <strong>National Careers Service</strong> (service d'orientation professionnelle du Royaume-Uni) propose ces parties :</p>
+<ol><li><strong>Coordonnées.</strong></li></ol>
+<ul><li>Votre nom, téléphone, e-mail, ville.</li><li>Votre adresse complète n'est pas nécessaire.</li></ul>
+<ol><li><strong>Courte présentation.</strong></li></ol>
+<ul><li>Elle fait 2-3 lignes.</li><li>Dites qui vous êtes et quel emploi vous voulez.</li></ul>
+<ol><li><strong>Expérience professionnelle.</strong></li></ol>
+<ul><li>Emplois, <strong>stages</strong> et bénévolat.</li><li>Un stage est une période où vous apprenez sur un lieu de travail.</li></ul>
+<ol><li><strong>Formation.</strong></li></ol>
+<ul><li>Écoles, formations, <strong>certificats</strong>.</li></ul>
+<ol><li><strong>Compétences</strong> et <strong>références</strong>.</li></ol>
+<ul><li>Les deux sont facultatives.</li><li>Pour les références, vous pouvez écrire « disponibles sur demande ».</li></ul>
+<p>Gardez votre CV clair et court.</p>
+<p>Le conseil habituel : 2 pages maximum.</p>
+<h2 id="si-vous-n-avez-pas-d-exp-rience-professionnelle">Si vous n'avez pas d'expérience professionnelle</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<p>Mettez <strong>la formation en premier</strong>.</p>
+<p>Mettez-la juste après votre présentation.</p>
+<p>Ensuite, montrez des compétences de la vie de tous les jours.</p>
+<p>Voici des exemples.</p>
+<ul><li>Vous vous êtes occupé de frères et sœurs plus jeunes ou d'un proche malade.</li><li>Cela montre le <strong>sens des responsabilités</strong>, la <strong>fiabilité</strong> et la <strong>patience</strong>.</li><li>Vous avez réparé un vélo, un téléphone ou un ordinateur.</li><li>Cela montre la <strong>résolution de problèmes</strong> et le <strong>sens pratique</strong>.</li><li>Vous avez organisé une fête de famille ou un déplacement d'une équipe sportive.</li><li>Cela montre la <strong>planification</strong> et l'<strong>organisation</strong>.</li><li>Vous avez vendu des objets en ligne.</li><li>Cela montre la <strong>relation client</strong> et la <strong>gestion de l'argent</strong>.</li><li>Vous avez aidé dans une école, une église, une mosquée, un club ou une <strong>banque alimentaire</strong>.</li><li>Cela montre le <strong>travail en équipe</strong> et la <strong>communication</strong>.</li><li>Vous avez terminé une formation gratuite en ligne.</li><li>Cela montre la <strong>motivation personnelle</strong> et <strong>une compétence précise</strong>.</li></ul>
+<p>Mettez le <strong>bénévolat</strong> dans votre expérience professionnelle.</p>
+<p>Écrivez-le comme un emploi payé :</p>
+<ul><li>votre rôle</li><li>le lieu</li><li>les dates</li><li>2-3 <strong>puces</strong> sur ce que vous avez fait</li></ul>
+<h2 id="si-vous-avez-un-trou">Si vous avez un trou</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="Un calendrier" width="48" height="48"></p>
+<p>Le National Careers Service dit ceci :</p>
+<p>Un trou n'est pas un problème en soi.</p>
+<p>On peut vous poser des questions sur ce trou.</p>
+<p>Soyez honnête.</p>
+<p>Soyez prêt à dire ce que vous avez fait.</p>
+<p><strong>Façons de montrer un trou sur votre CV :</strong></p>
+<ul><li>Utilisez des années au lieu des mois.</li><li>Par exemple : « 2022-2024 ».</li><li>C'est courant et honnête.</li><li>Ajoutez 1 ligne pour le trou, comme pour un emploi.</li><li>« 2023-2024 : Aidant à temps plein pour un membre de la famille »</li><li>« 2023 : Pause de carrière - santé (maintenant tout à fait prêt à travailler) »</li><li>« 2022-2023 : Installation dans un nouveau pays ; apprentissage de la langue »</li><li>« 2024 : Recherche d'emploi ; formations gratuites terminées en Excel et en relation client »</li><li>Ajoutez tout ce que vous avez appris pendant ce temps.</li><li>Par exemple : formations, bénévolat, langues.</li></ul>
+<p><strong>Vous n'êtes pas obligé de donner des détails privés.</strong></p>
+<p>Pour des raisons de santé, ceci suffit :</p>
+<ul><li>« raisons de santé, maintenant réglées »</li><li>ou « raisons personnelles »</li></ul>
+<p>Dites seulement ce que vous voulez bien dire.</p>
+<p><strong>Avez-vous été licencié pour motif économique ?</strong></p>
+<p><strong>Licencié pour motif économique</strong> veut dire que votre poste a été supprimé.</p>
+<p>Dites que c'est l'entreprise qui a changé, pas vous.</p>
+<p>Par exemple : « Poste supprimé à la fermeture de l'agence. »</p>
+<p><strong>Avez-vous été licencié pour un autre motif ?</strong></p>
+<p><strong>Licencié</strong> veut dire que votre employeur vous a fait partir.</p>
+<p>Le National Careers Service conseille ceci :</p>
+<p>Parlez-en pendant l'<strong>entretien d'embauche</strong>.</p>
+<p>Ne le mettez pas sur le CV.</p>
+<p>Restez bref :</p>
+<ul><li>ce qui s'est passé</li><li>ce que vous avez appris</li><li>comment vous avez progressé</li></ul>
+<h2 id="crivez-des-puces-fortes">Écrivez des puces fortes</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<p>Commencez chaque ligne par un <strong>verbe d'action</strong>.</p>
+<p>Ajoutez un chiffre si vous pouvez.</p>
+<ul><li>Faible : « Responsable de la caisse. »</li><li>Fort : « J'ai encaissé les paiements en espèces et par carte pour environ 100 clients par jour. »</li></ul>
+<p>De bons verbes d'action :</p>
+<ul><li><em>aider, organiser, servir, construire,</em></li><li><em>réparer, former, vendre, planifier,</em></li><li><em>nettoyer, livrer, résoudre, diriger.</em></li></ul>
+<h2 id="adaptez-chaque-cv-l-emploi">Adaptez chaque CV à l'emploi</h2>
+<p><img class="er-icon" src="../easy-read-icons/briefcase.svg" alt="Un sac de travail" width="48" height="48"></p>
+<ul><li>Reprenez les mots les plus importants de l'offre.</li><li>Seulement s'ils sont vrais pour vous.</li><li>Mettez en premier l'expérience la plus <strong>utile pour le poste</strong>.</li><li>Enlevez ce qui n'a rien à voir avec l'emploi.</li></ul>
+<p>Certains employeurs utilisent un <strong>logiciel</strong> qui lit les candidatures.</p>
+<p>Il cherche les mots de l'offre.</p>
+<p>Utiliser les mêmes mots peut aider.</p>
+<h2 id="crivez-une-courte-lettre-de-motivation">Écrivez une courte lettre de motivation</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="Une lettre" width="48" height="48"></p>
+<p>Une <strong>lettre de motivation</strong> est une courte lettre.</p>
+<p>Vous l'envoyez avec votre CV.</p>
+<p>C'est un bon endroit pour expliquer un trou.</p>
+<p>Utilisez 1 ou 2 phrases positives.</p>
+<p>Par exemple :</p>
+<blockquote><p>« Après deux ans à m'occuper d'un membre de ma famille, je suis prêt à reprendre un travail à temps plein. Pendant ce temps, j'ai gardé mes compétences à jour avec des formations gratuites en ligne en comptabilité. »</p></blockquote>
+<h2 id="diff-rences-entre-pays">Différences entre pays</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="Un globe terrestre" width="48" height="48"></p>
+<p>Les habitudes pour le CV changent d'un pays à l'autre.</p>
+<ul><li><strong>Photo, âge, situation de famille :</strong></li><li>Certains pays les attendent.</li><li>D'autres pays les <strong>déconseillent</strong>.</li><li>Par exemple, on ne les met souvent pas dans ces pays :</li><li>le Royaume-Uni</li><li>les États-Unis</li><li>le Canada</li><li>l'Australie</li><li><strong>Longueur :</strong></li><li>Aux États-Unis, un <strong>resume</strong> (CV américain) fait souvent 1 page.</li><li>Dans beaucoup d'autres endroits, 2 pages, c'est bien.</li><li><strong>Nom :</strong></li><li>« CV » et « resume » veulent dire presque la même chose dans la plupart des endroits.</li><li><strong>Europe :</strong></li><li>L'UE a un outil gratuit appelé <strong>Europass</strong>.</li><li>Il permet de créer un CV dans un format européen standard.</li></ul>
+<p>Comment fait-on là où vous vivez ?</p>
+<p>Renseignez-vous auprès du <strong>service public de l'emploi</strong> de votre pays.</p>
+<p>C'est l'agence pour l'emploi.</p>
+<p>L'Association mondiale des services d'emploi publics (WAPES) peut aider.</p>
+<p>Elle donne la liste de ses services membres par pays.</p>
+<h2 id="outils-gratuits">Outils gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>Créateur de CV Europass (gratuit, UE) : <a href="https://europass.europa.eu/en/create-europass-cv" rel="noopener noreferrer">https://europass.europa.eu/en/create-europass-cv</a></li><li>Guide du CV du National Careers Service (Royaume-Uni, utile partout) : <a href="https://nationalcareers.service.gov.uk/careers-advice/cv-sections" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/careers-advice/cv-sections</a></li><li>Expliquer les trous (Royaume-Uni) : <a href="https://nationalcareers.service.gov.uk/careers-advice/explain-gaps-in-work-history" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/careers-advice/explain-gaps-in-work-history</a></li><li>CareerOneStop, CV (États-Unis) : <a href="https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx" rel="noopener noreferrer">https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx</a></li><li>Cours gratuits pour chercher un emploi (CV, lettres de motivation, entretiens) : <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li><strong>Traitements de texte</strong> gratuits : Google Docs ou LibreOffice.</li><li>Beaucoup de bibliothèques publiques proposent aussi des ordinateurs gratuits et de l'aide pour imprimer.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ Mes coordonnées sont correctes.</li><li>☐ Mon adresse e-mail a l'air professionnelle.</li><li>☐ Ma présentation fait 2-3 lignes.</li><li>☐ Ma présentation dit quel emploi je veux.</li><li>☐ Mes trous ont une explication courte et honnête en 1 ligne. Ou j'utilise seulement les années.</li><li>☐ J'ai mis le bénévolat, l'aide à un proche et les formations.</li><li>☐ Chaque puce commence par un verbe d'action.</li><li>☐ Les mots de l'offre d'emploi sont dans mon CV.</li><li>☐ Il n'y a pas de fautes d'orthographe. Je l'ai lu à voix haute, ou j'ai demandé à un ami.</li><li>☐ Je l'ai enregistré en <strong>PDF</strong> avec un nom de fichier clair.</li><li>Par exemple : « Prenom-Nom-CV.pdf ».</li><li>☐ Il fait 2 pages maximum.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>CV :</strong> une liste de votre travail et de vos compétences.</li><li><strong>Trou :</strong> une période où vous n'aviez pas d'emploi.</li><li><strong>Offre d'emploi :</strong> une annonce qui présente un emploi.</li><li><strong>Bénévolat :</strong> un travail gratuit pour aider les autres.</li><li><strong>Stage :</strong> une période où vous apprenez sur un lieu de travail.</li><li><strong>Certificat :</strong> une preuve que vous avez terminé une formation.</li><li><strong>Référence :</strong> une personne qui parle de votre travail.</li><li><strong>Banque alimentaire :</strong> un lieu qui donne de la nourriture aux personnes dans le besoin.</li><li><strong>Puce :</strong> une ligne courte dans une liste.</li><li><strong>Licencié pour motif économique :</strong> votre poste a été supprimé.</li><li><strong>Licencié :</strong> votre employeur vous a fait partir.</li><li><strong>Entretien d'embauche :</strong> une rencontre où un employeur vous pose des questions.</li><li><strong>Verbe d'action :</strong> un mot pour une chose que vous avez faite, comme « aider ».</li><li><strong>Utile pour le poste :</strong> en lien avec l'emploi.</li><li><strong>Logiciel :</strong> un programme d'ordinateur.</li><li><strong>Lettre de motivation :</strong> une courte lettre envoyée avec votre CV.</li><li><strong>Déconseiller :</strong> conseiller aux gens de ne pas faire quelque chose.</li><li><strong>Resume :</strong> presque la même chose qu'un CV.</li><li><strong>Service public de l'emploi :</strong> l'agence pour l'emploi.</li><li><strong>Traitement de texte :</strong> un programme pour écrire des documents.</li><li><strong>PDF :</strong> un type de fichier d'ordinateur.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>National Careers Service (Royaume-Uni), écrire un CV : <a href="https://nationalcareers.service.gov.uk/careers-advice/cv-sections" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/careers-advice/cv-sections</a></li><li>National Careers Service (Royaume-Uni), expliquer une période sans emploi : <a href="https://nationalcareers.service.gov.uk/careers-advice/explain-gaps-in-work-history" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/careers-advice/explain-gaps-in-work-history</a></li><li>National Careers Service (Royaume-Uni), lettres de motivation : <a href="https://nationalcareers.service.gov.uk/careers-advice/covering-letter" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/careers-advice/covering-letter</a></li><li>Europass (Union européenne) : <a href="https://europass.europa.eu/en/create-europass-cv" rel="noopener noreferrer">https://europass.europa.eu/en/create-europass-cv</a></li><li>CareerOneStop (ministère du Travail des États-Unis) : <a href="https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx" rel="noopener noreferrer">https://www.careeronestop.org/JobSearch/Resumes/resumes.aspx</a></li><li>Association mondiale des services d'emploi publics (WAPES) : <a href="https://wapes.org/" rel="noopener noreferrer">https://wapes.org/</a></li><li>GCFGlobal LearnFree : <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Comment rédiger un CV avec des trous ou sans expérience</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: How to Write a CV With Gaps or No Experience English version: free-help/guides/easy-read-cv-with-gaps-or-no-experience.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-cv-with-gaps-or-no-experience.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

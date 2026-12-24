@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: চিঠি ও ফর্মের জন্য বিনামূল্যের AI ও অফিস টুল</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: চিঠি ও ফর্মের জন্য বিনামূল্যের AI ও অফিস টুল">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: চিঠি ও ফর্মের জন্য বিনামূল্যের AI ও অফিস টুল">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-ai-and-office-tools-for-letters-and-forms.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-ai-and-office-tools-for-letters-and-forms-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-ai-and-office-tools-for-letters-and-forms.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="ai">সহজ ভাষা: চিঠি ও ফর্মের জন্য বিনামূল্যের AI ও অফিস টুল</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, অস্ট্রেলিয়া ও অন্য দেশের সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="একটি তথ্যের চিহ্ন" width="48" height="48"></p>
+<p>অনেকে গুরুত্বপূর্ণ চিঠি ও ফর্মের কাজ পিছিয়ে রাখেন।</p>
+<p>কোন শব্দ ব্যবহার করবেন, তা নিয়ে তারা নিশ্চিত থাকেন না।</p>
+<p>অথবা তাদের কাছে <strong>Microsoft Word</strong> নেই।</p>
+<p>কোনো কিছুর জন্য টাকা দেওয়ার দরকার নেই।</p>
+<p>বিনামূল্যের টুল আপনাকে সাহায্য করতে পারে:</p>
+<ul><li>একটি পরিষ্কার চিঠি লিখতে</li><li>আপনার বানান যাচাই করতে</li><li>একটি গোছানো কপি রাখতে</li></ul>
+<p>এই গাইড বলে কোন বিনামূল্যের টুল ব্যবহার করবেন।</p>
+<p>এটি বলে কীভাবে একটি <strong>AI সহকারীর</strong> কাছে সাহায্য চাইবেন।</p>
+<p>এটি বলে এই কাজের সময় কীভাবে নিরাপদ থাকবেন।</p>
+<h2 id="">বিনামূল্যের অফিস টুল</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="একটি কম্পিউটার" width="48" height="48"></p>
+<p>এগুলোর জন্য টাকা দেওয়ার দরকার নেই।</p>
+<ul><li><strong>Google Docs</strong></li><li>একটি <strong>ওয়েব ব্রাউজারে</strong> বা ফোনের <strong>অ্যাপে</strong> নথি লিখুন।</li><li>একটি বিনামূল্যের Google <strong>অ্যাকাউন্ট</strong> লাগে।</li><li><strong>Microsoft 365 for the web</strong></li><li>বিনামূল্যে অনলাইন Word, Excel ও PowerPoint।</li><li>একটি বিনামূল্যের Microsoft অ্যাকাউন্ট লাগে।</li><li><strong>LibreOffice</strong></li><li>বিনামূল্যের কয়েকটি অফিস প্রোগ্রামের একটি সেট।</li><li>আপনি এটি কম্পিউটারে ইনস্টল করেন।</li><li>একটি Windows, Mac বা Linux কম্পিউটার লাগে।</li></ul>
+<p>এই 3টিই পারে:</p>
+<ul><li>চিঠি লিখতে এবং সেগুলো গোছানো দেখাতে</li><li>বানান যাচাই করতে</li><li>আপনার কাজ <strong>PDF</strong> হিসেবে সেভ করতে</li><li>পাঠানো বা প্রিন্ট করার জন্য এটি সবচেয়ে নিরাপদ ধরনের ফাইল।</li><li>অন্যরা আপনাকে যে Word ফাইল (.docx) পাঠায়, তা খুলতে</li></ul>
+<p><strong>টিপস:</strong></p>
+<p>টাইপ করা কি আপনার জন্য কঠিন?</p>
+<p>Google Docs-এ বিনামূল্যে <strong>ভয়েস টাইপিং</strong> আছে।</p>
+<p>এটি Tools, তারপর Voice typing-এ খুঁজুন।</p>
+<p>এটি Chrome, Edge ও Safari-র সাম্প্রতিক ব্রাউজারে কাজ করে।</p>
+<p>Word for the web-এ একটি <strong>Dictate</strong> বোতাম আছে।</p>
+<h2 id="ai">বিনামূল্যের AI সহকারী</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="দুটি কথার বুদবুদ" width="48" height="48"></p>
+<p>বিনামূল্যের AI চ্যাট টুলের মধ্যে আছে:</p>
+<ul><li>ChatGPT</li><li>Google Gemini</li><li>Microsoft Copilot</li><li>Claude</li></ul>
+<p>আপনি সহজ কথায় একটি অনুরোধ টাইপ করেন।</p>
+<p>এগুলো আপনার জন্য একটি <strong>খসড়া</strong> লিখে দেয়।</p>
+<p><strong>এগুলো যেসব কাজে ভালো:</strong></p>
+<ul><li>আপনার নোটকে একটি ভদ্র, পরিষ্কার চিঠিতে পরিণত করা</li><li>একটি চিঠি ছোট করা বা আরও <strong>আনুষ্ঠানিক</strong> করা</li><li>ফর্ম বা সরকারি চিঠির বিভ্রান্তিকর শব্দ বুঝিয়ে বলা</li><li><strong>ব্যাকরণ</strong> ও <strong>সুর</strong> যাচাই করা</li><li>একটি খসড়া <strong>অনুবাদ</strong> করা, যাতে আপনি বুঝতে পারেন</li><li>অনুবাদগুলো কি গুরুত্বপূর্ণ?</li><li>তাহলে সবসময় এমন কাউকে যাচাই করতে বলুন, যিনি ভাষাটি ভালো জানেন।</li></ul>
+<p><strong>এগুলো যেসব কাজে ভালো নয়:</strong></p>
+<ul><li>আপনি যেখানে থাকেন সেখানকার সঠিক আইন বা নিয়ম জানা</li><li>আপনার <strong>শেষ তারিখ</strong>, <strong>রেফারেন্স নম্বর</strong> বা ব্যক্তিগত তথ্য জানা</li><li>প্রতিবার সঠিক হওয়া</li><li>এগুলো বানিয়ে তথ্য বলতে পারে।</li><li>এই তথ্য নিশ্চিত ও সত্যি বলে মনে হতে পারে।</li></ul>
+<h2 id="ai">AI-এর কাছে কীভাবে একটি চিঠি চাইবেন</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="একটি চিঠি" width="48" height="48"></p>
+<p>AI-কে 5টি বিষয় বলুন:</p>
+<ol><li>চিঠিটি <strong>কাকে</strong> লেখা।</li></ol>
+<ul><li>যেমন: "আমার বাড়িওয়ালা" বা "আমার বিদ্যুৎ/গ্যাস কোম্পানি"।</li></ul>
+<ol><li><strong>কী ঘটেছে।</strong></li></ol>
+<ul><li>কয়েকটি ছোট পয়েন্ট ব্যবহার করুন।</li></ul>
+<ol><li><strong>আপনি কী চান।</strong></li></ol>
+<ul><li>যেমন: <strong>টাকা ফেরত</strong> বা একটি মেরামত।</li><li>অথবা টাকা দেওয়ার জন্য আরও সময়, বা একটি মিটিং।</li></ul>
+<ol><li><strong>সুর।</strong></li></ol>
+<ul><li>যেমন: ভদ্র ও দৃঢ়, বন্ধুসুলভ, আনুষ্ঠানিক।</li></ul>
+<ol><li><strong>দৈর্ঘ্য।</strong></li></ol>
+<ul><li>যেমন: "200 শব্দের কম"।</li></ul>
+<h3 id="">অনুরোধের উদাহরণ</h3>
+<blockquote><p>আমার বাড়িওয়ালাকে একটি ছোট, ভদ্র কিন্তু দৃঢ় চিঠি লিখুন।</p>
+<p>রান্নাঘরের কল তিন সপ্তাহ ধরে লিক করছে।</p>
+<p>আমি 2 মার্চ ফোনে জানিয়েছিলাম, কিন্তু কেউ আসেনি।</p>
+<p>আমি 14 দিনের মধ্যে মেরামতের একটি তারিখ চাই।</p>
+<p>চিঠিটি 200 শব্দের কম রাখুন।</p>
+<p>আমার নাম, ঠিকানা ও তারিখের জন্য ফাঁকা জায়গা রাখুন।</p></blockquote>
+<p>তারপর উত্তরটি মন দিয়ে পড়ুন।</p>
+<p>পরিবর্তন চান।</p>
+<p>যেমন:</p>
+<ul><li>"এটি আরও ছোট করুন।"</li><li>"এটি কম রাগী করুন।"</li><li>"আরও সহজ শব্দ ব্যবহার করুন।"</li></ul>
+<h3 id="">আরও কাজের অনুরোধ</h3>
+<ul><li>"এটিকে আরও শক্ত করতে আমার কোন তথ্য যোগ করা উচিত, তার তালিকা দিন।"</li><li>"আমার ফর্মের এই অনুচ্ছেদটি সহজ ভাষায় বুঝিয়ে বলুন।"</li><li>শুধু ফর্মের নির্দেশনা পেস্ট করুন।</li><li>আপনার ব্যক্তিগত তথ্য পেস্ট করবেন না।</li><li>"এর বদলে এটিকে একটি ছোট ইমেইলে পরিণত করুন।"</li><li>"শুধু বানান ও ব্যাকরণ যাচাই করুন। অর্থ বদলাবেন না।"</li></ul>
+<h2 id="">নিরাপদ ও গোপন থাকুন</h2>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="একটি তালা" width="48" height="48"></p>
+<p>AI চ্যাট কোনো ব্যক্তিগত ডায়েরি নয়।</p>
+<p>Google-এর AI, Gemini নিয়ে Google-এর একটি সাহায্য পাতা আছে।</p>
+<p>সেখানে বলা আছে, <strong>মানুষ পর্যালোচকরা</strong> কিছু চ্যাট পড়তে পারেন।</p>
+<p>এটি ব্যবহারকারীদের <strong>গোপনীয়</strong> তথ্য টাইপ না করতে বলে।</p>
+<p><strong>এগুলো কখনো AI চ্যাটে পেস্ট করবেন না:</strong></p>
+<ul><li>☐ পাসওয়ার্ড বা <strong>এককালীন কোড</strong></li><li>☐ ব্যাংক কার্ডের নম্বর বা ব্যাংক অ্যাকাউন্টের নম্বর</li><li>☐ জাতীয় পরিচয়পত্র, সোশ্যাল সিকিউরিটি বা পাসপোর্টের নম্বর</li><li>☐ পুরো মেডিকেল রেকর্ড</li><li>☐ অন্য মানুষের ব্যক্তিগত তথ্য</li></ul>
+<p>খসড়ায় ফাঁকা জায়গা ব্যবহার করুন।</p>
+<p>যেমন: [নাম] বা [অ্যাকাউন্ট নম্বর]।</p>
+<p>পরে নিজের নথিতে আসল তথ্য নিজে লিখে দিন।</p>
+<h2 id="">ফর্ম পূরণ করা</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="একটি কাগজের নথি" width="48" height="48"></p>
+<ol><li><strong>আগে পুরো ফর্মটি পড়ুন।</strong></li></ol>
+<ul><li>শেষ তারিখ লিখে রাখুন।</li><li>কোন কোন নথি <strong>সংযুক্ত</strong> করতে হবে, তা লিখে রাখুন।</li></ul>
+<ol><li><strong>শুধু অফিশিয়াল ফর্ম ব্যবহার করুন।</strong></li></ol>
+<ul><li>সংস্থার আসল ওয়েবসাইট থেকে এটি ডাউনলোড করুন।</li></ul>
+<ol><li><strong>একটি অনুশীলনের কপি তৈরি করুন।</strong></li></ol>
+<ul><li>আগে একটি নথিতে আপনার উত্তরগুলো লিখুন।</li><li>তারপর সেগুলো ফর্মে কপি করুন।</li></ul>
+<ol><li><strong>AI ব্যবহার করুন বোঝার জন্য, কিছু বানানোর জন্য নয়।</strong></li></ol>
+<ul><li>যেমন, জিজ্ঞেস করুন: "এ ধরনের ফর্মে 'household income' (পরিবারের আয়) সাধারণত কী বোঝায়?"</li><li>তারপর ফর্মের নিজের <strong>নির্দেশিকা নোট</strong> দেখুন।</li><li>AI-এর চেয়ে ফর্মের নোট বেশি গুরুত্বপূর্ণ।</li></ul>
+<ol><li><strong>সত্যি ও সঠিক তথ্য দিন।</strong></li></ol>
+<ul><li>সরকারি ফর্মে ভুল উত্তর বড় সমস্যা তৈরি করতে পারে।</li></ul>
+<ol><li><strong>PDF ফর্ম পূরণ করুন।</strong></li></ol>
+<ul><li>একটি বিনামূল্যের PDF রিডার বা একটি ওয়েব ব্রাউজার ব্যবহার করুন।</li><li>একটি ওয়েব ব্রাউজার প্রায়ই ফর্মের ঘরে টাইপ করতে পারে।</li><li>LibreOffice Draw-ও অনেক PDF খুলতে ও বদলাতে পারে।</li></ul>
+<ol><li>আপনি যা পাঠান, তার সবকিছুর <strong>একটি কপি রাখুন</strong>।</li></ol>
+<ul><li>কোন তারিখে পাঠিয়েছেন, তা লিখে রাখুন।</li></ul>
+<h2 id="">যেকোনো চিঠি পাঠানোর আগে চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="একটি চেকলিস্ট" width="48" height="48"></p>
+<ul><li>☐ আমার নাম, ঠিকানা ও তারিখ সঠিক।</li><li>☐ আমি রেফারেন্স নম্বর বা অ্যাকাউন্ট নম্বর থাকলে তা লিখেছি।</li><li>এটি সঠিক।</li><li>☐ তথ্য ও তারিখগুলো সত্যি।</li><li>AI কোনোটি বানিয়ে বলেনি।</li><li>☐ আমি স্পষ্টভাবে বলেছি আমি কী চাই।</li><li>☐ আমি স্পষ্টভাবে বলেছি কবের মধ্যে চাই।</li><li>☐ সুরটি ভদ্র।</li><li>রাগী চিঠির উত্তর দেরিতে আসে।</li><li>☐ আমি বানান যাচাই করেছি।</li><li>☐ আমি এটি PDF হিসেবে সেভ করেছি।</li><li>☐ আমি একটি কপি রেখেছি।</li><li>☐ আমি এমনভাবে পাঠিয়েছি যা আমি প্রমাণ করতে পারি।</li><li>যেমন: ইমেইল বা <strong>ট্র্যাকিংসহ ডাক</strong>।</li><li>অথবা অনলাইন ফর্মের <strong>রসিদ</strong>।</li></ul>
+<h2 id="">কখন একজন মানুষের সাহায্য নেবেন</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="ন্যায়বিচারের দাঁড়িপাল্লা" width="48" height="48"></p>
+<p>দৈনন্দিন চিঠির জন্য AI ও <strong>টেমপ্লেট</strong> ঠিক আছে।</p>
+<p>কিছু বিষয়ে আরও সাহায্য লাগে।</p>
+<p>এগুলো হলো:</p>
+<ul><li>আইনি <strong>বিরোধ</strong></li><li>আদালতের কাগজ</li><li><strong>অভিবাসন</strong></li><li>যে ঋণ আপনি শোধ করতে পারছেন না</li><li><strong>ভাতা সংক্রান্ত আপিল</strong></li></ul>
+<p>এগুলোর জন্য বিনামূল্যে পরামর্শ নিন।</p>
+<p>আপনি এটি পেতে পারেন:</p>
+<ul><li>একটি স্থানীয় পরামর্শ কেন্দ্র থেকে</li><li>একটি <strong>আইনি সহায়তা</strong> সেবা থেকে</li><li>একটি <strong>ইউনিয়ন</strong> থেকে</li><li>একটি লাইব্রেরি থেকে</li></ul>
+<p>অনেক দেশে বিনামূল্যে পরামর্শ দেওয়া <strong>দাতব্য সংস্থা</strong> আছে।</p>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="একটি বই" width="48" height="48"></p>
+<ul><li><strong>Microsoft Word:</strong> নথি লেখার একটি প্রোগ্রাম।</li><li><strong>AI সহকারী:</strong> একটি কম্পিউটার প্রোগ্রাম যা আপনাকে উত্তর দেয় এবং লেখা তৈরি করে।</li><li><strong>ওয়েব ব্রাউজার:</strong> যে প্রোগ্রাম দিয়ে আপনি ওয়েবসাইট দেখেন।</li><li><strong>অ্যাপ:</strong> ফোন বা ট্যাবলেটের একটি প্রোগ্রাম।</li><li><strong>অ্যাকাউন্ট:</strong> কোনো ওয়েবসাইট বা অ্যাপে আপনার নিজের জায়গা। আপনি এতে লগ ইন করেন।</li><li><strong>PDF:</strong> এক ধরনের কম্পিউটার ফাইল।</li><li><strong>ভয়েস টাইপিং</strong> বা <strong>Dictate:</strong> আপনি কথা বলেন আর কম্পিউটার টাইপ করে।</li><li><strong>খসড়া:</strong> কিছু লেখার প্রথম চেষ্টা।</li><li><strong>আনুষ্ঠানিক:</strong> গম্ভীর ও অফিশিয়াল।</li><li><strong>ব্যাকরণ:</strong> শব্দগুলো কীভাবে একসাথে বসে তার নিয়ম।</li><li><strong>সুর:</strong> চিঠিটি শুনতে কেমন লাগে, যেমন ভদ্র বা রাগী।</li><li><strong>অনুবাদ করা:</strong> শব্দগুলো অন্য ভাষায় বদলানো।</li><li><strong>শেষ তারিখ:</strong> কোনো কাজ করার শেষ দিন।</li><li><strong>রেফারেন্স নম্বর:</strong> আপনার কেস বা অ্যাকাউন্টের একটি নম্বর।</li><li><strong>টাকা ফেরত:</strong> যে টাকা আপনাকে ফিরিয়ে দেওয়া হয়।</li><li><strong>মানুষ পর্যালোচক:</strong> এমন একজন মানুষ যিনি কিছু চ্যাট পড়তে পারেন।</li><li><strong>গোপনীয়:</strong> ব্যক্তিগত ও গোপন।</li><li><strong>এককালীন কোড:</strong> এমন একটি কোড যা শুধু একবার কাজ করে।</li><li><strong>সংযুক্ত করা:</strong> একটি নথি যোগ করা।</li><li><strong>নির্দেশিকা নোট:</strong> ফর্ম কীভাবে পূরণ করবেন তা বোঝানো নোট।</li><li><strong>ট্র্যাকিংসহ ডাক:</strong> যে ডাক পথে কোথায় আছে তা দেখা যায়।</li><li><strong>রসিদ:</strong> আপনি পাঠিয়েছেন তার প্রমাণ।</li><li><strong>টেমপ্লেট:</strong> আগে থেকে তৈরি একটি উদাহরণ, যা আপনি পূরণ করতে পারেন।</li><li><strong>বিরোধ:</strong> একটি মতবিরোধ।</li><li><strong>অভিবাসন:</strong> অন্য দেশে থাকতে আসা।</li><li><strong>ভাতা সংক্রান্ত আপিল:</strong> ভাতার কোনো সিদ্ধান্ত আবার দেখার জন্য অনুরোধ করা।</li><li><strong>আইনি সহায়তা:</strong> আইনি সমস্যায় সাহায্য।</li><li><strong>ইউনিয়ন:</strong> এমন একটি দল যা কর্মীদের সাহায্য ও সুরক্ষা করে।</li><li><strong>দাতব্য সংস্থা:</strong> এমন একটি দল যা মানুষকে সাহায্য করে।</li></ul>
+<h2 id="">লিংক</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="একটি কম্পিউটার" width="48" height="48"></p>
+<ul><li>Microsoft 365 for the web (বিনামূল্যে): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://workspace.google.com/products/docs/" rel="noopener noreferrer">https://workspace.google.com/products/docs/</a></li><li>Google Docs ভয়েস টাইপিং সাহায্য: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Microsoft Word ডিক্টেশন সাহায্য: <a href="https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web" rel="noopener noreferrer">https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>LibreOffice Draw সাহায্য: <a href="https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html" rel="noopener noreferrer">https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html</a></li><li>Gemini Apps গোপনীয়তা সাহায্য (মানুষের পর্যালোচনার নোটিশ): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: চিঠি লেখা ও ফর্ম পূরণে বিনামূল্যের AI ও অফিস টুলের ব্যবহার</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Using Free AI and Office Tools to Write Letters and Fill In Forms English version: free-help/guides/easy-read-free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-ai-and-office-tools-for-letters-and-forms.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>आसान भाषा: कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें</title>
+<meta name="description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-hi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="आसान भाषा: कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें">
+<meta property="og:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-hi.html">
+<meta property="og:locale" content="hi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="आसान भाषा: कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें">
+<meta name="twitter:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">आसान भाषा: कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें</h1>
+<p><strong>नोट:</strong> इस गाइड में अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया और दूसरे देशों की सेवाएँ सिर्फ़ उदाहरण हैं।</p>
+<p>अपने देश की आधिकारिक सेवा ढूँढें।</p>
+<h2 id="">यह गाइड किसलिए है</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="एक जानकारी का चिह्न" width="48" height="48"></p>
+<p>सीखने के लिए कभी देर नहीं होती।</p>
+<p>आपको "टेक्नोलॉजी में अच्छा" होने की ज़रूरत नहीं है।</p>
+<p>आपको बस <strong>धैर्य</strong> और कुछ मुफ़्त पाठों की ज़रूरत है।</p>
+<p>यह गाइड इनके लिए है:</p>
+<ul><li>वे लोग जो अभी शुरू कर रहे हैं</li><li>बुज़ुर्ग लोग</li><li>कोई भी जो उनकी मदद करता है</li></ul>
+<h2 id="">आप क्या कर पाएँगे</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="एक चेकलिस्ट" width="48" height="48"></p>
+<p>कुछ हफ़्तों तक, थोड़ा-थोड़ा अभ्यास करें।</p>
+<p>उसके बाद, ज़्यादातर लोग ये कर पाते हैं:</p>
+<ul><li>ईमेल और संदेश भेजना।</li><li><strong>वीडियो कॉल</strong> करना।</li><li>इंटरनेट पर खोजना और ख़बरें पढ़ना।</li><li>ऑनलाइन फ़ॉर्म भरना।</li><li>उदाहरण: <strong>सरकारी सहायता</strong>, अपॉइंटमेंट और नौकरी के आवेदन के लिए।</li><li><strong>ऑनलाइन बैंकिंग</strong> और ख़रीदारी सुरक्षित तरीक़े से करना।</li><li><strong>धोखाधड़ी</strong> पहचानना।</li><li><strong>अकाउंट</strong> सुरक्षित रखना।</li></ul>
+<h2 id="1">क़दम 1: मुफ़्त ऑनलाइन पाठों से शुरू करें</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="एक कंप्यूटर" width="48" height="48"></p>
+<p>ये वेबसाइटें मुफ़्त हैं।</p>
+<p>ये उन लोगों के लिए बनी हैं जो अभी शुरू कर रहे हैं।</p>
+<ul><li><strong>LearnFree</strong></li><li>इसका पुराना नाम GCFGlobal या GCF LearnFree था।</li><li>तस्वीरों और वीडियो के साथ मुफ़्त पाठ।</li><li>आप अपनी रफ़्तार से सीखते हैं।</li><li>शुरू करने के लिए अच्छे पाठ:</li><li>Computers 101।</li><li>कंप्यूटर के हिस्से।</li><li><strong>माउस</strong> इस्तेमाल करना।</li><li>Computer Basics।</li><li>Android Basics। यह <strong>Android</strong> फ़ोन के लिए है।</li><li>Internet Safety।</li><li>Windows Basics, टाइपिंग का एक पाठ, Word और Excel भी हैं।</li><li><strong>DigitalLearn.org</strong></li><li>मुफ़्त कोर्स।</li><li>आप अपनी रफ़्तार से सीखते हैं।</li><li>ये ऑनलाइन आपका हुनर और <strong>आत्मविश्वास</strong> बढ़ाते हैं।</li><li><strong>Learn My Way (ब्रिटेन)</strong></li><li>अभी शुरू करने वालों के लिए मुफ़्त ऑनलाइन पढ़ाई।</li><li>इसमें इंटरनेट इस्तेमाल करना भी सिखाया जाता है।</li><li><strong>Digital Unite</strong></li><li>टेक्नोलॉजी के बारे में मुफ़्त गाइड।</li><li>छोटे मुफ़्त कोर्स, जैसे "Stay Safe Online" (ऑनलाइन सुरक्षित रहें)।</li><li><strong>Applied Digital Skills (Google)</strong></li><li>काम आने वाले कंप्यूटर हुनर पर मुफ़्त वीडियो पाठ।</li><li>उदाहरण: दस्तावेज़ और नौकरी ढूँढना।</li></ul>
+<p><strong>सुझाव:</strong></p>
+<p>रोज़ 1 छोटा पाठ करें।</p>
+<p>इसे 15 से 20 मिनट तक करें।</p>
+<p>जो सीखा, उसका तुरंत अभ्यास करें।</p>
+<h2 id="2">क़दम 2: किसी असली व्यक्ति से मुफ़्त मदद लें</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="दो दोस्त" width="48" height="48"></p>
+<p>बहुत से लोग किसी के साथ बैठकर जल्दी सीखते हैं।</p>
+<ul><li><strong>सार्वजनिक लाइब्रेरी:</strong></li><li>कई लाइब्रेरी मुफ़्त कंप्यूटर कक्षाएँ चलाती हैं।</li><li>या वे मुफ़्त मदद के सत्र चलाती हैं।</li><li>इनमें 1 सीखने वाले के लिए 1 मददगार होता है।</li><li>काउंटर पर पूछें।</li><li><strong>ब्रिटेन, बुज़ुर्ग लोग:</strong></li><li><strong>Age UK</strong> के पास मुफ़्त ऑनलाइन गाइड हैं।</li><li>ये गाइड ईमेल, WhatsApp, वीडियो कॉल और ऑनलाइन बैंकिंग के बारे में हैं।</li><li>कई स्थानीय Age UK शाखाएँ कंप्यूटर में मदद देती हैं।</li><li>Age UK सलाह लाइन: <strong>0800 678 1602</strong>।</li><li>यह मुफ़्त है।</li><li>यह हर दिन सुबह 8 बजे से शाम 7 बजे तक खुली रहती है।</li><li><strong>ब्रिटेन, सभी के लिए:</strong></li><li><strong>Good Things Foundation</strong> के पास "Find support near you" (अपने पास मदद ढूँढें) नाम का एक नक्शा है।</li><li>यह स्थानीय <strong>सामुदायिक केंद्र</strong> दिखाता है।</li><li>ये कंप्यूटर के हुनर में मदद करते हैं।</li><li><strong>अमेरिका, 60 साल या उससे ज़्यादा उम्र:</strong></li><li><strong>Senior Planet from AARP</strong> मुफ़्त लाइव टेक्नोलॉजी कक्षाएँ देता है।</li><li>ये ऑनलाइन, वीडियो से या फ़ोन से होती हैं।</li><li>कुछ आमने-सामने होती हैं।</li><li>हॉटलाइन: <strong>888-713-3495</strong>।</li><li><strong>अमेरिका, सभी के लिए:</strong></li><li><strong>EveryoneOn</strong> कंप्यूटर हुनर की कक्षाएँ ढूँढने में आपकी मदद करता है।</li><li>आप <strong>ZIP कोड</strong> से खोजते हैं।</li><li><strong>कहीं भी:</strong></li><li>सामुदायिक केंद्रों में पूछें।</li><li><strong>प्रौढ़ शिक्षा</strong> कॉलेजों में पूछें।</li><li><strong>पूजा स्थलों</strong> में पूछें।</li><li>रोज़गार कार्यालयों में पूछें।</li><li>"[आपका शहर] free computer class" (मुफ़्त कंप्यूटर कक्षा) खोजें।</li><li><strong>परिवार और दोस्त:</strong></li><li>किसी छोटे रिश्तेदार से अपने साथ बैठने को कहें।</li><li>ऐसा हफ़्ते में 1 घंटा करें।</li><li>उनसे कहें कि बटन आपको ख़ुद दबाने दें।</li></ul>
+<h2 id="3">क़दम 3: बुनियादी बातों का इसी क्रम में अभ्यास करें</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="एक चेकलिस्ट" width="48" height="48"></p>
+<p>धीरे-धीरे चलें।</p>
+<p>जब आप कोई काम अकेले कर सकें, तो उस पर निशान लगाएँ।</p>
+<p><strong>कंप्यूटर</strong></p>
+<ul><li>☐ इसे सुरक्षित तरीक़े से चालू और बंद करें।</li><li>☐ माउस या <strong>टचपैड</strong> इस्तेमाल करें।</li><li>क्लिक, डबल-क्लिक और <strong>स्क्रॉल</strong> करें।</li><li>☐ एक छोटा वाक्य टाइप करें और कोई ग़लती ठीक करें।</li><li>☐ एक <strong>वेब ब्राउज़र</strong> खोलें और कुछ खोजें।</li><li>☐ एक मुफ़्त ईमेल अकाउंट बनाएँ और एक ईमेल भेजें।</li><li>☐ किसी ईमेल में एक फ़ोटो या दस्तावेज़ <strong>अटैच</strong> करें।</li><li>☐ एक फ़ाइल सेव करें और उसे फिर से ढूँढें।</li></ul>
+<p><strong>स्मार्टफ़ोन</strong></p>
+<ul><li>☐ फ़ोन अनलॉक करें।</li><li>☐ अक्षर बड़े करें।</li><li>Settings (सेटिंग्स), Display (डिस्प्ले) या Accessibility (सुलभता) में देखें।</li><li>☐ कॉल करें और कॉल उठाएँ।</li><li>☐ एक संपर्क जोड़ें।</li><li>☐ एक टेक्स्ट संदेश और एक फ़ोटो भेजें।</li><li>☐ <strong>Wi-Fi</strong> से जुड़ें।</li><li>☐ फ़ोन में एक मुफ़्त <strong>ऐप</strong> डालें।</li><li>इसे आधिकारिक ऐप स्टोर से लें।</li><li>☐ एक वीडियो कॉल करें।</li><li>☐ जब फ़ोन कहे, तब उसे <strong>अपडेट</strong> करें।</li></ul>
+<h2 id="4">क़दम 4: टेक्नोलॉजी को इस्तेमाल में आसान बनाएँ</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="एक मोबाइल फ़ोन" width="48" height="48"></p>
+<ul><li>Settings में अक्षर और <strong>आइकन</strong> बड़े करें।</li><li>क्या टाइप करना मुश्किल है?</li><li>तो <strong>बोलकर टाइपिंग</strong> चालू करें।</li><li>यह कीबोर्ड पर बना <strong>माइक्रोफ़ोन</strong> है।</li><li>क्या <strong>टचस्क्रीन</strong> पर आपकी उँगलियाँ ठीक जगह नहीं लगतीं?</li><li>तो <strong>स्टाइलस</strong> इस्तेमाल करें।</li><li>क्या आपकी नज़र कमज़ोर है?</li><li>तो <strong>स्क्रीन पढ़ने वाली सुविधा</strong> या <strong>ज़ूम (बड़ा करना)</strong> चालू करें।</li><li>सारे क़दम अपने शब्दों में काग़ज़ पर लिख लें।</li></ul>
+<h2 id="5">क़दम 5: पहले दिन से सुरक्षित रहें</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="एक ढाल" width="48" height="48"></p>
+<ul><li><strong>पासवर्ड या टेक्स्ट संदेश से आए कोड कभी किसी को न बताएँ।</strong></li><li>उसे भी नहीं, जो कहे कि वह आपके बैंक से है।</li><li>बैंक ये चीज़ें नहीं माँगते।</li><li><strong>जल्दबाज़ी वाले संदेशों पर तुरंत भरोसा न करें।</strong></li><li>उदाहरण: "आपका अकाउंट बंद कर दिया गया है"।</li><li>या "आपने इनाम जीता है"।</li><li>या "अभी पैसे दें"।</li><li>उन्हें बंद कर दें।</li><li>कंपनी से ऐसे नंबर पर संपर्क करें जिस पर आपको भरोसा है।</li><li>ईमेल और बैंकिंग के लिए <strong>अलग-अलग पासवर्ड इस्तेमाल करें</strong>।</li><li>क्या इससे आपको मदद मिलती है?</li><li>तो उन्हें एक नोटबुक में लिख लें, जिसे आप घर पर रखते हैं।</li><li>अपने ईमेल के लिए <strong>टू-स्टेप वेरिफ़िकेशन चालू करें</strong>।</li><li><strong>अपडेट इंस्टॉल करें।</strong></li><li>ये सुरक्षा की समस्याएँ ठीक करते हैं।</li></ul>
+<p>ज़्यादा जानकारी के लिए बुज़ुर्ग रिश्तेदारों की ऑनलाइन सुरक्षा वाली हमारी गाइड देखें।</p>
+<h2 id="">अगर आपके पास कंप्यूटर नहीं है, तो कहाँ अभ्यास करें</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="नक्शे पर एक जगह" width="48" height="48"></p>
+<ul><li>सार्वजनिक लाइब्रेरी में मुफ़्त कंप्यूटर और Wi-Fi होते हैं।</li><li>सामुदायिक केंद्र।</li><li>प्रौढ़ शिक्षा केंद्र।</li><li>कुछ <strong>चैरिटी संस्थाएँ</strong> मुफ़्त या <strong>रीफ़र्बिश्ड</strong> डिवाइस देती हैं।</li><li>फ़ोन और इंटरनेट चालू रखने वाली हमारी गाइड देखें।</li></ul>
+<h2 id="">मदद करने वालों के लिए सुझाव</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="एक दिल" width="48" height="48"></p>
+<ul><li>सीखने वाले को माउस या फ़ोन पकड़ने दें।</li><li>एक बार में 1 बात समझाएँ।</li><li>बिना आह भरे दोहराएँ।</li><li><strong>तकनीकी भाषा</strong> से बचें।</li><li>कहें "तीर वाला बटन"।</li><li>"बैक आइकन" न कहें।</li><li>छोटी कामयाबियों की ख़ुशी मनाएँ।</li></ul>
+<h2 id="">चेकलिस्ट</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="एक चेकलिस्ट" width="48" height="48"></p>
+<ul><li>☐ मैंने 1 मुफ़्त कोर्स चुना: LearnFree, DigitalLearn या Learn My Way।</li><li>☐ मैंने कोई स्थानीय कक्षा या मददगार ढूँढा।</li><li>☐ मैंने हर दिन 15 मिनट अभ्यास का समय तय किया।</li><li>☐ मैंने अपने फ़ोन या कंप्यूटर पर अक्षर बड़े किए।</li><li>☐ मैंने एक ईमेल अकाउंट बनाया।</li><li>☐ मैंने सुरक्षा के नियम सीखे।</li></ul>
+<h2 id="">कठिन शब्द</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="एक किताब" width="48" height="48"></p>
+<ul><li><strong>धैर्य:</strong> जब किसी काम में समय लगे, तब शांत रहना।</li><li><strong>वीडियो कॉल:</strong> एक कॉल जिसमें आप एक-दूसरे को देख सकते हैं।</li><li><strong>सरकारी सहायता:</strong> पैसा या मदद जो आप माँग सकते हैं।</li><li><strong>ऑनलाइन बैंकिंग:</strong> इंटरनेट पर अपने बैंक का इस्तेमाल करना।</li><li><strong>धोखाधड़ी:</strong> आपके पैसे या आपकी जानकारी लेने की एक चाल।</li><li><strong>अकाउंट:</strong> किसी वेबसाइट या ऐप पर आपकी अपनी जगह। आप इसमें लॉग इन करते हैं।</li><li><strong>माउस:</strong> एक छोटा उपकरण जिसे आप स्क्रीन पर इशारा करने के लिए हिलाते हैं।</li><li><strong>Android:</strong> एक तरह का फ़ोन सिस्टम।</li><li><strong>आत्मविश्वास:</strong> यह भरोसा कि आप यह कर सकते हैं।</li><li><strong>सामुदायिक केंद्र:</strong> एक स्थानीय जगह जहाँ लोगों को मदद मिल सकती है।</li><li><strong>ZIP कोड:</strong> अमेरिका का पिन कोड।</li><li><strong>प्रौढ़ शिक्षा:</strong> बड़ों के लिए कक्षाएँ।</li><li><strong>पूजा स्थल:</strong> चर्च, मस्जिद, मंदिर या कोई दूसरी धार्मिक इमारत।</li><li><strong>टचपैड:</strong> लैपटॉप का वह सपाट हिस्सा जो पॉइंटर को हिलाता है।</li><li><strong>स्क्रॉल:</strong> स्क्रीन पर ऊपर या नीचे जाना।</li><li><strong>वेब ब्राउज़र:</strong> वह प्रोग्राम जिससे आप वेबसाइटें देखते हैं।</li><li><strong>अटैच:</strong> किसी ईमेल में फ़ाइल जोड़ना।</li><li><strong>Wi-Fi:</strong> बिना तार का इंटरनेट।</li><li><strong>ऐप:</strong> फ़ोन या टैबलेट पर एक प्रोग्राम।</li><li><strong>अपडेट:</strong> सबसे नया संस्करण डालना।</li><li><strong>आइकन:</strong> स्क्रीन पर एक छोटी तस्वीर।</li><li><strong>बोलकर टाइपिंग:</strong> आप बोलते हैं और फ़ोन टाइप करता है।</li><li><strong>माइक्रोफ़ोन:</strong> वह हिस्सा जो आपकी आवाज़ पकड़ता है।</li><li><strong>टचस्क्रीन:</strong> एक स्क्रीन जिसे छूकर इस्तेमाल किया जाता है।</li><li><strong>स्टाइलस:</strong> टचस्क्रीन के लिए एक पेन।</li><li><strong>स्क्रीन पढ़ने वाली सुविधा:</strong> डिवाइस स्क्रीन को ज़ोर से पढ़कर सुनाता है।</li><li><strong>ज़ूम (बड़ा करना):</strong> स्क्रीन पर चीज़ों को बड़ा करना।</li><li><strong>टू-स्टेप वेरिफ़िकेशन:</strong> लॉग इन करते समय एक अतिरिक्त जाँच।</li><li><strong>चैरिटी संस्था:</strong> एक समूह जो लोगों की मदद करता है।</li><li><strong>रीफ़र्बिश्ड:</strong> इस्तेमाल किया हुआ, फिर ठीक किया हुआ।</li><li><strong>तकनीकी भाषा:</strong> कठिन शब्द जिन्हें सिर्फ़ जानकार लोग इस्तेमाल करते हैं।</li></ul>
+<h2 id="">लिंक</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="एक कंप्यूटर" width="48" height="48"></p>
+<ul><li>LearnFree (पहले GCFGlobal): <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li>LearnFree, Computers 101: <a href="https://www.learnfree.org/explore/computers-101" rel="noopener noreferrer">https://www.learnfree.org/explore/computers-101</a></li><li>LearnFree, Computer Basics: <a href="https://www.learnfree.org/series/computer-basics" rel="noopener noreferrer">https://www.learnfree.org/series/computer-basics</a></li><li>LearnFree, Android Basics: <a href="https://www.learnfree.org/series/android-basics" rel="noopener noreferrer">https://www.learnfree.org/series/android-basics</a></li><li>LearnFree, Internet Safety: <a href="https://www.learnfree.org/series/internet-safety" rel="noopener noreferrer">https://www.learnfree.org/series/internet-safety</a></li><li>DigitalLearn.org: <a href="https://www.digitallearn.org/" rel="noopener noreferrer">https://www.digitallearn.org/</a></li><li>Learn My Way (ब्रिटेन): <a href="https://www.learnmyway.com/" rel="noopener noreferrer">https://www.learnmyway.com/</a></li><li>Digital Unite, टेक्नोलॉजी की मुफ़्त गाइड: <a href="https://www.digitalunite.com/technology-guides" rel="noopener noreferrer">https://www.digitalunite.com/technology-guides</a></li><li>Applied Digital Skills (Google): <a href="https://applieddigitalskills.withgoogle.com/" rel="noopener noreferrer">https://applieddigitalskills.withgoogle.com/</a></li><li>Age UK, टेक्नोलॉजी और इंटरनेट: <a href="https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/</a></li><li>Good Things Foundation, Find support near you (अपने पास मदद ढूँढें): <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>Senior Planet from AARP (अमेरिका): <a href="https://seniorplanet.org/" rel="noopener noreferrer">https://seniorplanet.org/</a></li><li>EveryoneOn (अमेरिका): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li></ul>
+<h2 id="">यह जानकारी कहाँ से आई है</h2>
+<p>यह आसान भाषा गाइड सिर्फ़ पूरी गाइड के तथ्यों का इस्तेमाल करती है।</p>
+<p>यह <strong>Inclusion Europe</strong> के आसान भाषा नियमों का पालन करती है।</p>
+<p>उनके नियमों का नाम "Information for all" (सबके लिए जानकारी) है।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>मुफ़्त में साझा करें (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं। यह इसका आसान भाषा संस्करण है: कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Learning to Use a Computer and Smartphone for Free English version: free-help/guides/easy-read-learn-computer-and-smartphone-free.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-learn-computer-and-smartphone-free.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
