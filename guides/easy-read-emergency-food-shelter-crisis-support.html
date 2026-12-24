@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy Read: Finding Emergency Food, Shelter and Help</title>
+<meta name="description" content="!An emergency light(../easy-read-icons/emergency.svg)">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-food-shelter-crisis-support.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Easy Read: Finding Emergency Food, Shelter and Help">
+<meta property="og:description" content="!An emergency light(../easy-read-icons/emergency.svg)">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-food-shelter-crisis-support.html">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Easy Read: Finding Emergency Food, Shelter and Help">
+<meta name="twitter:description" content="!An emergency light(../easy-read-icons/emergency.svg)">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="easy-read-finding-emergency-food-shelter-and-help">Easy Read: Finding Emergency Food, Shelter and Help</h1>
+<p><a href="../guides/emergency-food-shelter-crisis-support.html">Full version of this guide</a></p>
+<h2 id="are-you-in-danger-now">Are you in danger now?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="An emergency light" width="48" height="48"></p>
+<p><strong>If you are in danger, call your emergency number now.</strong></p>
+<ul><li>In the EU, call <strong>112</strong>. It is free from any phone.</li><li>In the USA and Canada, call <strong>911</strong>.</li><li>In the UK, call <strong>999</strong> or <strong>112</strong>.</li><li>In Australia, call <strong>000</strong>.</li></ul>
+<h2 id="what-this-guide-is-for">What this guide is for</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="An information sign" width="48" height="48"></p>
+<p>This guide helps you find free help.</p>
+<p>It helps you find <strong>food</strong>.</p>
+<p>It helps you find a <strong>place to sleep</strong>.</p>
+<p>It helps you find someone to <strong>talk to</strong>.</p>
+<h2 id="1-talk-to-someone-now">1. Talk to someone now</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="Two speech bubbles" width="48" height="48"></p>
+<p>A <strong>helpline</strong> is a phone number you can call for help.</p>
+<p>Many helplines are free.</p>
+<p>Many helplines are <strong>confidential</strong>.</p>
+<p>Confidential means they keep what you say private.</p>
+<p><strong>Find A Helpline</strong> lists free helplines in more than 175 countries.</p>
+<p>You can call, chat or send a text.</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<p>Other lists of helplines:</p>
+<ul><li><strong>Befrienders Worldwide</strong>: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li><strong>IASP</strong> crisis centre list: <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li><strong>Child Helpline International</strong> is for children and young people: <a href="https://childhelplineinternational.org/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/find-a-child-helpline/</a></li></ul>
+<p>Some helplines in one country:</p>
+<ul><li><strong>USA:</strong> call or text <strong>988</strong>. <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>UK and Ireland:</strong> call Samaritans on <strong>116 123</strong>. It is free. <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
+<h2 id="2-find-help-near-you">2. Find help near you</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="A place on a map" width="48" height="48"></p>
+<p>These services tell you about help near you.</p>
+<p>They know about food, homes and bills.</p>
+<ul><li><strong>USA:</strong> dial <strong>211</strong>. It is private. <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li><strong>Canada:</strong> 211 Canada. <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li><strong>Australia:</strong> Ask Izzy. It is free. <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></li><li><strong>Other countries:</strong> ask your local <strong>council</strong>.</li></ul>
+<p>A council is your local government office.</p>
+<p>You can also ask your town hall.</p>
+<p>You can also ask <strong>social services</strong>.</p>
+<p>Social services are people who help with money, homes and care.</p>
+<h2 id="3-free-food">3. Free food</h2>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="A plate, fork and knife" width="48" height="48"></p>
+<p>A <strong>food bank</strong> gives free food to people who need it.</p>
+<p>Food banks often work with local charities.</p>
+<p>A charity is a group that helps people for free.</p>
+<ul><li><strong>Global FoodBanking Network</strong>: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>European Food Banks Federation</strong>: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>USA:</strong> Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>UK:</strong> Trussell food banks: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
+<p>Other places that may give free food:</p>
+<ul><li>Churches, mosques, temples and other <strong>places of worship</strong>.</li><li><strong>Soup kitchens</strong>. A soup kitchen gives free hot meals.</li><li><strong>The Salvation Army</strong>: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li><strong>Community fridges</strong>. These are shared fridges with free food.</li><li><strong>School meals</strong> for children.</li></ul>
+<p><strong>Good to know:</strong></p>
+<p>Some food banks need a <strong>referral</strong>.</p>
+<p>A referral is a note from a worker.</p>
+<p>The note says you need help.</p>
+<p>A social worker, doctor or advice centre can give you one.</p>
+<p>Ask about this when you call.</p>
+<p>Bring your ID if you have it.</p>
+<p>No ID? Ask for help anyway.</p>
+<h2 id="4-a-place-to-sleep-tonight">4. A place to sleep tonight</h2>
+<p><img class="er-icon" src="../easy-read-icons/bed.svg" alt="A bed" width="48" height="48"></p>
+<p>Do these things in order.</p>
+<ol><li><strong>Call your local council or social services.</strong> In many countries they must help you. The rules are different in each country.</li><li><strong>Use a help finder.</strong> For example 211 or Ask Izzy.</li><li><strong>Call a charity for people with no home.</strong></li></ol>
+<ul><li>UK: Shelter: <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>UK: Homeless Link: <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>Europe: FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li>Other countries: search "homeless services" and your city.</li></ul>
+<ol><li><strong>Is someone hurting you?</strong> Tell them. Many places have safe shelters.</li></ol>
+<p>A <strong>shelter</strong> is a safe place where you can sleep.</p>
+<p><strong>Behind on rent?</strong></p>
+<p>Get help early.</p>
+<p>Do not wait until you lose your home.</p>
+<p>Rent and housing debts usually come first.</p>
+<h2 id="5-other-help-to-ask-about">5. Other help to ask about</h2>
+<p><img class="er-icon" src="../easy-read-icons/question.svg" alt="A question mark" width="48" height="48"></p>
+<ul><li><strong>Money grants.</strong> A grant is money you do not pay back.</li><li><strong>Benefits.</strong> Benefits are money from the government.</li><li><strong>Help with energy bills.</strong> Ask your energy company.</li><li><strong>Free clothes, showers and washing</strong> at day centres.</li><li><strong>Free doctors</strong> at community clinics.</li></ul>
+<p>Ask every service this question:</p>
+<blockquote><p>"Is there anything else I can get?"</p></blockquote>
+<h2 id="what-to-say-when-you-call">What to say when you call</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="Two speech bubbles" width="48" height="48"></p>
+<p>You do not need perfect words.</p>
+<p>You can say this:</p>
+<blockquote><p>"I need food. I need a place to stay tonight. I am in [your town]. Where can I go?"</p></blockquote>
+<p>Have these ready if you can:</p>
+<ul><li>Where you are.</li><li>Who is with you. For example children or pets.</li><li>Your health needs.</li><li>A phone number they can call back.</li><li>No phone? Ask how you can reach them.</li></ul>
+<h2 id="no-phone-or-internet">No phone or internet?</h2>
+<p><img class="er-icon" src="../easy-read-icons/no-phone.svg" alt="A phone crossed out" width="48" height="48"></p>
+<ul><li><strong>Libraries</strong> often have free computers and free Wi-Fi.</li><li>Ask a shop or chemist if you can make a call.</li><li>Places of worship often have lists of local help.</li></ul>
+<h2 id="do-you-want-to-end-your-life">Do you want to end your life?</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="A phone" width="48" height="48"></p>
+<p><strong>You matter.</strong></p>
+<p>Help is there right now.</p>
+<p>Call a helpline from part 1.</p>
+<p>Or call your emergency number.</p>
+<p>Worried about someone else?</p>
+<p>You can call a helpline for advice too.</p>
+<h2 id="checklist">Checklist</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="A checklist" width="48" height="48"></p>
+<ul><li>☐ In danger? I called the emergency number.</li><li>☐ I saved a helpline number.</li><li>☐ I found help near me.</li><li>☐ I found a food bank or free meal.</li><li>☐ I called the council or a charity about a home.</li><li>☐ I asked about benefits, grants and bills.</li><li>☐ I wrote all numbers in one place.</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>European Commission, 112 emergency number: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>Befrienders Worldwide: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li>IASP crisis centres: <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li><li>988 Lifeline (US): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>211 (US): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Ask Izzy (Australia): <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></li><li>Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>European Food Banks Federation: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>Trussell (UK): <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li><li>The Salvation Army: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Shelter (UK): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>Homeless Link (UK): <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li></ul>
+<hr>
+<p>Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Finding Emergency Food, Shelter and Crisis Support</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
