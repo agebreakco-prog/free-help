@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tekst łatwy do czytania: Darmowe narzędzia samopomocy dla twojego umysłu</title>
+<meta name="description" content="Poszukaj oficjalnej usługi w swoim kraju.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Tekst łatwy do czytania: Darmowe narzędzia samopomocy dla twojego umysłu">
+<meta property="og:description" content="Poszukaj oficjalnej usługi w swoim kraju.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tekst łatwy do czytania: Darmowe narzędzia samopomocy dla twojego umysłu">
+<meta name="twitter:description" content="Poszukaj oficjalnej usługi w swoim kraju.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-mental-health-self-help-tools.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-mental-health-self-help-tools-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-mental-health-self-help-tools.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="tekst-atwy-do-czytania-darmowe-narz-dzia-samopomocy-dla-twoj">Tekst łatwy do czytania: Darmowe narzędzia samopomocy dla twojego umysłu</h1>
+<p><strong>Uwaga:</strong> usługi z USA, Wielkiej Brytanii, Kanady, Australii i innych krajów podane w tym poradniku to przykłady.</p>
+<p>Poszukaj oficjalnej usługi w swoim kraju.</p>
+<h2 id="czy-jeste-teraz-w-kryzysie">Czy jesteś teraz w kryzysie?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Myślisz o odebraniu sobie życia?</strong></p>
+<p><strong>Albo jesteś w niebezpieczeństwie?</strong></p>
+<p><strong>Zadzwoń teraz pod lokalny numer alarmowy.</strong></p>
+<ul><li><strong>Znajdź darmową infolinię w swoim kraju</strong> na stronie <strong>findahelpline.com</strong>.</li><li>Strona podaje darmowe infolinie w wielu krajach.</li><li>Możesz zadzwonić, wysłać SMS lub pisać na czacie.</li><li>Zachowują w tajemnicy to, co mówisz.</li><li><strong>USA:</strong> zadzwoń lub wyślij SMS pod <strong>988</strong>.</li><li><strong>Wielka Brytania i Irlandia:</strong> zadzwoń do <strong>Samaritans</strong> pod <strong>116 123</strong>.</li><li>To nic nie kosztuje.</li><li>Możesz dzwonić w dzień lub w nocy.</li><li>Powiedz komuś, komu ufasz, jak się dziś czujesz.</li></ul>
+<h2 id="do-czego-jest-ten-poradnik">Do czego jest ten poradnik</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Masz obniżony nastrój, martwisz się lub masz stres?</p>
+<p>Trudno wiedzieć, którym aplikacjom i stronom internetowym ufać.</p>
+<p>Ten poradnik podaje darmowe narzędzia, którym możesz ufać.</p>
+<p>Pochodzą od służb zdrowia i uniwersytetów.</p>
+<p>Niektóre pochodzą od <strong>Światowej Organizacji Zdrowia (WHO)</strong>.</p>
+<p>Niektóre pochodzą z urzędów państwowych.</p>
+<p>Używają metod, o których udowodniono, że działają.</p>
+<p>Jedna metoda nazywa się <strong>CBT</strong> (terapia poznawczo-behawioralna).</p>
+<p>Samopomoc może dobrze działać przy małych lub średnich problemach.</p>
+<p>Gdy sprawa jest poważna, samopomoc nie zastępuje lekarza.</p>
+<h2 id="zacznij-tutaj-darmowe-narz-dzia-od-s-u-b-zdrowia">Zacznij tutaj: darmowe narzędzia od służb zdrowia</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<h3 id="nhs-every-mind-matters">NHS Every Mind Matters</h3>
+<ul><li>Pochodzi z Wielkiej Brytanii.</li><li>Możesz z niego korzystać online z każdego miejsca.</li><li>Odpowiedz na 5 krótkich pytań.</li><li>Potem dostajesz darmowy <strong>Mind Plan</strong> (plan dla umysłu).</li><li>Ma wskazówki dotyczące snu, stresu, zamartwiania się i obniżonego nastroju.</li><li>Jest darmowy.</li><li>Nie musisz się rejestrować, żeby odpowiedzieć na pytania.</li></ul>
+<h3 id="poradniki-narz-dzia-i-wiczenia-samopomocy-nhs">Poradniki, narzędzia i ćwiczenia samopomocy NHS</h3>
+<ul><li>Krótkie poradniki do czytania lub słuchania.</li><li>Dotyczą oddychania, snu, obniżonego nastroju i zamartwiania się.</li><li>Wypróbuj <strong>ćwiczenie oddechowe na stres</strong>.</li><li>Zajmuje około 5 minut.</li></ul>
+<h3 id="poradnik-who-doing-what-matters-in-times-of-stress">Poradnik WHO "Doing What Matters in Times of Stress"</h3>
+<ul><li>Poradnik o stresie z obrazkami.</li><li>Ma ćwiczenia, których możesz słuchać.</li><li>Jest w wielu językach.</li><li>Można go pobrać za darmo.</li><li>Ćwicz te umiejętności przez kilka minut każdego dnia.</li><li>To wystarczy.</li></ul>
+<h2 id="darmowe-kursy-cbt-online">Darmowe kursy CBT online</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>THIS WAY UP:</strong></li><li>Pochodzi z Australii.</li><li>Możesz z niego korzystać w każdym miejscu na świecie.</li><li>Ma kursy CBT online.</li><li>Pochodzą od St Vincent's Hospital i UNSW Sydney.</li><li>Nie potrzebujesz <strong>skierowania</strong>.</li><li>Niektóre kursy są darmowe.</li><li>Inne są darmowe, jeśli pracownik służby zdrowia ci je <strong>przepisze</strong>.</li><li><strong>Living Life to the Full:</strong></li><li>Kurs oparty na CBT.</li><li>Jest na stres, zamartwianie się i obniżony nastrój.</li><li>Korzysta z niego NHS 24 w Szkocji.</li><li>Pierwszy kurs jest darmowy.</li><li>Niektóre dodatki są płatne.</li></ul>
+<h2 id="darmowe-aplikacje">Darmowe aplikacje</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p><strong>PTSD Coach</strong> to darmowa aplikacja.</p>
+<p>Pochodzi od US Department of Veterans Affairs.</p>
+<p>Jest dla każdego po <strong>traumie</strong>.</p>
+<p>Także dla członków rodziny.</p>
+<p>Ma narzędzia na złość, sen i zamartwianie się.</p>
+<p>Ma też narzędzia na <strong>flashbacki</strong> (nawracające wspomnienia).</p>
+<p>Nie masz smartfona?</p>
+<p>Jest też wersja na stronie internetowej.</p>
+<p><strong>Chcesz wybrać inne aplikacje?</strong></p>
+<p>Szukaj tych oznak:</p>
+<ul><li>☐ Tworzy ją służba zdrowia, uniwersytet lub znana organizacja charytatywna.</li><li>☐ Podaje, jakiej metody używa. Na przykład CBT.</li><li>☐ Odsyła do badań.</li><li>☐ Ma jasną <strong>politykę prywatności</strong>.</li><li>☐ Nie sprzedaje twoich danych.</li><li>☐ Pokazuje numery telefonów kryzysowych w aplikacji.</li><li>☐ Nie naciska na ciebie, żeby zapłacić za "pilną" pomoc.</li></ul>
+<h2 id="darmowa-terapia-rozmow">Darmowa terapia rozmową</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Anglia:</strong></li><li>Możesz samodzielnie poprosić <strong>NHS Talking Therapies</strong> o pomoc.</li><li>To pomoc przy zamartwianiu się i <strong>depresji</strong>.</li><li>Nie musisz najpierw iść do <strong>lekarza rodzinnego (GP)</strong>.</li><li>Ale musisz być na liście pacjentów lekarza rodzinnego (GP).</li><li><strong>Inne miejsca:</strong></li><li>Zapytaj o darmową lub tanią terapię.</li><li>Zapytaj swojego lekarza.</li><li>Albo zapytaj uniwersytecką poradnię psychologiczną.</li><li>Albo zapytaj lokalną organizację charytatywną, która zajmuje się zdrowiem psychicznym.</li></ul>
+<h2 id="prosty-plan-samopomocy-na-ka-dy-dzie">Prosty plan samopomocy na każdy dzień</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Ruszaj się:</strong> wyjdź na spacer na 10 minut.</li><li>☐ <strong>Oddychaj:</strong> zrób 1 powolne ćwiczenie oddechowe.</li><li>☐ <strong>Bądź w kontakcie:</strong> wyślij wiadomość lub porozmawiaj z 1 osobą.</li><li>☐ <strong>Zrób 1 małe zadanie</strong>, które odkładasz.</li><li>☐ <strong>Śpij:</strong> kładź się spać o tej samej porze każdego dnia.</li><li>☐ Wstawaj o tej samej porze każdego dnia.</li><li>☐ <strong>Zapisz 1 zmartwienie.</strong> Zapisz 1 mały następny krok w tej sprawie.</li><li>☐ <strong>Pij mniej alkoholu.</strong></li><li>☐ <strong>Spędzaj mniej czasu z telefonem późno w nocy.</strong></li><li>☐ Alkohol i telefon późno w nocy mogą pogorszyć twój nastrój.</li></ul>
+<h2 id="kiedy-szuka-pomocy-u-specjalisty">Kiedy szukać pomocy u specjalisty</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>Idź do lekarza lub pracownika służby zdrowia, jeśli:</p>
+<ul><li>od ponad 2 tygodni przez większość dni masz obniżony nastrój lub się martwisz</li><li>trudno ci pracować, uczyć się, jeść lub spać</li><li>używasz alkoholu lub narkotyków, żeby sobie radzić</li><li>myślisz o zrobieniu sobie krzywdy</li></ul>
+<p>Depresja i problemy z zamartwianiem się są częste.</p>
+<p>Można je leczyć.</p>
+<p>WHO podaje, że istnieją skuteczne metody leczenia.</p>
+<p>Terapie rozmową to 1 metoda leczenia.</p>
+<p>Niektórym osobom pomagają leki.</p>
+<h2 id="lista-kontrolna">Lista kontrolna</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Telefon kryzysowy mojego kraju zapisany z findahelpline.com.</li><li>☐ Pytania NHS Mind Plan wypróbowane.</li><li>☐ Poradnik WHO o stresie w moim języku pobrany.</li><li>☐ 1 darmowy kurs CBT na początek wybrany.</li><li>☐ 1 mała rzecz na każdy dzień zaplanowana.</li><li>☐ Wiem, kiedy iść do lekarza.</li></ul>
+<h2 id="trudne-s-owa">Trudne słowa</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Kryzys:</strong> gdy nie dajesz sobie rady albo nie jest ci bezpiecznie.</li><li><strong>Infolinia:</strong> numer telefonu, pod który możesz zadzwonić po pomoc.</li><li><strong>WHO:</strong> Światowa Organizacja Zdrowia (World Health Organization).</li><li><strong>CBT:</strong> metoda rozmowy, która pomaga zmienić myśli i działania.</li><li><strong>NHS:</strong> służba zdrowia w Wielkiej Brytanii.</li><li><strong>Skierowanie:</strong> pismo, które kieruje cię do jakiejś usługi.</li><li><strong>Przepisać:</strong> gdy pracownik służby zdrowia mówi, że masz czegoś używać.</li><li><strong>Trauma:</strong> bardzo straszne lub przykre wydarzenie.</li><li><strong>Flashback:</strong> silne wspomnienie, przy którym czujesz, że to dzieje się znowu.</li><li><strong>Polityka prywatności:</strong> zasady o tym, co dzieje się z twoimi danymi.</li><li><strong>Depresja:</strong> bardzo obniżony nastrój przez długi czas.</li><li><strong>GP:</strong> lekarz rodzinny w Wielkiej Brytanii.</li><li><strong>Terapia:</strong> rozmowa z przeszkoloną osobą, żeby poczuć się lepiej.</li></ul>
+<h2 id="linki">Linki</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>988 Suicide and Crisis Lifeline (USA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Wielka Brytania i Irlandia): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>NHS, gdzie uzyskać pilną pomoc w zakresie zdrowia psychicznego: <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/</a></li><li>NHS Every Mind Matters: <a href="https://www.nhs.uk/every-mind-matters/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/</a></li><li>NHS, uzyskaj swój Mind Plan: <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/" rel="noopener noreferrer">https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/your-mind-plan-quiz/</a></li><li>NHS, poradniki, narzędzia i ćwiczenia: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/</a></li><li>NHS, ćwiczenia oddechowe na stres: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/</a></li><li>NHS, terapie rozmową: <a href="https://www.nhs.uk/tests-and-treatments/talking-therapies/" rel="noopener noreferrer">https://www.nhs.uk/tests-and-treatments/talking-therapies/</a></li><li>WHO, poradnik Doing What Matters in Times of Stress: <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li><li>WHO, depresja: <a href="https://www.who.int/news-room/fact-sheets/detail/depression" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/depression</a></li><li>THIS WAY UP: <a href="https://thiswayup.org.au/" rel="noopener noreferrer">https://thiswayup.org.au/</a></li><li>Living Life to the Full: <a href="https://llttf.com/" rel="noopener noreferrer">https://llttf.com/</a></li><li>PTSD Coach (USA): <a href="https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp" rel="noopener noreferrer">https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp</a></li></ul>
+<h2 id="sk-d-pochodz-te-informacje">Skąd pochodzą te informacje</h2>
+<p>Ten poradnik w tekście łatwym do czytania używa tylko faktów z pełnego poradnika.</p>
+<p>Stosuje zasady tekstu łatwego do czytania organizacji <strong>Inclusion Europe</strong>.</p>
+<p>Te zasady nazywają się "Information for all".</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada. Jeśli grozi ci niebezpieczeństwo, zadzwoń teraz pod lokalny numer alarmowy. To jest wersja w tekście łatwym do czytania poradnika: Darmowe narzędzia samopomocy w zakresie zdrowia psychicznego, oparte na dowodach naukowych</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you are in danger, call your local emergency number now. This is an Easy Read version of: Free Mental Health Self-Help Tools That Are Backed by Evidence English version: free-help/guides/easy-read-free-mental-health-self-help-tools.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-mental-health-self-help-tools.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
