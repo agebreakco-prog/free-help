@@ -15,6 +15,10 @@ a{color:var(--accent)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 header.top{border-bottom:1px solid var(--line);background:var(--card)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
 header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
@@ -106,11 +110,18 @@ nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accen
 <meta name="twitter:description" content="Pencatat lamaran kerja gratis dengan pengingat tindak lanjut, plus pembuat CV dan surat lamaran sederhana yang bisa dicetak ke PDF. Tanpa daftar, bisa dipakai offline.">
 <link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/jobs.html">
 <link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/jobs.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/jobs.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/jobs.html">
 <link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/jobs.html">
 <link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/jobs.html">
 <link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/jobs.html">
 <link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/jobs.html">
 <link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/jobs.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/jobs.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/jobs.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/jobs.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/jobs.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/jobs.html">
 <link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/jobs.html">
 </head>
 <body>
@@ -243,7 +254,7 @@ $('fStatus').innerHTML=STATUSES.map(function(s){return '<option value="'+s[0]+'"
 
 /* tabs */
 var tabs=['apps','cv','letter'];
-function show(t){tabs.forEach(function(x){$('t-'+x).setAttribute('aria-selected',x===t);$('p-'+x).hidden=x!==t;});$('cvPreviewWrap').hidden=t!=='cv';$('letterPreviewWrap').hidden=t!=='letter';try{sessionStorage.setItem('freehelp.jobs.tab',t);}catch(e){}}
+function show(t){tabs.forEach(function(x){$('t-'+x).setAttribute('aria-selected',x===t);$('t-'+x).tabIndex=x===t?0:-1;$('p-'+x).hidden=x!==t;});$('cvPreviewWrap').hidden=t!=='cv';$('letterPreviewWrap').hidden=t!=='letter';try{sessionStorage.setItem('freehelp.jobs.tab',t);}catch(e){}}
 tabs.forEach(function(t,i){var b=$('t-'+t);b.addEventListener('click',function(){show(t);});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n);$('t-'+n).focus();}});});
 var startTab='apps';try{startTab=sessionStorage.getItem('freehelp.jobs.tab')||'apps';}catch(e){}
 if(location.hash==='#cv')startTab='cv';if(location.hash==='#letter')startTab='letter';
@@ -305,8 +316,8 @@ function listEditor(box,arr,fields,label){
   d.innerHTML=fields.map(function(f){var id=box+i+f[0];return '<label for="'+id+'">'+f[1]+(f[3]?' <span class="hint">'+f[3]+'</span>':'')+'</label>'+(f[2]==='ta'?'<textarea id="'+id+'">'+esc(it[f[0]])+'</textarea>':'<input id="'+id+'" value="'+esc(it[f[0]])+'">');}).join('')+
   '<div class="actions"><button type="button" class="small ghost" data-m="up"'+(i?'':' disabled')+'>Naikkan</button><button type="button" class="small danger" data-m="rm">Hapus '+label+'</button></div>';
   fields.forEach(function(f){d.querySelector('#'+box+i+f[0]).addEventListener('input',function(e){it[f[0]]=e.target.value;save();renderCv();});});
-  d.querySelector('[data-m=rm]').addEventListener('click',function(){arr.splice(i,1);save();renders();});
-  d.querySelector('[data-m=up]').addEventListener('click',function(){if(i){var x=arr[i-1];arr[i-1]=arr[i];arr[i]=x;save();renders();}});
+  d.querySelector('[data-m=rm]').addEventListener('click',function(){arr.splice(i,1);save();renders();var bs=$(box).querySelectorAll('[data-m=rm]');var t=bs[Math.min(i,bs.length-1)]||$(box).parentNode.querySelector('button:not([data-m])');if(t)t.focus();});
+  d.querySelector('[data-m=up]').addEventListener('click',function(){if(i){var x=arr[i-1];arr[i-1]=arr[i];arr[i]=x;save();renders();var u=$(box).querySelectorAll('[data-m=up]')[i-1];if(u)(u.disabled?$(box).querySelectorAll('[data-m=rm]')[i-1]:u).focus();}});
   B.appendChild(d);});
 }
 var EXPF=[['role','Posisi'],['org','Pemberi kerja'],['dates','Tanggal','',"(mis. Mar 2022 - sekarang)"],['points','Apa yang Anda kerjakan dan capai','ta','(satu per baris)']];
