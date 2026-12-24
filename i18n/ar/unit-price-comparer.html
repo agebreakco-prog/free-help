@@ -15,6 +15,10 @@ a{color:var(--accent)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 header.top{border-bottom:1px solid var(--line);background:var(--card)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
 header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
@@ -96,11 +100,18 @@ textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;
 <meta name="twitter:description" content="أداة مجانية لمقارنة سعر الوحدة في السوبرماركت. اعرف أرخص سعر للكيلو أو اللتر أو القطعة. بدون تسجيل، تعمل دون اتصال، ولا يغادر شيء جهازك.">
 <link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/unit-price-comparer.html">
 <link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/unit-price-comparer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/unit-price-comparer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/unit-price-comparer.html">
 <link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/unit-price-comparer.html">
 <link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/unit-price-comparer.html">
 <link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/unit-price-comparer.html">
 <link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/unit-price-comparer.html">
 <link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/unit-price-comparer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/unit-price-comparer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/unit-price-comparer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/unit-price-comparer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/unit-price-comparer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/unit-price-comparer.html">
 <link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/unit-price-comparer.html">
 </head>
 <body>
@@ -175,7 +186,7 @@ function render(){
     '<td data-label="سعر الوحدة" class="num" id="pu'+i+'"></td>'+
     '<td><button type="button" class="small danger noprint" data-del="'+i+'" aria-label="إزالة المنتج '+(i+1)+'">إزالة</button></td>';
     tr.querySelectorAll('[data-k]').forEach(function(el){el.addEventListener('input',function(){it[el.getAttribute('data-k')]=el.value;save();compute();});});
-    tr.querySelector('[data-del]').addEventListener('click',function(){state.items.splice(i,1);if(!state.items.length)state.items.push(blank());save();render();});
+    tr.querySelector('[data-del]').addEventListener('click',function(){state.items.splice(i,1);if(!state.items.length)state.items.push(blank());save();render();var bs=document.querySelectorAll('#rows [data-del]');(bs[Math.min(i,bs.length-1)]||document.getElementById('add')).focus();});
     tb.appendChild(tr);
   });
   compute();
