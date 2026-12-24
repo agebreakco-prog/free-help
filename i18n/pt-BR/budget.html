@@ -15,6 +15,10 @@ a{color:var(--accent)}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 header.top{border-bottom:1px solid var(--line);background:var(--card)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
 header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
@@ -87,11 +91,18 @@ ol.cut li{margin:6px 0}
 <meta name="twitter:description" content="Planejador de orçamento mensal grátis que mostra o que cortar primeiro quando o dinheiro está curto. Sem cadastro, funciona offline, seus números ficam no seu aparelho.">
 <link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/budget.html">
 <link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/budget.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
 <link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/budget.html">
 <link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/budget.html">
 <link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/budget.html">
 <link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/budget.html">
 <link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/budget.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/budget.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/budget.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/budget.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/budget.html">
 <link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/budget.html">
 </head>
 <body>
@@ -125,14 +136,14 @@ ol.cut li{margin:6px 0}
 </div>
 </section>
 
-<section class="card" aria-labelledby="h-res" aria-live="polite">
+<section class="card" aria-labelledby="h-res">
 <h2 id="h-res">3. Seu resultado</h2>
 <div class="stats">
 <div class="stat"><div class="lbl">Entra</div><div class="big" id="sIn">0</div></div>
 <div class="stat"><div class="lbl">Sai</div><div class="big" id="sOut">0</div></div>
 <div class="stat"><div class="lbl">Sobra</div><div class="big" id="sLeft">0</div></div>
 </div>
-<p id="verdict" class="note" style="margin-top:12px"></p>
+<p id="verdict" class="note" style="margin-top:12px" aria-live="polite"></p>
 <h3>Para onde vai o dinheiro</h3>
 <div class="tablewrap"><table><thead><tr><th scope="col">Tipo</th><th scope="col" class="num">Valor</th><th scope="col" class="num">Parte da renda</th></tr></thead><tbody id="split"></tbody></table></div>
 </section>
@@ -192,7 +203,7 @@ function renderRows(){
   tr.querySelector('#n'+i).addEventListener('input',function(e){it.name=e.target.value;update();});
   tr.querySelector('#a'+i).addEventListener('input',function(e){it.amount=e.target.value;update();});
   tr.querySelector('#p'+i).addEventListener('change',function(e){it.prio=e.target.value;update();});
-  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();});
+  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();var bs=document.querySelectorAll('#expenses tbody button');(bs[Math.min(i,bs.length-1)]||$('add')).focus();});
   tb.appendChild(tr);
  });
 }
