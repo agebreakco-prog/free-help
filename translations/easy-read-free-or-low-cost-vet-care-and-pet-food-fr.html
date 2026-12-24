@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Soins vétérinaires gratuits ou à petit prix et nourriture pour animaux</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Soins vétérinaires gratuits ou à petit prix et nourriture pour animaux">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Soins vétérinaires gratuits ou à petit prix et nourriture pour animaux">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-soins-v-t-rinaires-gratuits-ou-petit-prix-et-nourriture">FALC : Soins vétérinaires gratuits ou à petit prix et nourriture pour animaux</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li><strong>Canada :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>C'est ouvert tous les jours de l'année.</li><li><strong>Australie :</strong> Lifeline. Appelez le <strong>13 11 14</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Ou envoyez un SMS au <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Votre animal est gravement blessé ou très malade ?</strong></p>
+<ul><li>Appelez le <strong>vétérinaire</strong> le plus proche maintenant.</li><li>Dites que vous avez peu d'argent.</li><li>N'attendez pas d'avoir trouvé l'argent d'abord.</li><li>La RSPCA (Angleterre et pays de Galles) dit ceci :</li><li>Aller vite chez un vétérinaire fait en général baisser le coût total.</li></ul>
+<p><strong>Votre animal a peut-être mangé quelque chose de toxique ?</strong></p>
+<ul><li>Appelez votre vétérinaire tout de suite.</li><li>Ou le vétérinaire <strong>de garde</strong> le plus proche.</li><li>Aux États-Unis, vous pouvez aussi appeler ASPCA Animal Poison Control (centre antipoison pour animaux).</li><li>Appelez le <strong>(888) 426-4435</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>Vous devrez peut-être payer des frais pour l'appel.</li></ul>
+<p><strong>Vous quittez des violences domestiques mais vous ne pouvez pas emmener votre animal ?</strong></p>
+<ul><li>Lisez « Si vous devez quitter votre maison » plus bas.</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Quand il n'y a plus d'argent, beaucoup de personnes s'inquiètent pour leurs animaux.</p>
+<p>Elles s'inquiètent autant que pour elles-mêmes.</p>
+<p>Avoir des difficultés ne fait pas de vous un mauvais maître.</p>
+<p>Des <strong>associations</strong> dans beaucoup de pays peuvent aider.</p>
+<ul><li>au Royaume-Uni</li><li>en Irlande</li><li>aux États-Unis</li><li>au Canada</li><li>en Australie</li></ul>
+<p>Elles proposent :</p>
+<ul><li>des soins vétérinaires moins chers</li><li>de l'aide pour payer les factures du vétérinaire</li><li>de la nourriture gratuite pour animaux</li></ul>
+<p>Ce guide dit qui elles aident.</p>
+<p>Il dit quoi apporter et quoi demander.</p>
+<p>La plupart des aides dépendent de l'endroit où vous vivez.</p>
+<p>Elles dépendent aussi des <strong>prestations</strong> que vous recevez.</p>
+<p>Alors regardez la page de chaque association.</p>
+<h2 id="les-premi-res-tapes-qui-peuvent-baisser-toute-facture-du-v-t">Les premières étapes qui peuvent baisser toute facture du vétérinaire</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="" width="48" height="48"></p>
+<p>Ces groupes proposent ces étapes :</p>
+<ul><li>la RSPCA (Angleterre et pays de Galles)</li><li>Humane World for Animals (États-Unis)</li><li>RSPCA NSW (Australie)</li></ul>
+<p>Les étapes :</p>
+<ul><li>☐ <strong>Dites honnêtement à votre vétérinaire ce que vous pouvez payer.</strong></li><li>Il existe peut-être un traitement moins cher.</li><li>Son résultat peut être moins sûr.</li><li>Mais il peut quand même aider votre animal.</li><li>☐ <strong>Demandez un plan de paiement.</strong></li><li>Certains vétérinaires laissent les clients habituels payer chaque semaine ou chaque mois.</li><li>Certains passent par des sociétés de crédit.</li><li>Lisez bien les conditions.</li><li>Un doute ? Parlez à un <strong>conseiller en dettes</strong> gratuit.</li><li>Humane World for Animals met en garde contre certaines cartes de crédit pour vétérinaires.</li><li>Un paiement en retard peut entraîner des <strong>intérêts</strong> élevés.</li><li>Les intérêts peuvent être comptés depuis le début.</li><li>N'empruntez pas de l'argent que vous ne pouvez pas rembourser.</li><li>☐ <strong>Demandez une ordonnance écrite.</strong></li><li>Une <strong>ordonnance</strong> est un papier du vétérinaire pour un médicament.</li><li>Utilisez une <strong>pharmacie</strong> enregistrée.</li><li>Certains médicaments sont moins chers dans une pharmacie en ligne ou de quartier.</li><li>Le vétérinaire peut faire payer l'ordonnance.</li><li>Mais cela peut quand même faire économiser de l'argent.</li><li>Demandez s'il existe une version <strong>générique</strong> moins chère.</li><li>☐ <strong>Demandez un deuxième avis.</strong></li><li>Un autre vétérinaire a peut-être une façon moins chère de soigner votre animal.</li><li>☐ <strong>Ne donnez jamais d'antidouleurs pour humains aux animaux.</strong></li><li>La RSPCA met en garde contre cela.</li><li>Le paracétamol est très <strong>toxique</strong> pour les chats.</li><li>L'ibuprofène est très toxique pour les chats et les chiens.</li><li>☐ <strong>Demandez de l'aide avant le traitement si vous pouvez.</strong></li><li>Beaucoup de fonds ne peuvent pas payer un traitement qui a déjà eu lieu.</li></ul>
+<h2 id="royaume-uni">Royaume-Uni</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<h3 id="pdsa">PDSA</h3>
+<ul><li><strong>Qui elle aide :</strong></li><li>Les personnes qui reçoivent certaines prestations.</li><li>Elles doivent vivre dans la zone d'un PDSA Pet Hospital.</li><li>En Angleterre, en Écosse, au pays de Galles et en Irlande du Nord.</li><li><strong>Ce que vous recevez :</strong></li><li>Des soins gratuits pour 1 animal.</li><li>Ou des soins à petit prix.</li><li>PDSA dit que les prix bas sont en général 20% à 30% plus bas.</li><li>Plus bas que chez les vétérinaires privés.</li></ul>
+<p><strong>Le service gratuit de PDSA :</strong></p>
+<ul><li>Vous recevez des soins et des médicaments gratuits pour 1 animal par foyer.</li><li>Ou 2, si ce sont des lapins ou des petits animaux à poils.</li><li>C'est si vous recevez 1 de ces prestations :</li><li>Housing Benefit selon les ressources</li><li>Council Tax Support selon les ressources</li><li>Universal Credit avec la partie logement</li></ul>
+<p><strong>Le service à petit prix de PDSA :</strong></p>
+<ul><li>C'est pour tous les autres animaux, sans limite.</li><li>C'est si vous recevez 1 de ces prestations :</li><li>Child Tax Credit et Working Tax Credit</li><li>Universal Credit sans la partie logement</li><li>Pension Credit</li><li>Income Support</li><li>Jobseeker's Allowance</li><li>Employment and Support Allowance (ESA) basée sur les revenus</li><li>Disability Living Allowance (DLA)</li><li>Personal Independence Payment (PIP)</li><li>Adult Disability Payment (ADP)</li><li>Les retraités qui reçoivent la pension de l'État peuvent aussi l'avoir.</li><li>Ils doivent être chefs de foyer.</li><li>Dans les tranches A à D de la Council Tax.</li></ul>
+<p><strong>Comment faire la demande à PDSA :</strong></p>
+<ul><li>Utilisez l'Eligibility Checker (outil pour vérifier vos droits) sur pdsa.org.uk.</li><li>Ou appelez le <strong>0300 3737 223</strong>.</li><li>Du lundi au vendredi, de 9am à 5pm.</li><li>Apportez une preuve de vos prestations.</li><li>Elle doit dater des 12 derniers mois.</li><li>Apportez une pièce d'identité avec photo.</li><li>Pas de pièce d'identité avec photo ? Dites-le.</li><li>Ils peuvent trouver une autre solution.</li><li>L'inscription dure 12 mois.</li><li>PDSA ne peut pas soigner les animaux des personnes qui n'y ont pas droit.</li></ul>
+<h3 id="pdsa-pet-care-scheme">PDSA Pet Care scheme</h3>
+<ul><li><strong>Qui il aide :</strong></li><li>Les personnes qui vivent près d'un vétérinaire partenaire.</li><li>Et qui reçoivent 1 de ces prestations :</li><li>Housing Benefit</li><li>Council Tax support selon les ressources</li><li>Universal Credit avec la partie logement</li><li>Rate Relief (Irlande du Nord seulement)</li><li><strong>Ce que vous recevez :</strong></li><li>Vous payez une petite somme chaque mois.</li><li>Vous recevez des soins à petit prix pour les chats et les chiens.</li><li>Chez un vétérinaire partenaire.</li></ul>
+<h3 id="les-h-pitaux-pour-animaux-de-blue-cross">Les hôpitaux pour animaux de Blue Cross</h3>
+<ul><li><strong>Qui ils aident :</strong></li><li>Les personnes qui vivent près d'un hôpital pour animaux de Blue Cross.</li><li>Les hôpitaux sont à <strong>Londres ou Grimsby</strong>.</li><li>Vous devez recevoir 1 de ces prestations :</li><li>Universal Credit</li><li>Jobseeker's Allowance</li><li>ESA</li><li>Pension Credit</li><li>Housing Benefit</li><li>Council Tax Reduction sans autre prestation</li><li>Pas la réduction de 25% pour personne seule.</li><li>la State Pension (pension de l'État)</li><li><strong>Ce que vous recevez :</strong></li><li>Des soins vétérinaires à prix plus bas.</li><li>Il y a toujours des frais pour voir le vétérinaire.</li><li>Blue Cross dit cela.</li></ul>
+<p><strong>Comment faire la demande à Blue Cross :</strong></p>
+<ul><li>Utilisez l'outil pour vérifier vos droits sur bluecross.org.uk.</li><li>Un autre vétérinaire soigne déjà votre animal ?</li><li>Alors appelez d'abord le <strong>0300 790 9903</strong>.</li><li>Vous avez besoin d'1 de ces documents :</li><li>une lettre d'attribution de prestations des 12 derniers mois</li><li>un relevé de Universal Credit</li><li>Il doit montrer un paiement dans les 3 derniers mois.</li><li>une preuve de State Pension</li></ul>
+<h3 id="blue-cross-veterinary-care-fund">Blue Cross Veterinary Care Fund</h3>
+<ul><li><strong>Qui il aide :</strong></li><li>Les personnes qui ne peuvent pas payer une facture du vétérinaire.</li><li>Même si elles ne peuvent pas utiliser les hôpitaux de Blue Cross.</li><li><strong>Seul votre vétérinaire peut faire la demande.</strong></li><li><strong>Ce que vous recevez :</strong></li><li>Une <strong>aide financière</strong> jusqu'à <strong>£300</strong>.</li><li>La TVA (VAT) est comprise.</li><li>C'est pour des soins urgents ou un traitement ponctuel.</li><li>L'argent est payé à votre vétérinaire.</li><li>Votre vétérinaire fait la demande dans certains cas.</li><li>Par exemple, si votre animal aura sans doute une bonne vie.</li><li>Une bonne qualité de vie après le traitement.</li><li>Blue Cross dit qu'elle répond dans les 2 jours ouvrables.</li><li>Elle ne peut pas payer un traitement qui a déjà eu lieu.</li><li>Elle ne peut pas payer les soins de routine.</li><li>Par exemple, les vaccins ou la <strong>stérilisation</strong>.</li><li>Blue Cross dit que plus de 1,600 vétérinaires sont inscrits.</li><li>Demandez à votre vétérinaire.</li></ul>
+<h3 id="les-h-pitaux-et-cliniques-de-la-rspca-angleterre-et-pays-de-">Les hôpitaux et cliniques de la RSPCA (Angleterre et pays de Galles)</h3>
+<ul><li><strong>Qui ils aident :</strong></li><li>Les propriétaires d'animaux qui, selon la RSPCA, en ont le plus besoin.</li><li>Les règles sont différentes dans chaque région.</li><li><strong>Ce que vous recevez :</strong></li><li>Des soins vétérinaires à petit prix.</li><li>Il n'y a pas de service vétérinaire de la RSPCA près de chez vous ?</li><li>La RSPCA dit qu'elle peut peut-être donner une aide en argent.</li><li>Ou au moins vous donner des conseils.</li><li>Contactez votre RSPCA locale.</li></ul>
+<h3 id="dogs-trust-together-through-homelessness">Dogs Trust, Together Through Homelessness</h3>
+<ul><li><strong>Qui il aide :</strong></li><li>Les propriétaires de chiens qui sont sans logement.</li><li><strong>Ce que vous recevez, gratuitement :</strong></li><li>les vaccins</li><li>la stérilisation</li><li>la <strong>puce électronique</strong></li><li>le traitement contre les puces et les vers</li><li>certains traitements importants ou urgents</li><li>Il existe dans plus de 100 villes.</li><li>Il passe par les services pour les personnes sans logement.</li><li>Ils peuvent faire la demande pour vous.</li></ul>
+<h3 id="cats-protection">Cats Protection</h3>
+<ul><li><strong>Qui elle aide :</strong> les propriétaires de chats.</li><li>La RSPCA dit qu'elle a des programmes de stérilisation gratuits et à petit prix.</li><li>Dans tout le Royaume-Uni.</li></ul>
+<h3 id="nourriture-pour-animaux-royaume-uni">Nourriture pour animaux (Royaume-Uni)</h3>
+<ul><li>La RSPCA dit qu'elle a un projet Pet Food Bank (banque de nourriture pour animaux).</li><li>Elle collecte de la nourriture pour animaux.</li><li>Elle apporte la nourriture aux banques alimentaires.</li><li>Demandez à votre banque alimentaire si elle a de la nourriture pour animaux.</li></ul>
+<h3 id="perdre-un-animal">Perdre un animal</h3>
+<ul><li>Blue Cross Pet Loss Support est gratuit et <strong>confidentiel</strong>.</li><li>Appelez le <strong>0800 096 6606</strong>.</li><li>De 8.30am à 8.30pm tous les jours.</li><li>Ou utilisez le chat en ligne ou l'e-mail.</li></ul>
+<h2 id="irlande">Irlande</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>La <strong>DSPCA</strong> et l'<strong>ISPCA</strong> se sont unies en octobre 2025.</p>
+<p>Elles sont maintenant la <strong>NSPCA</strong>.</p>
+<p>NSPCA veut dire National Society for the Prevention of Cruelty to Animals (Société nationale pour la prévention de la cruauté envers les animaux).</p>
+<p>Les anciens sites étaient dspca.ie et ispca.ie.</p>
+<p>Ils mènent maintenant à nspca.ie.</p>
+<h3 id="nspca-mobile-veterinary-clinic-dublin">NSPCA Mobile Veterinary Clinic (Dublin)</h3>
+<ul><li><strong>Qui elle aide :</strong></li><li>Les propriétaires d'animaux de la région de Dublin.</li><li>Ils doivent recevoir une prestation sociale qui compte.</li><li>Par exemple :</li><li>Jobseeker's Allowance ou Jobseeker's Benefit</li><li>Supplementary Welfare Allowance</li><li>Disability Allowance</li><li>One-Parent Family Payment</li><li>Carer's Allowance</li><li>la State Pension non contributive</li><li>Il y en a d'autres aussi.</li><li><strong>Ce que vous recevez :</strong></li><li>Des soins qui aident à éviter les maladies, à prix plus bas.</li><li>Des contrôles de santé.</li><li>Des vaccins.</li><li>La puce électronique.</li><li>Le traitement contre les <strong>parasites</strong>.</li><li><strong>Prix :</strong></li><li>Une visite standard coûte <strong>€30</strong>.</li><li>Les médicaments coûtent en plus.</li><li>La puce électronique coûte en plus.</li><li>Les autres traitements coûtent en plus.</li><li><strong>Règles :</strong></li><li>Vous devez accepter de faire stériliser votre animal.</li><li>Pendant la première année.</li><li>Votre animal doit aussi être inscrit chez un vétérinaire privé.</li><li>Vous pouvez inscrire jusqu'à 3 animaux par foyer.</li></ul>
+<p><strong>Fermeture pour les fêtes (au 24 décembre 2026) :</strong></p>
+<ul><li>La NSPCA dit que les nouvelles inscriptions sont <strong>fermées pour le moment</strong>.</li><li>Le camion de la clinique est en réparation.</li><li>Cela devrait prendre environ 2 semaines.</li><li>Sa ligne pour les questions générales et ses centres sont <strong>fermés</strong>.</li><li>Du 24 décembre 2026 au 3 janvier 2027.</li><li>Ils ouvrent de nouveau le 4 janvier.</li><li>Regardez nspca.ie pour les nouvelles informations.</li><li>Votre animal a besoin de soins urgents pendant la fermeture ?</li><li>Appelez un vétérinaire privé.</li></ul>
+<p><strong>Vous êtes déjà client ?</strong></p>
+<ul><li>Prenez rendez-vous en appelant le <strong>(01) 499 4703</strong>.</li><li>Laissez un message vocal.</li></ul>
+<h3 id="les-questions-g-n-rales-la-nspca">Les questions générales à la NSPCA</h3>
+<ul><li>Appelez le <strong>0818 899 899</strong>.</li><li>Ou écrivez à enquiries@nspca.ie.</li></ul>
+<h3 id="en-dehors-de-dublin">En dehors de Dublin</h3>
+<ul><li>Demandez aux groupes locaux de protection des animaux et aux SPCA.</li><li>Proposent-ils des soins vétérinaires moins chers ?</li><li>Ou des programmes de stérilisation ou de nourriture pour animaux ?</li><li>Demandez aussi à votre vétérinaire quelles façons de payer existent.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<h3 id="aspca">ASPCA</h3>
+<ul><li>L'ASPCA dit qu'elle propose des services gratuits et à petit prix.</li><li>Dans son propre hôpital et ses cliniques.</li><li>Elle <strong>ne peut pas payer</strong> les factures du vétérinaire des personnes.</li><li>Elle propose de demander à votre vétérinaire un plan de paiement.</li><li>Et de demander aux <strong>refuges</strong> ou aux groupes de sauvetage locaux quelle aide existe près de chez vous.</li></ul>
+<h3 id="pet-help-finder-humane-world-for-animals">Pet Help Finder (Humane World for Animals)</h3>
+<ul><li>Cherchez par ville, État ou code postal (zip code).</li><li>Vous pouvez trouver des services vétérinaires à petit prix.</li><li>Cela comprend la stérilisation.</li><li>Et des distributions de nourriture pour animaux (pet food pantries).</li></ul>
+<h3 id="les-coles-v-t-rinaires">Les écoles vétérinaires</h3>
+<ul><li>Certaines ont des cliniques à petit prix pour les personnes à faibles revenus.</li><li>Ou des programmes d'aide pour les soins urgents.</li><li>Humane World for Animals propose de contacter les écoles près de chez vous.</li></ul>
+<h3 id="les-refuges-et-les-cliniques-de-quartier">Les refuges et les cliniques de quartier</h3>
+<ul><li>Certains donnent des soins moins chers au public.</li><li>Ou des soins urgents dans certains cas.</li></ul>
+<h3 id="les-fonds-d-aide-en-argent">Les fonds d'aide en argent</h3>
+<ul><li>Best Friends Animal Society donne une liste de fonds nationaux.</li><li>Par exemple, RedRover.</li><li>Il aide pour les soins vétérinaires urgents.</li><li>Et pour les animaux des victimes de violences domestiques.</li><li>Et The Pet Fund.</li><li>Parfois, ces fonds sont moins susceptibles de payer des soins déjà faits.</li><li>Best Friends dit cela.</li><li>Alors contactez-les <strong>avant</strong> le traitement si vous pouvez.</li><li>Best Friends dit que sa liste n'est pas une <strong>recommandation</strong>.</li><li>Alors vérifiez chaque fonds avant de compter dessus.</li></ul>
+<h3 id="nourriture-pour-animaux-tats-unis">Nourriture pour animaux (États-Unis)</h3>
+<ul><li>Beaucoup de refuges et de groupes de sauvetage ont des distributions de nourriture pour animaux.</li><li>Best Friends dit cela.</li><li>Certaines distributions alimentaires pour humains ont aussi de la nourriture pour animaux.</li><li>Vous pouvez aussi chercher sur pets.findhelp.com.</li><li>Humane World for Animals indique aussi findhelp.org et 211.org.</li><li>Pour de l'aide pour la nourriture et les factures.</li><li>Certaines distributions demandent une preuve d'adresse ou de revenus.</li><li>Alors vérifiez d'abord.</li></ul>
+<h2 id="canada">Canada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="bc-spca">BC SPCA</h3>
+<ul><li>La BC SPCA dit qu'elle propose de la nourriture et du matériel gratuits pour animaux.</li><li>Dans des communautés partout en Colombie-Britannique :</li><li>dans chaque BC SPCA Community Animal Centre</li><li>par les banques alimentaires et les partenaires locaux</li><li>au Charlie's Pet Food Bank, dans le Downtown Eastside de Vancouver</li><li>Charlie's propose aussi des services gratuits et à petit prix pour animaux.</li><li>Pour les personnes sans logement ou qui vivent dehors.</li><li>Pour les personnes à faibles revenus.</li><li>Pour les personnes âgées.</li><li>Appelez la BC SPCA Animal Helpline au <strong>1-855-622-7722</strong>.</li><li>L'équipe peut trouver de l'aide près de chez vous.</li></ul>
+<h3 id="ontario-spca-and-humane-society">Ontario SPCA and Humane Society</h3>
+<ul><li>Elle a un programme de nourriture pour animaux.</li><li>Avec des banques alimentaires et des partenaires locaux.</li><li>Contactez votre centre pour animaux de l'Ontario SPCA.</li><li>L'équipe vous dira l'endroit le plus proche pour avoir de la nourriture.</li><li>Cela peut être une banque alimentaire partenaire.</li></ul>
+<h3 id="ailleurs-au-canada">Ailleurs au Canada</h3>
+<ul><li>Demandez à votre société protectrice des animaux (humane society ou SPCA) :</li><li>des banques de nourriture pour animaux</li><li>des cliniques à petit prix</li><li>des programmes de stérilisation</li><li>Demandez aussi à votre vétérinaire un plan de paiement.</li></ul>
+<h2 id="australie">Australie</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<h3 id="rspca-nsw">RSPCA NSW</h3>
+<ul><li>RSPCA NSW dit qu'elle a des programmes pour les personnes en <strong>difficulté financière</strong>.</li><li>Remplissez le formulaire sur son site.</li><li>La page s'appelle « I can't afford the vet fees » (Je ne peux pas payer le vétérinaire).</li><li>Ensuite, l'équipe peut aider.</li><li>Elle propose aussi :</li><li>des plans de paiement</li><li>des deuxièmes avis</li><li>des médicaments moins chers en pharmacie</li></ul>
+<h3 id="rspca-wa">RSPCA WA</h3>
+<ul><li>Elle donne de l'aide gratuite lors de ses Community Action Days.</li><li>Pour les personnes en difficulté financière.</li><li>Vous pouvez avoir :</li><li>de la nourriture gratuite pour animaux</li><li>du matériel important pour chiens et chats</li><li>des conseils</li><li>Elle ne peut pas vous donner de l'argent directement.</li><li>Mais elle donne une liste d'autres solutions.</li><li>Vous recevez déjà des paiements de Centrelink ?</li><li>Centrepay peut peut-être aider pour les factures du vétérinaire.</li><li>RSPCA WA dit cela.</li><li>Vérifiez que vous pouvez payer toute somme prise sur vos paiements.</li><li>Contactez RSPCA WA si vous avez essayé toutes ces solutions.</li></ul>
+<h3 id="les-autres-tats">Les autres États</h3>
+<ul><li>Contactez la RSPCA de votre État ou territoire.</li><li>Demandez quelle aide elle propose en cas de difficulté financière.</li></ul>
+<h3 id="pets-in-the-park">Pets in the Park</h3>
+<ul><li>Elle donne des soins vétérinaires gratuits aux animaux des personnes sans logement.</li><li>Elle dit cela.</li><li>Partout en Australie.</li><li>Elle est présente seulement dans certains endroits.</li><li>Alors regardez son site pour trouver une clinique près de chez vous.</li><li>Et vérifiez si vous avez besoin d'une <strong>orientation</strong>.</li></ul>
+<h2 id="si-vous-devez-quitter-votre-maison">Si vous devez quitter votre maison</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<p><strong>Vous êtes en danger maintenant ? Appelez :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p>Pensez à qui peut voir votre téléphone et l'historique de votre navigateur.</p>
+<p><strong>Lignes d'écoute gratuites et confidentielles pour les violences domestiques :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> GOV.UK donne une liste de lignes d'écoute gratuites et confidentielles, ouvertes 24 heures sur 24.</li><li><strong>Angleterre :</strong> National Domestic Abuse Helpline : <strong>0808 2000 247</strong>.</li><li><strong>Écosse :</strong> Domestic Abuse and Forced Marriage Helpline : <strong>0800 027 1234</strong>.</li><li><strong>Pays de Galles :</strong> Live Fear Free : <strong>0808 80 10 100</strong>.</li><li><strong>Irlande du Nord :</strong> Domestic and Sexual Abuse Helpline : <strong>0808 802 1414</strong>.</li><li><strong>Irlande :</strong> Women's Aid : <strong>1800 341 900</strong>.</li><li>C'est un numéro gratuit.</li><li>C'est ouvert 24 heures sur 24.</li><li><strong>États-Unis :</strong> National Domestic Violence Hotline : <strong>1-800-799-7233</strong>.</li><li>Ou envoyez START par SMS au <strong>88788</strong>.</li><li><strong>Canada :</strong> trouvez un foyer d'accueil près de chez vous sur sheltersafe.ca.</li><li><strong>Australie :</strong> 1800RESPECT : <strong>1800 737 732</strong>.</li><li>C'est gratuit.</li><li>C'est ouvert 24 heures sur 24, 7 jours sur 7.</li></ul>
+<p><strong>Beaucoup de foyers d'accueil (refuges) ne peuvent pas prendre les animaux.</strong></p>
+<p>Ne laissez pas cela vous empêcher de vous mettre en sécurité.</p>
+<p>Certains services gardent les animaux gratuitement.</p>
+<p>Ils le font pendant que vous trouvez un logement sûr.</p>
+<ul><li><strong>Royaume-Uni :</strong> Dogs Trust <strong>Freedom Project</strong>.</li><li>C'est gratuit et confidentiel.</li><li>Il garde les chiens des personnes qui quittent des violences domestiques.</li><li>Il paie les frais de vétérinaire.</li><li>Contactez votre équipe Freedom locale.</li><li>Vérifiez qu'il couvre votre région.</li><li><strong>Australie-Occidentale :</strong> RSPCA WA.</li><li>Elle peut garder les chiens, les chats et les petits animaux.</li><li>Pendant <strong>jusqu'à 6 mois</strong>.</li><li>Pour les personnes directement touchées par les violences familiales et domestiques.</li><li><strong>États-Unis :</strong> RedRover aide les animaux des victimes de violences domestiques.</li><li>Best Friends le cite dans sa liste.</li><li><strong>Ailleurs :</strong></li><li>Demandez à une ligne d'écoute pour les violences domestiques.</li><li>Ou à votre SPCA ou société protectrice des animaux locale.</li><li>Il y a plus d'aide dans un autre guide.</li><li>Il s'appelle « Trouver de l'aide en sécurité si quelqu'un chez vous vous fait du mal ».</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai enregistré le numéro du vétérinaire le plus proche.</li><li>Et un numéro de vétérinaire de garde.</li><li>☐ J'ai vérifié si je peux aller chez un vétérinaire d'une association.</li><li>PDSA, Blue Cross, RSPCA, NSPCA.</li><li>Ou une SPCA ou une société protectrice des animaux locale.</li><li>☐ Je garde prêts ma dernière lettre de prestations et ma pièce d'identité avec photo.</li><li>☐ J'ai demandé à mon vétérinaire des solutions moins chères.</li><li>Et un plan de paiement.</li><li>Et une ordonnance écrite.</li><li>☐ J'ai demandé une aide en argent <strong>avant</strong> le traitement, quand je pouvais.</li><li>☐ J'ai trouvé la banque ou la distribution de nourriture pour animaux la plus proche.</li><li>☐ Je ne donne jamais de médicament pour humains à mon animal sans l'avis d'un vétérinaire.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Vétérinaire :</strong> un médecin pour les animaux.</li><li><strong>De garde :</strong> la nuit, le week-end ou les jours fériés.</li><li><strong>Violences domestiques :</strong> quand un partenaire, un ex-partenaire ou un membre de la famille vous fait du mal, vous fait peur ou vous contrôle.</li><li><strong>Association :</strong> un groupe qui aide. Elle ne fait pas gagner d'argent à des propriétaires.</li><li><strong>Prestations :</strong> de l'argent du gouvernement pour vous aider à vivre.</li><li><strong>Conseiller en dettes :</strong> une personne qui vous aide avec vos dettes.</li><li><strong>Intérêts :</strong> de l'argent en plus que vous payez en plus de ce que vous avez emprunté.</li><li><strong>Ordonnance :</strong> un papier du vétérinaire pour un médicament.</li><li><strong>Pharmacie :</strong> un magasin qui vend des médicaments.</li><li><strong>Générique :</strong> une version moins chère d'un médicament.</li><li><strong>Toxique :</strong> qui empoisonne.</li><li><strong>Aide financière :</strong> de l'argent que vous n'avez pas à rembourser.</li><li><strong>Stérilisation :</strong> une opération pour qu'un animal ne puisse pas avoir de petits.</li><li><strong>Puce électronique :</strong> une toute petite puce mise sous la peau d'un animal. Elle aide à retrouver le propriétaire.</li><li><strong>Confidentiel :</strong> privé. Ils gardent pour eux ce que vous leur dites.</li><li><strong>Parasites :</strong> des petites bêtes comme les puces et les vers. Elles vivent sur ou dans votre animal.</li><li><strong>Refuge :</strong> un endroit qui s'occupe des animaux sans maison.</li><li><strong>Recommandation :</strong> dire que quelque chose est bien.</li><li><strong>Difficulté financière :</strong> avoir très peu d'argent.</li><li><strong>Orientation :</strong> un papier d'un autre service qui vous envoie là-bas.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>PDSA, Comment nous pouvons aider (qui a droit) : <a href="https://pdsa.org.uk/services" rel="noopener noreferrer">https://pdsa.org.uk/services</a></li><li>PDSA, Questions fréquentes sur qui a droit : <a href="https://www.pdsa.org.uk/faqs/eligibility" rel="noopener noreferrer">https://www.pdsa.org.uk/faqs/eligibility</a></li><li>Blue Cross, Qui a droit aux soins vétérinaires à petit prix : <a href="https://www.bluecross.org.uk/veterinary" rel="noopener noreferrer">https://www.bluecross.org.uk/veterinary</a></li><li>Blue Cross, Informations du Veterinary Care Fund pour les clients : <a href="https://www.bluecross.org.uk/veterinary-care-fund-client-information" rel="noopener noreferrer">https://www.bluecross.org.uk/veterinary-care-fund-client-information</a></li><li>Blue Cross, Deuil et perte d'un animal : <a href="https://www.bluecross.org.uk/pet-bereavement-and-pet-loss" rel="noopener noreferrer">https://www.bluecross.org.uk/pet-bereavement-and-pet-loss</a></li><li>Blue Cross, Changements de l'aide vétérinaire de Blue Cross : <a href="https://www.bluecross.org.uk/vet-care-changes" rel="noopener noreferrer">https://www.bluecross.org.uk/vet-care-changes</a></li><li>RSPCA, Comment nous aidons avec les soins vétérinaires à petit prix : <a href="https://www.rspca.org.uk/whatwedo/care/vetcare" rel="noopener noreferrer">https://www.rspca.org.uk/whatwedo/care/vetcare</a></li><li>RSPCA, Aide financière pour le vétérinaire : <a href="https://www.rspca.org.uk/whatwedo/care/financial" rel="noopener noreferrer">https://www.rspca.org.uk/whatwedo/care/financial</a></li><li>Dogs Trust, Aider les propriétaires de chiens sans logement : <a href="https://www.dogstrust.org.uk/how-we-help/hope-project" rel="noopener noreferrer">https://www.dogstrust.org.uk/how-we-help/hope-project</a></li><li>Dogs Trust, Freedom Project : <a href="https://www.dogstrust.org.uk/how-we-help/freedom-project" rel="noopener noreferrer">https://www.dogstrust.org.uk/how-we-help/freedom-project</a></li><li>NSPCA (Irlande), Notre histoire : <a href="https://nspca.ie/who-we-are/our-history/" rel="noopener noreferrer">https://nspca.ie/who-we-are/our-history/</a></li><li>NSPCA, Clinique vétérinaire mobile : <a href="https://nspca.ie/animal-services/mobile-vet-clinic/" rel="noopener noreferrer">https://nspca.ie/animal-services/mobile-vet-clinic/</a></li><li>NSPCA, Contact (fermeture pour les fêtes) : <a href="https://nspca.ie/contact/" rel="noopener noreferrer">https://nspca.ie/contact/</a></li><li>ASPCA, Questions fréquentes : <a href="https://www.aspca.org/about-us/faq" rel="noopener noreferrer">https://www.aspca.org/about-us/faq</a></li><li>Humane World for Animals, Vous avez du mal à payer pour votre animal ? : <a href="https://www.humaneworld.org/en/resources/are-you-having-trouble-affording-your-pet" rel="noopener noreferrer">https://www.humaneworld.org/en/resources/are-you-having-trouble-affording-your-pet</a></li><li>Best Friends Animal Society, Ressources d'aide financière pour les animaux : <a href="https://bestfriends.org/node/546966" rel="noopener noreferrer">https://bestfriends.org/node/546966</a></li><li>BC SPCA, Banque de nourriture et de matériel pour animaux : <a href="https://spca.bc.ca/programs-services/community-work/food-bank-outreach/" rel="noopener noreferrer">https://spca.bc.ca/programs-services/community-work/food-bank-outreach/</a></li><li>Ontario SPCA and Humane Society, Programme de distribution de nourriture pour animaux : <a href="https://ontariospca.ca/services/pet-food-distribution/" rel="noopener noreferrer">https://ontariospca.ca/services/pet-food-distribution/</a></li><li>RSPCA NSW, I can't afford the vet fees (Je ne peux pas payer le vétérinaire) : <a href="https://www.rspcansw.org.au/information-and-advice/animal-advice/rehoming-assistance/rat-or-mouse/i-cant-afford-the-vet-fees-8/" rel="noopener noreferrer">https://www.rspcansw.org.au/information-and-advice/animal-advice/rehoming-assistance/rat-or-mouse/i-cant-afford-the-vet-fees-8/</a></li><li>RSPCA WA, Aide gratuite pour les propriétaires d'animaux dans le besoin : <a href="https://www.rspcawa.org.au/get-help/free-pet-support/" rel="noopener noreferrer">https://www.rspcawa.org.au/get-help/free-pet-support/</a></li><li>Pets in the Park (Australie) : <a href="https://www.petsinthepark.org.au/" rel="noopener noreferrer">https://www.petsinthepark.org.au/</a></li><li>National Domestic Abuse Helpline (Royaume-Uni) : <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>GOV.UK, Violences domestiques : comment avoir de l'aide : <a href="https://www.gov.uk/guidance/domestic-abuse-how-to-get-help" rel="noopener noreferrer">https://www.gov.uk/guidance/domestic-abuse-how-to-get-help</a></li><li>Women's Aid (Irlande) : <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>National Domestic Violence Hotline (États-Unis) : <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>ShelterSafe (Canada) : <a href="https://sheltersafe.ca/" rel="noopener noreferrer">https://sheltersafe.ca/</a></li><li>1800RESPECT (Australie) : <a href="https://www.1800respect.org.au/" rel="noopener noreferrer">https://www.1800respect.org.au/</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canada) : <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia : <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlande), Que faire en cas d'urgence (appelez le 112 ou le 999) : <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Soins vétérinaires gratuits ou à petit prix et nourriture pour animaux quand l'argent manque</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free or Low-Cost Vet Care and Pet Food When Money Is Tight English version: free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

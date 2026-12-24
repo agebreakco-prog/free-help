@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Aide pour les frais de garde d&#x27;enfants</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Aide pour les frais de garde d&#x27;enfants">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Aide pour les frais de garde d&#x27;enfants">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-help-with-childcare-costs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-childcare-costs-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-help-with-childcare-costs.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-aide-pour-les-frais-de-garde-d-enfants">FALC : Aide pour les frais de garde d'enfants</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li><strong>Canada :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>C'est ouvert tous les jours de l'année.</li><li><strong>Australie :</strong> Lifeline. Appelez le <strong>13 11 14</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Ou envoyez un SMS au <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Vous n'avez pas d'argent pour la nourriture ou le loyer cette semaine ?</strong></p>
+<ul><li>Lisez notre guide « Trouver de la nourriture, un hébergement et un soutien d'urgence en cas de crise ».</li><li>Ou lisez notre guide sur les banques alimentaires.</li><li>Il s'appelle « Aller à une banque alimentaire ou une épicerie solidaire pour la première fois ».</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>La <strong>garde d'enfants</strong> peut coûter autant que le loyer.</p>
+<p>La plupart des pays aident à payer ce coût.</p>
+<p>Beaucoup de familles passent à côté de cette aide seulement parce qu'elles n'ont jamais fait de demande.</p>
+<p>Ce guide parle de l'aide :</p>
+<ul><li>au Royaume-Uni</li><li>en Irlande</li><li>aux États-Unis</li><li>au Canada</li><li>en Australie</li></ul>
+<p>Il parle :</p>
+<ul><li>des <strong>heures gratuites</strong> de garde d'enfants</li><li>des <strong>subventions</strong> payées à votre prestataire de garde</li><li>de l'aide pour les impôts</li></ul>
+<p>Notre guide « Parents solos avec un petit budget » a d'autres idées.</p>
+<p>Par exemple, les échanges de garde.</p>
+<p>Les règles et les montants changent.</p>
+<p>Ils dépendent de l'endroit où vous vivez.</p>
+<p><strong>Regardez toujours la page officielle de votre pays.</strong></p>
+<p>Faites-le avant de décider quoi que ce soit.</p>
+<h2 id="avant-de-commencer-5-choses-qui-aident">Avant de commencer : 5 choses qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Demandez d'abord à votre prestataire de garde.</strong></li><li>La plupart des aides marchent seulement avec des prestataires <strong>enregistrés</strong> ou agréés.</li><li>Demandez s'il participe à l'aide que vous voulez.</li><li>☐ <strong>Préparez vos numéros d'identification.</strong></li><li>Royaume-Uni : votre National Insurance number.</li><li>Irlande : votre PPS number.</li><li>Australie : votre Customer Reference Number.</li><li>☐ <strong>Faites votre demande tôt.</strong></li><li>Beaucoup d'aides ont des dates de début et des <strong>dates limites</strong>.</li><li>Ou elles ne peuvent pas payer une garde qui a déjà eu lieu.</li><li>☐ <strong>Vérifiez de nouveau quand votre situation change.</strong></li><li>Par exemple, un nouveau travail ou plus d'heures.</li><li>Ou un nouveau bébé, ou un anniversaire.</li><li>Cela peut changer ce que vous recevez.</li><li>☐ <strong>Les heures gratuites ne veulent pas toujours dire une facture à zéro.</strong></li><li>Les prestataires peuvent faire payer les repas, les couches ou les sorties.</li><li>En Angleterre et en Irlande, ces choses doivent être facultatives.</li><li>Voir plus bas.</li></ul>
+<h2 id="royaume-uni">Royaume-Uni</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="angleterre-les-heures-gratuites">Angleterre : les heures gratuites</h3>
+<p><strong>15 heures pour les enfants de 3 et 4 ans</strong></p>
+<ul><li>C'est pour <strong>tous</strong> les enfants de 3 à 4 ans en Angleterre.</li><li>Il n'y a pas de condition de revenus.</li><li>Vous recevez 570 heures gratuites par an.</li><li>C'est en général 15 heures par semaine pendant 38 semaines.</li><li>Cela commence au trimestre après le 3e anniversaire de votre enfant.</li><li>C'est le 1er janvier, le 1er avril ou le 1er septembre.</li><li>Cela s'arrête quand votre enfant entre en classe de reception (première année d'école).</li><li>Ou quand votre enfant atteint l'âge de l'école obligatoire, si c'est plus tard.</li></ul>
+<p><strong>Early Learning for 2 year olds (15 heures)</strong></p>
+<ul><li>Vous recevez 15 heures par semaine.</li><li>C'est pendant 38 semaines par an.</li><li>Qui peut l'avoir est expliqué plus bas.</li></ul>
+<p><strong>Free Childcare for Working Parents (30 heures)</strong></p>
+<ul><li>C'est pour les parents qui travaillent.</li><li>Leurs enfants ont entre 9 mois et 4 ans.</li><li>Vous recevez 30 heures par semaine.</li><li>C'est pendant 38 semaines par an.</li><li>Les règles sur les revenus du travail sont plus bas.</li></ul>
+<p>Parfois, vous pouvez prendre moins d'heures sur plus de semaines.</p>
+<p>C'est possible si votre prestataire le propose.</p>
+<h3 id="early-learning-for-2-year-olds-qui-peut-l-avoir">Early Learning for 2 year olds : qui peut l'avoir</h3>
+<p>GOV.UK dit que vous ou votre enfant pouvez l'avoir.</p>
+<p>C'est le cas si une de ces choses est vraie :</p>
+<ul><li>Vous recevez Universal Credit.</li><li>Et le revenu de votre foyer est de £15,400 par an ou moins.</li><li>C'est après les impôts.</li><li>Cela ne compte pas les paiements de prestations.</li><li>Vous recevez Income Support.</li><li>Ou Jobseeker's Allowance basée sur les revenus.</li><li>Ou Employment and Support Allowance liée aux revenus.</li><li>Vous recevez la partie garantie de Pension Credit.</li><li>Votre enfant a un <strong>EHC plan</strong>.</li><li>Ou votre enfant reçoit Disability Living Allowance.</li><li>Votre enfant est placé.</li><li>Ou votre enfant a quitté le placement avec une de ces décisions :</li><li>une décision d'adoption</li><li>une décision de tutelle spéciale</li><li>une décision sur l'organisation de la vie de l'enfant</li></ul>
+<p><strong>Vous ne pouvez pas demander de prestations à cause de votre statut d'immigration ?</strong></p>
+<ul><li>Par exemple, « no recourse to public funds » (pas d'accès aux fonds publics).</li><li>Vous pouvez peut-être quand même l'avoir.</li><li>Le revenu de votre foyer après impôts ne doit pas dépasser ceci :</li><li>1 enfant : £26,500 en dehors de Londres, ou £34,500 à Londres.</li><li>2 enfants ou plus : £30,600 en dehors de Londres, ou £38,600 à Londres.</li><li>Vous ne pouvez pas avoir plus de £16,000 d'économies.</li></ul>
+<p>Est-ce que ces heures vont changer vos prestations ?</p>
+<p>GOV.UK dit que non.</p>
+<p><strong>Pour faire une demande, contactez votre mairie.</strong></p>
+<ul><li>Demandez l'équipe de la petite enfance (early years team).</li><li>Ou le Family Information Service.</li></ul>
+<h3 id="free-childcare-for-working-parents-la-r-gle-sur-les-revenus">Free Childcare for Working Parents : la règle sur les revenus</h3>
+<p>Vous devez chacun prévoir de gagner au moins ceci avant impôts.</p>
+<p>Cela veut dire vous et votre partenaire, si vous en avez un.</p>
+<p>C'est pour les 3 prochains mois :</p>
+<ul><li><strong>£2,643.68</strong> si vous avez 21 ans ou plus.</li><li>C'est environ £203.36 par semaine.</li><li><strong>£2,256.80</strong> si vous avez de 18 à 20 ans.</li><li>C'est £173.60 par semaine.</li><li><strong>£1,664</strong> si vous avez moins de 18 ans ou si vous êtes <strong>apprenti</strong>.</li><li>C'est £128 par semaine.</li></ul>
+<p>C'est le salaire minimum pour 16 heures par semaine.</p>
+<p><strong>Vous ne pouvez pas l'avoir si vos revenus sont trop élevés.</strong></p>
+<ul><li>Cela veut dire un <strong>revenu net ajusté</strong> de plus de £100,000.</li><li>Pour vous ou pour votre partenaire.</li></ul>
+<p><strong>Vous travaillez à votre compte ?</strong></p>
+<ul><li>Vous avez commencé il y a moins de 12 mois ?</li><li>Alors vous pouvez gagner moins.</li></ul>
+<p><strong>1 parent ne travaille pas ?</strong></p>
+<ul><li>Ce parent reçoit Carer's Allowance ?</li><li>Ou certaines prestations pour le handicap ?</li><li>Ou la partie aidant (carer's element) de Universal Credit ?</li><li>Alors vous pouvez peut-être quand même l'avoir.</li></ul>
+<h3 id="comment-demander-les-30-heures">Comment demander les 30 heures</h3>
+<ol><li>Faites la demande en ligne avec un compte de garde d'enfants (childcare account).</li></ol>
+<ul><li>Vous avez besoin de votre National Insurance number.</li><li>GOV.UK dit que cela prend en général 20 minutes.</li></ul>
+<ol><li>Vous pouvez faire la demande à partir des 23 semaines de votre enfant.</li><li>Votre demande est acceptée ?</li></ol>
+<ul><li>Alors vous recevez un code à 11 chiffres.</li><li>Donnez-le à votre prestataire.</li></ul>
+<ol><li><strong>Vous devez vous connecter tous les 3 mois pour reconfirmer.</strong></li></ol>
+<ul><li>Si vous ne le faites pas, les heures s'arrêtent.</li></ul>
+<p><strong>Dates limites (en décembre 2026) :</strong></p>
+<ul><li>Votre enfant atteint 9 mois pendant cette période ?</li><li>Entre le 1er septembre et le 31 décembre.</li><li>Alors les heures peuvent commencer à partir du 1er janvier.</li><li>GOV.UK dit de faire la demande au plus tard le <strong>31 décembre</strong>.</li><li>Pour des heures à partir du 1er avril, faites la demande au plus tard le 31 mars.</li><li>Pour des heures à partir du 1er septembre, faites la demande au plus tard le 31 août.</li></ul>
+<h3 id="les-frais-en-plus">Les frais en plus</h3>
+<p>GOV.UK dit qu'on peut vous demander de payer des extras :</p>
+<ul><li>les repas</li><li>les couches</li><li>des heures en plus</li><li>les sorties</li></ul>
+<p>Vous ne voulez pas payer les extras ?</p>
+<p>Vous pouvez quand même avoir la garde d'enfants gratuite.</p>
+<p>Votre prestataire devrait accepter une autre solution.</p>
+<p>Par exemple, vous apportez votre propre nourriture ou vos couches.</p>
+<p>Il ne veut pas accepter ?</p>
+<p>Alors parlez à votre mairie.</p>
+<h3 id="dans-tout-le-royaume-uni-tax-free-childcare-ou-l-aide-de-uni">Dans tout le Royaume-Uni : Tax-Free Childcare ou l'aide de Universal Credit pour la garde</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Ces 2 aides aident à payer une garde d'enfants payante.</p>
+<p><strong>Vous ne pouvez pas avoir les deux en même temps.</strong></p>
+<p>Le meilleur choix dépend de votre situation.</p>
+<p>Vous vivez en Angleterre ?</p>
+<ul><li>Un service de GOV.UK peut vous aider à comparer.</li><li>Il s'appelle « Check if you are eligible for childcare funding » (Vérifiez si vous avez droit à une aide pour la garde).</li><li>Allez sur gov.uk/check-childcare-funding.</li></ul>
+<p>Universal Credit peut aussi aider à payer le loyer et les frais de la vie.</p>
+<p>Alors réfléchissez bien avant de changer.</p>
+<p>Un conseiller gratuit peut vous aider à comparer.</p>
+<p>Par exemple, Citizens Advice.</p>
+<p><strong>Tax-Free Childcare</strong></p>
+<ul><li>Vous mettez de l'argent sur un compte de garde d'enfants en ligne.</li><li>Pour chaque £8 que vous mettez, le gouvernement ajoute £2.</li><li>Vous pouvez recevoir jusqu'à <strong>£500 tous les 3 mois par enfant</strong>.</li><li>C'est £2,000 par an.</li><li>Votre enfant est handicapé ?</li><li>Alors vous pouvez recevoir jusqu'à <strong>£1,000 tous les 3 mois</strong>.</li><li>C'est £4,000 par an.</li><li>C'est pour les enfants jusqu'au mois de septembre après leurs 11 ans.</li><li>Ou 16 ans s'ils sont handicapés.</li><li>En général, vous devez travailler.</li><li>Vous devez gagner le même minimum que pour les 30 heures plus haut.</li><li>Votre revenu net ajusté doit être de £100,000 ou moins.</li><li>Vous pouvez l'utiliser pour :</li><li>des assistants maternels enregistrés</li><li>des crèches</li><li>des nounous</li><li>des garderies après l'école</li><li>des centres de loisirs pendant les vacances</li><li>Votre prestataire doit être inscrit.</li><li>Connectez-vous tous les 3 mois pour reconfirmer.</li><li>Si vous ne le faites pas, l'aide s'arrête.</li><li><strong>Vous recevez Universal Credit ?</strong></li><li>N'annulez pas encore votre demande de Universal Credit.</li><li>Attendez d'abord une décision sur Tax-Free Childcare.</li><li>C'est ce que dit GOV.UK.</li></ul>
+<p><strong>Les frais de garde avec Universal Credit</strong></p>
+<ul><li>Vous pouvez vous faire rembourser <strong>jusqu'à 85%</strong> de vos frais de garde.</li><li>Il y a un maximum que vous pouvez recevoir pour chaque <strong>période d'évaluation</strong>.</li><li><strong>£1,071.09 pour 1 enfant.</strong></li><li><strong>£1,836.16 pour 2 enfants ou plus.</strong></li><li>C'est pour les enfants jusqu'à leurs 16 ans.</li><li>Cela continue jusqu'au 31 août qui suit.</li><li>Vous devez avoir un travail payé.</li><li>Et votre partenaire aussi, si vous en avez un.</li><li>Ou vous commencez un travail dans le mois qui vient.</li><li>Il y a des exceptions.</li><li>Par exemple, votre partenaire travaille.</li><li>Et vous avez une capacité limitée à travailler.</li><li>Ou vous pouvez avoir Carer's Allowance.</li><li>En général, vous payez d'abord.</li><li>Ensuite, vous déclarez les frais dans votre compte en ligne.</li><li>Vous avez besoin de preuves.</li><li>Par exemple, une facture.</li><li>Ou des relevés bancaires et des reçus.</li><li>Déclarez-les dès que possible.</li><li>GOV.UK dit que vous pouvez demander pour 2 périodes.</li><li>La garde payée pendant votre période d'évaluation actuelle.</li><li>Ou pendant la période d'avant.</li><li>Alors n'attendez pas trop.</li></ul>
+<p><strong>De l'aide pour les frais que vous payez au début</strong></p>
+<ul><li>Cela peut être quand vous commencez un nouveau travail.</li><li>Ou quand vous augmentez vos heures.</li><li>Ou quand vous revenez d'un <strong>congé parental</strong>.</li><li>Vous pouvez peut-être avoir de l'aide pour les <strong>acomptes</strong> et le premier mois.</li><li>GOV.UK dit que l'argent est payé directement à votre prestataire.</li><li>Vous n'avez pas à le rembourser.</li><li>Demandez dans votre compte Universal Credit.</li><li>Ou demandez à votre conseiller (work coach).</li><li>Faites-le <strong>avant</strong> de payer.</li></ul>
+<h3 id="cosse-pays-de-galles-et-irlande-du-nord">Écosse, pays de Galles et Irlande du Nord</h3>
+<p><strong>Écosse</strong></p>
+<ul><li>mygov.scot dit que les enfants de 3 à 5 ans peuvent avoir une garde financée.</li><li>C'est jusqu'à <strong>1,140 heures</strong> par an.</li><li>C'est environ 22 heures par semaine si vous les utilisez toute l'année.</li><li>Ou 30 heures par semaine seulement pendant les périodes d'école.</li><li>Certains enfants de 2 ans peuvent aussi l'avoir.</li></ul>
+<p><strong>Pays de Galles</strong></p>
+<ul><li>C'est le Childcare Offer for Wales.</li><li>C'est pour les enfants de 3 et 4 ans.</li><li>Il donne jusqu'à <strong>30 heures par semaine</strong>.</li><li>Au moins 10 heures d'éducation en maternelle.</li><li>Plus jusqu'à 20 heures de garde d'enfants.</li><li>Vous devez vivre au pays de Galles.</li><li>Le <strong>revenu brut</strong> de chaque parent doit être de £100,000 ou moins par an.</li><li>Les parents doivent travailler.</li><li>En moyenne, ils doivent gagner au moins ceci :</li><li>16 heures par semaine au salaire minimum.</li><li>Ou suivre une formation d'enseignement supérieur ou continu.</li><li>La formation doit durer au moins 10 semaines.</li></ul>
+<p><strong>Irlande du Nord</strong></p>
+<ul><li>Il y a d'autres aides.</li><li>Regardez nidirect.gov.uk.</li></ul>
+<h2 id="irlande">Irlande</h2>
+<p><img class="er-icon" src="../easy-read-icons/child.svg" alt="" width="48" height="48"></p>
+<h3 id="ecce-cole-maternelle-gratuite">ECCE (école maternelle gratuite)</h3>
+<p>ECCE veut dire Early Childhood Care and Education programme (programme d'accueil et d'éducation de la petite enfance).</p>
+<p>Citizens Information dit qu'il donne <strong>15 heures gratuites par semaine</strong>.</p>
+<ul><li>C'est 3 heures par jour, 5 jours par semaine.</li><li>Pendant 38 semaines par an.</li></ul>
+<p><strong>Règles sur l'âge :</strong></p>
+<ul><li>Votre enfant doit être assez âgé au 31 août.</li><li>Au moins 2 ans et 8 mois.</li><li>Votre enfant ne doit pas être trop âgé le 30 juin ou avant.</li><li>Pas plus de 5 ans et 6 mois.</li><li>C'est le 30 juin de l'année du programme.</li><li>Votre enfant a des besoins éducatifs particuliers ?</li><li>Il n'a peut-être pas à respecter la limite d'âge maximum.</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Faites la demande directement auprès d'une école maternelle qui participe.</li><li>Vous avez besoin de l'acte de naissance ou du passeport de votre enfant.</li><li>Et du PPS number de votre enfant.</li></ul>
+<p><strong>Bon à savoir :</strong></p>
+<ul><li>Vous avez payé un acompte de réservation ?</li><li>Il doit vous être rendu.</li><li>C'est quand l'inscription ECCE de votre enfant est acceptée.</li><li>Il ne peut pas être de plus de 4 semaines de paiements ECCE.</li><li>Les extras comme les repas et les activités doivent être facultatifs.</li><li>On ne peut pas vous faire payer ce qui est normalement compris.</li><li>Par exemple, le matériel de dessin.</li></ul>
+<h3 id="national-childcare-scheme-ncs">National Childcare Scheme (NCS)</h3>
+<ul><li>C'est pour les enfants de 24 semaines jusqu'à 15 ans.</li><li>Les enfants de 15 ans ne peuvent pas l'avoir.</li><li>Le prestataire doit être <strong>enregistré auprès de Tusla</strong>.</li><li>Vous avez besoin d'un contrat avec le prestataire.</li><li>Le gouvernement paie la subvention à votre prestataire.</li><li>Le prestataire l'enlève de votre facture.</li></ul>
+<p>Il y a 2 subventions.</p>
+<p>Vous choisissez celle qui vous donne le plus.</p>
+<p><strong>Subvention universelle (tarifs 2026)</strong></p>
+<ul><li>Pour toutes les familles.</li><li>Il n'y a pas de <strong>condition de ressources</strong>.</li><li><strong>€2.14 par heure</strong> par enfant.</li><li>Jusqu'à 45 heures par semaine.</li></ul>
+<p><strong>Subvention selon les revenus (tarifs 2026)</strong></p>
+<ul><li>Pour les familles avec un <strong>revenu pris en compte</strong> de moins de <strong>€68,000</strong>.</li><li><strong>Jusqu'à €5.10 par heure</strong> par enfant.</li><li>Le montant dépend de ces choses :</li><li>vos revenus</li><li>l'âge et le niveau de votre enfant</li><li>le nombre d'enfants que vous avez</li><li>Votre revenu pris en compte est de <strong>€34,000 ou moins</strong> ?</li><li>Alors vous recevez les montants les plus élevés.</li></ul>
+<p><strong>Vous êtes une famille sans logement dans un hébergement d'urgence ?</strong></p>
+<ul><li>Citizens Information dit que vous pouvez avoir une garde d'enfants gratuite.</li><li>C'est pour jusqu'à <strong>45 heures par semaine</strong>.</li><li>C'est pour les enfants de moins de 13 ans.</li><li>Cela s'appelle la NCS sponsor subsidy.</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Faites la demande en ligne sur le site du NCS.</li><li>Vous avez besoin de ceci :</li><li>un MyGovID vérifié</li><li>les PPS numbers de vos enfants</li><li>les informations sur vos revenus</li><li>Vous pouvez aussi faire la demande par la poste.</li><li>Faites-le avec le NCS Parent Support Centre.</li><li>Appelez le <strong>(01) 906 8530</strong>.</li><li>De 9am à 5pm, du lundi au vendredi.</li><li>Les demandes par la poste prennent plus de temps.</li></ul>
+<p><strong>Bon à savoir :</strong></p>
+<ul><li>Les subventions sont données pour un an.</li><li>Vous recevez un avis avant la fin de la vôtre.</li><li>Au moins 20 jours ouvrables avant.</li><li><strong>Vous n'êtes pas d'accord avec une décision ?</strong></li><li>Demandez une révision à Pobal dans les 30 jours ouvrables.</li><li>Ensuite, vous pouvez faire un <strong>recours</strong> auprès d'un agent de recours indépendant.</li><li>Faites-le dans les 30 jours ouvrables.</li></ul>
+<p><strong>Ce qui arrive en septembre 2027 :</strong></p>
+<ul><li>Ce sont des changements du Budget 2027.</li><li>Citizens Information les décrit.</li><li>La subvention la plus élevée selon les revenus va changer.</li><li>Elle va concerner les familles avec des revenus de €38,500 ou moins.</li><li>La subvention universelle passe à €2.50 par heure.</li><li>Pour les enfants en garde de la petite enfance.</li><li>Et en junior infants et senior infants (les 2 premières années d'école).</li></ul>
+<p><strong>De l'aide gratuite pour les formulaires :</strong></p>
+<ul><li>Citizens Information : <strong>0818 07 4000</strong>.</li><li>Du lundi au vendredi, de 9am à 8pm.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="l-aide-financi-re-pour-la-garde-d-enfants">L'aide financière pour la garde d'enfants</h3>
+<ul><li>Ce sont des programmes des États.</li><li>Ils sont payés par le <strong>CCDF</strong>.</li><li>Le CCDF paie les États, les territoires et les Tribus.</li><li>Ils aident les familles à faibles revenus à payer la garde d'enfants.</li><li>Pour que les parents puissent travailler ou aller à l'école.</li><li>Les enfants de la naissance jusqu'à 12 ans peuvent être couverts.</li><li><strong>Les règles sur qui peut l'avoir sont différentes dans chaque État.</strong></li></ul>
+<p><strong>Pour trouver votre programme :</strong></p>
+<ol><li>Allez sur childcare.gov.</li><li>Choisissez votre État.</li><li>Ouvrez la page « Financial Assistance for Families » (Aide financière pour les familles).</li></ol>
+<p>Vous pouvez entendre les mots bons (vouchers), certificats ou subventions.</p>
+<h3 id="head-start-et-early-head-start">Head Start et Early Head Start</h3>
+<ul><li>C'est gratuit pour les familles qui peuvent l'avoir.</li><li>C'est pour les enfants de la naissance à 5 ans.</li><li>Et pour les femmes enceintes.</li><li>Early Head Start est pour les enfants de la naissance à 3 ans.</li><li>La maternelle Head Start est pour les enfants de 3 à 5 ans.</li><li>Certains programmes se font à la maison.</li></ul>
+<p><strong>Qui peut l'avoir :</strong></p>
+<ul><li>Vos revenus sont au niveau ou en dessous des seuils fédéraux de pauvreté.</li><li>Ou vous recevez TANF (aide en argent).</li><li>Ou SSI (Supplemental Security Income).</li><li>Ou SNAP (bons alimentaires).</li><li>Les enfants en famille d'accueil peuvent aussi l'avoir.</li><li>Et les enfants sans logement.</li></ul>
+<p><strong>Ce que vous recevez :</strong></p>
+<ul><li>Les programmes servent le petit-déjeuner, le déjeuner et des collations.</li><li>Ils organisent des contrôles de santé.</li><li>Cela comprend les contrôles des dents, de l'audition et de la vue.</li></ul>
+<p>Il y a souvent plus d'enfants que de places.</p>
+<p>Alors les programmes ont des listes d'attente.</p>
+<p><strong>Faites votre demande tôt.</strong></p>
+<p><strong>Pour trouver un programme :</strong></p>
+<ul><li>Utilisez le Head Start Center Locator.</li><li>Ou allez sur childcare.gov.</li><li>Trouvez la page de votre État.</li><li>Elle s'appelle « Child Development and Early Learning Resources » (Ressources sur le développement de l'enfant et l'éducation de la petite enfance).</li></ul>
+<h3 id="les-autres-aides-list-es-par-childcare-gov">Les autres aides listées par childcare.gov</h3>
+<ul><li><strong>La pré-maternelle financée par l'État</strong> pour les enfants de 3 à 5 ans.</li><li>Certains États la proposent à bas prix ou gratuitement.</li><li><strong>Les crédits d'impôt :</strong></li><li>Le Child and Dependent Care Credit.</li><li>Pour la garde d'enfants de moins de 13 ans.</li><li>Pendant que vous travaillez ou cherchez du travail.</li><li>L'Earned Income Tax Credit.</li><li>Vous devez faire une déclaration d'impôts pour les demander.</li><li>IRS Volunteer Income Tax Assistance (VITA) donne une aide gratuite pour les impôts.</li><li>C'est pour les contribuables qui peuvent l'avoir.</li><li><strong>Un Dependent Care FSA</strong>, si votre employeur en propose un.</li><li><strong>Demandez aux prestataires :</strong></li><li>des réductions pour frères et sœurs</li><li>des bourses</li><li>de l'aide pour les frais</li><li>Les familles de militaires ont leurs propres programmes d'aide.</li></ul>
+<h2 id="canada">Canada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="la-garde-d-enfants-10-par-jour">La garde d'enfants à $10 par jour</h3>
+<p>Le gouvernement du Canada dit qu'il travaille sur les tarifs.</p>
+<p>Il travaille avec les provinces et les territoires.</p>
+<p>Ils veulent faire baisser les tarifs de la garde d'enfants réglementée.</p>
+<p>Le but est <strong>$10 par jour en moyenne</strong>.</p>
+<p>La page canada.ca a été mise à jour en octobre 2026.</p>
+<p>Elle dit :</p>
+<ul><li><strong>$10 par jour ou moins en moyenne</strong> pour la garde d'enfants réglementée :</li><li>Terre-Neuve-et-Labrador</li><li>Île-du-Prince-Édouard</li><li>Québec</li><li>Manitoba</li><li>Saskatchewan</li><li>Yukon</li><li>les Territoires du Nord-Ouest</li><li>Nunavut</li><li><strong>Des baisses de tarifs de 50% ou plus en moyenne :</strong></li><li>Nouvelle-Écosse</li><li>Nouveau-Brunswick</li><li>Ontario</li><li>Alberta</li><li>Colombie-Britannique</li></ul>
+<p>Ces tarifs plus bas sont pour la garde d'enfants <strong>réglementée ou agréée</strong>.</p>
+<p><strong>Pour trouver une place :</strong></p>
+<ul><li>Allez sur canada.ca/child-care.</li><li>Choisissez votre province ou votre territoire.</li></ul>
+<h3 id="l-aide-en-plus-pour-les-faibles-revenus">L'aide en plus pour les faibles revenus</h3>
+<p>Beaucoup de provinces ont aussi une subvention pour les frais en plus.</p>
+<p>Par exemple, la <strong>subvention pour les frais de garde de l'Ontario</strong> (Ontario child care fee subsidy).</p>
+<ul><li>C'est pour les enfants de moins de 13 ans.</li><li>Ou plus âgés dans certains cas de besoins particuliers.</li><li>La garde d'enfants doit être agréée.</li><li>Ou cela peut être un programme avant et après l'école.</li><li>Le programme doit être géré par un conseil scolaire.</li><li>Ce que vous payez dépend du revenu net ajusté de votre famille.</li><li>Faites la demande auprès de votre gestionnaire municipal de services local (CMSM).</li><li>Ou du District Social Services Administration Board (DSSAB).</li></ul>
+<p>Dans les autres provinces, demandez au bureau de la garde d'enfants de votre province.</p>
+<h3 id="n-oubliez-pas-la-canada-child-benefit">N'oubliez pas la Canada Child Benefit</h3>
+<ul><li>La page de l'Ontario dit que c'est un paiement mensuel non imposable.</li><li>Elle aide à payer les frais pour élever des enfants de moins de 18 ans.</li><li>Lisez notre guide sur l'arrivée d'un bébé.</li><li>Il s'appelle « Grossesse et nouveau bébé avec de faibles revenus : aide gratuite ».</li></ul>
+<h2 id="australie">Australie</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<h3 id="child-care-subsidy-ccs">Child Care Subsidy (CCS)</h3>
+<p>myGov dit que la CCS est payée directement à votre prestataire.</p>
+<p>Elle fait baisser vos frais.</p>
+<p><strong>Pour l'avoir, vous devez remplir toutes ces conditions :</strong></p>
+<ul><li>Vous gardez un enfant de 13 ans ou moins.</li><li>L'enfant ne doit pas être au collège ou au lycée.</li><li>Sauf si une exception s'applique.</li><li>Vous utilisez un service de garde d'enfants agréé.</li><li>Vous êtes responsable du paiement des frais.</li><li>Vous respectez les règles de résidence.</li><li>Votre enfant doit respecter les règles de <strong>vaccination</strong>.</li></ul>
+<h3 id="combien-2026-27">Combien (2026-27)</h3>
+<p>Regardez le simulateur de Services Australia.</p>
+<ul><li><strong>Jusqu'à 90%</strong> des frais.</li><li>C'est jusqu'au plafond du tarif horaire.</li><li>Pour des revenus de la famille jusqu'à <strong>$88,520</strong>.</li><li>Le taux baisse quand les revenus augmentent.</li><li>Il descend à 0% à <strong>$538,520</strong>.</li><li>Certaines familles peuvent avoir un <strong>taux plus élevé, jusqu'à 95%</strong>.</li><li>C'est pour leur deuxième enfant et les plus jeunes.</li><li>Les enfants doivent avoir 5 ans ou moins.</li><li>Des limites de revenus s'appliquent.</li></ul>
+<p><strong>3 Day Guarantee</strong></p>
+<ul><li>Cela a commencé le 5 janvier 2026.</li><li>Les familles qui peuvent l'avoir reçoivent une garde subventionnée.</li><li>C'est <strong>au moins 72 heures</strong> par <strong>quinzaine</strong>.</li><li>Les familles peuvent avoir <strong>100 heures</strong> par quinzaine dans ce cas :</li><li>Les deux parents font chacun plus de 48 heures d'activité reconnue.</li><li>C'est par quinzaine.</li><li>Ou ils ont une exception.</li><li>Les enfants aborigènes et insulaires du détroit de Torres peuvent aussi avoir 100 heures.</li><li>Cela concerne les heures subventionnées.</li><li>Cela ne vous trouve pas de place.</li></ul>
+<p><strong>Le reste à charge</strong></p>
+<ul><li>Vous payez le <strong>reste à charge</strong> (gap fee).</li><li>C'est la différence entre les frais et la subvention.</li></ul>
+<h3 id="comment-faire-la-demande">Comment faire la demande</h3>
+<ul><li>Faites la demande en ligne avec votre compte Centrelink en ligne dans myGov.</li><li>Vous devez d'abord relier Centrelink à myGov.</li><li><strong>Faites la demande avant le début de la garde.</strong></li><li>Services Australia dit que les demandes peuvent seulement remonter à 28 jours en arrière.</li><li>Votre prestataire aura besoin du Customer Reference Number (CRN) de votre enfant.</li><li>Vous ne pouvez pas faire la demande en ligne ?</li><li>Appelez la ligne Centrelink pour les familles.</li><li>Pour de l'aide dans votre langue, appelez le <strong>131 202</strong>.</li></ul>
+<h3 id="si-l-argent-manque-tout-coup">Si l'argent manque tout à coup</h3>
+<ul><li>Il y a l'<strong>Additional Child Care Subsidy (temporary financial hardship)</strong> (difficultés financières passagères).</li><li>Elle donne de l'aide en plus dans ce cas :</li><li>Quelque chose est arrivé dans les 6 derniers mois.</li><li>Cela a beaucoup réduit votre capacité à payer les frais.</li><li>Vous devez recevoir la CCS.</li><li>Vous pouvez faire la demande dans votre demande de CCS.</li><li>Ou en ligne dans votre compte Centrelink.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai vérifié les heures gratuites pour l'âge de mon enfant.</li><li>☐ J'ai demandé à mon prestataire s'il est enregistré pour l'aide.</li><li>☐ J'ai fait ma demande avant la date limite.</li><li>Angleterre : le 31 décembre pour un début en janvier.</li><li>☐ J'ai mis un rappel pour reconfirmer.</li><li>Angleterre : tous les 3 mois.</li><li>☐ J'ai comparé les choix avant d'annuler quoi que ce soit.</li><li>Royaume-Uni : Tax-Free Childcare ou Universal Credit.</li><li>☐ J'ai demandé de l'aide si j'en ai besoin.</li><li>De l'aide pour les frais du début, ou de l'aide en cas de difficultés.</li><li>☐ J'ai fait ma déclaration d'impôts (États-Unis).</li><li>Alors je peux demander les crédits d'impôt pour la garde d'enfants.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Garde d'enfants :</strong> quelqu'un s'occupe de votre enfant pendant que vous travaillez ou étudiez.</li><li><strong>Heures gratuites :</strong> des heures de garde d'enfants payées par le gouvernement.</li><li><strong>Subvention :</strong> de l'argent du gouvernement qui fait baisser un coût.</li><li><strong>Enregistré :</strong> inscrit sur une liste officielle.</li><li><strong>Date limite :</strong> le dernier jour pour faire quelque chose.</li><li><strong>EHC plan :</strong> un plan d'éducation, de santé et de soins pour un enfant.</li><li><strong>Apprenti :</strong> une personne qui apprend un métier en travaillant.</li><li><strong>Revenu net ajusté :</strong> vos revenus après avoir enlevé certaines choses.</li><li><strong>Période d'évaluation :</strong> 1 mois. Universal Credit est calculé sur cette période.</li><li><strong>Congé parental :</strong> du temps sans travailler pour s'occuper d'un enfant.</li><li><strong>Acompte :</strong> de l'argent que vous payez d'abord pour garder une place.</li><li><strong>Revenu brut :</strong> vos revenus avant impôts.</li><li><strong>Enregistré auprès de Tusla :</strong> sur la liste officielle de Tusla en Irlande.</li><li><strong>Condition de ressources :</strong> un contrôle de vos revenus et de votre argent.</li><li><strong>Revenu pris en compte :</strong> les revenus de la famille comme l'aide les compte.</li><li><strong>Recours :</strong> demander à quelqu'un d'autre de regarder de nouveau une décision.</li><li><strong>CCDF :</strong> le Child Care and Development Fund, du gouvernement des États-Unis.</li><li><strong>Vaccination :</strong> des vaccins qui protègent contre les maladies.</li><li><strong>Quinzaine :</strong> 2 semaines.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Aide pour payer la garde d'enfants (toutes les parties, avec les 15 heures pour les enfants de 3 et 4 ans, Early Learning for 2 year olds, Universal Credit) : <a href="https://www.gov.uk/help-with-childcare-costs/print" rel="noopener noreferrer">https://www.gov.uk/help-with-childcare-costs/print</a></li><li>GOV.UK, Free Childcare for Working Parents (toutes les parties) : <a href="https://www.gov.uk/free-childcare-if-working/print" rel="noopener noreferrer">https://www.gov.uk/free-childcare-if-working/print</a></li><li>GOV.UK, Tax-Free Childcare (toutes les parties) : <a href="https://www.gov.uk/tax-free-childcare/print" rel="noopener noreferrer">https://www.gov.uk/tax-free-childcare/print</a></li><li>GOV.UK, Vérifiez si vous avez droit à une aide pour la garde (Angleterre) : <a href="https://www.gov.uk/check-childcare-funding" rel="noopener noreferrer">https://www.gov.uk/check-childcare-funding</a></li><li>mygov.scot, Éducation et garde de la petite enfance financées : <a href="https://www.mygov.scot/childcare-costs-help/funded-early-learning-and-childcare" rel="noopener noreferrer">https://www.mygov.scot/childcare-costs-help/funded-early-learning-and-childcare</a></li><li>GOV.WALES, Avoir jusqu'à 30 heures de garde pour les enfants de 3 et 4 ans : <a href="https://www.gov.wales/get-30-hours-childcare-3-and-4-year-olds" rel="noopener noreferrer">https://www.gov.wales/get-30-hours-childcare-3-and-4-year-olds</a></li><li>GOV.WALES, Qui a droit au Childcare Offer : <a href="https://www.gov.wales/get-30-hours-childcare-3-and-4-year-olds/eligibility" rel="noopener noreferrer">https://www.gov.wales/get-30-hours-childcare-3-and-4-year-olds/eligibility</a></li><li>Citizens Information (Irlande), National Childcare Scheme : <a href="https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/national-childcare-scheme/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/national-childcare-scheme/</a></li><li>Citizens Information (Irlande), ECCE : <a href="https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/early-childhood-care-and-education-scheme/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/education/pre-school-education-and-childcare/early-childhood-care-and-education-scheme/</a></li><li>Childcare.gov (États-Unis), Les choix d'aide financière pour la garde d'enfants : <a href="https://childcare.gov/consumer-education/get-help-paying-for-child-care/child-care-financial-assistance-options" rel="noopener noreferrer">https://childcare.gov/consumer-education/get-help-paying-for-child-care/child-care-financial-assistance-options</a></li><li>ACF Office of Child Care (États-Unis), Ce que nous faisons (CCDF) : <a href="https://www.acf.hhs.gov/occ/about/what-we-do" rel="noopener noreferrer">https://www.acf.hhs.gov/occ/about/what-we-do</a></li><li>ACF Office of Head Start (États-Unis), Les services Head Start : <a href="https://www.acf.hhs.gov/ohs/about/head-start" rel="noopener noreferrer">https://www.acf.hhs.gov/ohs/about/head-start</a></li><li>Gouvernement du Canada, Vers $10 par jour : <a href="https://www.canada.ca/en/employment-social-development/campaigns/child-care.html" rel="noopener noreferrer">https://www.canada.ca/en/employment-social-development/campaigns/child-care.html</a></li><li>Ontario, Les subventions pour la garde d'enfants : <a href="https://www.ontario.ca/page/child-care-subsidies" rel="noopener noreferrer">https://www.ontario.ca/page/child-care-subsidies</a></li><li>myGov (Australie), Child Care Subsidy : <a href="https://my.gov.au/en/services/raising-kids/toddlers-and-preschoolers/payments-for-toddlers-and-preschoolers/child-care-subsidy" rel="noopener noreferrer">https://my.gov.au/en/services/raising-kids/toddlers-and-preschoolers/payments-for-toddlers-and-preschoolers/child-care-subsidy</a></li><li>myGov (Australie), Additional Child Care Subsidy pour les difficultés financières : <a href="https://my.gov.au/en/services/raising-kids/toddlers-and-preschoolers/payments-for-toddlers-and-preschoolers/additional-child-care-subsidy-financial-hardship" rel="noopener noreferrer">https://my.gov.au/en/services/raising-kids/toddlers-and-preschoolers/payments-for-toddlers-and-preschoolers/additional-child-care-subsidy-financial-hardship</a></li><li>Services Australia, Combien de Child Care Subsidy vous pouvez avoir : <a href="https://www.servicesaustralia.gov.au/how-much-child-care-subsidy-you-can-get" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/how-much-child-care-subsidy-you-can-get</a></li><li>Services Australia, Les changements de la Child Care Subsidy (3 Day Guarantee) : <a href="https://www.servicesaustralia.gov.au/child-care-subsidy-changes-to-help-eligible-families" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/child-care-subsidy-changes-to-help-eligible-families</a></li><li>Services Australia, Comment demander la Child Care Subsidy : <a href="https://www.servicesaustralia.gov.au/how-to-claim-child-care-subsidy" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/how-to-claim-child-care-subsidy</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canada) : <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia : <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlande), Que faire en cas d'urgence (appelez le 112 ou le 999) : <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Aide pour les frais de garde d'enfants : heures gratuites, subventions et à qui s'adresser</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Help With Childcare Costs: Free Hours, Subsidies and Who to Ask English version: free-help/guides/easy-read-help-with-childcare-costs.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-help-with-childcare-costs.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

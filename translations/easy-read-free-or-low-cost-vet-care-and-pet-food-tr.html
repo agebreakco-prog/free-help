@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Ücretsiz veya Düşük Maliyetli Veteriner Bakımı ve Evcil Hayvan Maması</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Ücretsiz veya Düşük Maliyetli Veteriner Bakımı ve Evcil Hayvan Maması">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Ücretsiz veya Düşük Maliyetli Veteriner Bakımı ve Evcil Hayvan Maması">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-or-low-cost-vet-care-and-pet-food-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-cretsiz-veya-d-k-maliyetli-veteriner-bak-m-ve-e">Kolay Okunur: Ücretsiz veya Düşük Maliyetli Veteriner Bakımı ve Evcil Hayvan Maması</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Tehlikede misiniz?</strong></p>
+<p><strong>Ya da biri yaralandı mı?</strong></p>
+<p><strong>Acil durum numaranızı arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>İrlanda:</strong> 112 veya 999</li><li><strong>ABD ve Kanada:</strong> 911</li><li><strong>Avustralya:</strong> 000</li></ul>
+<p><strong>Kendinizi umutsuz mu hissediyorsunuz?</strong></p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong>'ü arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li><strong>Kanada:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>Günün 24 saati açıktır.</li><li>Yılın her günü açıktır.</li><li><strong>Avustralya:</strong> Lifeline. <strong>13 11 14</strong>'ü arayın.</li><li>7/24 arayabilirsiniz.</li><li>Ya da <strong>0477 13 11 14</strong>'e mesaj gönderin.</li></ul>
+<p><strong>Evcil hayvanınız ağır yaralı veya çok mu hasta?</strong></p>
+<ul><li>Hemen en yakın <strong>veterineri</strong> arayın.</li><li>Az paranız olduğunu söyleyin.</li><li>Önce para bulmayı beklemeyin.</li><li>RSPCA (İngiltere (England) ve Galler) şunu söylüyor:</li><li>Bir veterinere hızlıca gitmek genellikle toplam masrafı düşürür.</li></ul>
+<p><strong>Evcil hayvanınız zehirli bir şey yemiş olabilir mi?</strong></p>
+<ul><li>Hemen veterinerinizi arayın.</li><li>Ya da en yakın <strong>mesai dışı</strong> (out-of-hours) veterineri.</li><li>ABD'de ASPCA Animal Poison Control'ü (zehir danışma hattı) de arayabilirsiniz.</li><li><strong>(888) 426-4435</strong>'i arayın.</li><li>24 saat açıktır.</li><li>Arama için bir ücret ödemeniz gerekebilir.</li></ul>
+<p><strong>Aile içi şiddetten kaçıyorsunuz ama evcil hayvanınızı yanınıza alamıyor musunuz?</strong></p>
+<ul><li>Aşağıdaki "Evden ayrılmanız gerekiyorsa" bölümüne bakın.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Para bittiğinde birçok kişi evcil hayvanları için endişelenir.</p>
+<p>Kendileri için endişelendikleri kadar endişelenirler.</p>
+<p>Zorlanıyorsunuz diye kötü bir hayvan sahibi değilsiniz.</p>
+<p>Birçok ülkede <strong>hayır kurumları</strong> yardım edebilir.</p>
+<ul><li>Birleşik Krallık</li><li>İrlanda</li><li>ABD</li><li>Kanada</li><li>Avustralya</li></ul>
+<p>Şunları sunarlar:</p>
+<ul><li>daha ucuz veteriner bakımı</li><li>veteriner faturalarına yardım</li><li>ücretsiz evcil hayvan maması</li></ul>
+<p>Bu rehber kimlere yardım ettiklerini anlatır.</p>
+<p>Yanınızda ne götürmeniz ve ne sormanız gerektiğini anlatır.</p>
+<p>Çoğu yardım nerede yaşadığınıza bağlıdır.</p>
+<p>Ayrıca hangi <strong>sosyal yardımları</strong> aldığınıza da bağlıdır.</p>
+<p>Bu yüzden her hayır kurumunun kendi sayfasına bakın.</p>
+<h2 id="her-veteriner-faturas-n-d-rebilecek-ilk-ad-mlar">Her veteriner faturasını düşürebilecek ilk adımlar</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="" width="48" height="48"></p>
+<p>Bu kuruluşlar şu adımları öneriyor:</p>
+<ul><li>RSPCA (İngiltere (England) ve Galler)</li><li>Humane World for Animals (ABD)</li><li>RSPCA NSW (Avustralya)</li></ul>
+<p>Adımlar:</p>
+<ul><li>☐ <strong>Veterinerinize neyi karşılayabileceğinizi dürüstçe söyleyin.</strong></li><li>Daha ucuz bir tedavi olabilir.</li><li>Sonucu daha belirsiz olabilir.</li><li>Ama yine de evcil hayvanınıza yardım edebilir.</li><li>☐ <strong>Bir ödeme planı isteyin.</strong></li><li>Bazı veterinerler düzenli müşterilerinin haftalık veya aylık ödemesine izin verir.</li><li>Bazıları kredi şirketleriyle çalışır.</li><li>Koşulları dikkatlice kontrol edin.</li><li>Emin değil misiniz? Ücretsiz bir <strong>borç danışmanıyla</strong> konuşun.</li><li>Humane World for Animals bazı veteriner kredi kartları konusunda uyarıyor.</li><li>Geç bir ödeme yüksek <strong>faize</strong> yol açabilir.</li><li>Faiz en başa kadar geriye dönük olarak alınabilir.</li><li>Geri ödeyemeyeceğiniz parayı borç almayın.</li><li>☐ <strong>Yazılı bir reçete isteyin.</strong></li><li><strong>Reçete</strong>, veterinerin ilaç için yazdığı bir nottur.</li><li>Kayıtlı bir <strong>eczane</strong> kullanın.</li><li>Bazı ilaçlar çevrim içi bir eczaneden veya mahalle eczanesinden daha ucuzdur.</li><li>Veteriner reçete için ücret alabilir.</li><li>Ama bu yine de para tasarrufu sağlayabilir.</li><li>Daha ucuz bir <strong>jenerik</strong> versiyon olup olmadığını sorun.</li><li>☐ <strong>İkinci bir görüş alın.</strong></li><li>Başka bir veterinerin evcil hayvanınızı tedavi etmek için daha ucuz bir yolu olabilir.</li><li>☐ <strong>Evcil hayvanlara asla insan ağrı kesicisi vermeyin.</strong></li><li>RSPCA bu konuda uyarıyor.</li><li>Parasetamol kediler için son derece <strong>zehirlidir</strong>.</li><li>İbuprofen kediler ve köpekler için çok zehirlidir.</li><li>☐ <strong>Yapabiliyorsanız tedaviden önce yardım isteyin.</strong></li><li>Birçok fon daha önce yapılmış tedavinin parasını ödeyemez.</li></ul>
+<h2 id="birle-ik-krall-k">Birleşik Krallık</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<h3 id="pdsa">PDSA</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Belirli sosyal yardımları alan kişilere.</li><li>Bir PDSA Pet Hospital'ın (PDSA hayvan hastanesi) bölgesinde yaşamaları gerekir.</li><li>İngiltere (England), İskoçya, Galler ve Kuzey İrlanda'da.</li><li><strong>Ne alırsınız:</strong></li><li>1 evcil hayvan için ücretsiz tedavi.</li><li>Ya da düşük maliyetli tedavi.</li><li>PDSA'ya göre düşük maliyetli fiyatlar genellikle %20 ile %30 daha düşüktür.</li><li>Özel veterinerlerden daha düşük.</li></ul>
+<p><strong>PDSA ücretsiz hizmeti:</strong></p>
+<ul><li>Hane başına 1 evcil hayvan için ücretsiz tedavi ve ilaç alırsınız.</li><li>Ya da tavşan veya küçük tüylü hayvanlarsa 2.</li><li>Bu, şunlardan 1'ini alıyorsanız geçerlidir:</li><li>gelir testine dayalı (means-tested) Housing Benefit</li><li>gelir testine dayalı (means-tested) Council Tax Support</li><li>konut bölümü (housing element) olan Universal Credit</li></ul>
+<p><strong>PDSA düşük maliyetli hizmeti:</strong></p>
+<ul><li>Bu, sınır olmadan diğer tüm evcil hayvanlar içindir.</li><li>Bu, şunlardan 1'ini alıyorsanız geçerlidir:</li><li>Child Tax Credit ve Working Tax Credit</li><li>konut bölümü (housing element) olmayan Universal Credit</li><li>Pension Credit</li><li>Income Support</li><li>Jobseeker's Allowance</li><li>gelire dayalı (income-based) Employment and Support Allowance (ESA)</li><li>Disability Living Allowance (DLA)</li><li>Personal Independence Payment (PIP)</li><li>Adult Disability Payment (ADP)</li><li>Devlet emeklisi (state-retired) olanlar da bunu alabilir.</li><li>Hane sahibi (householder) olmaları gerekir.</li><li>Council Tax A ile D bantlarında.</li></ul>
+<p><strong>PDSA'ya nasıl başvurulur:</strong></p>
+<ul><li>pdsa.org.uk'deki Eligibility Checker'ı (uygunluk kontrolü) kullanın.</li><li>Ya da <strong>0300 3737 223</strong>'ü arayın.</li><li>Pazartesiden cumaya, 9am ile 5pm arası.</li><li>Sosyal yardım aldığınızın kanıtını getirin.</li><li>Son 12 ay içinde tarihli olmalıdır.</li><li>Fotoğraflı kimlik getirin.</li><li>Fotoğraflı kimliğiniz yok mu? Onlara söyleyin.</li><li>Başka bir şey ayarlayabilirler.</li><li>Kayıt 12 ay geçerlidir.</li><li>PDSA, bu yardımı alamayan kişilerin evcil hayvanlarını tedavi edemez.</li></ul>
+<h3 id="pdsa-pet-care-program">PDSA Pet Care programı</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Bir partner veterinerin yakınında yaşayan kişilere.</li><li>Ve şunlardan 1'ini alanlara:</li><li>Housing Benefit</li><li>gelir testine dayalı (means-tested) Council Tax support</li><li>konut bölümü (housing element) olan Universal Credit</li><li>Rate Relief (yalnızca Kuzey İrlanda)</li><li><strong>Ne alırsınız:</strong></li><li>Her ay küçük bir miktar ödersiniz.</li><li>Kediler ve köpekler için düşük maliyetli tedavi alırsınız.</li><li>Bir partner veterinerde.</li></ul>
+<h3 id="blue-cross-hayvan-hastaneleri">Blue Cross hayvan hastaneleri</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Bir Blue Cross hayvan hastanesinin yakınında yaşayan kişilere.</li><li>Hastaneler <strong>Londra veya Grimsby</strong>'dedir.</li><li>Şunlardan 1'ini almanız gerekir:</li><li>Universal Credit</li><li>Jobseeker's Allowance</li><li>ESA</li><li>Pension Credit</li><li>Housing Benefit</li><li>başka bir sosyal yardım olmadan Council Tax Reduction</li><li>%25'lik tek kişi indirimi (single person discount) değil.</li><li>State Pension (devlet emekli maaşı)</li><li><strong>Ne alırsınız:</strong></li><li>Daha düşük maliyetli veteriner bakımı.</li><li>Veterinere görünmek için her zaman bir ücret vardır.</li><li>Blue Cross bunu söylüyor.</li></ul>
+<p><strong>Blue Cross'a nasıl başvurulur:</strong></p>
+<ul><li>bluecross.org.uk'deki uygunluk kontrolünü (eligibility checker) kullanın.</li><li>Evcil hayvanınızı zaten başka bir veteriner mi tedavi ediyor?</li><li>O zaman önce <strong>0300 790 9903</strong>'ü arayın.</li><li>Şunlardan 1'ine ihtiyacınız var:</li><li>son 12 aydan bir sosyal yardım karar mektubu (benefits award letter)</li><li>bir Universal Credit hesap özeti (statement)</li><li>Son 3 ay içinde bir ödeme göstermelidir.</li><li>State Pension aldığınızın kanıtı</li></ul>
+<h3 id="blue-cross-veterinary-care-fund">Blue Cross Veterinary Care Fund</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Bir veteriner faturasını karşılayamayan kişilere.</li><li>Blue Cross hastanelerini kullanamasalar bile.</li><li><strong>Başvuruyu yalnızca veterineriniz yapabilir.</strong></li><li><strong>Ne alırsınız:</strong></li><li><strong>£300</strong>'e kadar bir <strong>hibe</strong>.</li><li>Buna KDV (VAT) dahildir.</li><li>Acil bakım veya tek seferlik tedavi içindir.</li><li>Veterinerinize ödenir.</li><li>Veterineriniz bazı durumlarda başvurur.</li><li>Örneğin, evcil hayvanınızın muhtemelen iyi bir yaşamı olacaksa.</li><li>Tedaviden sonra iyi bir yaşam kalitesi.</li><li>Blue Cross'a göre 2 iş günü içinde yanıt verir.</li><li>Daha önce yapılmış tedavinin parasını ödeyemez.</li><li>Rutin bakımın parasını ödeyemez.</li><li>Örneğin, aşılar veya <strong>kısırlaştırma</strong>.</li><li>Blue Cross'a göre 1,600'den fazla veteriner programa kayıtlıdır.</li><li>Veterinerinize sorun.</li></ul>
+<h3 id="rspca-hastaneleri-ve-klinikleri-i-ngiltere-england-ve-galler">RSPCA hastaneleri ve klinikleri (İngiltere (England) ve Galler)</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>RSPCA'nın en çok ihtiyacı olduğunu düşündüğü evcil hayvan sahiplerine.</li><li>Kurallar her bölgede farklıdır.</li><li><strong>Ne alırsınız:</strong></li><li>Düşük maliyetli veteriner bakımı.</li><li>Yakınınızda RSPCA veteriner hizmeti yok mu?</li><li>RSPCA'ya göre para yardımı verebilir.</li><li>Ya da en azından size tavsiye verebilir.</li><li>Yerel RSPCA'nızla iletişime geçin.</li></ul>
+<h3 id="dogs-trust-together-through-homelessness">Dogs Trust, Together Through Homelessness</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Evsiz olan köpek sahiplerine.</li><li><strong>Ücretsiz olarak ne alırsınız:</strong></li><li>aşılar</li><li>kısırlaştırma</li><li><strong>mikroçip takma</strong></li><li>pire ve kurt tedavisi</li><li>bazı önemli veya acil tedaviler</li><li>100'den fazla kasaba ve şehirde yürütülür.</li><li>Evsizlik hizmetleri aracılığıyla çalışır.</li><li>Bu hizmetler sizin adınıza başvurabilir.</li></ul>
+<h3 id="cats-protection">Cats Protection</h3>
+<ul><li><strong>Kimlere yardım eder:</strong> kedi sahiplerine.</li><li>RSPCA'ya göre ücretsiz ve düşük maliyetli kısırlaştırma programları yürütür.</li><li>Birleşik Krallık genelinde.</li></ul>
+<h3 id="evcil-hayvan-mamas-birle-ik-krall-k">Evcil hayvan maması (Birleşik Krallık)</h3>
+<ul><li>RSPCA'ya göre bir Pet Food Bank (evcil hayvan mama bankası) projesi var.</li><li>Evcil hayvan maması toplar.</li><li>Mamayı gıda bankalarına götürür.</li><li>Yerel gıda bankanıza evcil hayvan maması olup olmadığını sorun.</li></ul>
+<h3 id="bir-evcil-hayvan-kaybetmek">Bir evcil hayvanı kaybetmek</h3>
+<ul><li>Blue Cross Pet Loss Support ücretsiz ve <strong>gizlidir</strong>.</li><li><strong>0800 096 6606</strong>'yı arayın.</li><li>Her gün 8.30am ile 8.30pm arası.</li><li>Ya da web sohbeti (webchat) veya e-posta kullanın.</li></ul>
+<h2 id="i-rlanda">İrlanda</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p><strong>DSPCA</strong> ve <strong>ISPCA</strong> Ekim 2025'te birleşti.</p>
+<p>Artık <strong>NSPCA</strong>'dırlar.</p>
+<p>NSPCA, National Society for the Prevention of Cruelty to Animals (Ulusal Hayvanlara Zulmü Önleme Derneği) demektir.</p>
+<p>Eski web siteleri dspca.ie ve ispca.ie idi.</p>
+<p>Artık nspca.ie'ye yönlendiriyorlar.</p>
+<h3 id="nspca-mobile-veterinary-clinic-dublin">NSPCA Mobile Veterinary Clinic (Dublin)</h3>
+<ul><li><strong>Kimlere yardım eder:</strong></li><li>Dublin bölgesindeki evcil hayvan sahiplerine.</li><li>Uygun sayılan bir sosyal güvenlik ödemesi (social welfare payment) almaları gerekir.</li><li>Örneğin:</li><li>Jobseeker's Allowance veya Benefit</li><li>Supplementary Welfare Allowance</li><li>Disability Allowance</li><li>One-Parent Family Payment</li><li>Carer's Allowance</li><li>primsiz (non-contributory) State Pension</li><li>Başkaları da var.</li><li><strong>Ne alırsınız:</strong></li><li>Hastalığı önlemeye yardım eden, daha düşük maliyetli bakım.</li><li>Sağlık kontrolleri.</li><li>Aşılar.</li><li>Mikroçip takma.</li><li><strong>Parazit</strong> tedavisi.</li><li><strong>Maliyet:</strong></li><li>Standart bir muayene <strong>€30</strong>'dur.</li><li>İlaçlar ayrıca ücretlidir.</li><li>Mikroçip takma ayrıca ücretlidir.</li><li>Ek tedaviler ayrıca ücretlidir.</li><li><strong>Kurallar:</strong></li><li>Evcil hayvanınızı kısırlaştırmayı kabul etmeniz gerekir.</li><li>İlk yıl içinde.</li><li>Evcil hayvanınızın ayrıca özel bir veterinere kayıtlı olması gerekir.</li><li>Hane başına en fazla 3 evcil hayvan kaydedebilirsiniz.</li></ul>
+<p><strong>Tatil kapanışı (24 Aralık 2026 itibarıyla):</strong></p>
+<ul><li>NSPCA'ya göre yeni kayıtlar <strong>şimdilik kapalıdır</strong>.</li><li>Klinik aracı tamir ediliyor.</li><li>Bunun yaklaşık 2 hafta sürmesi bekleniyor.</li><li>Genel bilgi hattı ve merkezleri <strong>kapalıdır</strong>.</li><li>24 Aralık 2026'dan 3 Ocak 2027'ye kadar.</li><li>4 Ocak'ta yeniden açılıyorlar.</li><li>Güncellemeler için nspca.ie'ye bakın.</li><li>Kapalıyken acil bir durum mu var?</li><li>Özel bir veterineri arayın.</li></ul>
+<p><strong>Zaten müşteri misiniz?</strong></p>
+<ul><li><strong>(01) 499 4703</strong>'ü arayarak randevu alın.</li><li>Sesli mesaj bırakın.</li></ul>
+<h3 id="nspca-genel-bilgi">NSPCA genel bilgi</h3>
+<ul><li><strong>0818 899 899</strong>'u arayın.</li><li>Ya da enquiries@nspca.ie adresine e-posta gönderin.</li></ul>
+<h3 id="dublin-d-nda">Dublin dışında</h3>
+<ul><li>Yerel hayvan refahı gruplarına ve SPCA'lara sorun.</li><li>Daha düşük maliyetli veteriner bakımı sunuyorlar mı?</li><li>Ya da kısırlaştırma veya evcil hayvan maması programları?</li><li>Ayrıca kendi veterinerinize ödeme yollarını sorun.</li></ul>
+<h2 id="abd">ABD</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<h3 id="aspca">ASPCA</h3>
+<ul><li>ASPCA'ya göre ücretsiz ve düşük maliyetli hizmetler sunuyor.</li><li>Kendi hastanesinde ve kliniklerinde.</li><li>İnsanların veteriner faturalarını <strong>ödeyemez</strong>.</li><li>Veterinerinize ödeme planlarını sormanızı öneriyor.</li><li>Ve yakınınızdaki yardımlar için yerel <strong>barınaklara</strong> veya kurtarma gruplarına sormanızı.</li></ul>
+<h3 id="pet-help-finder-humane-world-for-animals">Pet Help Finder (Humane World for Animals)</h3>
+<ul><li>Şehir, eyalet veya posta koduna (zip code) göre arayın.</li><li>Düşük maliyetli veteriner hizmetleri bulabilirsiniz.</li><li>Buna kısırlaştırma (spay and neuter) dahildir.</li><li>Ve evcil hayvan maması dağıtım noktaları (pet food pantries).</li></ul>
+<h3 id="veteriner-fak-lteleri">Veteriner fakülteleri</h3>
+<ul><li>Bazıları düşük gelirli kişiler için düşük maliyetli klinikler yürütür.</li><li>Ya da acil yardım programları.</li><li>Humane World for Animals yakınınızdaki fakültelerle iletişime geçmenizi öneriyor.</li></ul>
+<h3 id="bar-nak-ve-toplum-klinikleri">Barınak ve toplum klinikleri</h3>
+<ul><li>Bazıları halka daha ucuz bakım verir.</li><li>Ya da bazı durumlarda acil bakım.</li></ul>
+<h3 id="para-yard-m-fonlar">Para yardımı fonları</h3>
+<ul><li>Best Friends Animal Society ulusal fonları listeliyor.</li><li>Örneğin, RedRover.</li><li>Acil veteriner bakımına yardım eder.</li><li>Ve aile içi şiddetten kurtulanların evcil hayvanlarına.</li><li>Ve The Pet Fund.</li><li>Bazen bu fonların geçmişteki bakımın parasını ödeme olasılığı daha düşüktür.</li><li>Best Friends bunu söylüyor.</li><li>Bu yüzden yapabiliyorsanız tedaviden <strong>önce</strong> onlarla iletişime geçin.</li><li>Best Friends'e göre listesi bir <strong>onay</strong> (endorsement) değildir.</li><li>Bu yüzden birine güvenmeden önce her birini kontrol edin.</li></ul>
+<h3 id="evcil-hayvan-mamas-abd">Evcil hayvan maması (ABD)</h3>
+<ul><li>Birçok barınak ve kurtarma grubu evcil hayvan maması dağıtım noktaları yürütür.</li><li>Best Friends bunu söylüyor.</li><li>Bazı insan gıda dağıtım noktalarında da evcil hayvan maması vardır.</li><li>pets.findhelp.com adresinde de arama yapabilirsiniz.</li><li>Humane World for Animals ayrıca findhelp.org ve 211.org adreslerini gösteriyor.</li><li>Yiyecek ve faturalara yardım için.</li><li>Bazı dağıtım noktaları adres veya gelir kanıtı ister.</li><li>Bu yüzden önce kontrol edin.</li></ul>
+<h2 id="kanada">Kanada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="bc-spca">BC SPCA</h3>
+<ul><li>BC SPCA'ya göre ücretsiz evcil hayvan maması ve malzemeleri sunuyor.</li><li>B.C. genelindeki topluluklarda:</li><li>her BC SPCA Community Animal Centre'da</li><li>yerel gıda bankaları ve ortaklar aracılığıyla</li><li>Vancouver'ın Downtown Eastside bölgesindeki Charlie's Pet Food Bank'te</li><li>Charlie's ayrıca ücretsiz ve düşük maliyetli evcil hayvan hizmetleri sunar.</li><li>Evsiz olan veya sokakta yaşayan kişiler için.</li><li>Düşük gelirli kişiler için.</li><li>Yaşlılar için.</li><li><strong>1-855-622-7722</strong> numaralı BC SPCA Animal Helpline'ı (hayvan yardım hattı) arayın.</li><li>Yakınınızda yardım bulabilirler.</li></ul>
+<h3 id="ontario-spca-and-humane-society">Ontario SPCA and Humane Society</h3>
+<ul><li>Bir evcil hayvan maması programı yürütür.</li><li>Gıda bankaları ve toplum ortaklarıyla birlikte.</li><li>Yerel Ontario SPCA hayvan merkezinizle iletişime geçin.</li><li>Ekip size mama alabileceğiniz en yakın yeri söyleyecek.</li><li>Bu bir partner gıda bankası olabilir.</li></ul>
+<h3 id="kanada-n-n-di-er-yerlerinde">Kanada'nın diğer yerlerinde</h3>
+<ul><li>Yerel humane society'nize veya SPCA'nıza şunları sorun:</li><li>evcil hayvan mama bankaları</li><li>düşük maliyetli klinikler</li><li>kısırlaştırma programları</li><li>Ayrıca veterinerinize ödeme planlarını sorun.</li></ul>
+<h2 id="avustralya">Avustralya</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<h3 id="rspca-nsw">RSPCA NSW</h3>
+<ul><li>RSPCA NSW'ye göre <strong>maddi zorluk</strong> yaşayan kişiler için programları var.</li><li>Web sitesindeki formu doldurun.</li><li>Sayfanın adı "I can't afford the vet fees" (Veteriner ücretlerini karşılayamıyorum).</li><li>Sonra ekip yardım edebilir.</li><li>Ayrıca şunları öneriyor:</li><li>ödeme planları</li><li>ikinci görüşler</li><li>eczanelerden daha ucuz ilaçlar</li></ul>
+<h3 id="rspca-wa">RSPCA WA</h3>
+<ul><li>Community Action Days (Toplum Eylem Günleri) etkinliklerinde ücretsiz yardım verir.</li><li>Maddi zorluk yaşayan kişiler için.</li><li>Şunları alabilirsiniz:</li><li>ücretsiz evcil hayvan maması</li><li>önemli köpek ve kedi malzemeleri</li><li>tavsiye</li><li>Size doğrudan para veremez.</li><li>Ama başka seçenekleri listeler.</li><li>Zaten Centrelink ödemeleri alıyor musunuz?</li><li>Centrepay veteriner faturalarına yardım edebilir.</li><li>RSPCA WA bunu söylüyor.</li><li>Ödemelerinizden kesilecek her tutarı karşılayabileceğinizden emin olun.</li><li>Tüm bu seçenekleri denediyseniz RSPCA WA ile iletişime geçin.</li></ul>
+<h3 id="di-er-eyaletler">Diğer eyaletler</h3>
+<ul><li>Eyaletinizin veya bölgenizin RSPCA'sıyla iletişime geçin.</li><li>Hangi maddi zorluk yardımını sunduğunu sorun.</li></ul>
+<h3 id="pets-in-the-park">Pets in the Park</h3>
+<ul><li>Evsiz kişilerin evcil hayvanlarına ücretsiz veteriner bakımı verir.</li><li>Kendisi bunu söylüyor.</li><li>Avustralya genelinde.</li><li>Yalnızca belirli yerlerde yürütülür.</li><li>Bu yüzden yakınınızdaki bir klinik için web sitesine bakın.</li><li>Ve bir <strong>sevk</strong> (referral) gerekip gerekmediğini kontrol edin.</li></ul>
+<h2 id="evden-ayr-lman-z-gerekiyorsa">Evden ayrılmanız gerekiyorsa</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<p><strong>Şu anda tehlikede misiniz? Arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>İrlanda:</strong> 112 veya 999</li><li><strong>ABD ve Kanada:</strong> 911</li><li><strong>Avustralya:</strong> 000</li></ul>
+<p>Telefonunuzu ve tarayıcı geçmişinizi kimlerin görebileceğini düşünün.</p>
+<p><strong>Ücretsiz, gizli aile içi şiddet yardım hatları:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> GOV.UK ücretsiz, gizli, 24 saat açık yardım hatlarını listeliyor.</li><li><strong>İngiltere (England):</strong> National Domestic Abuse Helpline: <strong>0808 2000 247</strong>.</li><li><strong>İskoçya:</strong> Domestic Abuse and Forced Marriage Helpline: <strong>0800 027 1234</strong>.</li><li><strong>Galler:</strong> Live Fear Free: <strong>0808 80 10 100</strong>.</li><li><strong>Kuzey İrlanda:</strong> Domestic and Sexual Abuse Helpline: <strong>0808 802 1414</strong>.</li><li><strong>İrlanda:</strong> Women's Aid: <strong>1800 341 900</strong>.</li><li>Ücretsiz bir numaradır.</li><li>24 saat açıktır.</li><li><strong>ABD:</strong> National Domestic Violence Hotline: <strong>1-800-799-7233</strong>.</li><li>Ya da <strong>88788</strong>'e START yazıp mesaj gönderin.</li><li><strong>Kanada:</strong> sheltersafe.ca adresinde yerel bir sığınma evi bulun.</li><li><strong>Avustralya:</strong> 1800RESPECT: <strong>1800 737 732</strong>.</li><li>Ücretsizdir.</li><li>Günün 24 saati, haftanın 7 günü açıktır.</li></ul>
+<p><strong>Birçok sığınma evi evcil hayvan kabul edemez.</strong></p>
+<p>Bunun güvende olmanıza engel olmasına izin vermeyin.</p>
+<p>Bazı hizmetler evcil hayvanlara ücretsiz bakar.</p>
+<p>Bunu siz güvenli bir ev bulana kadar yaparlar.</p>
+<ul><li><strong>Birleşik Krallık:</strong> Dogs Trust <strong>Freedom Project</strong>.</li><li>Ücretsiz ve gizlidir.</li><li>Aile içi şiddetten kaçan kişilerin köpeklerine bakar.</li><li>Veteriner masraflarını karşılar.</li><li>Yerel Freedom ekibinizle iletişime geçin.</li><li>Bölgenizi kapsayıp kapsamadığını kontrol edin.</li><li><strong>Batı Avustralya (Western Australia):</strong> RSPCA WA.</li><li>Köpeklere, kedilere ve küçük evcil hayvanlara bakabilir.</li><li><strong>6 aya kadar</strong>.</li><li>Aile içi ve ev içi şiddetten doğrudan etkilenen kişiler için.</li><li><strong>ABD:</strong> RedRover'ın aile içi şiddetten kurtulanların evcil hayvanları için yardımı vardır.</li><li>Best Friends bunu listeliyor.</li><li><strong>Başka yerlerde:</strong></li><li>Bir aile içi şiddet yardım hattına sorun.</li><li>Ya da yerel SPCA'nıza veya humane society'nize.</li><li>Başka bir rehberde daha fazla yardım var.</li><li>Adı "Evde Biri Size Zarar Veriyorsa Güvenli Şekilde Yardım Bulmak".</li></ul>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ En yakın veterinerimin numarasını kaydettim.</li><li>Ve bir mesai dışı veteriner numarasını.</li><li>☐ Bir hayır kurumu veterinerini kullanıp kullanamayacağımı kontrol ettim.</li><li>PDSA, Blue Cross, RSPCA, NSPCA.</li><li>Ya da yerel bir SPCA veya humane society.</li><li>☐ En son sosyal yardım mektubumu ve fotoğraflı kimliğimi hazır tutuyorum.</li><li>☐ Veterinerime daha ucuz seçenekleri sordum.</li><li>Ve bir ödeme planını.</li><li>Ve yazılı bir reçeteyi.</li><li>☐ Yapabildiğim yerlerde tedaviden <strong>önce</strong> para yardımı istedim.</li><li>☐ En yakın evcil hayvan mama bankamı veya dağıtım noktamı buldum.</li><li>☐ Evcil hayvanıma veteriner tavsiyesi olmadan asla insan ilacı vermiyorum.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Veteriner:</strong> hayvanlar için bir doktor.</li><li><strong>Mesai dışı:</strong> gece, hafta sonları veya tatillerde.</li><li><strong>Aile içi şiddet:</strong> bir partnerin, eski partnerin veya aile üyesinin size zarar vermesi, sizi korkutması veya kontrol etmesi.</li><li><strong>Hayır kurumu:</strong> yardım eden bir kuruluş. Sahipleri için para kazanmaz.</li><li><strong>Sosyal yardımlar:</strong> yaşamanıza yardım etmek için devletten gelen para.</li><li><strong>Borç danışmanı:</strong> borçlarınız konusunda size yardım eden kişi.</li><li><strong>Faiz:</strong> borç aldığınızın üstüne ödediğiniz ek para.</li><li><strong>Reçete:</strong> veterinerin ilaç için yazdığı bir not.</li><li><strong>Eczane:</strong> ilaç satan bir dükkân.</li><li><strong>Jenerik:</strong> bir ilacın daha ucuz bir versiyonu.</li><li><strong>Zehirli:</strong> zehir etkisi olan.</li><li><strong>Hibe:</strong> geri ödemeniz gerekmeyen para.</li><li><strong>Kısırlaştırma:</strong> bir evcil hayvanın yavrusu olmaması için yapılan ameliyat.</li><li><strong>Mikroçip takma:</strong> bir evcil hayvanın derisinin altına çok küçük bir çip yerleştirmek. Sahibini bulmaya yardım eder.</li><li><strong>Gizli:</strong> özel. Onlara söylediklerinizi gizli tutarlar.</li><li><strong>Parazitler:</strong> pire ve kurt gibi küçük hayvanlar. Evcil hayvanınızın üzerinde veya içinde yaşarlar.</li><li><strong>Barınak:</strong> evi olmayan hayvanlara bakan bir yer.</li><li><strong>Onay (endorsement):</strong> bir şeyin iyi olduğunu söylemek.</li><li><strong>Maddi zorluk:</strong> çok az paranın olması.</li><li><strong>Sevk (referral):</strong> sizi oraya yönlendiren başka bir hizmetten gelen not.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>PDSA, Nasıl yardım edebiliriz (uygunluk): <a href="https://pdsa.org.uk/services" rel="noopener noreferrer">https://pdsa.org.uk/services</a></li><li>PDSA, Uygunluk hakkında sık sorulan sorular: <a href="https://www.pdsa.org.uk/faqs/eligibility" rel="noopener noreferrer">https://www.pdsa.org.uk/faqs/eligibility</a></li><li>Blue Cross, Düşük maliyetli veteriner tedavisi uygunluğu: <a href="https://www.bluecross.org.uk/veterinary" rel="noopener noreferrer">https://www.bluecross.org.uk/veterinary</a></li><li>Blue Cross, Veterinary Care Fund müşteri bilgileri: <a href="https://www.bluecross.org.uk/veterinary-care-fund-client-information" rel="noopener noreferrer">https://www.bluecross.org.uk/veterinary-care-fund-client-information</a></li><li>Blue Cross, Evcil hayvan yası ve evcil hayvan kaybı: <a href="https://www.bluecross.org.uk/pet-bereavement-and-pet-loss" rel="noopener noreferrer">https://www.bluecross.org.uk/pet-bereavement-and-pet-loss</a></li><li>Blue Cross, Blue Cross veteriner desteğindeki değişiklikler: <a href="https://www.bluecross.org.uk/vet-care-changes" rel="noopener noreferrer">https://www.bluecross.org.uk/vet-care-changes</a></li><li>RSPCA, Düşük maliyetli veteriner bakımına nasıl yardım ediyoruz: <a href="https://www.rspca.org.uk/whatwedo/care/vetcare" rel="noopener noreferrer">https://www.rspca.org.uk/whatwedo/care/vetcare</a></li><li>RSPCA, Veteriner masrafları için maddi yardım: <a href="https://www.rspca.org.uk/whatwedo/care/financial" rel="noopener noreferrer">https://www.rspca.org.uk/whatwedo/care/financial</a></li><li>Dogs Trust, Evsizlik yaşayan köpek sahiplerine destek: <a href="https://www.dogstrust.org.uk/how-we-help/hope-project" rel="noopener noreferrer">https://www.dogstrust.org.uk/how-we-help/hope-project</a></li><li>Dogs Trust, Freedom Project: <a href="https://www.dogstrust.org.uk/how-we-help/freedom-project" rel="noopener noreferrer">https://www.dogstrust.org.uk/how-we-help/freedom-project</a></li><li>NSPCA (İrlanda), Tarihçemiz: <a href="https://nspca.ie/who-we-are/our-history/" rel="noopener noreferrer">https://nspca.ie/who-we-are/our-history/</a></li><li>NSPCA, Mobil Veteriner Kliniği: <a href="https://nspca.ie/animal-services/mobile-vet-clinic/" rel="noopener noreferrer">https://nspca.ie/animal-services/mobile-vet-clinic/</a></li><li>NSPCA, İletişim (tatil kapanışı): <a href="https://nspca.ie/contact/" rel="noopener noreferrer">https://nspca.ie/contact/</a></li><li>ASPCA, Sık sorulan sorular: <a href="https://www.aspca.org/about-us/faq" rel="noopener noreferrer">https://www.aspca.org/about-us/faq</a></li><li>Humane World for Animals, Evcil hayvanınızın masraflarını karşılamakta zorlanıyor musunuz?: <a href="https://www.humaneworld.org/en/resources/are-you-having-trouble-affording-your-pet" rel="noopener noreferrer">https://www.humaneworld.org/en/resources/are-you-having-trouble-affording-your-pet</a></li><li>Best Friends Animal Society, Evcil hayvanlar için maddi yardım kaynakları: <a href="https://bestfriends.org/node/546966" rel="noopener noreferrer">https://bestfriends.org/node/546966</a></li><li>BC SPCA, Evcil hayvan maması ve malzemeleri için gıda bankası: <a href="https://spca.bc.ca/programs-services/community-work/food-bank-outreach/" rel="noopener noreferrer">https://spca.bc.ca/programs-services/community-work/food-bank-outreach/</a></li><li>Ontario SPCA and Humane Society, Evcil hayvan maması dağıtım programı: <a href="https://ontariospca.ca/services/pet-food-distribution/" rel="noopener noreferrer">https://ontariospca.ca/services/pet-food-distribution/</a></li><li>RSPCA NSW, I can't afford the vet fees: <a href="https://www.rspcansw.org.au/information-and-advice/animal-advice/rehoming-assistance/rat-or-mouse/i-cant-afford-the-vet-fees-8/" rel="noopener noreferrer">https://www.rspcansw.org.au/information-and-advice/animal-advice/rehoming-assistance/rat-or-mouse/i-cant-afford-the-vet-fees-8/</a></li><li>RSPCA WA, İhtiyacı olan evcil hayvan sahiplerine ücretsiz destek: <a href="https://www.rspcawa.org.au/get-help/free-pet-support/" rel="noopener noreferrer">https://www.rspcawa.org.au/get-help/free-pet-support/</a></li><li>Pets in the Park (Avustralya): <a href="https://www.petsinthepark.org.au/" rel="noopener noreferrer">https://www.petsinthepark.org.au/</a></li><li>National Domestic Abuse Helpline (Birleşik Krallık): <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>GOV.UK, Aile içi şiddet: nasıl yardım alınır: <a href="https://www.gov.uk/guidance/domestic-abuse-how-to-get-help" rel="noopener noreferrer">https://www.gov.uk/guidance/domestic-abuse-how-to-get-help</a></li><li>Women's Aid (İrlanda): <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>National Domestic Violence Hotline (ABD): <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>ShelterSafe (Kanada): <a href="https://sheltersafe.ca/" rel="noopener noreferrer">https://sheltersafe.ca/</a></li><li>1800RESPECT (Avustralya): <a href="https://www.1800respect.org.au/" rel="noopener noreferrer">https://www.1800respect.org.au/</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Kanada): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (İrlanda), Acil bir durumda ne yapmalı (112'yi veya 999'u arayın): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Para Sıkışıkken Ücretsiz veya Düşük Maliyetli Veteriner Bakımı ve Evcil Hayvan Maması</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free or Low-Cost Vet Care and Pet Food When Money Is Tight English version: free-help/guides/easy-read-free-or-low-cost-vet-care-and-pet-food.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-or-low-cost-vet-care-and-pet-food.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
