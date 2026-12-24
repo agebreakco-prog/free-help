@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Trouver de l&#x27;aide en sécurité si quelqu&#x27;un chez vous vous fait du mal</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Trouver de l&#x27;aide en sécurité si quelqu&#x27;un chez vous vous fait du mal">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Trouver de l&#x27;aide en sécurité si quelqu&#x27;un chez vous vous fait du mal">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-finding-help-safely-if-someone-at-home-hurts-you.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-ar.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-fr.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-finding-help-safely-if-someone-at-home-hurts-you-pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-finding-help-safely-if-someone-at-home-hurts-you.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-trouver-de-l-aide-en-s-curit-si-quelqu-un-chez-vous-vou">FALC : Trouver de l'aide en sécurité si quelqu'un chez vous vous fait du mal</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="tes-vous-en-danger-maintenant">Êtes-vous en danger maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="Une lumière d&#x27;urgence" width="48" height="48"></p>
+<p><strong>Si vous êtes en danger, appelez votre numéro d'urgence maintenant.</strong></p>
+<ul><li>Dans l'Union européenne, appelez le <strong>112</strong>. C'est gratuit depuis tous les téléphones.</li><li>Aux États-Unis et au Canada, appelez le <strong>911</strong>.</li><li>Au Royaume-Uni, appelez le <strong>999</strong> ou le <strong>112</strong>.</li><li>En Australie, appelez le <strong>000</strong>.</li></ul>
+<p><strong>Au Royaume-Uni :</strong> peut-être que vous appelez le 999 avec un téléphone portable.</p>
+<p>Peut-être que vous ne pouvez pas parler.</p>
+<p>Toussez ou tapotez le téléphone.</p>
+<p>Ensuite, appuyez sur <strong>55</strong> quand on vous le demande.</p>
+<h2 id="pour-qui-est-ce-guide">Pour qui est ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Ce guide est pour les adultes.</p>
+<p>Il est pour toute personne à qui quelqu'un fait du mal à la maison.</p>
+<p>Cela peut être un partenaire.</p>
+<p>Cela peut être quelqu'un de la famille.</p>
+<p>Cela peut être quelqu'un qui vit avec vous.</p>
+<p>Peu importe qui vous êtes.</p>
+<p>Les femmes, les hommes et les personnes non binaires peuvent tous être maltraités.</p>
+<p>Vous avez moins de 18 ans ?</p>
+<p>Alors lisez notre guide « Pour les jeunes : quand tu ne te sens pas en sécurité à la maison ».</p>
+<h2 id="1-ce-n-est-pas-votre-faute">1. Ce n'est pas votre faute</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<p>Personne ne devrait avoir mal ou avoir peur à la maison.</p>
+<p>La personne qui vous fait du mal est responsable.</p>
+<p>Vous n'êtes <strong>pas</strong> responsable.</p>
+<p>La <strong>maltraitance</strong> veut dire que quelqu'un vous fait du mal ou vous fait peur.</p>
+<p>La maltraitance, ce n'est pas seulement frapper.</p>
+<p>La maltraitance peut aussi être :</p>
+<ul><li>des menaces, des insultes ou vous rabaisser tout le temps</li><li>contrôler votre argent, votre téléphone ou les personnes que vous voyez</li><li>surveiller où vous allez ou lire vos messages</li><li>vous forcer ou vous pousser à avoir des relations sexuelles</li><li>faire du mal aux enfants ou aux animaux, ou dire qu'il va leur faire du mal</li></ul>
+<p>Vous avez peur de quelqu'un qui vit avec vous ?</p>
+<p>Alors vous méritez de l'aide.</p>
+<h2 id="2-v-rifiez-d-abord-votre-t-l-phone-ou-votre-ordinateur">2. Vérifiez d'abord votre téléphone ou votre ordinateur</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Un téléphone portable" width="48" height="48"></p>
+<p>Quelqu'un à la maison peut peut-être voir votre téléphone ou votre ordinateur.</p>
+<p>Avant de chercher de l'aide, pensez à votre sécurité.</p>
+<ul><li><strong>Utilisez un téléphone ou un ordinateur plus sûr si vous pouvez.</strong></li><li>Un ordinateur de la bibliothèque peut être plus sûr.</li><li>Un ordinateur du travail peut être plus sûr.</li><li>Le téléphone d'un ami de confiance peut être plus sûr.</li><li><strong>La navigation privée aide, mais pas complètement.</strong></li><li>La <strong>navigation privée</strong> s'appelle aussi le <strong>mode incognito</strong>.</li><li>Elle ne garde pas votre historique sur ce téléphone ou cet ordinateur.</li><li>Elle ne cache <strong>pas</strong> tout.</li><li>Certaines applications peuvent quand même vous suivre.</li><li><strong>Utilisez le bouton de sortie rapide.</strong></li><li>Beaucoup de sites d'aide ont ce bouton.</li><li>Il ferme la page vite.</li><li><strong>Effacez votre historique seulement si c'est sans danger.</strong></li><li>Votre <strong>historique</strong> est la liste des sites internet que vous avez visités.</li><li>Un historique soudain vide peut faire poser des questions à quelqu'un.</li><li>Pensez à ce qui est normal pour vous.</li><li><strong>Lisez un guide pour rester en sécurité avec la technologie.</strong></li><li>La US National Domestic Violence Hotline a des conseils de sécurité sur internet.</li><li><a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li><strong>Au Royaume-Uni : Refuge Tech Safety.</strong></li><li>Il explique comment les agresseurs utilisent mal les téléphones et les ordinateurs.</li><li>Il explique comment rester plus en sécurité.</li><li><a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li></ul>
+<h2 id="3-trouvez-une-ligne-d-coute-dans-votre-pays">3. Trouvez une ligne d'écoute dans votre pays</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="Un téléphone" width="48" height="48"></p>
+<p>Une <strong>ligne d'écoute</strong> est un numéro de téléphone que vous pouvez appeler pour avoir de l'aide.</p>
+<p>Les lignes d'écoute sont gratuites.</p>
+<p>Des personnes formées vous écoutent.</p>
+<p>Elles vous aident à réfléchir à vos choix.</p>
+<p>Vous n'avez pas besoin de quitter la maison pour appeler.</p>
+<p><strong>Des listes de lignes d'écoute dans beaucoup de pays :</strong></p>
+<ul><li><strong>Find A Helpline</strong> donne la liste des lignes d'écoute gratuites dans plus de 175 pays.</li><li>Choisissez votre pays.</li><li>Choisissez un sujet, comme la maltraitance ou la violence conjugale et familiale.</li><li>La <strong>violence conjugale et familiale</strong> veut dire la maltraitance à la maison.</li><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li><strong>WAVE (Women Against Violence Europe)</strong> donne la liste des lignes d'écoute pour les femmes en Europe.</li><li>Utilisez sa recherche « Find Help ».</li><li>Cherchez par pays.</li><li><a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li></ul>
+<p><strong>Des lignes d'écoute dans certains pays.</strong></p>
+<p>Chaque ligne d'écoute est seulement pour son propre pays.</p>
+<ul><li><strong>États-Unis : National Domestic Violence Hotline</strong></li><li>Appelez le <strong>1-800-799-7233</strong>.</li><li>Ou envoyez <strong>START</strong> par SMS au <strong>88788</strong>.</li><li><a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li><strong>Royaume-Uni : National Domestic Abuse Helpline (Refuge)</strong></li><li>Appelez le <strong>0808 2000 247</strong>.</li><li>C'est gratuit.</li><li>C'est ouvert 24 heures par jour.</li><li><a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li><strong>Royaume-Uni : Men's Advice Line, pour les hommes</strong></li><li>Appelez le <strong>0808 8010327</strong>.</li><li>C'est ouvert du lundi au vendredi, de 10 h du matin à 5 h de l'après-midi.</li><li><a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li><strong>Irlande : Women's Aid</strong></li><li>Appelez le <strong>1800 341 900</strong>.</li><li>C'est gratuit.</li><li>C'est ouvert 24 heures par jour.</li><li><a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li><strong>Australie : 1800RESPECT</strong></li><li>Appelez le <strong>1800 737 732</strong>.</li><li>C'est ouvert toute la journée et toute la nuit (24/7).</li><li><a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></li><li><strong>Canada : 211 Canada</strong></li><li>Ce service peut vous mettre en contact avec de l'aide près de chez vous.</li><li>Composez le <strong>2-1-1</strong>.</li><li><a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li></ul>
+<p><strong>Conseil :</strong> peut-être que quelqu'un vérifie votre téléphone.</p>
+<p>Les contacts enregistrés peuvent être vus.</p>
+<p>La liste de vos appels peut être vue.</p>
+<p>Alors écrivez le numéro de la ligne d'écoute sur un papier.</p>
+<p>Cachez le papier dans un endroit sûr.</p>
+<p>Ou apprenez le numéro par cœur.</p>
+<h2 id="4-faites-un-plan-de-s-curit">4. Faites un plan de sécurité</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="Un bouclier" width="48" height="48"></p>
+<p>Un <strong>plan de sécurité</strong> est votre propre plan pour être plus en sécurité.</p>
+<p>Vous pouvez faire un plan même si vous restez à la maison.</p>
+<p>Une ligne d'écoute peut vous aider à faire un plan.</p>
+<p>La Hotline des États-Unis a un guide :</p>
+<p><a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></p>
+<p><strong>Des idées pour votre plan :</strong></p>
+<ol><li><strong>Un endroit sûr où aller.</strong> Pensez à où vous pourriez aller vite. Par exemple : chez un voisin ou chez un ami.</li><li><strong>Un mot code ou un signe.</strong> Choisissez un mot ou un signe avec un ami ou un voisin. Quand il le voit, il appelle les secours.</li><li><strong>Des numéros par cœur.</strong> Apprenez 1 ou 2 numéros importants. Vous n'aurez peut-être pas votre téléphone.</li><li><strong>Un sac chez quelqu'un de confiance.</strong> Si c'est sans danger, laissez quelques affaires chez quelqu'un de confiance. Par exemple :</li></ol>
+<ul><li>pièce d'identité, passeport ou copies</li><li>carte bancaire et un peu d'argent liquide</li><li>médicaments et ordonnances</li><li>chargeur de téléphone</li><li>clés</li><li>papiers des enfants et un jouet préféré</li></ul>
+<ol><li><strong>Prévoyez un moyen de partir.</strong> Sachez où vous pourriez aller. Par exemple : chez un ami, dans la famille ou dans un foyer d'accueil.</li><li><strong>Les enfants.</strong> Choisissez un endroit sûr pour eux. Dites-leur que leur rôle est de rester en sécurité. Leur rôle n'est <strong>pas</strong> de vous protéger.</li></ol>
+<h2 id="5-si-vous-d-cidez-de-partir">5. Si vous décidez de partir</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="Une porte ouverte" width="48" height="48"></p>
+<p>Partir peut être le moment le plus risqué.</p>
+<p>Le moment juste après le départ peut aussi être risqué.</p>
+<p>Si vous pouvez, parlez d'abord à une ligne d'écoute, s'il vous plaît.</p>
+<p>Elle peut vous aider à :</p>
+<ul><li>trouver un <strong>foyer d'accueil</strong> sûr. Un foyer d'accueil est un endroit sûr où rester. On l'appelle parfois un <strong>refuge</strong>.</li><li>prévoir le moment le plus sûr pour partir</li><li>penser aux enfants et aux animaux</li><li>savoir où trouver des conseils juridiques près de chez vous</li></ul>
+<p>Les règles sur le logement, l'argent et les enfants sont différentes dans chaque pays.</p>
+<p>Un service près de chez vous peut vous expliquer vos règles.</p>
+<h2 id="6-si-vous-ne-pouvez-pas-partir-maintenant">6. Si vous ne pouvez pas partir maintenant</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="Une maison" width="48" height="48"></p>
+<p>Ce n'est pas grave.</p>
+<p>Beaucoup de personnes restent pendant un certain temps.</p>
+<p>Il y a beaucoup de raisons.</p>
+<p>Vous pouvez quand même avoir de l'aide.</p>
+<ul><li>Appelez une ligne d'écoute juste pour parler.</li><li>Parlez-en à 1 personne de confiance.</li><li>Gardez votre plan de sécurité à jour.</li><li>Allez voir un médecin pour toute blessure. Demandez au médecin d'écrire des notes.</li></ul>
+<p>C'est <strong>vous</strong> qui décidez ce qui est bon pour vous.</p>
+<p>L'aide est là quand vous êtes prêt.</p>
+<h2 id="7-si-vous-tes-inquiet-pour-quelqu-un-d-autre">7. Si vous êtes inquiet pour quelqu'un d'autre</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="Deux amis" width="48" height="48"></p>
+<ul><li>Écoutez. Ne jugez pas.</li><li>Dites : « Je te crois. Ce n'est pas ta faute. »</li><li>Ne poussez pas la personne à partir. Ce choix lui appartient.</li><li>Donnez-lui un numéro de ligne d'écoute d'une façon sûre.</li><li>La personne est en danger maintenant ? Appelez le numéro d'urgence.</li></ul>
+<p>Women's Aid (Royaume-Uni) a un guide pour les amis et la famille.</p>
+<p>Il est pour les personnes qui sont inquiètes pour quelqu'un.</p>
+<p><a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></p>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ Je connais mon numéro d'urgence.</li><li>☐ J'ai trouvé une ligne d'écoute dans mon pays.</li><li>☐ Je sais quel téléphone ou quel ordinateur est plus sûr à utiliser.</li><li>☐ J'ai un mot code avec quelqu'un de confiance.</li><li>☐ J'ai commencé un plan de sécurité.</li></ul>
+<h2 id="mots-difficiles">Mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Maltraitance :</strong> quand quelqu'un vous fait du mal ou vous fait peur.</li><li><strong>Violence conjugale et familiale :</strong> la maltraitance à la maison.</li><li><strong>Ligne d'écoute :</strong> un numéro de téléphone que vous pouvez appeler pour avoir de l'aide.</li><li><strong>Navigation privée (mode incognito) :</strong> un réglage qui ne garde pas l'historique. Elle ne cache pas tout. Certaines applications peuvent quand même vous suivre.</li><li><strong>Historique :</strong> la liste des sites internet que vous avez visités.</li><li><strong>Plan de sécurité :</strong> votre propre plan pour être plus en sécurité.</li><li><strong>Foyer d'accueil (refuge) :</strong> un endroit sûr où rester.</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>Find A Helpline (ThroughLine) : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>WAVE, Find Help database : <a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li><li>European Commission, 112 emergency number : <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (UK), Silent Solution (press 55) : <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>National Domestic Violence Hotline (USA) : <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>National Domestic Violence Hotline, Safety planning : <a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></li><li>National Domestic Violence Hotline, Internet safety : <a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li>Commonwealth of Pennsylvania, Office of Victim Services (USA), Safety Planning : <a href="https://www.pa.gov/agencies/pcv/resources/safety-planning.html" rel="noopener noreferrer">https://www.pa.gov/agencies/pcv/resources/safety-planning.html</a></li><li>National Domestic Abuse Helpline (UK) : <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>National Domestic Abuse Helpline (UK), Use our chatbot (device privacy tips) : <a href="https://www.nationaldahelpline.org.uk/Chat-to-us-online/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/Chat-to-us-online/</a></li><li>Refuge Tech Safety (UK) : <a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li><li>Men's Advice Line (UK) : <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>Women's Aid (UK), Friends and Family Handbook : <a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></li><li>Women's Aid (Ireland) : <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>1800RESPECT (Australia) : <a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></li><li>211 Canada : <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>UN Women, Types of violence against women and girls : <a href="https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls" rel="noopener noreferrer">https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls</a></li><li>WHO, Violence against women fact sheet : <a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/violence-against-women</a></li></ul>
+<h2 id="d-o-vient-ce-guide">D'où vient ce guide</h2>
+<p>Ce guide FALC utilise seulement des informations du guide complet.</p>
+<p>Il suit les règles FALC d'<strong>Inclusion Europe</strong>.</p>
+<p>Leurs règles s'appellent "Information for all".</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Si vous êtes en danger, appelez votre numéro d'urgence local maintenant. Ceci est une version FALC (facile à lire et à comprendre) de : Trouver de l'aide en sécurité si quelqu'un chez vous vous fait du mal</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you are in danger, call your local emergency number now. This is an Easy Read version of: Finding Help Safely If Someone at Home Is Hurting You English version: free-help/guides/easy-read-finding-help-safely-if-someone-at-home-hurts-you.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-finding-help-safely-if-someone-at-home-hurts-you.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
