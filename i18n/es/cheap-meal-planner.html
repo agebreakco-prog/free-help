@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planificador de comidas baratas</title>
+<meta name="description" content="Planificador semanal gratuito de comidas baratas. Elige comidas sencillas y sanas para cada día y obtén la lista de la compra automáticamente. Sin registro, funciona sin conexión.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/es/cheap-meal-planner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Planificador de comidas baratas">
+<meta property="og:description" content="Planificador semanal gratuito de comidas baratas. Elige comidas sencillas y sanas para cada día y obtén la lista de la compra automáticamente. Sin registro, funciona sin conexión.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/es/cheap-meal-planner.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Planificador de comidas baratas">
+<meta name="twitter:description" content="Planificador semanal gratuito de comidas baratas. Elige comidas sencillas y sanas para cada día y obtén la lista de la compra automáticamente. Sin registro, funciona sin conexión.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/cheap-meal-planner.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/cheap-meal-planner.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/cheap-meal-planner.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/cheap-meal-planner.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/cheap-meal-planner.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/cheap-meal-planner.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/cheap-meal-planner.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/cheap-meal-planner.html">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Principal"><a href="../../index.html#h-tools">Herramientas</a> &middot; <a href="../../index.html#h-guides">Guías</a> &middot; <a href="../../cheap-meal-planner.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Planificador semanal de comidas baratas</h1>
+<p class="lead">Elige una comida para cada día. La lista de la compra se arma sola. Las comidas usan básicos baratos como avena, lentejas, frijoles, arroz, huevos y verduras congeladas.</p>
+
+<div class="card noprint">
+<div class="row">
+<div><label for="people">¿Cuántas personas?</label><input id="people" type="number" min="1" max="12" step="1" value="1" inputmode="numeric"></div>
+<div class="fit"><button type="button" id="sample">Rellenar con una semana de ejemplo</button></div>
+<div class="fit"><button type="button" class="danger" id="clear">Borrar la semana</button></div>
+</div>
+<p class="hint">Consejo: cocina una vez, come dos. Las cenas en cantidad (sopa, chili, curry) sirven para el almuerzo del día siguiente.</p>
+</div>
+
+<div class="card">
+<h2>Tu semana</h2>
+<div class="tablewrap">
+<table class="stack" id="plan">
+<thead><tr><th>Día</th><th>Desayuno</th><th>Almuerzo</th><th>Cena</th></tr></thead>
+<tbody id="planrows"></tbody>
+</table>
+</div>
+</div>
+
+<div class="card" id="shop" aria-live="polite">
+<h2>Lista de la compra</h2>
+<p class="hint noprint">Marca lo que ya tienes en casa. Lo marcado aparece tachado y no se incluye en la lista copiada.</p>
+<div id="shoplist"></div>
+<div class="actions noprint">
+<button type="button" id="copy">Copiar la lista de la compra</button>
+<button type="button" class="ghost" id="print">Imprimir plan y lista</button>
+<span id="copymsg" class="muted" role="status"></span>
+</div>
+</div>
+
+<div class="card" id="recipes">
+<h2>Recetas de tu plan</h2>
+<div id="recipelist"></div>
+</div>
+
+<div class="card">
+<h2>Seguridad alimentaria con las sobras</h2>
+<ul>
+<li>Guarda la comida cocinada en la nevera antes de una o dos horas. Divide las cantidades grandes para que se enfríen más rápido.</li>
+<li>Mantén la nevera entre 0 y 5 °C. Come las sobras en un plazo de dos días, o congélalas.</li>
+<li>Recalienta hasta que esté muy caliente por todas partes.</li>
+</ul>
+<p class="hint">Basado en los consejos de la Food Standards Agency del Reino Unido y la guía Eatwell del NHS. Si tienes una alergia, una enfermedad o una dieta especial, consulta a un médico o dietista.</p>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Gratis para siempre. Creado por IA (Claude) bajo la dirección de Mick Paja. No es asesoramiento financiero ni legal.</strong></p><p>Sin registro, sin anuncios, sin rastreo. Tus datos se quedan en tu navegador.</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-mealplan-v1';
+// Ingredients: name -> {sec, unit, step}. unit 'g','ml' summed; 'pcs','tin','clove','cube','slice' rounded up; 'pantry' = just check you have it.
+var ING={
+ oats:{n:'Copos de avena',sec:'Despensa',u:'g'},
+ rice:{n:'Arroz',sec:'Despensa',u:'g'},
+ pasta:{n:'Pasta',sec:'Despensa',u:'g'},
+ lentils:{n:'Lentejas rojas (secas)',sec:'Despensa',u:'g'},
+ tomatoes:{n:'Tomate triturado en lata',sec:'Despensa',u:'tin'},
+ beans:{n:'Frijoles en lata (rojos o mixtos)',sec:'Despensa',u:'tin'},
+ chickpeas:{n:'Garbanzos en lata',sec:'Despensa',u:'tin'},
+ pb:{n:'Crema de cacahuete',sec:'Despensa',u:'g'},
+ bread:{n:'Pan integral',sec:'Despensa',u:'slice'},
+ stock:{n:'Cubitos de caldo de verduras',sec:'Despensa',u:'cube'},
+ eggs:{n:'Huevos',sec:'Frescos',u:'pcs'},
+ onion:{n:'Cebollas',sec:'Frescos',u:'pcs'},
+ garlic:{n:'Ajo',sec:'Frescos',u:'clove'},
+ carrot:{n:'Zanahorias',sec:'Frescos',u:'pcs'},
+ potato:{n:'Papas',sec:'Frescos',u:'pcs'},
+ cabbage:{n:'Repollo',sec:'Frescos',u:'g'},
+ banana:{n:'Plátanos',sec:'Frescos',u:'pcs'},
+ apple:{n:'Manzanas',sec:'Frescos',u:'pcs'},
+ milk:{n:'Leche o bebida vegetal',sec:'Frescos',u:'ml'},
+ yogurt:{n:'Yogur natural',sec:'Frescos',u:'g'},
+ cheese:{n:'Queso (opcional)',sec:'Frescos',u:'g'},
+ frozveg:{n:'Verduras mixtas congeladas',sec:'Congelador',u:'g'},
+ spinach:{n:'Espinacas o guisantes congelados',sec:'Congelador',u:'g'},
+ oil:{n:'Aceite para cocinar',sec:'Comprueba que tienes',u:'pantry'},
+ spices:{n:'Especias (comino/curry en polvo, chile o pimentón, hierbas secas)',sec:'Comprueba que tienes',u:'pantry'},
+ soy:{n:'Salsa de soja (opcional)',sec:'Comprueba que tienes',u:'pantry'}
+};
+// Amounts are PER PORTION (from the recipes in the free guide "Cooking cheap and healthy for a week").
+var MEALS={
+ porridge_banana:{n:'Avena cocida + plátano',slot:'b',ing:{oats:50,milk:200,banana:1}},
+ porridge_apple:{n:'Avena cocida + manzana',slot:'b',ing:{oats:50,milk:200,apple:1}},
+ yog_oats_banana:{n:'Yogur + avena + plátano',slot:'b',ing:{yogurt:125,oats:30,banana:1}},
+ yog_oats_apple:{n:'Yogur + avena + manzana',slot:'b',ing:{yogurt:125,oats:30,apple:1}},
+ pb_toast:{n:'Tostada con crema de cacahuete + plátano',slot:'b',ing:{bread:2,pb:20,banana:1}},
+ egg_toast:{n:'Huevo en tostada + manzana',slot:'l',ing:{eggs:2,bread:2,apple:1,oil:0}},
+ omelette:{n:'Tortilla de verduras',slot:'ld',ing:{eggs:3,frozveg:80,oil:0,cheese:15}},
+ lentil_soup:{n:'Sopa de lentejas rojas',slot:'ld',r:1,ing:{onion:0.25,carrot:0.5,garlic:0.25,lentils:50,tomatoes:0.25,stock:0.125,oil:0,spices:0,bread:1}},
+ chilli:{n:'Chili de frijoles con arroz',slot:'ld',r:2,ing:{onion:0.25,carrot:0.25,garlic:0.25,beans:0.5,tomatoes:0.25,frozveg:20,rice:75,oil:0,spices:0}},
+ pasta:{n:'Pasta con salsa de tomate y lentejas',slot:'ld',r:3,ing:{onion:0.34,carrot:0.34,tomatoes:0.34,lentils:34,pasta:84,cheese:10,oil:0,spices:0}},
+ friedrice:{n:'Arroz frito con huevo y verduras',slot:'ld',r:4,ing:{rice:75,frozveg:100,eggs:1,oil:0,soy:0}},
+ hash:{n:'Salteado de papa, repollo y huevo',slot:'ld',r:5,ing:{potato:2,onion:0.5,cabbage:200,eggs:1.5,oil:0}},
+ curry:{n:'Curry de garbanzos y verduras con arroz',slot:'ld',r:6,ing:{onion:0.34,garlic:0.34,chickpeas:0.34,tomatoes:0.34,spinach:80,yogurt:20,rice:75,oil:0,spices:0}},
+ useup_soup:{n:'Sopa de verduras para aprovechar sobras',slot:'ld',ing:{onion:0.25,carrot:0.5,potato:1,frozveg:80,stock:0.25,bread:1,oil:0}}
+};
+var RECIPES={
+ 1:{t:'Sopa de lentejas rojas (4 porciones)',s:['Pica 1 cebolla y 2 zanahorias. Sofríe a fuego suave en un poco de aceite durante 5 minutos.','Añade 1 diente de ajo machacado y 1 cdta de comino o curry en polvo.','Añade 200 g de lentejas rojas, 1 lata de tomate y 1 litro de agua con medio cubito de caldo.','Cuece a fuego lento 20-25 minutos hasta que las lentejas estén blandas. Remueve de vez en cuando.','Tritura o machaca si quieres. Añade pimienta.']},
+ 2:{t:'Chili de frijoles (4 porciones)',s:['Sofríe 1 cebolla picada y 1 zanahoria rallada durante 5 minutos.','Añade ajo y 1 cdta de chile en polvo o pimentón.','Añade 2 latas de frijoles (escurridos), 1 lata de tomate y un puñado de verduras congeladas.','Cuece a fuego lento 20 minutos. Sirve con arroz.']},
+ 3:{t:'Pasta con salsa de tomate y lentejas (3 porciones)',s:['Sofríe 1 cebolla y 1 zanahoria, ambas picadas.','Añade 1 lata de tomate, 100 g de lentejas rojas, 400 ml de agua y hierbas secas.','Cuece a fuego lento 20 minutos hasta que espese.','Cuece 250 g de pasta. Mezcla todo. Añade un poco de queso si tienes.']},
+ 4:{t:'Arroz frito con huevo (2 porciones)',s:['Usa arroz cocido frío (cuece arroz de más el día anterior y guárdalo en la nevera).','Sofríe 2 puñados de verduras congeladas en un poco de aceite durante 3 minutos.','Añade el arroz y saltea hasta que esté caliente por todas partes.','Aparta a un lado, revuelve 2 huevos y luego mézclalo todo. Un chorrito de salsa de soja es opcional.']},
+ 5:{t:'Salteado de papa, repollo y huevo (2 porciones)',s:['Hierve 4 papas cortadas en cubos durante 10 minutos. Escúrrelas.','Sofríe 1 cebolla y un cuarto de repollo en tiras durante 5 minutos.','Añade las papas y fríe hasta que estén doradas.','Haz pequeños huecos, casca 2-4 huevos, tapa y cocina hasta que cuajen.']},
+ 6:{t:'Curry de garbanzos y verduras (3 porciones)',s:['Sofríe 1 cebolla, ajo y 2 cdtas de curry en polvo.','Añade 1 lata de garbanzos (escurridos), 1 lata de tomate, espinacas o guisantes congelados y 200 ml de agua.','Cuece a fuego lento 15-20 minutos. Fuera del fuego, mezcla 2 cucharadas de yogur. Sirve con arroz.']}
+};
+var DAYS=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+var SLOTS=[['b','Desayuno'],['l','Almuerzo'],['d','Cena']];
+var SAMPLE=[
+ ['porridge_banana','egg_toast','lentil_soup'],
+ ['porridge_apple','lentil_soup','chilli'],
+ ['yog_oats_banana','chilli','pasta'],
+ ['porridge_banana','pasta','friedrice'],
+ ['pb_toast','friedrice','hash'],
+ ['porridge_apple','hash','curry'],
+ ['yog_oats_apple','curry','omelette']
+];
+var state={people:1,plan:emptyPlan(),have:{}};
+function emptyPlan(){return DAYS.map(function(){return ['','',''];});}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&Array.isArray(s.plan)&&s.plan.length===7)state=s;if(!state.have)state.have={};}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function people(){var p=parseInt(state.people,10);return p>0&&p<=50?p:1;}
+
+// Pure: build shopping totals from a plan and people count.
+function totals(plan,ppl){
+  var t={};
+  plan.forEach(function(day){day.forEach(function(m){
+    var meal=MEALS[m];if(!meal)return;
+    Object.keys(meal.ing).forEach(function(k){t[k]=(t[k]||0)+meal.ing[k]*ppl;});
+  });});
+  return t;
+}
+function fmtAmount(k,v){
+  var u=ING[k].u;
+  if(u==='pantry')return '';
+  if(u==='g'){if(v>=1000)return (Math.ceil(v/50)*50/1000).toLocaleString('es',{maximumFractionDigits:2})+' kg';return Math.ceil(v/10)*10+' g';}
+  if(u==='ml'){if(v>=1000)return (Math.ceil(v/100)*100/1000).toLocaleString('es',{maximumFractionDigits:1})+' litros';return Math.ceil(v/50)*50+' ml';}
+  var n=Math.ceil(v-1e-9);
+  var names={pcs:'',tin:n===1?' lata':' latas',clove:n===1?' diente':' dientes',cube:n===1?' cubito':' cubitos',slice:n===1?' rebanada':' rebanadas'};
+  return n+names[u];
+}
+function shopLines(){
+  var t=totals(state.plan,people()),secs={};
+  Object.keys(t).forEach(function(k){(secs[ING[k].sec]=secs[ING[k].sec]||[]).push({k:k,txt:ING[k].n+(fmtAmount(k,t[k])?': '+fmtAmount(k,t[k]):'')});});
+  return secs;
+}
+var ORDER=['Despensa','Frescos','Congelador','Comprueba que tienes'];
+function renderPlan(){
+  var tb=document.getElementById('planrows');tb.innerHTML='';
+  DAYS.forEach(function(d,di){
+    var tr=document.createElement('tr');
+    var h='<th scope="row" data-label="">'+d+'</th>';
+    SLOTS.forEach(function(s,si){
+      var opts='<option value="">- ninguna -</option>';
+      Object.keys(MEALS).forEach(function(k){var m=MEALS[k];var fits=s[0]==='b'?m.slot==='b':m.slot.indexOf(s[0])>=0;if(fits)opts+='<option value="'+k+'"'+(state.plan[di][si]===k?' selected':'')+'>'+esc(m.n)+'</option>';});
+      h+='<td data-label="'+s[1]+'"><select aria-label="'+d+' '+s[1].toLowerCase()+'" data-d="'+di+'" data-s="'+si+'">'+opts+'</select></td>';
+    });
+    tr.innerHTML=h;tb.appendChild(tr);
+  });
+  tb.querySelectorAll('select').forEach(function(el){el.addEventListener('change',function(){state.plan[+el.getAttribute('data-d')][+el.getAttribute('data-s')]=el.value;save();renderShop();renderRecipes();});});
+}
+function renderShop(){
+  var secs=shopLines(),h='';
+  ORDER.forEach(function(sec){var l=secs[sec];if(!l)return;
+    h+='<h3>'+sec+'</h3><ul class="checks">';
+    l.forEach(function(x){var id='have-'+x.k;h+='<li><input type="checkbox" id="'+id+'" data-k="'+x.k+'"'+(state.have[x.k]?' checked':'')+'><label for="'+id+'">'+esc(x.txt)+'</label></li>';});
+    h+='</ul>';
+  });
+  if(!h)h='<p class="muted">Elige algunas comidas arriba, o pulsa "Rellenar con una semana de ejemplo".</p>';
+  else h+='<p class="hint">Las cantidades son orientativas. Los paquetes vienen en tamaños fijos, así que redondea al paquete más cercano (por ejemplo, 1 kg de avena). Los básicos que sobren sirven para la semana siguiente.</p>';
+  var el=document.getElementById('shoplist');el.innerHTML=h;
+  el.querySelectorAll('input[type=checkbox]').forEach(function(c){c.addEventListener('change',function(){if(c.checked)state.have[c.getAttribute('data-k')]=1;else delete state.have[c.getAttribute('data-k')];save();});});
+}
+function renderRecipes(){
+  var used={};state.plan.forEach(function(d){d.forEach(function(m){if(MEALS[m]&&MEALS[m].r)used[MEALS[m].r]=1;});});
+  var h='';Object.keys(used).sort().forEach(function(r){var R=RECIPES[r];h+='<details><summary>'+esc(R.t)+'</summary><ol>'+R.s.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></details>';});
+  document.getElementById('recipelist').innerHTML=h||'<p class="muted">Todavía no has elegido cenas cocinadas.</p>';
+}
+function listText(){
+  var secs=shopLines(),out=['Lista de la compra ('+people()+(people()===1?' persona':' personas')+', 1 semana)'];
+  ORDER.forEach(function(sec){var l=(secs[sec]||[]).filter(function(x){return !state.have[x.k];});if(!l.length)return;out.push('');out.push(sec.toUpperCase());l.forEach(function(x){out.push('- '+x.txt);});});
+  return out.join('\n');
+}
+function copyText(t,msg){
+  function done(){msg.textContent='Copiado.';setTimeout(function(){msg.textContent='';},2500);}
+  function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){msg.textContent='No se pudo copiar. Selecciona el texto y cópialo a mano.';}document.body.removeChild(ta);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fallback);}else fallback();
+}
+load();
+var pe=document.getElementById('people');pe.value=people();
+pe.addEventListener('input',function(){state.people=pe.value;save();renderShop();});
+document.getElementById('sample').addEventListener('click',function(){state.plan=SAMPLE.map(function(d){return d.slice();});save();renderPlan();renderShop();renderRecipes();});
+document.getElementById('clear').addEventListener('click',function(){if(!confirm('¿Borrar toda la semana?'))return;state.plan=emptyPlan();state.have={};save();renderPlan();renderShop();renderRecipes();});
+document.getElementById('copy').addEventListener('click',function(){copyText(listText(),document.getElementById('copymsg'));});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+renderPlan();renderShop();renderRecipes();
+window.__fh={totals:totals,fmtAmount:fmtAmount,listText:listText,SAMPLE:SAMPLE,MEALS:MEALS};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
