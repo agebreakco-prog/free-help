@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monthly Budget Planner</title>
+<meta name="description" content="Free monthly budget planner that shows what to cut first when money is tight. No sign-up, works offline, your numbers stay on your device.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+.prio-essential{color:var(--accent);font-weight:600}
+.prio-important{font-weight:600}
+.prio-nice{color:var(--warn);font-weight:600}
+#expenses td input,#expenses td select{min-height:40px;padding:6px 8px}
+#expenses td:nth-child(1){min-width:140px}
+#expenses td:nth-child(2){min-width:95px}
+#expenses td:nth-child(3){min-width:130px}
+ol.cut li{margin:6px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="index.html">Free Money Help</a><nav aria-label="Main"><a href="index.html#h-tools">Tools</a> &middot; <a href="index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Monthly budget planner</h1>
+<p class="lead">Write down what comes in and what goes out. The planner shows how much is left and what to cut first. Your numbers stay on this device only.</p>
+
+<section class="card" aria-labelledby="h-income">
+<h2 id="h-income">1. Money coming in each month</h2>
+<div class="row">
+<div><label for="currency">Currency sign <span class="hint">(for example £, $, €)</span></label><input id="currency" maxlength="4" value="£"></div>
+<div><label for="income">Take-home pay <span class="hint">(after tax)</span></label><input id="income" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="income2">Other income <span class="hint">(benefits, side jobs, support)</span></label><input id="income2" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-exp">
+<h2 id="h-exp">2. Money going out each month</h2>
+<p class="muted">Mark each cost: <span class="prio-essential">Must pay</span> (home, heating, food, debts you must pay), <span class="prio-important">Important</span> (helps you work or stay well), <span class="prio-nice">Can wait</span> (nice to have). For costs paid once a year, divide by 12.</p>
+<div class="tablewrap">
+<table id="expenses" class="stack">
+<thead><tr><th scope="col">What</th><th scope="col" class="num">Amount</th><th scope="col">Type</th><th scope="col"><span class="sr">Remove</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions">
+<button type="button" id="add">+ Add a cost</button>
+<button type="button" class="ghost" id="examples">Fill in common costs</button>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-res" aria-live="polite">
+<h2 id="h-res">3. Your result</h2>
+<div class="stats">
+<div class="stat"><div class="lbl">Coming in</div><div class="big" id="sIn">0</div></div>
+<div class="stat"><div class="lbl">Going out</div><div class="big" id="sOut">0</div></div>
+<div class="stat"><div class="lbl">Left over</div><div class="big" id="sLeft">0</div></div>
+</div>
+<p id="verdict" class="note" style="margin-top:12px"></p>
+<h3>Where the money goes</h3>
+<div class="tablewrap"><table><thead><tr><th scope="col">Type</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Share of income</th></tr></thead><tbody id="split"></tbody></table></div>
+</section>
+
+<section class="card" aria-labelledby="h-cut">
+<h2 id="h-cut">4. What to cut first</h2>
+<p class="muted">Start at the top. "Can wait" costs come first, biggest first, then "Important" costs. "Must pay" costs are never on this list. Instead, see the tips below to lower them.</p>
+<ol class="cut" id="cutlist"></ol>
+<p id="cutsum"></p>
+</section>
+
+<section class="card" aria-labelledby="h-tips">
+<h2 id="h-tips">Ways to lower the costs you must pay</h2>
+<ul>
+<li><strong>Talk to the company before you miss a payment.</strong> Energy, water, phone and council or tax offices often have payment plans or hardship funds. Ask: "Do you have a hardship scheme or a cheaper tariff?"</li>
+<li><strong>Check what help you can get.</strong> Many countries have free benefit calculators run by the government or by charities. They often find money people did not know about.</li>
+<li><strong>Phone and internet:</strong> ask for a "social tariff" or a SIM-only deal when your contract ends.</li>
+<li><strong>Food:</strong> plan meals for the week, shop with a list, try store brands, and look for food banks or community fridges if you need them. Using them is nothing to be ashamed of.</li>
+<li><strong>Debts:</strong> pay at least the minimum on everything. Free, non-profit debt advice services can talk to lenders for you. Be careful of companies that charge fees for debt help.</li>
+<li><strong>Subscriptions:</strong> check your bank statement for payments you forgot about and cancel them.</li>
+</ul>
+<p class="muted">This is general information, not financial advice. For advice about your own situation, contact a free, non-profit money or debt advice service in your country.</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">Your data</h2>
+<p class="muted">Everything is saved in this browser only. Nothing is sent anywhere. You can save a copy as a file or print the page.</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">Print</button>
+<button type="button" class="ghost" id="exportBtn">Save a copy (file)</button>
+<label class="btn ghost" style="margin:0">Load a copy<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearBtn">Clear everything</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.budget.v1';
+var PRIO={essential:'Must pay',important:'Important',nice:'Can wait'};
+var EXAMPLES=[['Rent or mortgage','essential'],['Heating, gas and electricity','essential'],['Water','essential'],['Food and groceries','essential'],['Council tax or local taxes','essential'],['Minimum debt payments','essential'],['Transport to work or school','important'],['Phone','important'],['Internet','important'],['Insurance','important'],['Medicine and health','important'],['Childcare','important'],['Clothes','important'],['Streaming and subscriptions','nice'],['Eating out and takeaways','nice'],['Coffee and snacks out','nice'],['Hobbies and going out','nice'],['Gifts','nice']];
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)return s;}catch(e){}return {currency:'£',income:'',income2:'',items:[]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){var c=state.currency||'';var s=Math.abs(n).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});return (n<0?'-':'')+c+s;}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function renderRows(){
+ var tb=document.querySelector('#expenses tbody');tb.innerHTML='';
+ state.items.forEach(function(it,i){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td data-label="What"><label class="sr" for="n'+i+'">Cost name</label><input id="n'+i+'" value="'+esc(it.name)+'" placeholder="Name"></td>'+
+  '<td data-label="Amount each month"><label class="sr" for="a'+i+'">Amount for '+esc(it.name||'this cost')+'</label><input id="a'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(it.amount)+'" placeholder="0"></td>'+
+  '<td data-label="Type"><label class="sr" for="p'+i+'">Type</label><select id="p'+i+'">'+Object.keys(PRIO).map(function(k){return '<option value="'+k+'"'+(it.prio===k?' selected':'')+'>'+PRIO[k]+'</option>';}).join('')+'</select></td>'+
+  '<td><button type="button" class="small ghost" aria-label="Remove '+esc(it.name||'cost')+'">Remove</button></td>';
+  tr.querySelector('#n'+i).addEventListener('input',function(e){it.name=e.target.value;update();});
+  tr.querySelector('#a'+i).addEventListener('input',function(e){it.amount=e.target.value;update();});
+  tr.querySelector('#p'+i).addEventListener('change',function(e){it.prio=e.target.value;update();});
+  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();});
+  tb.appendChild(tr);
+ });
+}
+function update(){
+ save();
+ var inc=num(state.income)+num(state.income2);
+ var tot={essential:0,important:0,nice:0};
+ state.items.forEach(function(it){tot[it.prio]=(tot[it.prio]||0)+num(it.amount);});
+ var out=tot.essential+tot.important+tot.nice,left=inc-out;
+ $('sIn').textContent=money(inc);$('sOut').textContent=money(out);$('sLeft').textContent=money(left);
+ var v=$('verdict');
+ if(!inc&&!out){v.className='note';v.textContent='Add your income and costs to see your result.';}
+ else if(left>=0){v.className='note';v.textContent='You have '+money(left)+' left each month. If you can, keep some aside for surprise costs, even a small amount helps.';}
+ else{v.className='alert';v.textContent='You are short by '+money(-left)+' each month. The list below shows what to cut first.'+(tot.essential>inc?' Your "Must pay" costs alone are more than your income, so cutting extras will not be enough. Please look at the tips below and contact a free money or debt advice service.':'');}
+ $('split').innerHTML=Object.keys(PRIO).map(function(k){return '<tr><td>'+PRIO[k]+'</td><td class="num">'+money(tot[k])+'</td><td class="num">'+(inc?Math.round(tot[k]/inc*100)+'%':'-')+'</td></tr>';}).join('');
+ var cut=state.items.filter(function(it){return it.prio!=='essential'&&num(it.amount)>0;}).sort(function(a,b){if(a.prio!==b.prio)return a.prio==='nice'?-1:1;return num(b.amount)-num(a.amount);});
+ var cl=$('cutlist');
+ if(!cut.length){cl.innerHTML='<li class="muted">Nothing to cut yet. Add costs marked "Important" or "Can wait".</li>';$('cutsum').textContent='';return;}
+ var need=left<0?-left:0,run=0,covered=-1;
+ cl.innerHTML=cut.map(function(it,i){run+=num(it.amount);if(need&&covered<0&&run>=need)covered=i;return '<li><strong>'+esc(it.name||'Unnamed cost')+'</strong>: '+money(num(it.amount))+' <span class="prio-'+it.prio+'">('+PRIO[it.prio]+')</span>'+(need?' <span class="muted">· saved so far '+money(run)+'</span>':'')+'</li>';}).join('');
+ if(need){$('cutsum').innerHTML=covered>=0?'Cutting or pausing the <strong>first '+(covered+1)+'</strong> item'+(covered?'s':'')+' would close your '+money(need)+' gap. You do not have to cut each one fully: cutting several by half also works.':'Even cutting everything on this list would not close the gap of '+money(need)+'. Please see the tips below.';}
+ else $('cutsum').textContent='You are not short right now. This list shows where to look first if money gets tighter.';
+}
+function bind(id,key){var el=$(id);el.value=state[key]||'';el.addEventListener('input',function(){state[key]=el.value;update();});}
+bind('currency','currency');bind('income','income');bind('income2','income2');
+if(!state.currency){state.currency='£';$('currency').value='£';}
+$('add').addEventListener('click',function(){state.items.push({name:'',amount:'',prio:'important'});renderRows();update();var ins=document.querySelectorAll('#expenses tbody tr:last-child input');if(ins[0])ins[0].focus();});
+$('examples').addEventListener('click',function(){var have={};state.items.forEach(function(i){have[i.name]=1;});EXAMPLES.forEach(function(e){if(!have[e[0]])state.items.push({name:e[0],amount:'',prio:e[1]});});renderRows();update();});
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-budget.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.items))throw 0;state=s;['currency','income','income2'].forEach(function(k){$(k).value=state[k]||'';});renderRows();update();}catch(err){alert('That file could not be read. Please choose a file saved from this page.');}};r.readAsText(f);e.target.value='';});
+$('clearBtn').addEventListener('click',function(){if(!confirm('Delete all your budget numbers from this device?'))return;state={currency:state.currency||'£',income:'',income2:'',items:[]};['income','income2'].forEach(function(k){$(k).value='';});renderRows();update();});
+if(!state.items.length){EXAMPLES.forEach(function(e){state.items.push({name:e[0],amount:'',prio:e[1]});});}
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js').catch(function(){});}</script>
+</body>
+</html>
