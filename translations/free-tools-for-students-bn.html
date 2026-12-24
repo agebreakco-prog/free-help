@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>শিক্ষার্থীদের জন্য বিনামূল্যের টুল: পরিকল্পনা, পাঠ্যবই, লাইব্রেরি ও পড়াশোনার অ্যাপ</title>
+<meta name="description" content="শিক্ষার্থী হওয়া ব্যয়বহুল। শুধু পাঠ্যবইয়েই অনেক খরচ হতে পারে। সুখবর হলো: অনেক চমৎকার পড়াশোনার টুল পুরোপুরি বিনামূল্যে এবং বৈধ। এই নির্দেশিকায় সময়ের…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="শিক্ষার্থীদের জন্য বিনামূল্যের টুল: পরিকল্পনা, পাঠ্যবই, লাইব্রেরি ও পড়াশোনার অ্যাপ">
+<meta property="og:description" content="শিক্ষার্থী হওয়া ব্যয়বহুল। শুধু পাঠ্যবইয়েই অনেক খরচ হতে পারে। সুখবর হলো: অনেক চমৎকার পড়াশোনার টুল পুরোপুরি বিনামূল্যে এবং বৈধ। এই নির্দেশিকায় সময়ের…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="শিক্ষার্থীদের জন্য বিনামূল্যের টুল: পরিকল্পনা, পাঠ্যবই, লাইব্রেরি ও পড়াশোনার অ্যাপ">
+<meta name="twitter:description" content="শিক্ষার্থী হওয়া ব্যয়বহুল। শুধু পাঠ্যবইয়েই অনেক খরচ হতে পারে। সুখবর হলো: অনেক চমৎকার পড়াশোনার টুল পুরোপুরি বিনামূল্যে এবং বৈধ। এই নির্দেশিকায় সময়ের…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-tools-for-students.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-bn.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-pt-br.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-sw.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-tools-for-students-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-tools-for-students.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">শিক্ষার্থীদের জন্য বিনামূল্যের টুল: পরিকল্পনা, পাঠ্যবই, লাইব্রেরি ও পড়াশোনার অ্যাপ</h1>
+<p>শিক্ষার্থী হওয়া ব্যয়বহুল। শুধু পাঠ্যবইয়েই অনেক খরচ হতে পারে। সুখবর হলো: অনেক চমৎকার পড়াশোনার টুল পুরোপুরি বিনামূল্যে এবং বৈধ। এই নির্দেশিকায় সময়ের পরিকল্পনা, পাঠ্যবই পাওয়া, বই ধার নেওয়া, পড়াশোনা ও লেখার জন্য বিশ্বস্ত বিনামূল্যের বিকল্পগুলোর তালিকা দেওয়া হয়েছে।</p>
+<h2 id="">১. সময়ের পরিকল্পনা করুন (বিনামূল্যে)</h2>
+<p>কখনো ব্যবহার না করা নিখুঁত পরিকল্পনার চেয়ে একটি সহজ পরিকল্পনা ভালো।</p>
+<p><strong>টুল</strong></p>
+<ul><li><strong>Google Calendar</strong> (Google অ্যাকাউন্টের সঙ্গে বিনামূল্যে), অথবা আপনার ফোনে থাকা ক্যালেন্ডার।</li><li>একটি কাগজের ডায়েরি বা বিনামূল্যের প্রিন্ট করা যায় এমন সাপ্তাহিক প্ল্যানার।</li><li>করণীয় তালিকাসহ একটি নোট অ্যাপ।</li></ul>
+<p><strong>কীভাবে সপ্তাহের পরিকল্পনা করবেন</strong></p>
+<ul><li>☐ প্রতিটি সময়সীমা ও পরীক্ষার তারিখ জানামাত্র ক্যালেন্ডারে লিখে রাখুন।</li><li>☐ প্রতিটি সময়সীমার এক সপ্তাহ ও দুই দিন আগে রিমাইন্ডার দিন।</li><li>☐ অ্যাপয়েন্টমেন্টের মতো পড়াশোনার জন্য নির্দিষ্ট সময় আটকে রাখুন। উদাহরণ: সোম/বুধ/শুক্র ১৮:০০-১৯:৩০।</li><li>☐ বড় কাজ ছোট ছোট ধাপে ভাগ করুন। "রচনা" হয়ে যায় "৫টি উৎস খোঁজা", "রূপরেখা লেখা", "ভূমিকা লেখা"।</li><li>☐ প্রতি সন্ধ্যায় পরের দিনের শীর্ষ ৩টি কাজ বেছে নিন।</li><li>☐ অবসর সময় রাখুন। বিশ্রাম পড়াশোনাকে আরও কার্যকর করে।</li></ul>
+<p><strong>পোমোডোরো পদ্ধতি:</strong> ২৫ মিনিট পড়ুন, তারপর ৫ মিনিট বিরতি নিন। চার রাউন্ডের পর একটি লম্বা বিরতি নিন। ফোনের যেকোনো টাইমার দিয়েই চলে।</p>
+<h2 id="">২. বিনামূল্যের পাঠ্যবই (বৈধ)</h2>
+<p>পাঠ্যবই কেনার আগে এগুলো দেখে নিন:</p>
+<ul><li><strong>OpenStax</strong> (openstax.org): Rice University-র একটি অলাভজনক উদ্যোগ থেকে বিনামূল্যের, বিশেষজ্ঞ-পর্যালোচিত, উন্মুক্ত লাইসেন্সের পাঠ্যবই। বিষয়ের মধ্যে আছে গণিত, বিজ্ঞান, সামাজিক বিজ্ঞান, ব্যবসা ও আরও অনেক কিছু। অনলাইনে পড়ুন বা বিনামূল্যে PDF ডাউনলোড করুন। কম দামে ছাপা কপিও পাওয়া যায়।</li><li><strong>Open Textbook Library</strong> (University of Minnesota / Open Education Network): ১,৯০০টিরও বেশি উন্মুক্ত পাঠ্যবই যা বিনামূল্যে ডাউনলোড, ব্যবহার ও শেয়ার করা যায়।</li><li><strong>Project Gutenberg</strong>: প্রায় ৮০,০০০ বিনামূল্যের ই-বুক, বেশিরভাগই কপিরাইটের মেয়াদ শেষ হওয়া পুরোনো ক্লাসিক। সাহিত্যের কোর্সের জন্য দারুণ।</li><li><strong>Open Library</strong> (অলাভজনক Internet Archive পরিচালিত): অনলাইনে বিনামূল্যে লক্ষ লক্ষ ডিজিটাল বই ধার নিন।</li></ul>
+<p><strong>পরামর্শ</strong></p>
+<ul><li>শিক্ষককে জিজ্ঞেস করুন পুরোনো সংস্করণ বা উন্মুক্ত পাঠ্যবই চলবে কি না। প্রায়ই চলে।</li><li>কেনার আগে আপনার স্কুল বা বিশ্ববিদ্যালয়ের লাইব্রেরি দেখুন। অনেক লাইব্রেরিতে কোর্সের বই রাখা থাকে।</li><li>পাইরেট সাইট এড়িয়ে চলুন। এগুলোতে ম্যালওয়্যার থাকতে পারে এবং এগুলো আইন ভঙ্গ করে।</li></ul>
+<h2 id="">৩. আপনার লাইব্রেরি কার্ড একটি বিশেষ শক্তি</h2>
+<p>একটি বিনামূল্যের পাবলিক লাইব্রেরি কার্ড দিয়ে হাজার হাজার ই-বুক ও অডিওবুক পাওয়া যেতে পারে।</p>
+<ul><li><strong>Libby</strong> (OverDrive-এর): আপনার পাবলিক লাইব্রেরি থেকে ই-বুক ও অডিওবুক ধার নিন। অ্যাপটি বিনামূল্যে, কোনো সাবস্ক্রিপশন বা দেরির জরিমানা নেই। শুধু একটি লাইব্রেরি কার্ড লাগে। কিছু লাইব্রেরি অ্যাপের ভেতরেই কার্ড নেওয়ার সুযোগ দেয়।</li><li><strong>Hoopla</strong>: আপনার লাইব্রেরি এটি দিলে, লাইব্রেরি কার্ড দিয়ে বিনামূল্যে ই-বুক, অডিওবুক, কমিকস, সিনেমা ও গান স্ট্রিম বা ডাউনলোড করুন।</li><li><strong>WorldCat</strong> (search.worldcat.org): লাইব্রেরির ক্যাটালগে খুঁজে দেখুন আপনার কাছের কোন লাইব্রেরিতে বইটি আছে।</li></ul>
+<p>দ্রষ্টব্য: সব লাইব্রেরি Libby বা Hoopla দেয় না। আপনার লাইব্রেরিতে জিজ্ঞেস করুন, অথবা আপনার দেশের লাইব্রেরিগুলোর সরকারি ডিজিটাল ধার সেবা খুঁজুন।</p>
+<p>লাইব্রেরিতে প্রায়ই বিনামূল্যে Wi-Fi, কম্পিউটার, প্রিন্টিং (কখনো কম খরচে), নিরিবিলি পড়ার জায়গা এবং লাইব্রেরিয়ানদের সাহায্য পাওয়া যায়। লাইব্রেরিয়ানরা উৎস খুঁজে বের করতে দক্ষ। তাদের জিজ্ঞেস করুন।</p>
+<h2 id="">৪. পড়াশোনা ও রিভিশনের টুল</h2>
+<ul><li><strong>Anki</strong>: একটি ফ্ল্যাশকার্ড অ্যাপ যা স্পেসড রিপিটিশন ব্যবহার করে, কঠিন কার্ডগুলো বেশি বার দেখায়। কম্পিউটার সংস্করণ এবং Android-এর জন্য AnkiDroid বিনামূল্যে, আর AnkiWeb-এর মাধ্যমে সিঙ্ক করাও বিনামূল্যে। (অফিশিয়াল iPhone অ্যাপ AnkiMobile-এ টাকা লাগে।)</li><li><strong>Khan Academy</strong>: বিনামূল্যের অনুশীলনী ও ব্যাখ্যা, বিশেষ করে গণিত ও বিজ্ঞানের জন্য।</li><li><strong>Desmos</strong>: একটি বিনামূল্যের অনলাইন গ্রাফিং ক্যালকুলেটর।</li><li><strong>Wolfram|Alpha</strong>: গণিত ও বিজ্ঞানের প্রশ্নের উত্তর দেয় এবং ফলাফল দেখায় (ধাপে ধাপে সমাধানের জন্য টাকার প্ল্যান লাগে)।</li></ul>
+<p><strong>কার্যকর রিভিশন পদ্ধতি</strong></p>
+<ul><li>☐ বারবার পড়ার বদলে নিজেকে পরীক্ষা করুন। বই বন্ধ করে যা মনে আছে তা লিখুন।</li><li>☐ আগের রাতে সব একসঙ্গে পড়ার বদলে অনেক দিন ধরে ভাগ করে পড়ুন।</li><li>☐ বন্ধুকে পড়াচ্ছেন এমনভাবে বিষয়টি জোরে জোরে ব্যাখ্যা করুন।</li><li>☐ সময় ধরে আগের বছরের প্রশ্নপত্র সমাধান করুন।</li></ul>
+<h2 id="">৫. লেখা ও গবেষণার টুল</h2>
+<ul><li><strong>Google Docs</strong> বা <strong>Microsoft 365 for the web</strong>: বিনামূল্যের অ্যাকাউন্ট দিয়ে বিনামূল্যে অনলাইন ওয়ার্ড প্রসেসিং।</li><li><strong>LibreOffice</strong>: কম্পিউটারে ইনস্টল করার বিনামূল্যের অফিস স্যুট। ইন্টারনেট ছাড়াও চলে।</li><li><strong>Zotero</strong>: উৎস সংগ্রহ, সাজানো ও উদ্ধৃত করার একটি বিনামূল্যের টুল। এটি APA ও Harvard-এর মতো স্টাইলে রেফারেন্স তালিকা তৈরি করে। Windows, Mac, Linux, iOS ও Android-এ পাওয়া যায়।</li><li><strong>Google Scholar</strong>: গবেষণাপত্র ও বই খুঁজুন।</li><li><strong>Overleaf</strong>: LaTeX-এর জন্য বিনামূল্যের অনলাইন এডিটর, গণিত ও বিজ্ঞান লেখায় জনপ্রিয়।</li></ul>
+<p><strong>AI টুল প্রসঙ্গে:</strong> অনেক শিক্ষাপ্রতিষ্ঠানে AI ব্যবহার নিয়ে নিয়ম আছে। কোনো অ্যাসাইনমেন্টে AI ব্যবহারের আগে আপনার কোর্সের নিয়ম দেখে নিন। কোনো বিষয় বুঝতে এটি ব্যবহার করা প্রায়ই অনুমোদিত; AI-এর লেখা কাজ নিজের বলে জমা দেওয়া সাধারণত অনুমোদিত নয়।</p>
+<h2 id="">৬. শিক্ষার্থীদের জন্য টাকা বাঁচানোর চেকলিস্ট</h2>
+<ul><li>☐ কেনার আগে একটি উন্মুক্ত পাঠ্যবই খুঁজুন</li><li>☐ একটি পাবলিক লাইব্রেরি কার্ড নিন এবং Libby ইনস্টল করুন</li><li>☐ আপনার শিক্ষাপ্রতিষ্ঠানে বিনামূল্যের সফটওয়্যারের কথা জিজ্ঞেস করুন (অনেকেই শিক্ষার্থীদের বিনামূল্যে Microsoft 365 বা অন্যান্য টুল দেয়)</li><li>☐ যাতায়াত ও ফোন প্ল্যানে শিক্ষার্থী ছাড় খুঁজুন</li><li>☐ পুরোনো বই কিনুন, এবং কোর্স শেষে নিজের বই বিক্রি করুন</li><li>☐ আপনার কাজের ব্যাকআপ রাখুন (ক্লাউড স্টোরেজ বা USB স্টিক), যাতে কোনো রচনা কখনো হারিয়ে না যায়</li></ul>
+<h2 id="">তথ্যসূত্র</h2>
+<ul><li>OpenStax: <a href="https://openstax.org/" rel="noopener noreferrer">https://openstax.org/</a></li><li>OpenStax বিষয়সমূহ: <a href="https://openstax.org/subjects" rel="noopener noreferrer">https://openstax.org/subjects</a></li><li>Open Textbook Library: <a href="https://open.umn.edu/opentextbooks" rel="noopener noreferrer">https://open.umn.edu/opentextbooks</a></li><li>Project Gutenberg: <a href="https://www.gutenberg.org/" rel="noopener noreferrer">https://www.gutenberg.org/</a></li><li>Open Library: <a href="https://openlibrary.org/" rel="noopener noreferrer">https://openlibrary.org/</a></li><li>Libby (OverDrive): <a href="https://www.overdrive.com/apps/libby" rel="noopener noreferrer">https://www.overdrive.com/apps/libby</a></li><li>Libby ওয়েব অ্যাপ: <a href="https://libbyapp.com/" rel="noopener noreferrer">https://libbyapp.com/</a></li><li>Hoopla: <a href="https://www.hoopladigital.com/" rel="noopener noreferrer">https://www.hoopladigital.com/</a></li><li>WorldCat: <a href="https://search.worldcat.org/" rel="noopener noreferrer">https://search.worldcat.org/</a></li><li>Anki: <a href="https://apps.ankiweb.net/" rel="noopener noreferrer">https://apps.ankiweb.net/</a></li><li>Khan Academy: <a href="https://www.khanacademy.org/" rel="noopener noreferrer">https://www.khanacademy.org/</a></li><li>Desmos ক্যালকুলেটর: <a href="https://www.desmos.com/calculator" rel="noopener noreferrer">https://www.desmos.com/calculator</a></li><li>Wolfram|Alpha: <a href="https://www.wolframalpha.com/" rel="noopener noreferrer">https://www.wolframalpha.com/</a></li><li>Google Calendar: <a href="https://calendar.google.com/" rel="noopener noreferrer">https://calendar.google.com/</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Microsoft 365 for the web: <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Zotero: <a href="https://www.zotero.org/" rel="noopener noreferrer">https://www.zotero.org/</a></li><li>Google Scholar: <a href="https://scholar.google.com/" rel="noopener noreferrer">https://scholar.google.com/</a></li><li>Overleaf: <a href="https://www.overleaf.com/" rel="noopener noreferrer">https://www.overleaf.com/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-tools-for-students.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-tools-for-students.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
