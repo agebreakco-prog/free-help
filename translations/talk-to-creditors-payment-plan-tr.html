@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır</title>
+<meta name="description" content="Faturalarınızı ödeyemiyorsanız yalnız değilsiniz. Mektuplardan ve aramalardan kaçmak genellikle durumu kötüleştirir. Erken konuşmak çoğu zaman size daha fazla…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır">
+<meta property="og:description" content="Faturalarınızı ödeyemiyorsanız yalnız değilsiniz. Mektuplardan ve aramalardan kaçmak genellikle durumu kötüleştirir. Erken konuşmak çoğu zaman size daha fazla…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır">
+<meta name="twitter:description" content="Faturalarınızı ödeyemiyorsanız yalnız değilsiniz. Mektuplardan ve aramalardan kaçmak genellikle durumu kötüleştirir. Erken konuşmak çoğu zaman size daha fazla…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/talk-to-creditors-payment-plan.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/talk-to-creditors-payment-plan.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="alacakl-larla-nas-l-konu-ulur-ve-deme-plan-nas-l-yap-l-r">Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır</h1>
+<p>Faturalarınızı ödeyemiyorsanız yalnız değilsiniz. Mektuplardan ve aramalardan kaçmak genellikle durumu kötüleştirir. Erken konuşmak çoğu zaman size daha fazla seçenek sunar.</p>
+<p>Borç yasaları her ülkede çok farklıdır. Bu rehber genel adımlar sunuyor. Yaşadığınız yerdeki kurallar için <strong>ücretsiz, kâr amacı gütmeyen bir borç danışmanlığı hizmeti</strong> kullanın (liste aşağıda).</p>
+<h2 id="1-ad-m-nce-cretsiz-dan-manl-k-al-n-m-mk-nse">1. adım: Önce ücretsiz danışmanlık alın (mümkünse)</h2>
+<p>Ücretsiz borç danışmanları haklarınızı kontrol edebilir, sizin adınıza alacaklılarla konuşabilir ve size yasal korumalardan bahsedebilir. Örnekler:</p>
+<ul><li><strong>Birleşik Krallık:</strong> StepChange (hayır kurumu, ücretsiz danışmanlık): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> ve Citizens Advice: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li><strong>İrlanda:</strong> MABS, ücretsiz hizmet, yardım hattı 0818 07 2000: <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li><strong>Avustralya:</strong> National Debt Helpline (Ulusal Borç Yardım Hattı), ücretsiz ve gizli, 1800 007 007: <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li><strong>ABD:</strong> NFCC, kâr amacı gütmeyen kredi danışmanlığı: <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a> ve CFPB'nin borç tahsilatı rehberi: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li><strong>Kanada:</strong> Credit Counselling Canada, kâr amacı gütmeyen kredi danışmanlığı kuruluşlarından oluşan bir grup: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li><strong>Diğer ülkeler:</strong> "ücretsiz borç danışmanlığı" ve ülkenizin adıyla arama yapın. Devlet, hayır kurumu ya da kâr amacı gütmeyen hizmetleri tercih edin. Yerel tüketici koruma kurumunuz ya da adli yardım büronuz da sizi yardıma yönlendirebilir.</li></ul>
+<p>Not: Yukarıdaki Birleşik Krallık, İrlanda, Avustralya, ABD ve Kanada hizmetleri örnektir. Kendi ülkenizdeki resmi karşılığını arayın (ücretsiz borç danışmanlığı, tüketici koruma kurumu, adli yardım).</p>
+<p><strong>Dikkatli olun:</strong> Borcunuzu "uzlaştırmak" ya da "silmek" için peşin olarak yüksek ücret alan şirketlerden uzak durun. ABD'deki CFPB (Tüketici Finansal Koruma Bürosu), borç uzlaştırma şirketlerinin riskli olabileceği konusunda uyarıyor.</p>
+<h2 id="2-ad-m-t-m-bor-lar-n-z-listeleyin">2. adım: Tüm borçlarınızı listeleyin</h2>
+<p>Bir tablo yapın:</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">Kime borçluyum</th><th scope="col">Ne için</th><th scope="col">Borç tutarı</th><th scope="col">Aylık ödenmesi gereken</th><th scope="col">Ne kadar gecikmede</th><th scope="col">Faiz/ücretler</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>Tüm mektupları ve hesap özetlerini toplayın. Hesap numaralarını yazın.</p>
+<p><strong>Gerçekten borçlu olduğunuzu kontrol edin.</strong> ABD'de bir borç tahsildarı size alacaklının adını, tutarı ve buna nasıl itiraz edebileceğinizi söylemek zorundadır. Söylemezse CFPB bunun bir dolandırıcılık olabileceğini belirtiyor.</p>
+<h2 id="3-ad-m-hangi-bor-lar-n-nce-gelece-ine-karar-verin">3. adım: Hangi borçların önce geleceğine karar verin</h2>
+<p>Bazı borçlar ödenmezse daha ağır sonuçlar doğurur. Bunlar genellikle önce gelir. Citizens Advice (Birleşik Krallık) acil borçları şöyle listeliyor:</p>
+<ul><li>Kira ya da konut kredisi (risk: evinizi kaybetmek)</li><li>Enerji faturaları (risk: kesinti)</li><li>Yerel vergiler ve gelir vergisi</li><li>Mahkeme para cezaları</li></ul>
+<p>Krediler, kredi kartları, ek hesaplar (kredili mevduat) ve "şimdi al, sonra öde" genellikle daha az acildir. Yine de bunlarla ilgilenmeniz gerekir, ama başınızı sokacak bir yeri ve elektriğinizi korumadan önce değil.</p>
+<p>Kesin liste ülkenize bağlıdır. Ücretsiz bir danışman size söyleyebilir.</p>
+<h2 id="4-ad-m-basit-bir-b-t-e-yap-n">4. adım: Basit bir bütçe yapın</h2>
+<ol><li>Vergiler düşüldükten sonraki aylık gelirinizi yazın (maaş, sosyal yardımlar, diğer).</li><li>Zorunlu giderleri yazın: konut, enerji, su, yiyecek, ulaşım, telefon, ilaç, çocuk bakımı.</li><li>Zorunlu giderleri gelirden çıkarın. Kalan miktar, alacaklılara <strong>gerçekten</strong> teklif edebileceğiniz miktardır.</li></ol>
+<p>CFPB, acil durumlar için biraz para ayırmanızı ve asla gücünüzün yetmeyeceğinden fazlasını ödemeyi kabul etmemenizi öneriyor.</p>
+<p>Hiçbir şey kalmıyorsa bunu alacaklılara dürüstçe söyleyin. Birçoğunun zor durumdaki müşteriler için ekipleri vardır.</p>
+<h2 id="5-ad-m-her-alacakl-yla-ileti-ime-ge-in">5. adım: Her alacaklıyla iletişime geçin</h2>
+<p><strong>Aramadan ya da yazmadan önce:</strong></p>
+<ul><li>☐ Hesap numaranızı hazır bulundurun</li><li>☐ Teklif edebileceğiniz tutarı bilin</li><li>☐ Bütçeniz önünüzde olsun</li></ul>
+<p><strong>Ne söylemeli:</strong></p>
+<ul><li>Neyin değiştiğini kısaca açıklayın (iş kaybı, hastalık, çalışma saatlerinin azalması).</li><li>Ne kadar ödeyebileceğinizi ve ne zamandan itibaren ödeyebileceğinizi söyleyin.</li><li>Faizi ve ücretleri dondurup donduramayacaklarını sorun.</li><li>Zor durum (hardship) ya da ödeme düzenlemesi programı olup olmadığını sorun.</li><li>Planı <strong>yazılı olarak</strong> onaylamalarını isteyin.</li></ul>
+<p><strong>İpuçları:</strong></p>
+<ul><li>Sakin ve kibar kalın. Not alın: tarih, saat, görüştüğünüz kişinin adı, ne üzerinde anlaşıldığı.</li><li>Sırf görüşmeyi bitirmek için sürdüremeyeceğiniz bir ödemeyi kabul etmeyin.</li><li>Yazmak çoğu zaman aramaktan daha iyidir. Bir kaydınız olur.</li><li>CFPB, planı ve tahsildarın verdiği sözleri <strong>ödeme yapmadan önce yazılı olarak</strong> almanızı söylüyor.</li></ul>
+<h2 id="mektup-ablonu-deme-plan-talebi">Mektup şablonu: ödeme planı talebi</h2>
+<p>Bunu kopyalayın ve [köşeli parantezleri] doldurun. Bir kopyasını saklayın. Mümkünse e-postayla ya da takipli postayla gönderin.</p>
+<hr>
+<p>[Adınız ve soyadınız] [Adresiniz] [E-postanız / telefonunuz] [Tarih]</p>
+<p>[Alacaklının adı] [Alacaklının adresi]</p>
+<p><strong>Hesap / referans numarası: [numara]</strong></p>
+<p>Sayın Yetkili,</p>
+<p>Yukarıdaki hesapla ilgili olarak yazıyorum. Mali durumum [kısa neden, örneğin "Ekim ayında işimi kaybettim" / "çalışma saatlerim azaltıldı" / "hastaydım"] nedeniyle değişti.</p>
+<p>Borcumu geri ödemek istiyorum, ancak mevcut ödemelerimi karşılayamıyorum. Gelirimi ve zorunlu giderlerimi gösteren bir bütçe hazırladım. Bir kopyasını ekte sunuyorum.</p>
+<p><strong>[ay] başına [tutar]</strong> ödeyebilirim; ödemelere <strong>[tarih]</strong> tarihinde başlayabilirim.</p>
+<p>Sizden şunları rica ediyorum:</p>
+<ol><li>Bu indirimli ödeme planını kabul etmeniz;</li><li>Plan yürürlükteyken faiz ve masrafları dondurmanız;</li><li>Her türlü tahsilat işlemini askıya almanız;</li><li>Anlaşmayı yazılı olarak onaylamanız.</li></ol>
+<p>Durumum değişirse sizinle iletişime geçeceğim. Lütfen yukarıdaki adrese yazılı olarak yanıt verin.</p>
+<p>Saygılarımla,</p>
+<p>[Adınız]</p>
+<p>Ek: bütçe özeti</p>
+<hr>
+<h2 id="i-ste-e-ba-l-eklenecek-k-sa-bir-b-t-e-zeti">İsteğe bağlı: eklenecek kısa bir bütçe özeti</h2>
+<blockquote><p>Aylık gelir: [tutar] Zorunlu giderler: [tutar] (konut [ ], enerji [ ], yiyecek [ ], ulaşım [ ], diğer [ ]) Kalan: [tutar] Alacaklı sayısı: [sayı] Size teklifim: [tutar]; bu, kalan paradan adil bir paydır.</p></blockquote>
+<h2 id="bir-alacakl-hay-r-derse">Bir alacaklı hayır derse</h2>
+<ul><li>Nedenini sorun ve neyi kabul edeceklerini sorun.</li><li>Görüşmeler sürerken teklif ettiğiniz tutarı ödemeye devam edip etmemeniz gerektiğini ücretsiz bir danışmana sorun. Her ödemenin kanıtını saklayın.</li><li>Ücretsiz bir borç danışmanıyla iletişime geçin. Ülkenizdeki resmi seçenekleri biliyor olabilirler (örneğin Birleşik Krallık'ta borç yönetim planları ve bir borç danışmanı aracılığıyla başvurulan "Breathing Space" (Nefes Alma Süresi) programı vardır).</li></ul>
+<h2 id="taciz-ediliyorsan-z">Taciz ediliyorsanız</h2>
+<p>Birçok ülke borç tahsildarlarının neler yapabileceğini sınırlar. ABD'de tahsildarlar haksız uygulamalar kullanamaz ya da sizi taciz etmek için tekrar tekrar arayamaz (CFPB). Kendinizi tehdit altında hissediyorsanız olanları yazın ve yerel tüketici koruma kurumunuzla ya da ücretsiz bir danışmanla iletişime geçin.</p>
+<h2 id="mahkeme-evrak-al-rsan-z">Mahkeme evrakı alırsanız</h2>
+<p>Görmezden gelmeyin. Son tarihi okuyun. Mümkünse aynı gün ücretsiz danışmanlık alın (borç danışmanlığı hayır kurumu, adli yardım, hukuk kliniği).</p>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<ul><li>☐ Ücretsiz, kâr amacı gütmeyen bir borç danışmanıyla iletişime geçtim</li><li>☐ Her borcu listeledim</li><li>☐ Her borcun gerçek ve doğru olduğunu kontrol ettim</li><li>☐ Acil borçları (konut, enerji, vergi, para cezaları) öne aldım</li><li>☐ Gerçekçi bir bütçe yaptım</li><li>☐ Her alacaklıya yazılı bir teklif gönderdim</li><li>☐ Her şeyin kopyasını sakladım</li><li>☐ Her anlaşmayı yazılı olarak aldım</li><li>☐ Peşin ücret isteyen "borç silme" şirketlerinden uzak durdum</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>Citizens Advice (Birleşik Krallık), Borç konusunda yardım: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li>Citizens Advice (Birleşik Krallık), Önce hangi borçlarla ilgileneceğinizi belirleyin: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/</a></li><li>GOV.UK, Borçlarınızla başa çıkma seçenekleri: <a href="https://www.gov.uk/options-for-dealing-with-your-debts" rel="noopener noreferrer">https://www.gov.uk/options-for-dealing-with-your-debts</a></li><li>StepChange Debt Charity (Birleşik Krallık): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (İrlanda): <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (Avustralya): <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (ABD): <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>CFPB (ABD), Borç tahsilatı: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li>CFPB (ABD), Bir borç tahsildarıyla pazarlık: <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-best-way-to-negotiate-a-settlement-with-a-debt-collector-en-1447/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/what-is-the-best-way-to-negotiate-a-settlement-with-a-debt-collector-en-1447/</a></li></ul>
+<hr>
+<p>Paylaşmak serbesttir (CC0). Yapay zekâ (Claude) tarafından Mick Paja'nın yönlendirmesiyle oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/talk-to-creditors-payment-plan.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/talk-to-creditors-payment-plan.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

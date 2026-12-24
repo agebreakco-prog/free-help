@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Безопасность в интернете: руководство для пожилых родственников (и тех, кто им помогает)</title>
+<meta name="description" content="Мошенники нападают на всех. Пожилых людей они выбирают чаще, потому что рассчитывают на их вежливость и доверчивость. Это руководство посвящено трём вещам…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ru.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Безопасность в интернете: руководство для пожилых родственников (и тех, кто им помогает)">
+<meta property="og:description" content="Мошенники нападают на всех. Пожилых людей они выбирают чаще, потому что рассчитывают на их вежливость и доверчивость. Это руководство посвящено трём вещам…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ru.html">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Безопасность в интернете: руководство для пожилых родственников (и тех, кто им помогает)">
+<meta name="twitter:description" content="Мошенники нападают на всех. Пожилых людей они выбирают чаще, потому что рассчитывают на их вежливость и доверчивость. Это руководство посвящено трём вещам…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">Безопасность в интернете: руководство для пожилых родственников (и тех, кто им помогает)</h1>
+<p>Мошенники нападают на всех. Пожилых людей они выбирают чаще, потому что рассчитывают на их вежливость и доверчивость. Это руководство посвящено трём вещам, которые останавливают большинство атак: умению распознавать фишинг, хорошим паролям и включённой двухэтапной проверке.</p>
+<p>Его можно прочитать вместе с родственником. Не торопитесь. Если нужно, разбирайте по одному разделу за визит.</p>
+<h2 id="1">1. Как распознать фишинг (поддельные сообщения)</h2>
+<p>Фишинг — это поддельное письмо, SMS, звонок или сообщение в соцсетях. Его цель — заставить вас нажать на ссылку, открыть файл, заплатить деньги или сообщить свои данные.</p>
+<h3 id="">Тревожные признаки</h3>
+<ul><li><strong>Спешка.</strong> «Ваш счёт будет закрыт сегодня». «Действуйте немедленно».</li><li><strong>Страх или радостное волнение.</strong> Проблема с посылкой, возврат налога, приз, предупреждение из полиции.</li><li><strong>Просьба сообщить данные.</strong> Пароли, ПИН-коды, номера карт, одноразовые коды.</li><li><strong>Странные способы оплаты.</strong> Подарочные карты, криптовалюта, банковский перевод на «безопасный счёт».</li><li><strong>Странный отправитель.</strong> Имя выглядит правильным, а адрес электронной почты или номер — нет.</li><li><strong>Семейная беда с нового номера.</strong> «Мама, привет, я потерял телефон, можешь прислать денег?»</li></ul>
+<h3 id="">Золотое правило</h3>
+<p><strong>Остановитесь. Не нажимайте. Проверьте другим способом.</strong></p>
+<p>Если в сообщении сказано, что оно из вашего банка, закройте его. Затем свяжитесь с банком по номеру на вашей карте или через официальный сайт, адрес которого вы наберёте сами. Никогда не пользуйтесь номером телефона или ссылкой из сообщения.</p>
+<p>Настоящий банк или государственное учреждение никогда не попросит ваш полный пароль или одноразовый код.</p>
+<h3 id="">Если «родственник» просит денег</h3>
+<ul><li>Позвоните ему по старому номеру, который у вас уже есть.</li><li>Или задайте вопрос, ответ на который знает только настоящий человек.</li><li>Заранее договоритесь о семейном «кодовом слове».</li></ul>
+<h2 id="2">2. Пароли, которые действительно защищают</h2>
+<p>Слабые и повторяющиеся пароли — большой риск. Если взломают один сайт, преступники пробуют тот же пароль везде.</p>
+<h3 id="">Простые правила</h3>
+<ul><li><strong>Один пароль — один аккаунт.</strong> Никогда не используйте пароль от почты где-либо ещё.</li><li><strong>Делайте его длинным.</strong> Национальный центр кибербезопасности Великобритании (NCSC) предлагает три случайных слова, например «чайник-река-скрипка». Американское агентство CISA рекомендует не менее 16 символов.</li><li><strong>В первую очередь защитите почту.</strong> Тот, кто контролирует вашу почту, может сбросить большинство других ваших паролей.</li><li><strong>Пользуйтесь менеджером паролей,</strong> если можете. Он запоминает пароли за вас. Во многих телефонах и браузерах он уже встроен.</li><li><strong>Записывать пароли в блокнот,</strong> который надёжно хранится дома, лучше, чем использовать один слабый пароль везде. Не носите этот блокнот в кошельке.</li></ul>
+<h3 id="">Проверьте, не утекли ли ваши пароли</h3>
+<p>На бесплатном сайте Have I Been Pwned можно ввести адрес электронной почты. Сайт сообщит, попадал ли этот адрес в известную утечку данных. Если попадал, смените этот пароль и пароль в любом другом аккаунте, где он такой же.</p>
+<h2 id="3-2sv-2fa">3. Двухэтапная проверка (2SV / 2FA)</h2>
+<p>Двухэтапная проверка добавляет вторую проверку после пароля. Даже если преступник украдёт пароль, он всё равно не сможет войти.</p>
+<p>Вторым шагом может быть:</p>
+<ul><li>код, присланный в SMS,</li><li>код из приложения-аутентификатора (он меняется каждые 30–60 секунд),</li><li>проверка по отпечатку пальца или лицу,</li><li>нажатие «подтвердить» на вашем телефоне.</li></ul>
+<h3 id="">Где включить в первую очередь</h3>
+<ol><li>Электронная почта</li><li>Банковские и платёжные приложения</li><li>Соцсети (Facebook, WhatsApp, Instagram)</li><li>Аккаунты в интернет-магазинах с сохранёнными картами</li></ol>
+<p>Ищите в настройках аккаунта разделы «Безопасность», «Вход и безопасность» или «Двухэтапная проверка».</p>
+<p><strong>Важно:</strong> код — только для вас. Никогда не зачитывайте его тому, кто вам звонит или пишет, даже если человек говорит, что он из банка.</p>
+<h2 id="4">4. Повседневные привычки</h2>
+<ul><li>Обновляйте телефон, планшет и компьютер, когда они это предлагают. Обновления закрывают дыры в безопасности.</li><li>Устанавливайте приложения только из официального магазина приложений.</li><li>Блокируйте телефон ПИН-кодом, отпечатком пальца или по лицу.</li><li>Будьте осторожны в общественном Wi-Fi. Не заходите через него в банк.</li><li>Кладите трубку при неожиданных звонках о «вирусах на вашем компьютере». Настоящие компании так не звонят.</li><li>Никогда не позволяйте незнакомцу «удалённо управлять» вашим компьютером.</li></ul>
+<h2 id="5">5. Если что-то пошло не так</h2>
+<p>Не стыдитесь. Мошеннические схемы придумывают профессионалы. Действуйте быстро:</p>
+<ul><li>☐ <strong>Отправили деньги или сообщили данные карты?</strong> Немедленно позвоните в свой банк по номеру на карте.</li><li>☐ <strong>Сообщили пароль?</strong> Смените его сейчас же, а также во всех аккаунтах с тем же паролем.</li><li>☐ <strong>Нажали на ссылку или что-то установили?</strong> Запустите антивирусную программу или попросите надёжного помощника проверить устройство.</li><li>☐ <strong>Сообщите о мошенничестве.</strong> В Великобритании пересылайте мошеннические письма на report@phishing.gov.uk. В Англии, Уэльсе и Северной Ирландии сообщайте о мошенничестве в Report Fraud (заменила Action Fraud) на reportfraud.police.uk или по телефону 0300 123 2040. В Шотландии звоните в Police Scotland по номеру 101. В США сообщайте на ReportFraud.ftc.gov. В других странах найдите страницу для сообщений о мошенничестве своей национальной полиции или службы защиты прав потребителей.</li><li>☐ <strong>Расскажите человеку, которому доверяете.</strong> Рассказ об этом ещё и предупреждает других.</li></ul>
+<p>Примечание: британские и американские службы, упомянутые здесь, — это примеры. Поищите официальный аналог в своей стране (полиция, служба защиты прав потребителей, национальный центр кибербезопасности).</p>
+<h2 id="">Короткий чек-лист для помощников</h2>
+<ul><li>☐ Пароль от почты длинный и уникальный</li><li>☐ Двухэтапная проверка включена для почты и банка</li><li>☐ Устройства обновляются автоматически</li><li>☐ Семейное кодовое слово согласовано</li><li>☐ Ваш родственник знает: «Остановитесь. Не нажимайте. Проверьте другим способом».</li><li>☐ Ваш родственник знает, кому позвонить, если сомневается (повесьте свой номер на холодильник)</li></ul>
+<h2 id="">Источники</h2>
+<ul><li>NCSC, главные советы о безопасности в интернете: <a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online</a></li><li>NCSC, три случайных слова: <a href="https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0" rel="noopener noreferrer">https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0</a></li><li>NCSC, как сообщить о мошенническом письме: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>NCSC, фишинг: как распознать и сообщить: <a href="https://www.ncsc.gov.uk/collection/phishing-scams" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams</a></li><li>CISA, используйте надёжные пароли: <a href="https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords</a></li><li>CISA, включите многофакторную аутентификацию: <a href="https://www.cisa.gov/audiences/individuals-and-families/mfa" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/mfa</a></li><li>Have I Been Pwned: <a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Report Fraud (Англия, Уэльс и Северная Ирландия; заменила Action Fraud): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a></li><li>Сообщения о мошенничестве в Федеральную торговую комиссию США (FTC): <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>Age UK, мошенничество: <a href="https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/</a></li></ul>
+<hr>
+<p>Можно свободно распространять (CC0). Создано ИИ (Claude) по поручению Mick Paja. Общая информация, не профессиональная консультация.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/online-safety-for-older-relatives.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/online-safety-for-older-relatives.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
