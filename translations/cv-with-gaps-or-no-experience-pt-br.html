@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="se-voc-n-o-tem-experi-ncia-profissional">Se você não tem experiência profissional</h2>
 <p>Coloque a <strong>formação primeiro</strong>, logo depois da apresentação.</p>
 <p>Depois mostre habilidades da vida diária. Exemplos:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">O que você fez</th><th scope="col">Habilidade que isso mostra</th></tr></thead><tbody><tr><td>Cuidou de irmãos mais novos ou de um parente doente</td><td>Responsabilidade, confiabilidade, paciência</td></tr><tr><td>Consertou uma bicicleta, um celular ou um computador</td><td>Resolução de problemas, habilidades práticas</td></tr><tr><td>Organizou uma festa de família ou uma viagem do time</td><td>Planejamento, organização</td></tr><tr><td>Vendeu coisas pela internet</td><td>Atendimento ao cliente, lidar com dinheiro</td></tr><tr><td>Ajudou numa escola, igreja, mesquita, clube ou banco de alimentos</td><td>Trabalho em equipe, comunicação</td></tr><tr><td>Concluiu um curso on-line gratuito</td><td>Iniciativa própria, uma habilidade específica</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Se você não tem experiência profissional"><table><thead><tr><th scope="col">O que você fez</th><th scope="col">Habilidade que isso mostra</th></tr></thead><tbody><tr><td>Cuidou de irmãos mais novos ou de um parente doente</td><td>Responsabilidade, confiabilidade, paciência</td></tr><tr><td>Consertou uma bicicleta, um celular ou um computador</td><td>Resolução de problemas, habilidades práticas</td></tr><tr><td>Organizou uma festa de família ou uma viagem do time</td><td>Planejamento, organização</td></tr><tr><td>Vendeu coisas pela internet</td><td>Atendimento ao cliente, lidar com dinheiro</td></tr><tr><td>Ajudou numa escola, igreja, mesquita, clube ou banco de alimentos</td><td>Trabalho em equipe, comunicação</td></tr><tr><td>Concluiu um curso on-line gratuito</td><td>Iniciativa própria, uma habilidade específica</td></tr></tbody></table></div>
 <p>Coloque o <strong>trabalho voluntário</strong> na experiência profissional, do mesmo jeito que um emprego pago: função, local, datas e 2-3 tópicos sobre o que você fez.</p>
 <h2 id="se-voc-tem-uma-lacuna">Se você tem uma lacuna</h2>
 <p>O National Careers Service diz que uma lacuna não é um problema em si. Talvez perguntem sobre ela. Seja honesto e esteja pronto para dizer o que você fez.</p>

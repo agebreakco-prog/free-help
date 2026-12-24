@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -114,7 +118,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p>बहुत से लोग ज़रूरी पत्र और फ़ॉर्म टालते रहते हैं। उन्हें शब्दों को लेकर झिझक होती है, या उनके पास Microsoft Word नहीं होता। आपको कुछ भी पैसा देने की ज़रूरत नहीं है। मुफ़्त टूल आपको साफ़ पत्र लिखने, वर्तनी (स्पेलिंग) जाँचने और एक व्यवस्थित कॉपी रखने में मदद कर सकते हैं।</p>
 <p>यह गाइड बताती है कि कौन-से मुफ़्त टूल इस्तेमाल करें, AI सहायक से मदद कैसे माँगें, और ऐसा करते समय सुरक्षित कैसे रहें।</p>
 <h2 id="">मुफ़्त ऑफ़िस टूल (कोई भुगतान नहीं)</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">टूल</th><th scope="col">यह क्या है</th><th scope="col">आपको क्या चाहिए</th></tr></thead><tbody><tr><td>Google Docs</td><td>वेब ब्राउज़र या फ़ोन ऐप में दस्तावेज़ लिखें</td><td>एक मुफ़्त Google खाता</td></tr><tr><td>Microsoft 365 for the web</td><td>मुफ़्त ऑनलाइन Word, Excel और PowerPoint</td><td>एक मुफ़्त Microsoft खाता</td></tr><tr><td>LibreOffice</td><td>कंप्यूटर पर इंस्टॉल होने वाला मुफ़्त ऑफ़िस सूट</td><td>Windows, Mac या Linux कंप्यूटर</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="मुफ़्त ऑफ़िस टूल (कोई भुगतान नहीं)"><table><thead><tr><th scope="col">टूल</th><th scope="col">यह क्या है</th><th scope="col">आपको क्या चाहिए</th></tr></thead><tbody><tr><td>Google Docs</td><td>वेब ब्राउज़र या फ़ोन ऐप में दस्तावेज़ लिखें</td><td>एक मुफ़्त Google खाता</td></tr><tr><td>Microsoft 365 for the web</td><td>मुफ़्त ऑनलाइन Word, Excel और PowerPoint</td><td>एक मुफ़्त Microsoft खाता</td></tr><tr><td>LibreOffice</td><td>कंप्यूटर पर इंस्टॉल होने वाला मुफ़्त ऑफ़िस सूट</td><td>Windows, Mac या Linux कंप्यूटर</td></tr></tbody></table></div>
 <p>तीनों से आप:</p>
 <ul><li>पत्र लिख और फ़ॉर्मैट कर सकते हैं,</li><li>वर्तनी जाँच सकते हैं,</li><li>अपना काम PDF के रूप में सेव कर सकते हैं (भेजने या प्रिंट करने के लिए सबसे सुरक्षित फ़ॉर्मैट),</li><li>लोगों के भेजे Word (.docx) फ़ाइलें खोल सकते हैं।</li></ul>
 <p><strong>सुझाव:</strong> Google Docs में नए Chrome, Edge और Safari ब्राउज़र में मुफ़्त बोलकर टाइपिंग (Tools &gt; Voice typing) है। Word for the web में Dictate बटन है। अगर टाइप करना आपके लिए मुश्किल है, तो इससे मदद मिलती है।</p>

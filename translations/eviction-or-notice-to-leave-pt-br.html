@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="primeiras-24-horas-lista-de-verifica-o">Primeiras 24 horas: lista de verificação</h2>
 <ul><li>☐ <strong>Não entre em pânico e não saia do imóvel ainda.</strong> Sair antes da hora pode dificultar conseguir ajuda depois.</li><li>☐ <strong>Leia o aviso com atenção.</strong> Procure: a data em que foi entregue, a data em que você precisa sair e o motivo.</li><li>☐ <strong>Anote o prazo</strong> e coloque-o onde você vai ver.</li><li>☐ <strong>Tire fotos</strong> do aviso, do envelope e de qualquer outra carta.</li><li>☐ <strong>Verifique quem enviou.</strong> Foi o proprietário, uma imobiliária ou um tribunal? Um documento do tribunal é mais urgente.</li><li>☐ <strong>Procure orientação gratuita sobre moradia ou assistência jurídica gratuita.</strong> Faça isso hoje, não na semana que vem.</li><li>☐ <strong>Continue pagando o aluguel, se puder.</strong> Deixar de pagar pode dar ao proprietário um novo motivo para despejar você.</li></ul>
 <h2 id="entenda-que-tipo-de-documento-voc-tem">Entenda que tipo de documento você tem</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Documento</th><th scope="col">O que geralmente significa</th><th scope="col">Urgência</th></tr></thead><tbody><tr><td>Carta ou aviso do proprietário</td><td>O proprietário quer que você saia. É o primeiro passo.</td><td>Procure orientação esta semana</td></tr><tr><td>Documentos do tribunal ou citação</td><td>O proprietário pediu uma ordem a um tribunal</td><td>Procure orientação hoje. Não perca a data</td></tr><tr><td>Ordem ou sentença judicial</td><td>Um juiz decidiu</td><td>Procure orientação hoje. Você ainda pode pedir mais prazo</td></tr><tr><td>Aviso de oficial de justiça ou xerife</td><td>Os oficiais virão numa data marcada</td><td>Urgente. Ligue agora para um serviço de orientação e para a prefeitura</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Entenda que tipo de documento você tem"><table><thead><tr><th scope="col">Documento</th><th scope="col">O que geralmente significa</th><th scope="col">Urgência</th></tr></thead><tbody><tr><td>Carta ou aviso do proprietário</td><td>O proprietário quer que você saia. É o primeiro passo.</td><td>Procure orientação esta semana</td></tr><tr><td>Documentos do tribunal ou citação</td><td>O proprietário pediu uma ordem a um tribunal</td><td>Procure orientação hoje. Não perca a data</td></tr><tr><td>Ordem ou sentença judicial</td><td>Um juiz decidiu</td><td>Procure orientação hoje. Você ainda pode pedir mais prazo</td></tr><tr><td>Aviso de oficial de justiça ou xerife</td><td>Os oficiais virão numa data marcada</td><td>Urgente. Ligue agora para um serviço de orientação e para a prefeitura</td></tr></tbody></table></div>
 <p>Em muitos países, só um tribunal pode obrigar você a sair. Um proprietário que tira você do imóvel sem ordem judicial pode estar violando a lei.</p>
 <h2 id="perguntas-para-fazer-a-um-orientador">Perguntas para fazer a um orientador</h2>
 <ul><li>Este aviso é válido? Foi entregue do jeito certo e com prazo suficiente?</li><li>O proprietário precisa de um motivo? O motivo é verdadeiro?</li><li>Posso impedir ou adiar isso? Por exemplo, pagando os atrasados ou com um plano de pagamento?</li><li>O proprietário está errado em algo? Por exemplo, sobre consertos ou o depósito-caução?</li><li>Se eu tiver que sair, a prefeitura vai me ajudar a encontrar um lugar?</li></ul>

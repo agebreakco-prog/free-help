@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5-teilen-sie-die-last-mit-anderen-eltern">5. Teilen Sie die Last mit anderen Eltern</h2>
 <ul><li>☐ Passen Sie abwechselnd einen Vormittag lang auf die Kinder der anderen auf.</li><li>☐ Organisieren Sie einen gemeinsamen Ausflug in den Park und teilen Sie die Snacks.</li><li>☐ Tauschen Sie Spielzeug, Bücher und Spiele, statt neue zu kaufen.</li><li>☐ Treten Sie einer örtlichen Elterngruppe online bei, um von kostenlosen Veranstaltungen zu erfahren.</li></ul>
 <h2 id="6-ein-einfacher-plan-f-r-eine-ferienwoche">6. Ein einfacher Plan für eine Ferienwoche</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Tag</th><th scope="col">Vormittag</th><th scope="col">Nachmittag</th></tr></thead><tbody><tr><td>Mo</td><td>Besuch in der Bibliothek</td><td>Höhle bauen zu Hause</td></tr><tr><td>Di</td><td>Ferienclub oder kostenloses Essensangebot</td><td>Picknick im Park</td></tr><tr><td>Mi</td><td>Gemeinsam backen</td><td>Scratch oder Malen</td></tr><tr><td>Do</td><td>Naturspaziergang mit Entdeckerliste</td><td>Familienquiz</td></tr><tr><td>Fr</td><td>Kostenloses Museum</td><td>Film zu Hause</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. Ein einfacher Plan für eine Ferienwoche"><table><thead><tr><th scope="col">Tag</th><th scope="col">Vormittag</th><th scope="col">Nachmittag</th></tr></thead><tbody><tr><td>Mo</td><td>Besuch in der Bibliothek</td><td>Höhle bauen zu Hause</td></tr><tr><td>Di</td><td>Ferienclub oder kostenloses Essensangebot</td><td>Picknick im Park</td></tr><tr><td>Mi</td><td>Gemeinsam backen</td><td>Scratch oder Malen</td></tr><tr><td>Do</td><td>Naturspaziergang mit Entdeckerliste</td><td>Familienquiz</td></tr><tr><td>Fr</td><td>Kostenloses Museum</td><td>Film zu Hause</td></tr></tbody></table></div>
 <p>Passen Sie ihn an das Alter Ihrer Kinder und die Angebote vor Ort an.</p>
 <h2 id="7-achten-sie-auch-auf-sich-selbst">7. Achten Sie auch auf sich selbst</h2>
 <p>Ferien können stressig sein, besonders mit knappem Budget. Es ist in Ordnung, wenn nicht jeder Tag aufregend ist. Kinder erinnern sich oft am meisten an die einfachen Dinge.</p>

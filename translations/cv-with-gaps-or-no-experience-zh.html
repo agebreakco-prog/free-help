@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -124,7 +128,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">如果你没有工作经验</h2>
 <p>把<strong>教育背景放在前面</strong>，紧接在简短介绍之后。</p>
 <p>然后展示你在日常生活中获得的技能。例如：</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">你做过的事</th><th scope="col">体现的技能</th></tr></thead><tbody><tr><td>照顾弟弟妹妹或生病的亲人</td><td>责任心、可靠、耐心</td></tr><tr><td>修过自行车、手机或电脑</td><td>解决问题、动手能力</td></tr><tr><td>组织过家庭活动或运动队出行</td><td>计划、组织能力</td></tr><tr><td>在网上卖过东西</td><td>客户服务、处理钱款</td></tr><tr><td>在学校、教堂、清真寺、寺庙、社团或食物银行帮过忙</td><td>团队合作、沟通能力</td></tr><tr><td>完成过免费网络课程</td><td>自我驱动、某项具体技能</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="如果你没有工作经验"><table><thead><tr><th scope="col">你做过的事</th><th scope="col">体现的技能</th></tr></thead><tbody><tr><td>照顾弟弟妹妹或生病的亲人</td><td>责任心、可靠、耐心</td></tr><tr><td>修过自行车、手机或电脑</td><td>解决问题、动手能力</td></tr><tr><td>组织过家庭活动或运动队出行</td><td>计划、组织能力</td></tr><tr><td>在网上卖过东西</td><td>客户服务、处理钱款</td></tr><tr><td>在学校、教堂、清真寺、寺庙、社团或食物银行帮过忙</td><td>团队合作、沟通能力</td></tr><tr><td>完成过免费网络课程</td><td>自我驱动、某项具体技能</td></tr></tbody></table></div>
 <p>把<strong>志愿服务</strong>和有薪工作一样写进工作经历：职位、地点、日期，再加 2-3 条你做过的事。</p>
 <h2 id="">如果你有空档</h2>
 <p>英国国家职业服务表示，空档本身并不是问题。你可能会被问到。诚实回答，并准备好说明你那段时间做了什么。</p>
