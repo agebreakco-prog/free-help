@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="as-regras-de-ouro">As regras de ouro</h2>
 <ul><li><strong>Faça o pedido o quanto antes.</strong> Em muitos sistemas, os pagamentos começam a contar do dia do pedido, não do dia em que você perdeu o emprego.</li><li><strong>Faça o pedido mesmo sem ter certeza de que tem direito.</strong> Deixe o órgão decidir.</li><li><strong>Use apenas sites oficiais do governo.</strong> O pedido é gratuito. Ninguém deve cobrar de você para fazer o pedido.</li><li><strong>Diga a verdade.</strong> Respostas erradas, mesmo por engano, podem obrigar você a devolver dinheiro depois.</li></ul>
 <h2 id="passo-1-encontre-o-portal-oficial-certo">Passo 1: Encontre o portal oficial certo</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Onde você mora</th><th scope="col">Por onde começar</th></tr></thead><tbody><tr><td>Estados Unidos</td><td>Cada estado administra seu próprio seguro-desemprego. Use o buscador do CareerOneStop ou o USA.gov para chegar ao site do seu estado.</td></tr><tr><td>Reino Unido</td><td>GOV.UK: verifique os benefícios e depois o Universal Credit ou o New Style Jobseeker's Allowance.</td></tr><tr><td>Irlanda</td><td>O Citizens Information explica o Jobseeker's Benefit e o Jobseeker's Allowance.</td></tr><tr><td>Países da UE</td><td>O portal A Sua Europa (Your Europe) explica os benefícios de desemprego e tem links para cada país.</td></tr><tr><td>Em qualquer outro lugar</td><td>Pesquise "[seu país] seguro-desemprego oficial". Procure um endereço de site do governo.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Passo 1: Encontre o portal oficial certo"><table><thead><tr><th scope="col">Onde você mora</th><th scope="col">Por onde começar</th></tr></thead><tbody><tr><td>Estados Unidos</td><td>Cada estado administra seu próprio seguro-desemprego. Use o buscador do CareerOneStop ou o USA.gov para chegar ao site do seu estado.</td></tr><tr><td>Reino Unido</td><td>GOV.UK: verifique os benefícios e depois o Universal Credit ou o New Style Jobseeker's Allowance.</td></tr><tr><td>Irlanda</td><td>O Citizens Information explica o Jobseeker's Benefit e o Jobseeker's Allowance.</td></tr><tr><td>Países da UE</td><td>O portal A Sua Europa (Your Europe) explica os benefícios de desemprego e tem links para cada país.</td></tr><tr><td>Em qualquer outro lugar</td><td>Pesquise "[seu país] seguro-desemprego oficial". Procure um endereço de site do governo.</td></tr></tbody></table></div>
 <p><strong>Dica:</strong> no Reino Unido, a calculadora gratuita de benefícios do GOV.UK mostra o que você pode receber. Nos EUA, o Benefits.gov (agora parte do USA.gov) também ajuda a encontrar outros programas.</p>
 <p>Observação: os serviços dos EUA, Reino Unido e Irlanda neste guia são exemplos. Procure o equivalente oficial no seu país (no Brasil, por exemplo, o seguro-desemprego pelo gov.br ou pela Carteira de Trabalho Digital; em outros países, o serviço público de emprego ou a previdência social).</p>
 <h2 id="passo-2-re-na-seus-documentos">Passo 2: Reúna seus documentos</h2>
