@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া</title>
+<meta name="description" content="আপনি যদি এই মুহূর্তে বিপদে থাকেন, আপনার এলাকার জরুরি নম্বরে কল করুন। ইউরোপীয় ইউনিয়নে যেকোনো ফোন থেকে 112 বিনামূল্যে। যুক্তরাষ্ট্র ও কানাডায় এটি 911।…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া">
+<meta property="og:description" content="আপনি যদি এই মুহূর্তে বিপদে থাকেন, আপনার এলাকার জরুরি নম্বরে কল করুন। ইউরোপীয় ইউনিয়নে যেকোনো ফোন থেকে 112 বিনামূল্যে। যুক্তরাষ্ট্র ও কানাডায় এটি 911।…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া">
+<meta name="twitter:description" content="আপনি যদি এই মুহূর্তে বিপদে থাকেন, আপনার এলাকার জরুরি নম্বরে কল করুন। ইউরোপীয় ইউনিয়নে যেকোনো ফোন থেকে 112 বিনামূল্যে। যুক্তরাষ্ট্র ও কানাডায় এটি 911।…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/emergency-food-shelter-crisis-support.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-bn.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-pt-br.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-sw.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/emergency-food-shelter-crisis-support.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া</h1>
+<p>আপনি যদি এই মুহূর্তে বিপদে থাকেন, আপনার এলাকার জরুরি নম্বরে কল করুন। ইউরোপীয় ইউনিয়নে যেকোনো ফোন থেকে <strong>112</strong> বিনামূল্যে। যুক্তরাষ্ট্র ও কানাডায় এটি <strong>911</strong>। যুক্তরাজ্যে 999 এবং 112 দুটোই কাজ করে। অস্ট্রেলিয়ায় এটি 000।</p>
+<p>এই নির্দেশিকায় প্রথমে এমন কিছু বিনামূল্যের তালিকা দেওয়া হয়েছে যা অনেক দেশে কাজ করে, তারপর আপনার কাছাকাছি সাহায্য খোঁজার ধাপগুলো দেওয়া হয়েছে।</p>
+<p>দ্রষ্টব্য: এই নির্দেশিকায় যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, অস্ট্রেলিয়া ও অন্যান্য দেশের যেসব সেবার উল্লেখ আছে, সেগুলো কেবল উদাহরণ। আপনার দেশের সরকারি সমতুল্য সেবা খুঁজে নিন (স্থানীয় জরুরি নম্বর, জাতীয় সংকট হেল্পলাইন, সমাজসেবা দপ্তর, খাদ্য ব্যাংক)।</p>
+<h2 id="">১. এখনই কারও সঙ্গে কথা বলুন (বিনামূল্যের হেল্পলাইন)</h2>
+<p><strong>Find A Helpline</strong>-এ ১৭৫টিরও বেশি দেশের বিনামূল্যের, গোপনীয় হেল্পলাইনের তালিকা আছে। আপনি দেশ ও বিষয় অনুযায়ী খুঁজতে পারেন (যেমন উদ্বেগ, বিষণ্নতা, নিজের ক্ষতি করা)। ফোন, চ্যাট বা টেক্সট মেসেজের মাধ্যমে সাহায্য পাওয়া যায়।</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<p>অন্যান্য আন্তর্জাতিক তালিকা:</p>
+<ul><li><strong>Befrienders Worldwide</strong> - মানসিক সহায়তা কেন্দ্র; এদের একটি হেল্পলাইন তালিকা আছে: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li><strong>IASP সংকট কেন্দ্রের তালিকা</strong> (আন্তর্জাতিক আত্মহত্যা প্রতিরোধ সমিতি): <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li><strong>Child Helpline International</strong> - ১৩২টি দেশ ও অঞ্চলে শিশু ও কিশোর-কিশোরীদের জন্য হেল্পলাইন: <a href="https://childhelplineinternational.org/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/find-a-child-helpline/</a></li></ul>
+<p>কয়েকটি জাতীয় হেল্পলাইন:</p>
+<ul><li><strong>যুক্তরাষ্ট্র:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন (988 Suicide &amp; Crisis Lifeline): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>যুক্তরাজ্য ও আয়ারল্যান্ড:</strong> Samaritans, বিনামূল্যে <strong>116 123</strong>-এ কল করুন: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
+<h2 id="">২. আপনার এলাকার জন্য একটি "সাহায্য খোঁজার" সেবা খুঁজুন</h2>
+<p>এই সেবাগুলো আপনাকে স্থানীয় খাবার, আবাসন, বিল এবং অন্যান্য সহায়তার সঙ্গে যুক্ত করে:</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">কোথায়</th><th scope="col">সেবা</th></tr></thead><tbody><tr><td>যুক্তরাষ্ট্র</td><td><strong>211</strong> - 211-এ ডায়াল করুন, গোপনীয়: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>কানাডা</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>অস্ট্রেলিয়া</td><td><strong>Ask Izzy</strong> - খাবার, আবাসন, আর্থিক সাহায্য ইত্যাদি খোঁজার বিনামূল্যের সার্চ, অলাভজনক সংস্থা Infoxchange পরিচালিত: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>অন্যান্য দেশ</td><td>"[আপনার শহর] হেল্পলাইন খাবার আবাসন" লিখে খুঁজুন, অথবা আপনার স্থানীয় পৌরসভা, সিটি কর্পোরেশন, ইউনিয়ন পরিষদ বা সমাজসেবা অফিসে জিজ্ঞেস করুন</td></tr></tbody></table></div>
+<h2 id="">৩. জরুরি খাবার</h2>
+<p><strong>খাদ্য ব্যাংক</strong> অভাবী মানুষদের বিনামূল্যে খাবার দেয়। এগুলো সাধারণত স্থানীয় দাতব্য সংস্থার মাধ্যমে কাজ করে।</p>
+<ul><li><strong>Global FoodBanking Network</strong> - ৫০টিরও বেশি দেশে সদস্য আছে; সদস্যদের একটি মানচিত্র আছে: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>ইউরোপীয় খাদ্য ব্যাংক ফেডারেশন (FEBA)</strong> - ২৮টি ইউরোপীয় দেশে সদস্য আছে। বেশিরভাগই স্থানীয় দাতব্য সংস্থার মাধ্যমে খাবার দেয়; কিছু দেশে মানুষ সরাসরি যেতে পারে: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>যুক্তরাষ্ট্র:</strong> Feeding America খাদ্য ব্যাংক খোঁজার সেবা: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>যুক্তরাজ্য:</strong> Trussell খাদ্য ব্যাংক: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
+<p><strong>বিনামূল্যে খাবারের আরও যেসব উৎসের কথা জিজ্ঞেস করতে পারেন:</strong></p>
+<ul><li>উপাসনালয় (গির্জা, মসজিদ, মন্দির, গুরুদুয়ারা)। অনেক জায়গায় যে কাউকে বিনামূল্যে খাবার দেওয়া হয়।</li><li>কমিউনিটি রান্নাঘর ও লঙ্গরখানা।</li><li>স্যালভেশন আর্মি (অনেক দেশে কাজ করে): <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>আপনার শহরের খাবার ভাগাভাগির অ্যাপ এবং কমিউনিটি ফ্রিজ।</li><li>শিশুদের জন্য স্কুলে খাবারের কর্মসূচি।</li></ul>
+<p><strong>পরামর্শ:</strong> কিছু খাদ্য ব্যাংক সমাজকর্মী, ডাক্তার বা পরামর্শ কেন্দ্রের রেফারেল চায়। কল করার সময় জিজ্ঞেস করে নিন। পরিচয়পত্র থাকলে সঙ্গে নিন, না থাকলেও জিজ্ঞেস করতে দ্বিধা করবেন না।</p>
+<h2 id="">৪. জরুরি আশ্রয়</h2>
+<p>আজ রাতে যদি ঘুমানোর কোনো জায়গা না থাকে:</p>
+<ol><li><strong>আপনার স্থানীয় প্রশাসন, পৌরসভা বা সমাজসেবা দপ্তরে কল করুন।</strong> অনেক দেশে গৃহহীন হওয়ার ঝুঁকিতে থাকা মানুষকে সাহায্য করা তাদের দায়িত্ব। নিয়ম দেশভেদে আলাদা।</li><li><strong>একটি সাহায্য খোঁজার সেবা ব্যবহার করুন</strong> (211, Ask Izzy, বা আপনার দেশের সমতুল্য সেবা)।</li><li><strong>গৃহহীনদের নিয়ে কাজ করা কোনো দাতব্য সংস্থার সঙ্গে যোগাযোগ করুন।</strong> উদাহরণ:</li></ol>
+<ul><li>যুক্তরাজ্য: Shelter (আবাসন বিষয়ক পরামর্শ): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a> এবং Homeless Link: <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>ইউরোপ: FEANTSA, গৃহহীনদের নিয়ে কাজ করা সংগঠনগুলোর ইউরোপীয় ফেডারেশন: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li>অন্যান্য দেশ: "গৃহহীনদের সেবা" এবং আপনার শহরের নাম লিখে খুঁজুন।</li></ul>
+<ol><li><strong>আপনি যদি সহিংসতা থেকে পালিয়ে থাকেন,</strong> তাদের জানান। অনেক জায়গায় বিশেষ নিরাপদ আশ্রয়কেন্দ্র আছে।</li></ol>
+<p><strong>বাসস্থান হারানোর আগেই</strong> যত দ্রুত সম্ভব পরামর্শ নিন। ভাড়া বাকি পড়ে গেলে পাওনাদারদের সঙ্গে কথা বলা নিয়ে আমাদের নির্দেশিকাটি দেখুন। বাসস্থানের ঋণ সাধারণত সবার আগে মেটানো উচিত।</p>
+<h2 id="">৫. আরও যেসব জরুরি সাহায্যের কথা জিজ্ঞেস করবেন</h2>
+<ul><li>স্থানীয় সরকার বা দাতব্য সংস্থার <strong>জরুরি নগদ অনুদান</strong>।</li><li>এমন <strong>ভাতা বা সামাজিক সহায়তা</strong> যা হয়তো আপনি এখনও দাবি করেননি।</li><li>আপনার বিদ্যুৎ/গ্যাস কোম্পানির কাছ থেকে <strong>বিদ্যুৎ ও গ্যাস বিলে সাহায্য</strong> (আর্থিক অসুবিধা দেখার টিমের কথা জিজ্ঞেস করুন)।</li><li>দিবা-কেন্দ্রে <strong>বিনামূল্যে কাপড়, গোসল ও কাপড় ধোয়ার ব্যবস্থা</strong>।</li><li>কমিউনিটি ক্লিনিকে <strong>বিনামূল্যে চিকিৎসা</strong>।</li></ul>
+<p>প্রতিটি সেবাকেন্দ্রে জিজ্ঞেস করুন: "আমি আর কোনো সাহায্য পেতে পারি কি?" কর্মীরা প্রায়ই এমন সাহায্যের কথা জানেন যার কোনো প্রচার নেই।</p>
+<h2 id="">কল করলে কী বলবেন</h2>
+<p>নিখুঁত কথা বলার দরকার নেই। এভাবে বলে দেখুন:</p>
+<blockquote><p>"আমার খাবারের জন্য / আজ রাতে থাকার একটা জায়গার জন্য সাহায্য দরকার। আমি [শহর]-এ আছি। আমাকে কোথায় যেতে হবে বলতে পারবেন?"</p></blockquote>
+<p>সম্ভব হলে এগুলো হাতের কাছে রাখুন:</p>
+<ul><li>আপনি কোথায় আছেন</li><li>আপনার সঙ্গে কে আছে (শিশু, পোষা প্রাণী)</li><li>স্বাস্থ্যগত কোনো প্রয়োজন</li><li>একটি ফোন নম্বর যেখানে তারা আবার কল করতে পারে (না থাকলে জিজ্ঞেস করুন ফোন ছাড়া কীভাবে তাদের সঙ্গে যোগাযোগ করবেন)</li></ul>
+<h2 id="">ফোন বা ইন্টারনেট নেই?</h2>
+<ul><li>পাবলিক লাইব্রেরিতে প্রায়ই বিনামূল্যে কম্পিউটার ও Wi-Fi থাকে।</li><li>কোনো ফার্মেসি, দোকান বা কমিউনিটি সেন্টারে একটি কল করতে দেওয়ার অনুরোধ করুন।</li><li>দিবা-কেন্দ্র ও উপাসনালয়ে প্রায়ই নোটিশ বোর্ড থাকে যেখানে স্থানীয় সাহায্যের তথ্য থাকে।</li></ul>
+<h2 id="">আপনি যদি আত্মহত্যার কথা ভাবছেন</h2>
+<p>আপনি গুরুত্বপূর্ণ, এবং এই মুহূর্তেই সাহায্য পাওয়া যায়। ১ নম্বর অংশের কোনো হেল্পলাইনে বা আপনার স্থানীয় জরুরি নম্বরে যোগাযোগ করুন। অন্য কাউকে নিয়ে চিন্তিত হলে, পরামর্শের জন্যও হেল্পলাইনে কল করতে পারেন।</p>
+<h2 id="">চেকলিস্ট</h2>
+<ul><li>☐ বিপদে? জরুরি নম্বরে কল করেছি</li><li>☐ findahelpline.com থেকে একটি সংকট হেল্পলাইনের নম্বর সেভ করেছি</li><li>☐ স্থানীয় সাহায্য খোঁজার সেবা খুঁজে পেয়েছি (211, Ask Izzy বা স্থানীয় প্রশাসন)</li><li>☐ নিকটতম খাদ্য ব্যাংক বা বিনামূল্যের খাবারের জায়গা খুঁজে পেয়েছি</li><li>☐ বাসস্থান ঝুঁকিতে থাকলে সমাজসেবা দপ্তর বা গৃহহীনদের দাতব্য সংস্থার সঙ্গে যোগাযোগ করেছি</li><li>☐ ভাতা, অনুদান ও বিলের সাহায্যের কথা জিজ্ঞেস করেছি</li><li>☐ সব নম্বর ও ঠিকানা এক জায়গায় লিখে রেখেছি</li></ul>
+<h2 id="">তথ্যসূত্র</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>ইউরোপীয় কমিশন, 112 জরুরি নম্বর: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>Befrienders Worldwide: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li>IASP সংকট কেন্দ্র: <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li><li>988 Lifeline (যুক্তরাষ্ট্র): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (যুক্তরাজ্য ও আয়ারল্যান্ড): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>211 (যুক্তরাষ্ট্র): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Ask Izzy (অস্ট্রেলিয়া): <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></li><li>Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>ইউরোপীয় খাদ্য ব্যাংক ফেডারেশন: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>Trussell (যুক্তরাজ্য): <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li><li>স্যালভেশন আর্মি: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Shelter (যুক্তরাজ্য): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>Homeless Link (যুক্তরাজ্য): <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/emergency-food-shelter-crisis-support.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/emergency-food-shelter-crisis-support.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

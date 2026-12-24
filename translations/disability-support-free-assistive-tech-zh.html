@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>与残障共同生活：寻找支持和免费的辅助技术 | Free Money Help</title>
+<meta name="description" content="根据世界卫生组织（WHO）的数据，全球约有 13 亿人有严重残障，相当于每 6 个人中就有 1 人。超过 25 亿人至少需要一种辅助产品，例如眼镜、助听器、轮椅或软件。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="与残障共同生活：寻找支持和免费的辅助技术">
+<meta property="og:description" content="根据世界卫生组织（WHO）的数据，全球约有 13 亿人有严重残障，相当于每 6 个人中就有 1 人。超过 25 亿人至少需要一种辅助产品，例如眼镜、助听器、轮椅或软件。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="与残障共同生活：寻找支持和免费的辅助技术">
+<meta name="twitter:description" content="根据世界卫生组织（WHO）的数据，全球约有 13 亿人有严重残障，相当于每 6 个人中就有 1 人。超过 25 亿人至少需要一种辅助产品，例如眼镜、助听器、轮椅或软件。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">与残障共同生活：寻找支持和免费的辅助技术</h1>
+<p>根据世界卫生组织（WHO）的数据，全球约有 13 亿人有严重残障，相当于每 6 个人中就有 1 人。超过 25 亿人至少需要一种辅助产品，例如眼镜、助听器、轮椅或软件。</p>
+<p>许多有用的工具是免费的，很多已经装在你的手机或电脑上了。本指南告诉你从哪里开始。</p>
+<p>关于残障福利和权利的规定因国家而异。请查看你所在国家政府的官方网站。</p>
+<p>注意：本指南中提到的欧洲、美国、英国等地的组织和服务只是示例。请查找你所在国家或地区的官方对应机构（残疾人联合会或残障组织、残障福利、辅助器具服务）。</p>
+<h2 id="1">1. 你设备上已有的免费工具</h2>
+<p>试用这些功能不需要花任何钱。</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>讲述人（Narrator）</strong> 是 Windows 内置的屏幕阅读器。它会朗读文字，帮助你在看不到屏幕的情况下使用电脑。微软的完整指南：<a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>其他内置功能：放大镜、高对比度、实时字幕、语音输入。</li></ul>
+<p><strong>Apple（iPhone、iPad、Mac）</strong></p>
+<ul><li><strong>旁白（VoiceOver）</strong> 是苹果内置的屏幕阅读器。如何开启和练习：<a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>还有：缩放、放大器、朗读屏幕、语音控制、听力设备支持。</li><li>Apple 辅助功能支持：<a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> 是 Android 内置的屏幕阅读器：<a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>Google 所有产品的无障碍帮助：<a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> 是 GNOME 桌面的免费屏幕阅读器：<a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p>提示：打开"设置"，搜索"辅助功能"或"无障碍"。一次试一个功能。</p>
+<h2 id="2-windows-nvda">2. Windows 免费屏幕阅读器：NVDA</h2>
+<p><strong>NVDA</strong>（NonVisual Desktop Access）是一款适用于 Windows 10 及更高版本的免费开源屏幕阅读器。任何人都可以免费下载。网站会请求捐款，但有不捐款的选项。</p>
+<ul><li>下载：<a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>关于 NVDA：<a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3">3. 面向盲人和低视力人士的免费手机应用</h2>
+<ul><li><strong>Be My Eyes</strong> 通过视频通话把你和世界各地视力正常的志愿者连接起来。通话免费且不限次数：<a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>微软的 <strong>Seeing AI</strong> 是一款免费应用，通过摄像头为你描述周围的世界，例如文字和物体：<a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4">4. 在你居住的地方寻找支持</h2>
+<p><strong>欧洲</strong></p>
+<ul><li><strong>欧洲残障论坛（European Disability Forum）</strong> 是欧洲残障组织的联合会，可以为你指引各国的成员组织：<a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>欧洲残障卡：</strong> 欧盟于 2024 年通过的一项法律设立了欧洲残障卡和改进版的欧洲停车卡。它们帮助你在前往其他欧盟国家时，残障身份得到认可，例如享受优惠或无障碍服务。请查看你所在国家何时开始发放：<a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>美国</strong></p>
+<ul><li>USAGov 列出了残障服务、福利和住房帮助：<a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov 介绍了你根据《美国残疾人法》享有的权利：<a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>英国</strong></p>
+<ul><li><strong>Scope</strong> 提供免费的信息和支持：<a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong> 有关于福利和权利的指南：<a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>其他所有地方</strong></p>
+<ul><li>在官方政府网站（通常以 .gov 或你所在国家的政府域名结尾）上搜索"[你的国家] 残障服务"。</li><li>请医生或社工为你转介。</li></ul>
+<h2 id="5">5. 免费或低价获得辅助产品</h2>
+<p>清单：</p>
+<ul><li>☐ 询问你的医生或医疗服务机构。许多国家会资助轮椅、助听器或沟通设备。</li><li>☐ 询问你的学校、学院或雇主。有些机构依法必须提供"合理调整"或便利措施。</li><li>☐ 联系残障慈善机构。有些会出借或赠送设备。</li><li>☐ 寻找你所在地区的设备回收或租借项目。</li><li>☐ 购买之前，先试试免费软件和内置功能。</li></ul>
+<h2 id="6">6. 了解你在工作和学校中的权利</h2>
+<p>在许多国家：</p>
+<ul><li>雇主必须做出合理调整，让你能够完成工作。</li><li>中小学和大学必须为残障学生提供支持。</li><li>通常你不需要透露超出必要范围的医疗细节。</li></ul>
+<p>把你的请求和对方的回复都记下来。保留邮件副本。如果被拒绝，向残障组织或免费法律服务机构求助。</p>
+<h2 id="7">7. 健康与身心福祉</h2>
+<p>WHO 指出，残障人士面临许多健康不平等，某些健康问题的风险也更高。定期体检很重要。</p>
+<ul><li>☐ 要求无障碍的就诊安排（更长的时间、手语翻译、易读版信件）。</li><li>☐ 如果有帮助，带上一位你信任的人。</li><li>☐ 感到孤立或低落？查找免费求助热线：<a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="">快速清单</h2>
+<ul><li>☐ 试用设备上的辅助功能设置</li><li>☐ 如果你用 Windows 且需要屏幕阅读器，安装 NVDA</li><li>☐ 找到你所在国家的残障组织</li><li>☐ 询问有资助的辅助设备</li><li>☐ 了解你在工作或学校中的权利</li></ul>
+<h2 id="">资料来源</h2>
+<ul><li>WHO 概况，残疾：<a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>WHO 概况，辅助技术：<a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access（NVDA）：<a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>微软，Complete guide to Narrator：<a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Apple 支持，VoiceOver：<a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google，TalkBack：<a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME，Orca：<a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes：<a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI：<a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>欧洲残障论坛：<a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>欧盟委员会，欧洲残障卡：<a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov，Disability services：<a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov：<a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope：<a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK：<a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<hr>
+<p>可自由分享（CC0）。由 AI（Claude）在 Mick Paja 的指导下创作。仅为一般信息，不构成专业建议。</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
