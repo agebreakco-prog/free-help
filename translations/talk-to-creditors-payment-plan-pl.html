@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak rozmawiać z wierzycielami i ustalić plan spłaty</title>
+<meta name="description" content="Jeśli nie możesz zapłacić rachunków, nie jesteś sam. Unikanie listów i telefonów zwykle pogarsza sytuację. Wczesna rozmowa często daje ci więcej możliwości.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak rozmawiać z wierzycielami i ustalić plan spłaty">
+<meta property="og:description" content="Jeśli nie możesz zapłacić rachunków, nie jesteś sam. Unikanie listów i telefonów zwykle pogarsza sytuację. Wczesna rozmowa często daje ci więcej możliwości.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak rozmawiać z wierzycielami i ustalić plan spłaty">
+<meta name="twitter:description" content="Jeśli nie możesz zapłacić rachunków, nie jesteś sam. Unikanie listów i telefonów zwykle pogarsza sytuację. Wczesna rozmowa często daje ci więcej możliwości.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/talk-to-creditors-payment-plan.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/talk-to-creditors-payment-plan-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/talk-to-creditors-payment-plan.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-rozmawia-z-wierzycielami-i-ustali-plan-sp-aty">Jak rozmawiać z wierzycielami i ustalić plan spłaty</h1>
+<p>Jeśli nie możesz zapłacić rachunków, nie jesteś sam. Unikanie listów i telefonów zwykle pogarsza sytuację. Wczesna rozmowa często daje ci więcej możliwości.</p>
+<p>Prawo dotyczące długów bardzo się różni w poszczególnych krajach. Ten poradnik podaje ogólne kroki. Zasady obowiązujące tam, gdzie mieszkasz, sprawdź w <strong>bezpłatnej organizacji non-profit udzielającej porad w sprawie długów</strong> (lista poniżej).</p>
+<h2 id="krok-1-najpierw-uzyskaj-bezp-atn-porad-je-li-mo-esz">Krok 1: Najpierw uzyskaj bezpłatną poradę (jeśli możesz)</h2>
+<p>Bezpłatni doradcy ds. długów mogą sprawdzić twoje prawa, rozmawiać z wierzycielami w twoim imieniu i powiedzieć ci o ochronie prawnej. Przykłady:</p>
+<ul><li><strong>Wielka Brytania (UK):</strong> StepChange (organizacja charytatywna, bezpłatne porady): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> oraz Citizens Advice: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li><strong>Irlandia:</strong> MABS, bezpłatna usługa, infolinia 0818 07 2000: <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li><strong>Australia:</strong> National Debt Helpline, bezpłatnie i poufnie, 1800 007 007: <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li><strong>USA:</strong> NFCC, doradztwo kredytowe non-profit: <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a> oraz poradnik CFPB o windykacji długów: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li><strong>Kanada:</strong> Credit Counselling Canada, zrzeszenie organizacji non-profit zajmujących się doradztwem kredytowym: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li><strong>Inne kraje:</strong> Wyszukaj "free debt advice" (bezpłatne porady w sprawie długów) i nazwę swojego kraju. Wybieraj usługi rządowe, charytatywne lub non-profit. Lokalny urząd ochrony konsumentów lub biuro pomocy prawnej także mogą wskazać ci, gdzie szukać pomocy.</li></ul>
+<p><strong>Uważaj:</strong> Unikaj firm, które pobierają wysokie opłaty z góry za "ugodę" lub "wymazanie" twojego długu. Amerykański CFPB ostrzega, że firmy zajmujące się ugodami w sprawie długów mogą być ryzykowne.</p>
+<h2 id="krok-2-spisz-wszystkie-swoje-d-ugi">Krok 2: Spisz wszystkie swoje długi</h2>
+<p>Zrób tabelę:</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Krok 2: Spisz wszystkie swoje długi"><table><thead><tr><th scope="col">Wobec kogo mam dług</th><th scope="col">Za co</th><th scope="col">Kwota długu</th><th scope="col">Miesięczna rata do zapłaty</th><th scope="col">Zaległość</th><th scope="col">Odsetki/opłaty</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>Zbierz wszystkie listy i wyciągi. Zapisz numery kont.</p>
+<p><strong>Sprawdź, czy naprawdę jesteś winien te pieniądze.</strong> W USA windykator musi podać ci nazwę wierzyciela, kwotę i sposób zakwestionowania długu. Jeśli tego nie zrobi, według CFPB może to być oszustwo.</p>
+<h2 id="krok-3-zdecyduj-kt-re-d-ugi-s-najwa-niejsze">Krok 3: Zdecyduj, które długi są najważniejsze</h2>
+<p>Niektóre długi mają poważniejsze skutki, jeśli nie zostaną spłacone. Zwykle płaci się je w pierwszej kolejności. Citizens Advice (UK) wymienia pilne długi, takie jak:</p>
+<ul><li>Czynsz lub kredyt hipoteczny (ryzyko: utrata domu)</li><li>Rachunki za energię (ryzyko: odcięcie dostaw)</li><li>Podatki lokalne i podatek dochodowy</li><li>Grzywny sądowe</li></ul>
+<p>Pożyczki, karty kredytowe, debety na koncie i "kup teraz, zapłać później" są zwykle mniej pilne. Nadal musisz się nimi zająć, ale nie przed zapewnieniem sobie dachu nad głową i prądu.</p>
+<p>Dokładna lista zależy od twojego kraju. Bezpłatny doradca może ci to powiedzieć.</p>
+<h2 id="krok-4-zr-b-prosty-bud-et">Krok 4: Zrób prosty budżet</h2>
+<ol><li>Zapisz swój miesięczny dochód po opodatkowaniu (wynagrodzenie, świadczenia, inne).</li><li>Zapisz niezbędne koszty: mieszkanie, energia, woda, jedzenie, transport, telefon, leki, opieka nad dziećmi.</li><li>Odejmij niezbędne koszty od dochodu. To, co zostaje, to kwota, którą <strong>naprawdę</strong> możesz zaproponować wierzycielom.</li></ol>
+<p>CFPB radzi zostawić trochę pieniędzy na nieprzewidziane wydatki i nigdy nie zgadzać się na płacenie więcej, niż cię stać.</p>
+<p>Jeśli nic nie zostaje, powiedz to wierzycielom szczerze. Wielu z nich ma zespoły ds. trudnej sytuacji finansowej.</p>
+<h2 id="krok-5-skontaktuj-si-z-ka-dym-wierzycielem">Krok 5: Skontaktuj się z każdym wierzycielem</h2>
+<p><strong>Zanim zadzwonisz lub napiszesz:</strong></p>
+<ul><li>☐ Przygotuj numer konta</li><li>☐ Wiedz, jaką kwotę możesz zaproponować</li><li>☐ Miej przed sobą swój budżet</li></ul>
+<p><strong>Co powiedzieć:</strong></p>
+<ul><li>Krótko wyjaśnij, co się zmieniło (utrata pracy, choroba, mniej godzin pracy).</li><li>Powiedz, ile możesz płacić i od kiedy.</li><li>Zapytaj, czy mogą zamrozić odsetki i opłaty.</li><li>Zapytaj o program dla osób w trudnej sytuacji finansowej lub o możliwość ustalenia planu spłaty.</li><li>Poproś o potwierdzenie planu <strong>na piśmie</strong>.</li></ul>
+<p><strong>Wskazówki:</strong></p>
+<ul><li>Zachowaj spokój i bądź uprzejmy. Rób notatki: data, godzina, nazwisko rozmówcy, co ustalono.</li><li>Nie zgadzaj się na ratę, której nie dasz rady płacić, tylko po to, żeby zakończyć rozmowę.</li><li>Pisanie jest często lepsze niż dzwonienie. Masz wtedy dowód.</li><li>CFPB radzi, aby uzyskać plan i obietnice windykatora <strong>na piśmie, zanim zapłacisz</strong>.</li></ul>
+<h2 id="wz-r-listu-pro-ba-o-plan-sp-aty">Wzór listu: prośba o plan spłaty</h2>
+<p>Skopiuj ten tekst i uzupełnij [nawiasy]. Zachowaj kopię. Wyślij e-mailem lub listem ze śledzeniem przesyłki, jeśli możesz.</p>
+<hr>
+<p>[Twoje imię i nazwisko] [Twój adres] [Twój e-mail / telefon] [Data]</p>
+<p>[Nazwa wierzyciela] [Adres wierzyciela]</p>
+<p><strong>Numer konta / numer referencyjny: [numer]</strong></p>
+<p>Szanowni Państwo,</p>
+<p>Piszę w sprawie powyższego konta. Moja sytuacja finansowa zmieniła się, ponieważ [krótki powód, np. "w październiku doszło do utraty mojej pracy" / "zmniejszono mi godziny pracy" / "dotknęła mnie choroba"].</p>
+<p>Chcę spłacić swój dług, ale nie stać mnie na obecne raty. Mam gotowy budżet moich dochodów i niezbędnych kosztów. Załączam jego kopię.</p>
+<p>Stać mnie na płacenie <strong>[kwota] na [miesiąc]</strong>, począwszy od <strong>[data]</strong>.</p>
+<p>Proszę, aby Państwo:</p>
+<ol><li>Zaakceptowali ten obniżony plan spłaty;</li><li>Zamrozili odsetki i opłaty na czas trwania planu;</li><li>Wstrzymali wszelkie działania windykacyjne;</li><li>Potwierdzili porozumienie na piśmie.</li></ol>
+<p>Skontaktuję się z Państwem, jeśli moja sytuacja się zmieni. Proszę o odpowiedź na piśmie na powyższy adres.</p>
+<p>Z poważaniem,</p>
+<p>[Twoje imię i nazwisko]</p>
+<p>Załącznik: podsumowanie budżetu</p>
+<hr>
+<h2 id="opcjonalnie-kr-tkie-podsumowanie-bud-etu-do-za-czenia">Opcjonalnie: krótkie podsumowanie budżetu do załączenia</h2>
+<blockquote><p>Miesięczny dochód: [kwota] Niezbędne koszty: [kwota] (mieszkanie [ ], energia [ ], jedzenie [ ], transport [ ], inne [ ]) Pozostaje: [kwota] Liczba wierzycieli: [liczba] Propozycja dla Państwa: [kwota], co stanowi uczciwą część pozostałych pieniędzy.</p></blockquote>
+<h2 id="je-li-wierzyciel-odm-wi">Jeśli wierzyciel odmówi</h2>
+<ul><li>Zapytaj, dlaczego, i zapytaj, co by zaakceptował.</li><li>Zapytaj bezpłatnego doradcę, czy płacić dalej zaproponowaną kwotę w trakcie rozmów. Zachowuj dowód każdej wpłaty.</li><li>Skontaktuj się z bezpłatnym doradcą ds. długów. Może on znać formalne rozwiązania w twoim kraju (na przykład w Wielkiej Brytanii (UK) są plany zarządzania długiem (debt management plans) i program "Breathing Space", o który składa się wniosek przez doradcę ds. długów).</li></ul>
+<h2 id="je-li-kto-ci-n-ka">Jeśli ktoś cię nęka</h2>
+<p>Wiele krajów ogranicza, co mogą robić windykatorzy. W USA windykatorzy nie mogą stosować nieuczciwych praktyk ani nękać cię powtarzającymi się telefonami (CFPB). Jeśli czujesz się zagrożony, zapisz, co się stało, i skontaktuj się z lokalnym urzędem ochrony konsumentów lub bezpłatnym doradcą.</p>
+<h2 id="je-li-dostaniesz-pismo-z-s-du">Jeśli dostaniesz pismo z sądu</h2>
+<p>Nie ignoruj go. Sprawdź termin. Jeśli możesz, uzyskaj bezpłatną poradę tego samego dnia (organizacja charytatywna ds. długów, pomoc prawna, bezpłatna poradnia prawna).</p>
+<h2 id="lista-kontrolna">Lista kontrolna</h2>
+<ul><li>☐ Kontakt z bezpłatnym doradcą non-profit ds. długów nawiązany</li><li>☐ Wszystkie długi spisane</li><li>☐ Każdy dług sprawdzony (czy jest prawdziwy i prawidłowy)</li><li>☐ Pilne długi (mieszkanie, energia, podatki, grzywny) postawione na pierwszym miejscu</li><li>☐ Realistyczny budżet przygotowany</li><li>☐ Pisemna propozycja wysłana do każdego wierzyciela</li><li>☐ Kopie wszystkiego zachowane</li><li>☐ Każde porozumienie uzyskane na piśmie</li><li>☐ Firmy od "likwidacji długów", które chcą opłat z góry: unikane</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>Citizens Advice (UK), Help with debt (pomoc w sprawie długów): <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li>Citizens Advice (UK), Work out which debts to deal with first (które długi spłacać najpierw): <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/</a></li><li>GOV.UK, Options for dealing with your debts (sposoby radzenia sobie z długami): <a href="https://www.gov.uk/options-for-dealing-with-your-debts" rel="noopener noreferrer">https://www.gov.uk/options-for-dealing-with-your-debts</a></li><li>StepChange Debt Charity (organizacja charytatywna ds. długów, UK): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (Irlandia): <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (infolinia ds. długów, Australia): <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (USA): <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada (doradztwo kredytowe): <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>CFPB (USA), Debt collection (windykacja długów): <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li>CFPB (USA), Negotiating with a debt collector (negocjowanie z windykatorem): <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/talk-to-creditors-payment-plan.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/talk-to-creditors-payment-plan.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

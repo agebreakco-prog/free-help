@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak rozpoznać oszustwa związane z pracą i pożyczkami</title>
+<meta name="description" content="Kiedy brakuje pieniędzy, oferty „łatwej pracy” albo „gwarantowanych pożyczek” mogą wyglądać jak ratunek. Oszuści o tym wiedzą. Celują w osoby, które szukają…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak rozpoznać oszustwa związane z pracą i pożyczkami">
+<meta property="og:description" content="Kiedy brakuje pieniędzy, oferty „łatwej pracy” albo „gwarantowanych pożyczek” mogą wyglądać jak ratunek. Oszuści o tym wiedzą. Celują w osoby, które szukają…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak rozpoznać oszustwa związane z pracą i pożyczkami">
+<meta name="twitter:description" content="Kiedy brakuje pieniędzy, oferty „łatwej pracy” albo „gwarantowanych pożyczek” mogą wyglądać jak ratunek. Oszuści o tym wiedzą. Celują w osoby, które szukają…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/spot-job-and-loan-scams.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/spot-job-and-loan-scams.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-rozpozna-oszustwa-zwi-zane-z-prac-i-po-yczkami">Jak rozpoznać oszustwa związane z pracą i pożyczkami</h1>
+<p>Kiedy brakuje pieniędzy, oferty „łatwej pracy” albo „gwarantowanych pożyczek” mogą wyglądać jak ratunek. Oszuści o tym wiedzą. Celują w osoby, które szukają pracy albo mają długi. Ten poradnik pokazuje sygnały ostrzegawcze i co zrobić.</p>
+<h2 id="z-ota-zasada">Złota zasada</h2>
+<p><strong>Nigdy nie powinno być tak, że musisz zapłacić, żeby dostać pracę, albo zapłacić za pożyczkę, zanim ją otrzymasz.</strong></p>
+<p>Amerykańska Federal Trade Commission (FTC) podaje, że uczciwi pracodawcy nigdy nie pobierają od ciebie opłat za to, żeby dostać pracę. Brytyjska Financial Conduct Authority (FCA) ostrzega przed „loan fee fraud”, czyli oszustwem, w którym płacisz opłatę za pożyczkę, która nigdy nie przychodzi.</p>
+<h2 id="sygna-y-ostrzegawcze-oszustwa-zwi-zanego-z-prac">Sygnały ostrzegawcze oszustwa związanego z pracą</h2>
+<ul><li>☐ <strong>Chcą od ciebie pieniędzy.</strong> Na szkolenie, „zestaw startowy”, sprzęt, sprawdzenie przeszłości (background check) albo opłatę wizową.</li><li>☐ <strong>Duże pieniądze za mało pracy.</strong> FTC podaje, że oferta dużych pieniędzy w krótkim czasie za mało pracy to prawie na pewno oszustwo.</li><li>☐ <strong>Przysyłają ci czek (cheque/check) i proszą o odesłanie części pieniędzy,</strong> albo o kupienie za nie kart podarunkowych. Czek później okaże się bez pokrycia i będziesz mieć dług wobec banku na całą kwotę.</li><li>☐ <strong>Niespodziewany kontakt.</strong> SMS, wiadomość na WhatsAppie albo w mediach społecznościowych z ofertą pracy, o którą nigdy się nie ubiegano.</li><li>☐ <strong>Prace typu „zadania”.</strong> Dostajesz pieniądze za lajkowanie filmów, ocenianie produktów albo „promowanie” aplikacji, a potem proszą cię o wpłatę własnych pieniędzy, żeby odblokować zarobki. FTC nazywa to oszustwami „na zadania” (task scams).</li><li>☐ <strong>Przesyłanie paczek dalej.</strong> Odbierasz paczki i wysyłasz je dalej. FTC podaje, że przesyłanie towarów dalej nigdy nie jest prawdziwą pracą.</li><li>☐ <strong>Dane osobowe za wcześnie.</strong> Proszą o twój numer identyfikacyjny, dane bankowe albo kopię paszportu przed jakąkolwiek rozmową kwalifikacyjną.</li><li>☐ <strong>Darmowy adres e-mail.</strong> Rekruterzy prawdziwych firm zwykle piszą z firmowego adresu, a nie z darmowego konta pocztowego.</li><li>☐ <strong>Dziwne metody płatności.</strong> Karty podarunkowe, kryptowaluty, aplikacje płatnicze albo usługi przekazów pieniężnych.</li><li>☐ <strong>Presja.</strong> „Odpowiedz dziś albo stracisz tę pracę”.</li><li>☐ <strong>Rozmowa kwalifikacyjna tylko przez czat,</strong> bez wideo, rozmowy telefonicznej ani spotkania.</li></ul>
+<h2 id="sygna-y-ostrzegawcze-oszustwa-zwi-zanego-z-po-yczk">Sygnały ostrzegawcze oszustwa związanego z pożyczką</h2>
+<ul><li>☐ <strong>Opłata z góry.</strong> Proszą o zapłatę „depozytu”, „opłaty administracyjnej” albo „ubezpieczenia”, zanim dostaniesz pożyczkę (FCA).</li><li>☐ <strong>„Gwarantowane” przyznanie pożyczki,</strong> nawet przy złej historii kredytowej albo bez sprawdzenia zdolności kredytowej.</li><li>☐ <strong>Obietnica zwrotu.</strong> „Opłata jest zwrotna”. FCA podaje, że nie dostaniesz ani pożyczki, ani zwrotu pieniędzy.</li><li>☐ <strong>To oni skontaktowali się z tobą pierwsi,</strong> często po złożeniu przez ciebie wniosku o pożyczkę online.</li><li>☐ <strong>Płatność przelewem bankowym, bonem podarunkowym albo kryptowalutą,</strong> z naciskiem na pośpiech.</li><li>☐ <strong>Brak rejestracji.</strong> Prawdziwi pożyczkodawcy i pośrednicy kredytowi muszą mieć licencję w większości krajów.</li></ul>
+<p><strong>Uwaga:</strong> W niektórych krajach prawdziwy, licencjonowany pośrednik kredytowy może pobrać opłatę. W Wielkiej Brytanii (Zjednoczonym Królestwie) FCA podaje, że najpierw musi on dać ci jasne pisemne powiadomienie ze swoją nazwą, wysokością opłaty i sposobem jej pobrania, a ty musisz się na to zgodzić. Opłata bez takiej procedury to sygnał ostrzegawczy.</p>
+<h2 id="uwa-aj-te-na-oszustwa-na-umorzenie-d-ug-w-i-na-dotacje">Uważaj też na oszustwa „na umorzenie długów” i „na dotacje”</h2>
+<ul><li>Oferty „wymazania” twoich długów za opłatą pobieraną z góry.</li><li>Telefony z informacją, że przypadła ci dotacja rządowa, ale musisz zapłacić opłatę, żeby ją otrzymać.</li><li>Wiadomości od osób podszywających się pod twój bank, urząd skarbowy albo urząd zajmujący się świadczeniami.</li></ul>
+<h2 id="jak-sprawdzi-ofert-pracy-albo-po-yczkodawc">Jak sprawdzić ofertę pracy albo pożyczkodawcę</h2>
+<ol><li><strong>Wyszukaj nazwę</strong> razem ze słowami „scam”, „review” albo „complaint” (oszustwo, opinia, skarga).</li><li><strong>Skontaktuj się z firmą samodzielnie,</strong> używając numeru telefonu albo strony internetowej, które znajdziesz niezależnie, a nie tych z wiadomości.</li><li><strong>Sprawdź licencję pożyczkodawcy.</strong> Skorzystaj z rejestru regulatora finansowego w twoim kraju. Przykłady:</li></ol>
+<ul><li>Wielka Brytania: FCA Firm Checker (przez <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a>)</li><li>Inne kraje: wyszukaj „[twój kraj] rejestr licencjonowanych pożyczkodawców regulatora finansowego”.</li></ul>
+<ol><li><strong>Sprawdź, czy firma istnieje.</strong> Skorzystaj z oficjalnego rejestru firm w twoim kraju. Przykład: Wielka Brytania, Companies House: <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li><li><strong>Porozmawiaj z kimś, komu ufasz,</strong> zanim cokolwiek zapłacisz albo komuś coś udostępnisz.</li></ol>
+<h2 id="je-li-my-lisz-e-kto-ci-oszuka">Jeśli myślisz, że ktoś cię oszukał</h2>
+<p><strong>Działaj szybko:</strong></p>
+<ol><li><strong>Przestań płacić.</strong> Nie wysyłaj więcej pieniędzy, nawet jeśli obiecują zwrócić już zapłacone pieniądze.</li><li><strong>Od razu zadzwoń do swojego banku albo wydawcy karty.</strong> Poproś o zatrzymanie albo cofnięcie płatności. Użyj numeru z twojej karty.</li><li><strong>Zmień hasła,</strong> jeśli jakieś z nich zostały komuś podane. Włącz logowanie dwuetapowe.</li><li><strong>Zachowaj dowody:</strong> zrzuty ekranu, wiadomości, e-maile, potwierdzenia płatności, numery telefonów.</li><li><strong>Zgłoś to</strong> (patrz niżej).</li><li><strong>Uważaj na oszustwa „na odzyskanie pieniędzy”.</strong> Ktoś może się z tobą skontaktować i zaproponować odzyskanie twoich pieniędzy za opłatą. To często drugie oszustwo.</li></ol>
+<p>Bycie ofiarą oszustwa nie jest twoją winą. Oszuści to wprawni profesjonaliści. Porozmawiaj z kimś. Citizens Advice (Wielka Brytania) ma stronę o wsparciu emocjonalnym po oszustwie.</p>
+<h2 id="gdzie-zg-osi">Gdzie zgłosić</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Gdzie zgłosić"><table><thead><tr><th scope="col">Kraj</th><th scope="col">Gdzie</th></tr></thead><tbody><tr><td>Dowolny kraj (oszustwa transgraniczne)</td><td>econsumer.gov, wspierany przez agencje ochrony konsumentów w wielu krajach: <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></td></tr><tr><td>USA</td><td>ReportFraud.ftc.gov: <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a> oraz wyszukiwarka miejsc zgłoszeń USA.gov: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></td></tr><tr><td>Wielka Brytania</td><td>Anglia, Walia i Irlandia Północna: Report Fraud (dawniej Action Fraud): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a> albo 0300 123 2040. Szkocja: Police Scotland pod numerem 101. FCA w przypadku oszustw finansowych</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></td></tr><tr><td>Inne kraje</td><td>Twoja lokalna policja i krajowa agencja ochrony konsumentów</td></tr></tbody></table></div>
+<h2 id="szybki-test-zanim-powiesz-tak">Szybki test, zanim powiesz „tak”</h2>
+<p>Zadaj sobie pytania:</p>
+<ol><li>Czy prosili mnie, żeby najpierw za coś zapłacić? <strong>(Sygnał oszustwa)</strong></li><li>Czy obiecali coś gwarantowanego? <strong>(Sygnał oszustwa)</strong></li><li>Czy mnie poganiają? <strong>(Sygnał oszustwa)</strong></li><li>Czy udało mi się ich sprawdzić na podstawie danych z mojego własnego wyszukiwania? <strong>(Jeśli nie, najpierw sprawdź)</strong></li></ol>
+<p>Jeśli jakakolwiek odpowiedź cię niepokoi, zatrzymaj się i sprawdź.</p>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>US Federal Trade Commission, Job Scams: <a href="https://consumer.ftc.gov/articles/job-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/job-scams</a> ; „What To Know About Advance-Fee Loans” (consumer.ftc.gov); strona zgłoszeń: <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>UK Financial Conduct Authority, Protect yourself from scams: <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a></li><li>UK Financial Conduct Authority, Loan fee fraud: <a href="https://www.fca.org.uk/consumers/loan-fee-fraud" rel="noopener noreferrer">https://www.fca.org.uk/consumers/loan-fee-fraud</a></li><li>Citizens Advice (UK), Check if something might be a scam: <a href="https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/</a></li><li>Citizens Advice (UK), Scams: <a href="https://www.citizensadvice.org.uk/consumer/scams/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/</a></li><li>econsumer.gov, About: <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></li><li>USA.gov, Where to report a scam: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></li><li>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></li><li>UK Companies House: <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/spot-job-and-loan-scams.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/spot-job-and-loan-scams.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

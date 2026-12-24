@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pierwsza wizyta w banku żywności lub spiżarni żywności (food pantry)</title>
+<meta name="description" content="Każdemu może zabraknąć pieniędzy na jedzenie. Może do tego doprowadzić utrata pracy, choroba, spóźniona płatność lub wysoki rachunek. Banki żywności i…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Pierwsza wizyta w banku żywności lub spiżarni żywności (food pantry)">
+<meta property="og:description" content="Każdemu może zabraknąć pieniędzy na jedzenie. Może do tego doprowadzić utrata pracy, choroba, spóźniona płatność lub wysoki rachunek. Banki żywności i…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pierwsza wizyta w banku żywności lub spiżarni żywności (food pantry)">
+<meta name="twitter:description" content="Każdemu może zabraknąć pieniędzy na jedzenie. Może do tego doprowadzić utrata pracy, choroba, spóźniona płatność lub wysoki rachunek. Banki żywności i…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/using-a-food-bank-first-time.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/using-a-food-bank-first-time-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/using-a-food-bank-first-time.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="pierwsza-wizyta-w-banku-ywno-ci-lub-spi-arni-ywno-ci-food-pa">Pierwsza wizyta w banku żywności lub spiżarni żywności (food pantry)</h1>
+<p>Każdemu może zabraknąć pieniędzy na jedzenie. Może do tego doprowadzić utrata pracy, choroba, spóźniona płatność lub wysoki rachunek. Banki żywności i spiżarnie istnieją właśnie po to. Korzystanie z nich nie jest niczym wstydliwym.</p>
+<p>Ten poradnik wyjaśnia, jak znaleźć takie miejsce, co zwykle dzieje się podczas pierwszej wizyty i co ze sobą zabrać.</p>
+<h2 id="1-bank-ywno-ci-spi-arnia-czy-co-innego">1. Bank żywności, spiżarnia czy coś innego?</h2>
+<p>Nazwy różnią się w zależności od kraju:</p>
+<ul><li><strong>Bank żywności (food bank):</strong> W USA i Kanadzie jest to często duży magazyn. Zaopatruje on mniejsze lokalne grupy. W Wielkiej Brytanii i Irlandii „food bank” zwykle oznacza miejsce, do którego przychodzisz.</li><li><strong>Spiżarnia żywności (food pantry):</strong> Lokalne miejsce, w którym odbierasz artykuły spożywcze. Często prowadzi je kościół, szkoła lub grupa społeczna.</li><li><strong>Lodówka społeczna lub spiżarnia społeczna (community fridge / larder):</strong> Darmowe jedzenie, które każdy może wziąć, często bez żadnych pytań.</li><li><strong>Jadłodajnia lub posiłek społeczny (soup kitchen / community meal):</strong> Darmowy ciepły posiłek, który jesz na miejscu.</li><li><strong>Aplikacje do dzielenia się jedzeniem:</strong> Sąsiedzi i sklepy oddają za darmo nadwyżki jedzenia.</li></ul>
+<h2 id="2-jak-znale-takie-miejsce-w-pobli-u">2. Jak znaleźć takie miejsce w pobliżu</h2>
+<p>Skorzystaj z tych oficjalnych wyszukiwarek sieci:</p>
+<ul><li><strong>Cały świat:</strong> The Global FoodBanking Network współpracuje z bankami żywności w ponad 50 krajach. Na jego stronie jest lista banków żywności należących do sieci: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Europa:</strong> The European Food Banks Federation (FEBA) łączy krajowe sieci banków żywności: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>USA:</strong> Feeding America ma wyszukiwarkę „find your local food bank” według kodu ZIP: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>USA:</strong> Zadzwoń lub wyślij SMS pod <strong>211</strong> albo wejdź na <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a>, aby uzyskać lokalną pomoc żywnościową.</li><li><strong>Kanada:</strong> Food Banks Canada ma wyszukiwarkę banków żywności: <a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li><strong>Wielka Brytania:</strong> Trussell ma wyszukiwarkę „find a food bank”: <a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li><strong>Wielka Brytania:</strong> The Independent Food Aid Network (IFAN) ma listę niezależnych banków żywności: <a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li><strong>Australia:</strong> Foodbank Australia ma wyszukiwarkę „find food”: <a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li></ul>
+<p>Inne sposoby znalezienia pomocy:</p>
+<ul><li>☐ Pytanie w urzędzie lokalnym (council) lub urzędzie miasta.</li><li>☐ Pytanie w bibliotece, sekretariacie szkoły, miejscu kultu lub centrum społecznym.</li><li>☐ Wyszukiwanie „food pantry” lub „food bank” wraz z nazwą twojej miejscowości.</li></ul>
+<h2 id="3-czy-potrzebujesz-skierowania">3. Czy potrzebujesz skierowania?</h2>
+<p>To zależy od banku żywności.</p>
+<ul><li>Wiele brytyjskich banków żywności w sieci Trussell korzysta z <strong>talonu na żywność (food voucher)</strong>. Dostajesz go od „instytucji kierującej” (referral agency). Może to być Citizens Advice, lekarz, szkoła, pracownik socjalny lub urzędnik ds. mieszkaniowych (housing officer).</li><li>Niektóre niezależne banki żywności i wiele spiżarni <strong>nie</strong> wymaga skierowania.</li><li>Niektóre spiżarnie w USA i Kanadzie proszą, by osoba korzystająca z pomocy mieszkała w ich okolicy. Niektóre pytają o dochód.</li></ul>
+<p>Zanim pójdziesz, sprawdź stronę internetową banku żywności lub zadzwoń do niego. Zapytaj:</p>
+<ul><li>☐ „Czy potrzebuję skierowania lub talonu?”</li><li>☐ „W jakich godzinach jesteście otwarci?”</li><li>☐ „Czy muszę coś ze sobą przynieść?”</li><li>☐ „Czy możecie dostarczyć jedzenie, jeśli nie mogę dojechać?”</li></ul>
+<h2 id="4-co-zabra-ze-sob">4. Co zabrać ze sobą</h2>
+<p>Wymagania są różne, więc najpierw to sprawdź. Rzeczy, które często się przydają:</p>
+<ul><li>☐ Talon lub kod skierowania, jeśli jest potrzebny</li><li>☐ Dokument tożsamości lub list z twoim adresem, jeśli o to poproszą (wiele miejsc pomaga nawet bez nich)</li><li>☐ Mocne torby, plecak lub wózek na zakupy</li><li>☐ Lista alergii lub potrzeb żywieniowych (halal, wegetariańskie, dla diabetyków, jedzenie dla niemowląt)</li><li>☐ Naładowany telefon, na wypadek gdyby wysłali ci SMS</li></ul>
+<h2 id="5-co-zwykle-dzieje-si-podczas-pierwszej-wizyty">5. Co zwykle dzieje się podczas pierwszej wizyty</h2>
+<p>Każde miejsce jest inne. Typowa pierwsza wizyta wygląda tak:</p>
+<ol><li>Wita cię wolontariusz. Być może przez chwilę poczekasz.</li><li>Zadają kilka prostych pytań. Na przykład, ile osób mieszka z tobą.</li><li>Niektóre miejsca proponują ciepły napój i rozmowę podczas czekania.</li><li>Dostajesz torbę lub pudło z jedzeniem. Albo wybierasz produkty z półek, jak w małym sklepie.</li><li>Mogą powiedzieć ci o innej pomocy, takiej jak porady w sprawie długów lub sprawdzenie, czy przysługują ci świadczenia.</li></ol>
+<p>Jedzenie to często konserwy, makaron, ryż, płatki śniadaniowe, herbata i mleko UHT. Niektóre miejsca mają też świeże owoce, chleb, kosmetyki i środki higieniczne, pieluchy i karmę dla zwierząt.</p>
+<p>Możesz odmówić jedzenia, którego nie możesz wykorzystać. Poproś o wymianę, jeśli nie masz kuchenki lub lodówki. Wiele miejsc ma „paczki na czajnik” (kettle packs), które wymagają tylko gorącej wody.</p>
+<h2 id="6-jak-cz-sto-mo-esz-przychodzi">6. Jak często możesz przychodzić?</h2>
+<p>Niektóre banki żywności ograniczają liczbę wizyt, na przykład do kilku w ciągu sześciu miesięcy. Inne pozwalają przychodzić co tydzień. Zapytaj wolontariuszy. Chcą pomóc ci zaplanować, a nie cię oceniać.</p>
+<h2 id="7-banki-ywno-ci-to-rozwi-zanie-kr-tkoterminowe">7. Banki żywności to rozwiązanie krótkoterminowe</h2>
+<p>Bank żywności może pomóc ci przetrwać trudny tydzień. Sam nie rozwiąże problemu niskich dochodów. Gdy tam jesteś, zapytaj o:</p>
+<ul><li>☐ Świadczenia, których być może nie otrzymujesz</li><li>☐ Bezpłatne porady w sprawie długów lub finansów</li><li>☐ Bezpłatne posiłki szkolne dla dzieci</li><li>☐ Pomoc w opłaceniu rachunków za energię lub wodę</li></ul>
+<h2 id="8-inne-mo-liwo-ci-darmowego-jedzenia">8. Inne możliwości darmowego jedzenia</h2>
+<ul><li><strong>Olio</strong> to darmowa aplikacja, w której sąsiedzi i sklepy dzielą się nadwyżkami jedzenia: <a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>W wielu miejscowościach działają lodówki społeczne i kawiarnie „pay as you feel” (płacisz, ile uważasz).</li><li>Sklepy często obniżają ceny przed zamknięciem.</li></ul>
+<h2 id="je-li-jeste-w-kryzysie">Jeśli jesteś w kryzysie</h2>
+<p>Jeśli nie masz jedzenia i czujesz, że sobie nie radzisz, nie musisz radzić sobie w pojedynkę. Znajdź bezpłatną infolinię w swoim kraju na <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> . W nagłym wypadku zadzwoń pod lokalny numer alarmowy.</p>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Bank żywności lub spiżarnia w pobliżu znalezione</li><li>☐ Skierowania i godziny otwarcia sprawdzone telefonicznie lub na stronie</li><li>☐ Torby zabrane, potrzeby żywieniowe znane</li><li>☐ Pytanie o inną pomoc zadane na miejscu</li><li>☐ Aplikacje do dzielenia się jedzeniem i lodówki społeczne sprawdzone</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>The Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>European Food Banks Federation (FEBA): <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America, Find your local food bank (USA): <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>211 (United Way, USA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Food Banks Canada: <a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li>Trussell, Find a food bank (Wielka Brytania): <a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li>Independent Food Aid Network (Wielka Brytania): <a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li>Foodbank Australia, Find food: <a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li><li>Olio: <a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/using-a-food-bank-first-time.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/using-a-food-bank-first-time.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
