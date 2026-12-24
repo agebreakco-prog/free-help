@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: যাদের কাছে আপনার দেনা আছে তাদের সঙ্গে কথা বলা এবং কিস্তির পরিকল্পনা করা</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: যাদের কাছে আপনার দেনা আছে তাদের সঙ্গে কথা বলা এবং কিস্তির পরিকল্পনা করা">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: যাদের কাছে আপনার দেনা আছে তাদের সঙ্গে কথা বলা এবং কিস্তির পরিকল্পনা করা">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-talk-to-creditors-payment-plan.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-talk-to-creditors-payment-plan-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-talk-to-creditors-payment-plan.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">সহজ ভাষা: যাদের কাছে আপনার দেনা আছে তাদের সঙ্গে কথা বলা এবং কিস্তির পরিকল্পনা করা</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, অস্ট্রেলিয়া ও অন্য দেশের সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="একটি তথ্যের চিহ্ন" width="48" height="48"></p>
+<p>হয়তো আপনি বিল দিতে পারছেন না।</p>
+<p>আপনি একা নন।</p>
+<p>চিঠি ও কল থেকে লুকালে সাধারণত অবস্থা আরও খারাপ হয়।</p>
+<p>আগেভাগে কথা বললে প্রায়ই বেশি বিকল্প পাওয়া যায়।</p>
+<p><strong>পাওনাদার</strong> হলো এমন মানুষ বা কোম্পানি, যার কাছে আপনার দেনা আছে।</p>
+<p><strong>ঋণ</strong> হলো যে টাকা আপনাকে শোধ করতে হবে।</p>
+<p><strong>কিস্তির পরিকল্পনা</strong> মানে আপনি একটু একটু করে টাকা দেন।</p>
+<p>ঋণের নিয়ম প্রতিটি দেশে খুব আলাদা।</p>
+<p>এই গাইডে সহজ ধাপ দেওয়া আছে।</p>
+<p>আপনার দেশের নিয়ম জানতে একটি <strong>বিনামূল্যের ঋণ পরামর্শ সেবাকে</strong> জিজ্ঞেস করুন।</p>
+<p>ধাপ 1-এ একটি তালিকা পাবেন।</p>
+<h2 id="1">ধাপ 1: আগে বিনামূল্যে পরামর্শ নিন</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="দুটি কথার বেলুন" width="48" height="48"></p>
+<p><strong>ঋণ পরামর্শদাতা</strong> ঋণী মানুষদের সাহায্য করেন।</p>
+<p>কিছু ঋণ পরামর্শদাতা বিনামূল্যে কাজ করেন।</p>
+<p>বিনামূল্যের ঋণ পরামর্শদাতারা পারেন:</p>
+<ul><li>আপনার অধিকার যাচাই করতে</li><li>আপনার হয়ে পাওনাদারদের সঙ্গে কথা বলতে</li><li>আইন কীভাবে আপনাকে রক্ষা করতে পারে তা বলতে</li></ul>
+<p><strong>কিছু দেশে বিনামূল্যের পরামর্শ:</strong></p>
+<ul><li><strong>যুক্তরাজ্য:</strong></li><li>StepChange (একটি দাতব্য সংস্থা, বিনামূল্যে পরামর্শ): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li><strong>আয়ারল্যান্ড:</strong></li><li>MABS। এটি বিনামূল্যে।</li><li>ফোন <strong>0818 07 2000</strong>।</li><li><a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li><strong>অস্ট্রেলিয়া:</strong></li><li>National Debt Helpline। এটি বিনামূল্যে ও গোপনীয়।</li><li>ফোন <strong>1800 007 007</strong>।</li><li><a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li><strong>যুক্তরাষ্ট্র:</strong></li><li>NFCC। এটি একটি অলাভজনক সংস্থা। <strong>অলাভজনক</strong> সংস্থা আপনার কাছ থেকে লাভ করার চেষ্টা করে না।</li><li><a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>ঋণ আদায় নিয়ে CFPB-র গাইড: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li><strong>কানাডা:</strong></li><li>Credit Counselling Canada। এটি অলাভজনক সেবাগুলোর একটি দল।</li><li><a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li><strong>অন্যান্য দেশ:</strong></li><li>"বিনামূল্যে ঋণ পরামর্শ" আর আপনার দেশের নাম লিখে খুঁজুন।</li><li>সরকারি, দাতব্য বা অলাভজনক সেবা বেছে নিন।</li><li>আপনার ভোক্তা সুরক্ষা অফিসও সাহায্য করতে পারে।</li><li>আপনার আইনি সহায়তা অফিসও সাহায্য করতে পারে।</li></ul>
+<p><strong>সাবধান থাকুন।</strong></p>
+<p>কিছু কোম্পানি বলে তারা আপনার ঋণ "নিষ্পত্তি" করবে বা "মুছে" দেবে।</p>
+<p>তারা আগে বড় ফি চায়।</p>
+<p>তাদের থেকে দূরে থাকুন।</p>
+<p>যুক্তরাষ্ট্রের CFPB সতর্ক করে যে এই কোম্পানিগুলো ঝুঁকিপূর্ণ হতে পারে।</p>
+<h2 id="2">ধাপ 2: আপনার সব ঋণের একটি তালিকা লিখুন</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="একটি কাগজের দলিল" width="48" height="48"></p>
+<p>প্রতিটি চিঠি ও প্রতিটি স্টেটমেন্ট একসঙ্গে করুন।</p>
+<p>অ্যাকাউন্ট নম্বরগুলো লিখে রাখুন।</p>
+<p>প্রতিটি ঋণের জন্য লিখুন:</p>
+<ol><li>কার কাছে আপনার দেনা</li><li>এটি কীসের জন্য</li><li>আপনার মোট দেনা কত</li><li>প্রতি মাসে কত দিতে হবে</li><li>আপনি কত টাকা পিছিয়ে আছেন</li><li>সুদ ও ফি। <strong>সুদ</strong> হলো ধার নেওয়ার জন্য আপনি যে বাড়তি টাকা দেন।</li></ol>
+<p><strong>যাচাই করুন যে টাকাটা সত্যিই আপনার দেনা।</strong></p>
+<p>যুক্তরাষ্ট্রে একজন <strong>ঋণ আদায়কারী</strong> আপনাকে 3টি কথা বলতে বাধ্য।</p>
+<p>ঋণ আদায়কারী হলো এমন কোম্পানি, যা ঋণের টাকা আদায় করে।</p>
+<ul><li>পাওনাদারের নাম</li><li>আপনার দেনা কত</li><li>আপনি রাজি না হলে কীভাবে তা জানাবেন</li></ul>
+<p>হয়তো তারা এগুলো বলে না।</p>
+<p>তাহলে CFPB বলে, এটি <strong>প্রতারণা</strong> হতে পারে।</p>
+<p>প্রতারণা হলো আপনার টাকা নেওয়ার জন্য একটি কৌশল।</p>
+<h2 id="3">ধাপ 3: কোন ঋণ আগে দেবেন তা বেছে নিন</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="একটি চেকলিস্ট" width="48" height="48"></p>
+<p>কিছু ঋণ না দিলে ফল বেশি খারাপ হয়।</p>
+<p>সাধারণত আপনি এই ঋণগুলো আগে দেন।</p>
+<p>যুক্তরাজ্যের Citizens Advice জরুরি ঋণের মধ্যে রাখে যেমন:</p>
+<ul><li><strong>ভাড়া বা মর্টগেজ।</strong> আপনি বাড়ি হারাতে পারেন। <strong>মর্টগেজ</strong> হলো বাড়ির জন্য নেওয়া ঋণ।</li><li><strong>বিদ্যুৎ-গ্যাসের বিল।</strong> আপনার বিদ্যুৎ কেটে দেওয়া হতে পারে।</li><li><strong>স্থানীয় কর ও আয়কর।</strong></li><li><strong>আদালতের জরিমানা।</strong></li></ul>
+<p>কিছু ঋণ সাধারণত কম জরুরি।</p>
+<p>যেমন: লোন, ক্রেডিট কার্ড, ওভারড্রাফট এবং "এখন কিনুন, পরে দিন"।</p>
+<p>এগুলোও আপনাকে সামলাতে হবে।</p>
+<p>কিন্তু আগে আপনার বাড়ি রক্ষা করুন।</p>
+<p>আর আগে বাতি জ্বালিয়ে রাখার ব্যবস্থা করুন।</p>
+<p>তালিকাটি আপনার দেশের ওপর নির্ভর করে।</p>
+<p>একজন বিনামূল্যের পরামর্শদাতা আপনাকে বলতে পারবেন।</p>
+<h2 id="4">ধাপ 4: একটি সহজ বাজেট বানান</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="একটি ক্যালকুলেটর" width="48" height="48"></p>
+<p><strong>বাজেট</strong> হলো আপনার টাকার একটি পরিকল্পনা।</p>
+<ol><li>কর বাদে প্রতি মাসে কত টাকা পান তা লিখুন। যেমন: বেতন ও ভাতা।</li><li>যে খরচগুলো লাগবেই তা লিখুন। যেমন: বাসা, বিদ্যুৎ-গ্যাস, পানি, খাবার, যাতায়াত, ফোন, ওষুধ ও শিশুযত্ন।</li><li>যে টাকা পান তা থেকে খরচগুলো বাদ দিন।</li><li>যে টাকা বাকি থাকে, সেটাই আপনি পাওনাদারদের <strong>সত্যিই</strong> দিতে পারেন।</li></ol>
+<p>CFPB বলে, জরুরি অবস্থার জন্য একটু টাকা রেখে দিন।</p>
+<p>CFPB বলে, সামর্থ্যের বেশি দিতে কখনো রাজি হবেন না।</p>
+<p>হয়তো কোনো টাকা বাকি থাকে না।</p>
+<p>তাহলে পাওনাদারদের সৎভাবে সেটা বলুন।</p>
+<p>অনেক পাওনাদারের কাছে বিপদে থাকা মানুষদের সাহায্যের জন্য একটি টিম আছে।</p>
+<h2 id="5">ধাপ 5: প্রতিটি পাওনাদারের সঙ্গে যোগাযোগ করুন</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="একটি ফোন" width="48" height="48"></p>
+<p><strong>ফোন করার বা লেখার আগে এগুলো তৈরি রাখুন:</strong></p>
+<ul><li>☐ আপনার অ্যাকাউন্ট নম্বর</li><li>☐ আপনি কত টাকা দিতে পারবেন</li><li>☐ আপনার বাজেট</li></ul>
+<p><strong>কী বলবেন:</strong></p>
+<ol><li>অল্প কথায় বলুন কী বদলেছে। যেমন: আপনার চাকরি চলে গেছে। বা আপনি অসুস্থ। বা আপনি কম ঘণ্টা কাজ করেন।</li><li>বলুন আপনি কত দিতে পারবেন।</li><li>বলুন কবে থেকে শুরু করতে পারবেন।</li><li>সুদ ও ফি যোগ করা বন্ধ করতে বলুন।</li><li>টাকার সমস্যায় থাকা মানুষদের জন্য সাহায্য আছে কি না জিজ্ঞেস করুন।</li><li>পরিকল্পনাটি <strong>লিখিতভাবে</strong> পাঠাতে বলুন।</li></ol>
+<p><strong>পরামর্শ:</strong></p>
+<ul><li>শান্ত ও ভদ্র থাকুন।</li><li>নোট নিন। তারিখ, সময়, নাম এবং কী ঠিক হলো তা লিখুন।</li><li>কল শেষ করার জন্য বেশি টাকা দিতে রাজি হবেন না।</li><li>ফোনের চেয়ে লেখা প্রায়ই ভালো। এতে আপনার কাছে রেকর্ড থাকে।</li><li>CFPB বলে: <strong>টাকা দেওয়ার আগে পরিকল্পনাটি লিখিতভাবে</strong> নিন।</li></ul>
+<h2 id="">যে চিঠি আপনি কপি করতে পারেন</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="একটি চিঠি" width="48" height="48"></p>
+<p>এই চিঠিটি কপি করুন।</p>
+<p>[বন্ধনীর] ভেতরের অংশগুলো পূরণ করুন।</p>
+<p>একটি কপি রেখে দিন।</p>
+<p>পারলে ইমেইলে বা ট্র্যাক করা ডাকে পাঠান।</p>
+<p><strong>ট্র্যাক করা ডাক</strong> মানে চিঠিটি পৌঁছেছে কি না আপনি দেখতে পারবেন।</p>
+<hr>
+<p>[আপনার পুরো নাম] [আপনার ঠিকানা] [আপনার ইমেইল / ফোন] [তারিখ]</p>
+<p>[পাওনাদারের নাম] [পাওনাদারের ঠিকানা]</p>
+<p><strong>অ্যাকাউন্ট / রেফারেন্স নম্বর: [নম্বর]</strong></p>
+<p>প্রিয় মহোদয়/মহোদয়া,</p>
+<p>আমি উপরের অ্যাকাউন্টটি নিয়ে লিখছি। আমার আর্থিক অবস্থা বদলে গেছে, কারণ [ছোট কারণ, যেমন "অক্টোবরে আমার চাকরি চলে গেছে" / "আমার কাজের ঘণ্টা কমে গেছে" / "আমি অসুস্থ ছিলাম"]।</p>
+<p>আমার যা বাকি তা আমি শোধ করতে চাই, কিন্তু এখনকার কিস্তি দেওয়ার সামর্থ্য আমার নেই। আমি আমার আয় ও জরুরি খরচের একটি বাজেট করেছি। এর একটি কপি সঙ্গে দিলাম।</p>
+<p>আমি <strong>প্রতি [মাসে] [পরিমাণ]</strong> দিতে পারব, শুরু হবে <strong>[তারিখ]</strong> থেকে।</p>
+<p>আমার অনুরোধ:</p>
+<ol><li>এই কমানো কিস্তির পরিকল্পনাটি মেনে নিন;</li><li>পরিকল্পনা চলার সময় সুদ ও চার্জ বন্ধ রাখুন;</li><li>আদায়ের যেকোনো পদক্ষেপ স্থগিত রাখুন;</li><li>চুক্তিটি লিখিতভাবে নিশ্চিত করুন।</li></ol>
+<p>আমার অবস্থা বদলালে আমি আপনাদের জানাব। দয়া করে উপরের ঠিকানায় লিখিতভাবে উত্তর দিন।</p>
+<p>বিনীত,</p>
+<p>[আপনার নাম]</p>
+<p>সংযুক্ত: বাজেটের সারাংশ</p>
+<hr>
+<h2 id="">চিঠির সঙ্গে পাঠানোর মতো একটি ছোট বাজেট</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="একটি ক্যালকুলেটর" width="48" height="48"></p>
+<p>এটি আপনি চিঠির সঙ্গে পাঠাতে পারেন।</p>
+<blockquote><p>মাসিক আয়: [পরিমাণ] জরুরি খরচ: [পরিমাণ] (বাসা [ ], বিদ্যুৎ-গ্যাস [ ], খাবার [ ], যাতায়াত [ ], অন্যান্য [ ]) বাকি থাকে: [পরিমাণ] পাওনাদারের সংখ্যা: [সংখ্যা] আপনাদের জন্য প্রস্তাব: [পরিমাণ], যা বাকি টাকার একটি ন্যায্য অংশ।</p></blockquote>
+<h2 id="">পাওনাদার যদি না বলে</h2>
+<p><img class="er-icon" src="../easy-read-icons/question.svg" alt="একটি প্রশ্নচিহ্ন" width="48" height="48"></p>
+<ul><li>কেন, তা জিজ্ঞেস করুন।</li><li>তারা কী মেনে নেবে, তা জিজ্ঞেস করুন।</li><li>একজন বিনামূল্যের পরামর্শদাতাকে জিজ্ঞেস করুন: কথা চলার সময় আপনি যা প্রস্তাব করেছিলেন তা কি দিতে থাকবেন?</li><li>প্রতিটি পেমেন্টের প্রমাণ রেখে দিন।</li><li>একজন বিনামূল্যের ঋণ পরামর্শদাতার সঙ্গে কথা বলুন। তিনি হয়তো আপনার দেশে অন্য আইনি বিকল্প জানেন।</li><li>যেমন, যুক্তরাজ্যে <strong>ঋণ ব্যবস্থাপনা পরিকল্পনা</strong> আছে।</li><li>যুক্তরাজ্যে <strong>"Breathing Space"</strong> নামে একটি পরিকল্পনাও আছে।</li><li>Breathing Space চাইতে হয় একজন ঋণ পরামর্শদাতার মাধ্যমে।</li></ul>
+<h2 id="">ঋণ আদায়কারী যদি আপনাকে হয়রানি করে</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="একটি থামার চিহ্ন" width="48" height="48"></p>
+<p>অনেক দেশে ঋণ আদায়কারীদের জন্য নিয়ম আছে।</p>
+<p>যুক্তরাষ্ট্রে ঋণ আদায়কারীরা অন্যায় উপায় ব্যবহার করতে পারে না।</p>
+<p>আপনাকে বিরক্ত করার জন্য তারা বারবার ফোন করতে পারে না।</p>
+<p>এটি CFPB থেকে নেওয়া।</p>
+<p>আপনি কি হুমকি বোধ করছেন?</p>
+<ol><li>কী হয়েছে তা লিখে রাখুন।</li><li>আপনার ভোক্তা সুরক্ষা অফিস বা একজন বিনামূল্যের পরামর্শদাতার সঙ্গে যোগাযোগ করুন।</li></ol>
+<h2 id="">আদালত থেকে কাগজ পেলে</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="ন্যায়বিচারের দাঁড়িপাল্লা" width="48" height="48"></p>
+<p>এগুলো উপেক্ষা করবেন <strong>না</strong>।</p>
+<p><strong>শেষ তারিখ</strong> পড়ুন।</p>
+<p>শেষ তারিখ হলো কোনো কাজ করার শেষ দিন।</p>
+<p>পারলে সেদিনই বিনামূল্যে পরামর্শ নিন।</p>
+<p>যেমন: ঋণ বিষয়ক দাতব্য সংস্থা, আইনি সহায়তা বা আইনি ক্লিনিক।</p>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="একটি চেকলিস্ট" width="48" height="48"></p>
+<ul><li>☐ আমি একজন বিনামূল্যের, অলাভজনক ঋণ পরামর্শদাতার সঙ্গে কথা বলেছি।</li><li>☐ আমি প্রতিটি ঋণের তালিকা করেছি।</li><li>☐ আমি যাচাই করেছি যে প্রতিটি ঋণ সত্যি ও সঠিক।</li><li>☐ আমি জরুরি ঋণ আগে রেখেছি: বাসা, বিদ্যুৎ-গ্যাস, কর ও জরিমানা।</li><li>☐ আমি এমন বাজেট করেছি যা আমি মেনে চলতে পারি।</li><li>☐ আমি প্রতিটি পাওনাদারকে লিখিত প্রস্তাব পাঠিয়েছি।</li><li>☐ আমি সবকিছুর কপি রেখেছি।</li><li>☐ আমি প্রতিটি চুক্তি লিখিতভাবে নিয়েছি।</li><li>☐ যেসব কোম্পানি ঋণ "মুছে" দিতে আগে বড় ফি চায়, আমি তাদের এড়িয়ে চলেছি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="একটি বই" width="48" height="48"></p>
+<ul><li><strong>পাওনাদার:</strong> এমন মানুষ বা কোম্পানি, যার কাছে আপনার দেনা আছে।</li><li><strong>ঋণ:</strong> যে টাকা আপনাকে শোধ করতে হবে।</li><li><strong>ঋণ পরামর্শদাতা:</strong> যিনি ঋণী মানুষদের সাহায্য করেন।</li><li><strong>ঋণ আদায়কারী:</strong> এমন কোম্পানি, যা আপনাকে ঋণ শোধ করতে বলে।</li><li><strong>কিস্তির পরিকল্পনা:</strong> একটু একটু করে টাকা ফেরত দেওয়ার একটি চুক্তি।</li><li><strong>বাজেট:</strong> আপনার টাকার একটি পরিকল্পনা।</li><li><strong>সুদ:</strong> ধার নেওয়ার জন্য আপনি যে বাড়তি টাকা দেন।</li><li><strong>মর্টগেজ:</strong> বাড়ির জন্য নেওয়া ঋণ।</li><li><strong>অলাভজনক:</strong> এমন সেবা, যা আপনার কাছ থেকে লাভ করার চেষ্টা করে না।</li><li><strong>প্রতারণা:</strong> আপনার টাকা নেওয়ার জন্য একটি কৌশল।</li><li><strong>শেষ তারিখ:</strong> কোনো কাজ করার শেষ দিন।</li><li><strong>CFPB:</strong> যুক্তরাষ্ট্রের একটি অফিস। ধাপ 1-এর ঋণ আদায় বিষয়ক গাইডটি এরাই লিখেছে।</li></ul>
+<h2 id="">সূত্র</h2>
+<ul><li>Citizens Advice (যুক্তরাজ্য), Help with debt: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/</a></li><li>Citizens Advice (যুক্তরাজ্য), Work out which debts to deal with first: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-your-debts/work-out-which-debts-to-deal-with-first/</a></li><li>GOV.UK, Options for dealing with your debts: <a href="https://www.gov.uk/options-for-dealing-with-your-debts" rel="noopener noreferrer">https://www.gov.uk/options-for-dealing-with-your-debts</a></li><li>StepChange Debt Charity (যুক্তরাজ্য): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (আয়ারল্যান্ড): <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (অস্ট্রেলিয়া): <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (যুক্তরাষ্ট্র): <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>CFPB (যুক্তরাষ্ট্র), Debt collection: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" rel="noopener noreferrer">https://www.consumerfinance.gov/consumer-tools/debt-collection/</a></li><li>CFPB (যুক্তরাষ্ট্র), Negotiating with a debt collector: <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এই গাইডের সহজ ভাষা সংস্করণ: পাওনাদারদের সঙ্গে কীভাবে কথা বলবেন এবং কিস্তিতে পরিশোধের পরিকল্পনা করবেন</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: How to Talk to Creditors and Make a Payment Plan English version: free-help/guides/easy-read-talk-to-creditors-payment-plan.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-talk-to-creditors-payment-plan.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: যখন বাড়িকে নিরাপদ মনে হয় না (তরুণদের জন্য)</title>
+<meta name="description" content="তোমার দেশের সরকারি সেবা খোঁজো।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: যখন বাড়িকে নিরাপদ মনে হয় না (তরুণদের জন্য)">
+<meta property="og:description" content="তোমার দেশের সরকারি সেবা খোঁজো।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: যখন বাড়িকে নিরাপদ মনে হয় না (তরুণদের জন্য)">
+<meta name="twitter:description" content="তোমার দেশের সরকারি সেবা খোঁজো।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">সহজ ভাষা: যখন বাড়িকে নিরাপদ মনে হয় না (তরুণদের জন্য)</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, অস্ট্রেলিয়া ও অন্য দেশের সেবাগুলো শুধু উদাহরণ।</p>
+<p>তোমার দেশের সরকারি সেবা খোঁজো।</p>
+<h2 id="">তুমি কি এখন বিপদে আছ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="একটি জরুরি বাতি" width="48" height="48"></p>
+<p><strong>তুমি বিপদে থাকলে, এখনই তোমার জরুরি নম্বরে কল করো।</strong></p>
+<ul><li>EU-তে <strong>112</strong>-এ কল করো। যেকোনো ফোন থেকে এটি বিনামূল্যে।</li><li>যুক্তরাষ্ট্র ও কানাডায় <strong>911</strong>-এ কল করো।</li><li>যুক্তরাজ্যে <strong>999</strong> বা <strong>112</strong>-এ কল করো।</li><li>অস্ট্রেলিয়ায় <strong>000</strong>-এ কল করো।</li></ul>
+<p><strong>যুক্তরাজ্যে:</strong> হয়তো তুমি মোবাইল থেকে 999-এ কল করলে।</p>
+<p>হয়তো তুমি কথা বলতে পারছ না।</p>
+<p>কাশি দাও বা ফোনে টোকা দাও।</p>
+<p>তারপর যখন তোমাকে বলা হবে, <strong>55</strong> চাপো।</p>
+<h2 id="">এই গাইড কার জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="একটি তথ্য চিহ্ন" width="48" height="48"></p>
+<p>তোমার বয়স 18-এর কম হলে এই গাইড তোমার জন্য।</p>
+<p>এটি তরুণ প্রাপ্তবয়স্কদের জন্যও।</p>
+<p>বাড়িকে <strong>ভয়ের</strong> বা <strong>অনিরাপদ</strong> মনে হলে এটি তোমার জন্য।</p>
+<p>তুমি একা নও।</p>
+<p>অনেক তরুণের এমন লাগে।</p>
+<p>সাহায্য বিনামূল্যে।</p>
+<p>তুমি সাহায্য চাইতে পারো।</p>
+<h2 id="1">1. এটা তোমার দোষ নয়</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="একটি হৃদয়" width="48" height="48"></p>
+<p>কারও তোমাকে আঘাত করার অধিকার নেই।</p>
+<p>তুমি যা-ই করে থাকো, তাতে এটা ঠিক হয়ে যায় না।</p>
+<p>তোমার স্কুলের নম্বরের জন্য নয়।</p>
+<p>তোমার কথার জন্য নয়।</p>
+<p>তোমার ভুলের জন্য নয়।</p>
+<p>তোমার সঙ্গে কেমন আচরণ করবে, তার দায় <strong>বড়দের</strong>।</p>
+<p>মনের ভেতর সব গুলিয়ে যাওয়া স্বাভাবিক।</p>
+<p>হয়তো তুমি মানুষটাকে এখনো ভালোবাসো।</p>
+<p>তুমি কাউকে ভালোবাসতে পারো <strong>এবং</strong> তার কাছ থেকে নিরাপদ থাকাও তোমার দরকার হতে পারে।</p>
+<h2 id="2">2. নির্যাতন কী?</h2>
+<p><img class="er-icon" src="../easy-read-icons/question.svg" alt="একটি প্রশ্নচিহ্ন" width="48" height="48"></p>
+<p><strong>নির্যাতন</strong> মানে কেউ ইচ্ছে করে তোমাকে আঘাত করে।</p>
+<p>নির্যাতন মানে এটাও যে কেউ তোমার দেখাশোনা করে না।</p>
+<p>নির্যাতন অনেকভাবে হতে পারে।</p>
+<ul><li><strong>তোমার শরীরে আঘাত।</strong> যেমন: তোমাকে মারা, লাথি দেওয়া, ঝাঁকানো বা পোড়ানো।</li><li><strong>তোমার মনে আঘাত।</strong> যেমন: তোমার ওপর চিৎকার করা, তোমাকে গালি দেওয়া, হুমকি দেওয়া। অথবা সবসময় তোমাকে মূল্যহীন মনে করানো।</li><li><strong>যৌন নির্যাতন।</strong> যে কেউ তোমাকে যৌনভাবে ছোঁয়। অথবা তোমাকে দিয়ে যৌন কিছু করায়। এটা কখনোই ঠিক নয়।</li><li><strong>তোমার যত্ন না নেওয়া।</strong> যেমন: যথেষ্ট খাবার, কাপড় বা নিরাপদ বিছানা নেই। অথবা অসুস্থ হলে ডাক্তার নেই। একে বলে <strong>অবহেলা</strong>।</li><li><strong>তোমাকে নিয়ন্ত্রণ করা।</strong> যেমন: তোমাকে বন্ধুদের থেকে দূরে রাখা। সবসময় তোমার ওপর নজর রাখা। কী ঘটবে, তা নিয়ে তোমাকে ভয় দেখানো।</li></ul>
+<p>এটা "যথেষ্ট খারাপ" কি না, তা নিয়ে তোমাকে নিশ্চিত হতে হবে না।</p>
+<p>তোমার অনিরাপদ লাগলে, সেটাই যথেষ্ট।</p>
+<p>তুমি সাহায্য চাইতে পারো।</p>
+<h2 id="3">3. বিশ্বাস করো এমন একজন বড় মানুষের সঙ্গে কথা বলো</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="দুটি কথার বেলুন" width="48" height="48"></p>
+<p><strong>বিশ্বস্ত বড় মানুষ</strong> হলো এমন কেউ, যে তোমার কথা শোনে।</p>
+<p>বিশ্বস্ত বড় মানুষ চায় তুমি নিরাপদ থাকো।</p>
+<p>এটা হতে পারে:</p>
+<ul><li>স্কুলের কাউন্সেলর বা স্কুলের নার্স</li><li>তোমার পছন্দের একজন শিক্ষক বা কোচ</li><li>একজন ডাক্তার</li><li>বন্ধুর মা বা বাবা</li><li>একজন আত্মীয়, যেমন খালা, চাচা, মামা বা দাদা-দাদি, নানা-নানি</li><li>একজন যুব-কর্মী</li></ul>
+<p>তুমি অল্প দিয়ে শুরু করতে পারো।</p>
+<p>তুমি বলতে পারো:</p>
+<blockquote><p>"বাড়িতে সবকিছু খুব কঠিন যাচ্ছে। আমি কি এ নিয়ে আপনার সঙ্গে কথা বলতে পারি?"</p></blockquote>
+<p>অথবা তুমি একটা চিরকুট লিখতে পারো।</p>
+<p>তারপর চিরকুটটা তাকে দাও।</p>
+<p>হয়তো প্রথম বড় মানুষটি সাহায্য করল না।</p>
+<p>তাহলে অন্য একজন বড় মানুষকে বলো।</p>
+<p>কেউ না শোনা পর্যন্ত চেষ্টা চালিয়ে যাও।</p>
+<p><strong>জেনে রাখা ভালো।</strong></p>
+<p>শিক্ষক, কাউন্সেলর ও ডাক্তারদের হয়তো অন্যদের জানাতে হতে পারে।</p>
+<p>তোমাকে নিরাপদ রাখতে তারা অন্যদের জানায়।</p>
+<p>তুমি আগে তাদের জিজ্ঞেস করতে পারো: "আপনি কাকে জানাবেন?"</p>
+<h2 id="4">4. একটি শিশু হেল্পলাইনে কল বা চ্যাট করো</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="একটি ফোন" width="48" height="48"></p>
+<p><strong>শিশু হেল্পলাইন</strong> হলো তরুণদের জন্য একটি বিনামূল্যের সেবা।</p>
+<p>তুমি যেকোনো বিষয়ে কথা বলতে পারো।</p>
+<p>এটি <strong>গোপনীয়</strong>।</p>
+<p>গোপনীয় মানে তুমি যা বলো, তারা তা গোপন রাখে।</p>
+<p>অনেক হেল্পলাইনে ফোন, চ্যাট বা টেক্সট করা যায়।</p>
+<p>কিছু হেল্পলাইন দিনরাত খোলা।</p>
+<p><strong>তোমার দেশের হেল্পলাইন খোঁজো:</strong></p>
+<ul><li><strong>Child Helpline International</strong>-এ একটি সার্চ বক্স আছে।</li><li>তোমার দেশের নাম লেখো।</li><li>তুমি হেল্পলাইনগুলো দেখতে পাবে।</li><li>এর হেল্পলাইনগুলো 25 বছর বয়স পর্যন্ত তরুণদের সাহায্য করে।</li><li><a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li><li><strong>Find A Helpline</strong> 175-টিরও বেশি দেশের বিনামূল্যের হেল্পলাইনের তালিকা দেয়।</li><li>তুমি একটি বিষয় বেছে নিতে পারো, যেমন নির্যাতন বা পরিবার।</li><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>ইউরোপের অনেক দেশে নম্বরটি <strong>116 111</strong>।</li><li>ইউরোপের প্রায় 30টি দেশ এটি ব্যবহার করে।</li><li>ওপরের তালিকাগুলোতে তোমার দেশ দেখে নাও।</li></ul>
+<p><strong>কিছু দেশের হেল্পলাইন।</strong></p>
+<p>প্রতিটি হেল্পলাইন শুধু তার নিজের দেশের জন্য।</p>
+<ul><li><strong>যুক্তরাজ্য: Childline</strong></li><li><strong>0800 1111</strong>-এ কল করো। এটি বিনামূল্যে।</li><li>বেশিরভাগ ফোন বিলে এই কল দেখা যায় না।</li><li><a href="https://www.childline.org.uk/" rel="noopener noreferrer">https://www.childline.org.uk/</a></li><li><strong>যুক্তরাষ্ট্র: Childhelp National Child Abuse Hotline</strong></li><li><strong>1-800-422-4453</strong>-এ কল বা টেক্সট করো।</li><li><a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></li><li><strong>যুক্তরাষ্ট্র: 1-800-RUNAWAY (National Runaway Safeline)</strong></li><li>এটি তাদের জন্য, যারা বাড়ি ছেড়ে যাওয়ার কথা ভাবে।</li><li><strong>1-800-786-2929</strong>-এ কল করো।</li><li><a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li><strong>কানাডা: Kids Help Phone</strong></li><li><strong>1-800-668-6868</strong>-এ কল করো।</li><li>অথবা <strong>686868</strong>-এ <strong>CONNECT</strong> লিখে টেক্সট করো।</li><li><a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></li><li><strong>অস্ট্রেলিয়া: Kids Helpline</strong></li><li><strong>1800 55 1800</strong>-এ কল করো।</li><li>এটি সারাদিন ও সারারাত খোলা (24/7)।</li><li><a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></li></ul>
+<p><strong>কল করলে কী হয়?</strong></p>
+<p>প্রশিক্ষণ পাওয়া একজন মানুষ তোমার কথা শোনে।</p>
+<p>তুমি একটু চুপ থাকতে পারো।</p>
+<p>তুমি যেকোনো সময় ফোন রেখে দিতে পারো।</p>
+<p>বেশিরভাগ সময় তোমাকে নিজের নাম বলতে হয় না।</p>
+<p>এরপর কী করবে, তা ভাবতে তারা তোমাকে সাহায্য করে।</p>
+<h2 id="5">5. একটি ছোট নিরাপত্তা পরিকল্পনা বানাও</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="একটি ঢাল" width="48" height="48"></p>
+<p><strong>নিরাপত্তা পরিকল্পনা</strong> হলো একটি ছোট তালিকা।</p>
+<p>পরিস্থিতি খারাপ হলে কী করবে, তা এতে লেখা থাকে।</p>
+<p>Childline-এর একটি গাইড আছে:</p>
+<p><a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></p>
+<p>পারলে বিশ্বাস করো এমন একজন বড় মানুষের সঙ্গে পরিকল্পনাটা বানাও।</p>
+<p>তোমার পরিকল্পনার জন্য কিছু ভাবনা:</p>
+<ol><li><strong>একটি নিরাপদ জায়গা।</strong> ঘর ছেড়ে যেতে হলে কোথায় যাবে? বা বাড়ি ছেড়ে? যেমন: বন্ধুর বাড়ি, একজন প্রতিবেশী বা একজন আত্মীয়।</li><li><strong>একটি নিরাপদ শব্দ।</strong> বিশ্বাস করো এমন এক বন্ধুর সঙ্গে একটা শব্দ ঠিক করো। তুমি শব্দটা টেক্সট করো বা বলো। তখন সে বুঝবে তোমার সাহায্য দরকার। সে কী করবে, তা আগে ঠিক করে নাও। যেমন: একজন বড় মানুষকে কল করা বা জরুরি সেবায় কল করা।</li><li><strong>জরুরি নম্বর।</strong> 1টি বা 2টি নম্বর মুখস্থ করো। অন্য নম্বরগুলো কাগজে লেখো। কাগজটা কোথাও নিরাপদে রাখো।</li><li><strong>তোমার ফোন।</strong> যখন পারো, ফোনে চার্জ রাখার চেষ্টা করো।</li><li><strong>কাকে জানাবে।</strong> বাড়ির বাইরের 1 জন বড় মানুষকে বেছে নাও। এই মানুষটি জানে কী ঘটছে।</li></ol>
+<h2 id="6">6. কেউ তোমার ফোন দেখতে পারলে অনলাইনে নিরাপদ থাকা</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="একটি মোবাইল ফোন" width="48" height="48"></p>
+<p>কখনো কখনো মা-বাবা তোমার ফোন, কম্পিউটার বা অ্যাকাউন্ট দেখতে পারে।</p>
+<p>তখন সাহায্য চাওয়া কঠিন হতে পারে।</p>
+<p>এখানে কিছু নিরাপত্তার ভাবনা।</p>
+<ul><li><strong>বিশ্বাস করো এমন ফোন বা কম্পিউটার ব্যবহার করো।</strong></li><li>স্কুলের কম্পিউটার হয়তো বেশি নিরাপদ।</li><li>লাইব্রেরির কম্পিউটার হয়তো বেশি নিরাপদ।</li><li>বিশ্বস্ত বন্ধুর ফোন হয়তো বেশি নিরাপদ।</li><li><strong>প্রাইভেট ব্রাউজিং একটু সাহায্য করে, পুরোপুরি নয়।</strong></li><li><strong>প্রাইভেট ব্রাউজিং</strong>-কে <strong>ইনকগনিটো মোড</strong>-ও বলে।</li><li>এটি ওই ডিভাইসে ব্রাউজারকে তোমার হিস্ট্রি সেভ করতে দেয় না।</li><li>এটি সবকিছু লুকায় <strong>না</strong>।</li><li><strong>দ্রুত বের হওয়ার বাটন খোঁজো।</strong></li><li>অনেক সাহায্যের ওয়েবসাইটে এই বাটন থাকে।</li><li>কেউ ঘরে এলে এটি পেজটা দ্রুত বন্ধ করে দেয়।</li><li><strong>Childline থেকে আরও জানো।</strong></li><li>এর "Cover your tracks" পেজটি অনলাইন গোপনীয়তা বুঝিয়ে বলে।</li><li>এটি সহজ শব্দ ব্যবহার করে।</li><li><a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li><strong>অ্যাকাউন্ট নিয়ে সাহায্য চাও।</strong></li><li>হয়তো মা-বাবা তোমার ফোন বা অ্যাকাউন্ট নিয়ন্ত্রণ করে।</li><li>নিয়ন্ত্রণগুলো ভাঙার বা সরানোর চেষ্টা <strong>করো না</strong>।</li><li>কেউ টের পেয়ে যেতে পারে।</li><li>তার বদলে একজন কাউন্সেলর বা হেল্পলাইনকে জানাও।</li><li>তারা তোমাকে নিরাপদে তোমার পথগুলো নিয়ে ভাবতে সাহায্য করতে পারে।</li></ul>
+<p><strong>তোমার নিরাপত্তা সবার আগে।</strong></p>
+<p>হয়তো ফোন বা কম্পিউটার ব্যবহার করা ঝুঁকির মনে হচ্ছে।</p>
+<p>তাহলে অপেক্ষা করো।</p>
+<p>বিশ্বাস করো এমন একজন বড় মানুষকে সামনাসামনি জিজ্ঞেস করো।</p>
+<h2 id="7">7. তুমি যদি পালিয়ে যাওয়ার কথা ভাবো</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="একটি খোলা দরজা" width="48" height="48"></p>
+<p>হঠাৎ বাড়ি ছেড়ে যাওয়া ঝুঁকির হতে পারে।</p>
+<p>তোমার হয়তো ঘুমানোর নিরাপদ জায়গা থাকবে না।</p>
+<p>যাওয়ার আগে, দয়া করে কারও সঙ্গে কথা বলো।</p>
+<ul><li>অংশ 4-এর একটি শিশু হেল্পলাইন</li><li>স্কুলের কাউন্সেলর বা বিশ্বাস করো এমন একজন বড় মানুষ</li><li>যুক্তরাষ্ট্রে: 1-800-RUNAWAY (<strong>1-800-786-2929</strong>)</li><li>যুক্তরাজ্যে: Childline-এ পালিয়ে যাওয়া নিয়ে একটি পেজ আছে: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li></ul>
+<p>তারা তোমাকে আরও নিরাপদ একটি পরিকল্পনা খুঁজতে সাহায্য করতে পারে।</p>
+<p>হয়তো তুমি ইতিমধ্যে চলে গেছ।</p>
+<p>তারা তবুও তোমাকে সাহায্য করতে পারে।</p>
+<h2 id="8">8. নিজের যত্ন নাও</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="একটি হৃদয়" width="48" height="48"></p>
+<p>যা ঘটছে, তা তোমার দোষ নয়।</p>
+<p>তোমার অনুভূতিগুলো যুক্তিসঙ্গত।</p>
+<p>ছোট ছোট জিনিস একটু সাহায্য করতে পারে।</p>
+<ul><li>তোমার অনুভূতি একটা খাতায় বা নোটস অ্যাপে লেখো।</li><li>যে বন্ধুরা তোমার সঙ্গে ভালো ব্যবহার করে, তাদের সঙ্গে সময় কাটাও।</li><li>ধীরে শ্বাস নাও। 4 গোনা পর্যন্ত শ্বাস নাও। 4 গোনা পর্যন্ত ধরে রাখো। 4 গোনা পর্যন্ত শ্বাস ছাড়ো।</li><li>শরীর নাড়াও। যেমন: হাঁটতে যাও বা গানের সঙ্গে নড়াচড়া করো।</li></ul>
+<p><strong>তুমি কি কখনো নিজেকে আঘাত করার কথা ভাবো? দয়া করে এখনই সাহায্য চাও।</strong></p>
+<p>অংশ 4-এর একটি হেল্পলাইন ব্যবহার করো।</p>
+<p>অথবা তোমার জরুরি নম্বরে কল করো।</p>
+<p>তুমি গুরুত্বপূর্ণ।</p>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="একটি চেকলিস্ট" width="48" height="48"></p>
+<ul><li>☐ আমি আমার জরুরি নম্বর জানি।</li><li>☐ আমি আমার দেশের শিশু হেল্পলাইন খুঁজে পেয়েছি।</li><li>☐ কথা বলার জন্য আমি বিশ্বাস করি এমন 1 জন বড় মানুষকে বেছে নিয়েছি।</li><li>☐ আমার একটি নিরাপদ জায়গা আছে।</li><li>☐ এক বন্ধুর সঙ্গে আমার একটি নিরাপদ শব্দ আছে।</li><li>☐ সাহায্য পাওয়ার জন্য আমি একটি বেশি নিরাপদ ফোন বা কম্পিউটার চিনি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="একটি বই" width="48" height="48"></p>
+<ul><li><strong>নির্যাতন:</strong> কেউ ইচ্ছে করে তোমাকে আঘাত করে। অথবা কেউ তোমার দেখাশোনা করে না।</li><li><strong>অবহেলা:</strong> যথেষ্ট খাবার, কাপড়, নিরাপদ বিছানা বা ডাক্তার নেই।</li><li><strong>গোপনীয়:</strong> তুমি যা বলো, তারা তা গোপন রাখে।</li><li><strong>হেল্পলাইন:</strong> ফোন, চ্যাট বা টেক্সটের একটি সেবা, যা তোমাকে সাহায্য করে।</li><li><strong>নিরাপত্তা পরিকল্পনা:</strong> পরিস্থিতি খারাপ হলে কী করবে, তার একটি ছোট তালিকা।</li><li><strong>প্রাইভেট ব্রাউজিং (ইনকগনিটো মোড):</strong> একটি সেটিং, যা তোমার হিস্ট্রি সেভ হতে দেয় না। এটি সবকিছু লুকায় না।</li></ul>
+<h2 id="">তথ্যসূত্র</h2>
+<ul><li>Child Helpline International, Find a Child Helpline: <a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li><li>Child Helpline International, "116 111: Same number, same service": <a href="https://childhelplineinternational.org/116-111-same-number-same-service/" rel="noopener noreferrer">https://childhelplineinternational.org/116-111-same-number-same-service/</a></li><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>European Commission, 112 emergency number: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (যুক্তরাজ্য), Silent Solution (55 চাপো): <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>Childline (যুক্তরাজ্য), What is abuse?: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/</a></li><li>Childline (যুক্তরাজ্য), Making a safety plan: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></li><li>Childline (যুক্তরাজ্য), Cover your tracks: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li>Childline (যুক্তরাজ্য), Running away: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li><li>Childhelp National Child Abuse Hotline (যুক্তরাষ্ট্র): <a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></li><li>1-800-RUNAWAY, National Runaway Safeline (যুক্তরাষ্ট্র): <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li>Kids Help Phone (কানাডা): <a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></li><li>Kids Helpline (অস্ট্রেলিয়া): <a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></li><li>WHO, Child maltreatment fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/child-maltreatment" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/child-maltreatment</a></li><li>UNICEF, Violence against children: <a href="https://www.unicef.org/protection/violence-against-children" rel="noopener noreferrer">https://www.unicef.org/protection/violence-against-children</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষার গাইড শুধু পূর্ণ গাইডের তথ্য ব্যবহার করে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। তুমি বিপদে থাকলে, এখনই তোমার স্থানীয় জরুরি নম্বরে কল করো। এটি এর সহজ ভাষার সংস্করণ: তরুণদের জন্য: যখন বাড়িকে নিরাপদ মনে হয় না</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you are in danger, call your local emergency number now. This is an Easy Read version of: For Young People: When Home Doesn't Feel Safe English version: free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-young-people-when-home-doesnt-feel-safe.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
