@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -114,7 +118,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p>بہت سے لوگ اہم خطوط اور فارم ٹالتے رہتے ہیں۔ انہیں الفاظ کے بارے میں یقین نہیں ہوتا، یا ان کے پاس Microsoft Word نہیں ہوتا۔ آپ کو کسی چیز کے لیے پیسے دینے کی ضرورت نہیں۔ مفت ٹولز آپ کو واضح خط لکھنے، ہجے چیک کرنے اور صاف ستھری کاپی رکھنے میں مدد دے سکتے ہیں۔</p>
 <p>یہ گائیڈ بتاتی ہے کہ کون سے مفت ٹولز استعمال کریں، AI اسسٹنٹ سے مدد کیسے مانگیں، اور ایسا کرتے ہوئے محفوظ کیسے رہیں۔</p>
 <h2 id="">مفت آفس ٹولز (کوئی ادائیگی ضروری نہیں)</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">ٹول</th><th scope="col">یہ کیا ہے</th><th scope="col">آپ کو کیا چاہیے</th></tr></thead><tbody><tr><td>Google Docs</td><td>ویب براؤزر یا فون ایپ میں دستاویزات لکھیں</td><td>ایک مفت Google اکاؤنٹ</td></tr><tr><td>Microsoft 365 for the web</td><td>مفت آن لائن Word، Excel اور PowerPoint</td><td>ایک مفت Microsoft اکاؤنٹ</td></tr><tr><td>LibreOffice</td><td>مفت آفس سوٹ جو آپ کمپیوٹر پر انسٹال کرتے ہیں</td><td>Windows، Mac یا Linux کمپیوٹر</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="مفت آفس ٹولز (کوئی ادائیگی ضروری نہیں)"><table><thead><tr><th scope="col">ٹول</th><th scope="col">یہ کیا ہے</th><th scope="col">آپ کو کیا چاہیے</th></tr></thead><tbody><tr><td>Google Docs</td><td>ویب براؤزر یا فون ایپ میں دستاویزات لکھیں</td><td>ایک مفت Google اکاؤنٹ</td></tr><tr><td>Microsoft 365 for the web</td><td>مفت آن لائن Word، Excel اور PowerPoint</td><td>ایک مفت Microsoft اکاؤنٹ</td></tr><tr><td>LibreOffice</td><td>مفت آفس سوٹ جو آپ کمپیوٹر پر انسٹال کرتے ہیں</td><td>Windows، Mac یا Linux کمپیوٹر</td></tr></tbody></table></div>
 <p>تینوں یہ کر سکتے ہیں:</p>
 <ul><li>خطوط لکھنا اور ان کی ترتیب (فارمیٹنگ) کرنا،</li><li>ہجے چیک کرنا،</li><li>آپ کا کام PDF کے طور پر محفوظ کرنا (بھیجنے یا پرنٹ کرنے کے لیے سب سے محفوظ فارمیٹ)،</li><li>لوگوں کی بھیجی ہوئی Word (.docx) فائلیں کھولنا۔</li></ul>
 <p><strong>مشورہ:</strong> Google Docs میں Chrome، Edge اور Safari کے نئے براؤزرز میں مفت voice typing (بول کر لکھنا) موجود ہے (Tools &gt; Voice typing)۔ Word for the web میں Dictate کا بٹن ہے۔ اگر آپ کو ٹائپ کرنا مشکل لگتا ہے تو یہ مدد کرتا ہے۔</p>

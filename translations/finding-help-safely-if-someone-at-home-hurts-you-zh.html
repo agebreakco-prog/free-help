@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -128,7 +132,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p><strong>国际目录：</strong></p>
 <ul><li><strong>Find A Helpline</strong> 列出了 175+ 个国家的免费热线。选择你的国家和一个主题，比如虐待或家庭暴力。<a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li><strong>WAVE (Women Against Violence Europe)</strong>（欧洲妇女反暴力网络）整理了欧洲各国全国性的妇女求助热线名单。使用它的 "Find Help"（寻求帮助）按国家搜索。<a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li></ul>
 <p><strong>部分国家的热线（每个只适用于该国家）：</strong></p>
-<div class="tablewrap"><table><thead><tr><th scope="col">国家</th><th scope="col">热线</th></tr></thead><tbody><tr><td>美国</td><td><strong>National Domestic Violence Hotline</strong>：拨打 <strong>1-800-799-7233</strong>，或发短信 <strong>START</strong> 到 <strong>88788</strong>。<a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></td></tr><tr><td>英国</td><td><strong>National Domestic Abuse Helpline</strong>（Refuge）：拨打 <strong>0808 2000 247</strong>，免费，24 小时。<a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></td></tr><tr><td>英国</td><td><strong>Men's Advice Line</strong>，面向男性：拨打 <strong>0808 8010327</strong>（周一至周五，10am-5pm，上午 10 点至下午 5 点）。<a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></td></tr><tr><td>爱尔兰</td><td><strong>Women's Aid</strong>：拨打 <strong>1800 341 900</strong>，24 小时免费电话。<a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></td></tr><tr><td>澳大利亚</td><td><strong>1800RESPECT</strong>：拨打 <strong>1800 737 732</strong>，24/7 全天开放。<a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></td></tr><tr><td>加拿大</td><td><strong>211 Canada</strong> 可以帮你联系当地的服务。拨打 <strong>2-1-1</strong>。<a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="3. 找到你所在国家的求助热线"><table><thead><tr><th scope="col">国家</th><th scope="col">热线</th></tr></thead><tbody><tr><td>美国</td><td><strong>National Domestic Violence Hotline</strong>：拨打 <strong>1-800-799-7233</strong>，或发短信 <strong>START</strong> 到 <strong>88788</strong>。<a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></td></tr><tr><td>英国</td><td><strong>National Domestic Abuse Helpline</strong>（Refuge）：拨打 <strong>0808 2000 247</strong>，免费，24 小时。<a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></td></tr><tr><td>英国</td><td><strong>Men's Advice Line</strong>，面向男性：拨打 <strong>0808 8010327</strong>（周一至周五，10am-5pm，上午 10 点至下午 5 点）。<a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></td></tr><tr><td>爱尔兰</td><td><strong>Women's Aid</strong>：拨打 <strong>1800 341 900</strong>，24 小时免费电话。<a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></td></tr><tr><td>澳大利亚</td><td><strong>1800RESPECT</strong>：拨打 <strong>1800 737 732</strong>，24/7 全天开放。<a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></td></tr><tr><td>加拿大</td><td><strong>211 Canada</strong> 可以帮你联系当地的服务。拨打 <strong>2-1-1</strong>。<a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr></tbody></table></div>
 <p>注意：上表中的服务只是这些国家的示例。要找到你所在国家的服务，请使用上面的目录链接（Find A Helpline 或 WAVE）。如果你有危险，请拨打当地的紧急电话。</p>
 <p><strong>提示：</strong> 如果有人可能会查看你的手机，可以把热线号码写在纸上，藏在安全的地方，或者把它背下来。手机里保存的联系人和通话记录是可以被看到的。</p>
 <h2 id="4">4. 制定安全计划</h2>

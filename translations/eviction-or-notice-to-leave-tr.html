@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="i-lk-24-saat-kontrol-listesi">İlk 24 saat: kontrol listesi</h2>
 <ul><li>☐ <strong>Paniğe kapılmayın ve henüz evden çıkmayın.</strong> Erken ayrılmak, daha sonra yardım almanızı zorlaştırabilir.</li><li>☐ <strong>İhtarı dikkatle okuyun.</strong> Şunları bulun: size verildiği tarih, evden çıkmanız gereken tarih ve gerekçe.</li><li>☐ <strong>Son tarihi yazın</strong> ve göreceğiniz bir yere koyun.</li><li>☐ İhtarın, zarfın ve diğer tüm mektupların <strong>fotoğrafını çekin</strong>.</li><li>☐ <strong>Kimin gönderdiğini kontrol edin.</strong> Ev sahibinizden mi, bir emlakçıdan mı, yoksa mahkemeden mi? Mahkeme evrakı daha acildir.</li><li>☐ <strong>Ücretsiz konut danışmanlığına veya adli yardıma başvurun.</strong> Bunu gelecek hafta değil, bugün yapın.</li><li>☐ <strong>Yapabiliyorsanız kirayı ödemeye devam edin.</strong> Ödemeleri kaçırmak, ev sahibinize sizi çıkarmak için yeni bir gerekçe verebilir.</li></ul>
 <h2 id="elinizdeki-evrak-n-ne-oldu-unu-anlay-n">Elinizdeki evrakın ne olduğunu anlayın</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Evrak</th><th scope="col">Genellikle ne anlama gelir</th><th scope="col">Ne kadar acil</th></tr></thead><tbody><tr><td>Ev sahibinin mektubu veya ihtarı</td><td>Ev sahibi çıkmanızı istiyor. Bu ilk adımdır.</td><td>Bu hafta danışmanlık alın</td></tr><tr><td>Mahkeme evrakı veya celpname</td><td>Ev sahibi mahkemeden bir karar istemiştir</td><td>Bugün danışmanlık alın. Tarihi kaçırmayın</td></tr><tr><td>Mahkeme kararı veya hüküm</td><td>Bir hâkim karar vermiştir</td><td>Bugün danışmanlık alın. Yine de ek süre isteyebilirsiniz</td></tr><tr><td>İcra memuru veya şerif bildirimi</td><td>Görevliler belirli bir tarihte gelecek</td><td>Acil. Danışmanlık hattını ve belediyenizi şimdi arayın</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Elinizdeki evrakın ne olduğunu anlayın"><table><thead><tr><th scope="col">Evrak</th><th scope="col">Genellikle ne anlama gelir</th><th scope="col">Ne kadar acil</th></tr></thead><tbody><tr><td>Ev sahibinin mektubu veya ihtarı</td><td>Ev sahibi çıkmanızı istiyor. Bu ilk adımdır.</td><td>Bu hafta danışmanlık alın</td></tr><tr><td>Mahkeme evrakı veya celpname</td><td>Ev sahibi mahkemeden bir karar istemiştir</td><td>Bugün danışmanlık alın. Tarihi kaçırmayın</td></tr><tr><td>Mahkeme kararı veya hüküm</td><td>Bir hâkim karar vermiştir</td><td>Bugün danışmanlık alın. Yine de ek süre isteyebilirsiniz</td></tr><tr><td>İcra memuru veya şerif bildirimi</td><td>Görevliler belirli bir tarihte gelecek</td><td>Acil. Danışmanlık hattını ve belediyenizi şimdi arayın</td></tr></tbody></table></div>
 <p>Pek çok ülkede sizi evden ancak bir mahkeme çıkarabilir. Sizi mahkeme kararı olmadan çıkaran bir ev sahibi yasayı çiğniyor olabilir.</p>
 <h2 id="bir-dan-mana-sorulacak-sorular">Bir danışmana sorulacak sorular</h2>
 <ul><li>Bu ihtar geçerli mi? Doğru şekilde ve yeterli süre tanınarak mı verildi?</li><li>Ev sahibimin bir gerekçeye ihtiyacı var mı? Gerekçe doğru mu?</li><li>Bunu durdurabilir veya erteleyebilir miyim? Örneğin birikmiş borcu ödeyerek veya bir ödeme planıyla?</li><li>Ev sahibim haksız mı? Örneğin onarımlar veya depozito konusunda?</li><li>Çıkmak zorundaysam, belediye kalacak bir yer bulmama yardım eder mi?</li></ul>

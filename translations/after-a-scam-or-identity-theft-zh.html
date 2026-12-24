@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -124,7 +128,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">第一天</h2>
 <h3 id="5">5. 报案</h3>
 <p>报案有助于警方把案件联系起来。您可能需要一个报案参考编号提供给银行。</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">地区</th><th scope="col">在哪里报案</th></tr></thead><tbody><tr><td>美国，诈骗</td><td>ReportFraud.ftc.gov</td></tr><tr><td>美国，身份盗窃</td><td>IdentityTheft.gov，或拨打 1-877-438-4338。您会得到一份个人恢复计划。</td></tr><tr><td>美国，网络犯罪</td><td>FBI 的 IC3</td></tr><tr><td>英格兰、威尔士、北爱尔兰</td><td><strong>Report Fraud</strong>（已取代 Action Fraud），或拨打 0300 123 2040</td></tr><tr><td>苏格兰</td><td>Police Scotland（苏格兰警察），拨打 101</td></tr><tr><td>加拿大</td><td>Canadian Anti-Fraud Centre（加拿大反欺诈中心）</td></tr><tr><td>澳大利亚和新西兰</td><td>IDCARE 提供免费的身份盗窃支持</td></tr><tr><td>欧盟</td><td>向您所在国家的警方报案。Europol（欧洲刑警组织）列出了各国的网上报案网站。</td></tr><tr><td>跨境网购</td><td>econsumer.gov</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="5. 报案"><table><thead><tr><th scope="col">地区</th><th scope="col">在哪里报案</th></tr></thead><tbody><tr><td>美国，诈骗</td><td>ReportFraud.ftc.gov</td></tr><tr><td>美国，身份盗窃</td><td>IdentityTheft.gov，或拨打 1-877-438-4338。您会得到一份个人恢复计划。</td></tr><tr><td>美国，网络犯罪</td><td>FBI 的 IC3</td></tr><tr><td>英格兰、威尔士、北爱尔兰</td><td><strong>Report Fraud</strong>（已取代 Action Fraud），或拨打 0300 123 2040</td></tr><tr><td>苏格兰</td><td>Police Scotland（苏格兰警察），拨打 101</td></tr><tr><td>加拿大</td><td>Canadian Anti-Fraud Centre（加拿大反欺诈中心）</td></tr><tr><td>澳大利亚和新西兰</td><td>IDCARE 提供免费的身份盗窃支持</td></tr><tr><td>欧盟</td><td>向您所在国家的警方报案。Europol（欧洲刑警组织）列出了各国的网上报案网站。</td></tr><tr><td>跨境网购</td><td>econsumer.gov</td></tr></tbody></table></div>
 <p><strong>英国补充：</strong> 将诈骗短信转发到 <strong>7726</strong>（免费）。将诈骗电子邮件转发到 <strong>report@phishing.gov.uk</strong>。</p>
 <p>注意：本指南中提到的美国、英国、加拿大、澳大利亚、新西兰、欧盟等的机构只是示例。请查找您所在国家或地区的官方对应渠道（警方反诈报案渠道、银行官方客服、征信机构）。</p>
 <h3 id="6">6. 保护您的身份</h3>
