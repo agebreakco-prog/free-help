@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -124,7 +128,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">पहला दिन</h2>
 <h3 id="5">5. शिकायत करें</h3>
 <p>शिकायतों से पुलिस को मामलों को आपस में जोड़ने में मदद मिलती है। आपके बैंक को रेफ़रेंस नंबर की ज़रूरत पड़ सकती है।</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">कहाँ</th><th scope="col">शिकायत कहाँ करें</th></tr></thead><tbody><tr><td>अमेरिका, धोखाधड़ी</td><td>ReportFraud.ftc.gov</td></tr><tr><td>अमेरिका, पहचान की चोरी</td><td>IdentityTheft.gov, या 1-877-438-4338 पर फ़ोन करें। आपको एक निजी रिकवरी योजना मिलती है।</td></tr><tr><td>अमेरिका, इंटरनेट अपराध</td><td>FBI का IC3</td></tr><tr><td>इंग्लैंड, वेल्स, उत्तरी आयरलैंड</td><td><strong>Report Fraud</strong> (इसने Action Fraud की जगह ली है), या 0300 123 2040 पर फ़ोन करें</td></tr><tr><td>स्कॉटलैंड</td><td>Police Scotland, 101 पर</td></tr><tr><td>कनाडा</td><td>Canadian Anti-Fraud Centre (कनाडाई एंटी-फ़्रॉड सेंटर)</td></tr><tr><td>ऑस्ट्रेलिया और न्यूज़ीलैंड</td><td>IDCARE पहचान की चोरी में मुफ़्त सहायता देता है</td></tr><tr><td>EU</td><td>अपनी राष्ट्रीय पुलिस को शिकायत करें। Europol हर देश की ऑनलाइन शिकायत साइट की सूची देता है।</td></tr><tr><td>सीमा पार ऑनलाइन ख़रीदारी</td><td>econsumer.gov</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="5. शिकायत करें"><table><thead><tr><th scope="col">कहाँ</th><th scope="col">शिकायत कहाँ करें</th></tr></thead><tbody><tr><td>अमेरिका, धोखाधड़ी</td><td>ReportFraud.ftc.gov</td></tr><tr><td>अमेरिका, पहचान की चोरी</td><td>IdentityTheft.gov, या 1-877-438-4338 पर फ़ोन करें। आपको एक निजी रिकवरी योजना मिलती है।</td></tr><tr><td>अमेरिका, इंटरनेट अपराध</td><td>FBI का IC3</td></tr><tr><td>इंग्लैंड, वेल्स, उत्तरी आयरलैंड</td><td><strong>Report Fraud</strong> (इसने Action Fraud की जगह ली है), या 0300 123 2040 पर फ़ोन करें</td></tr><tr><td>स्कॉटलैंड</td><td>Police Scotland, 101 पर</td></tr><tr><td>कनाडा</td><td>Canadian Anti-Fraud Centre (कनाडाई एंटी-फ़्रॉड सेंटर)</td></tr><tr><td>ऑस्ट्रेलिया और न्यूज़ीलैंड</td><td>IDCARE पहचान की चोरी में मुफ़्त सहायता देता है</td></tr><tr><td>EU</td><td>अपनी राष्ट्रीय पुलिस को शिकायत करें। Europol हर देश की ऑनलाइन शिकायत साइट की सूची देता है।</td></tr><tr><td>सीमा पार ऑनलाइन ख़रीदारी</td><td>econsumer.gov</td></tr></tbody></table></div>
 <p><strong>ब्रिटेन के लिए अतिरिक्त:</strong> धोखाधड़ी वाले SMS <strong>7726</strong> पर फ़ॉरवर्ड करें (मुफ़्त)। धोखाधड़ी वाले ईमेल <strong>report@phishing.gov.uk</strong> पर फ़ॉरवर्ड करें।</p>
 <p>नोट: इस गाइड में अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया, न्यूज़ीलैंड और EU की सेवाएँ उदाहरण हैं। अपने देश में इनकी आधिकारिक समकक्ष सेवा खोजें (पुलिस, साइबर अपराध शिकायत पोर्टल, उपभोक्ता संरक्षण संस्था, क्रेडिट ब्यूरो)।</p>
 <h3 id="6">6. अपनी पहचान सुरक्षित करें</h3>

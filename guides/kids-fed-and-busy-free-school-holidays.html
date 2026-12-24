@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -135,7 +139,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5-share-the-load-with-other-parents">5. Share the load with other parents</h2>
 <ul><li>☐ Take turns minding each other's children for a morning.</li><li>☐ Organise a group trip to a park and share snacks.</li><li>☐ Swap toys, books and games instead of buying new ones.</li><li>☐ Join a local parents' group online to hear about free events.</li></ul>
 <h2 id="6-a-simple-holiday-week-plan">6. A simple holiday week plan</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Day</th><th scope="col">Morning</th><th scope="col">Afternoon</th></tr></thead><tbody><tr><td>Mon</td><td>Library visit</td><td>Home den building</td></tr><tr><td>Tue</td><td>Holiday club or free meal scheme</td><td>Park picnic</td></tr><tr><td>Wed</td><td>Baking together</td><td>Scratch or drawing</td></tr><tr><td>Thu</td><td>Nature walk with spot list</td><td>Family quiz</td></tr><tr><td>Fri</td><td>Free museum</td><td>Movie at home</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. A simple holiday week plan"><table><thead><tr><th scope="col">Day</th><th scope="col">Morning</th><th scope="col">Afternoon</th></tr></thead><tbody><tr><td>Mon</td><td>Library visit</td><td>Home den building</td></tr><tr><td>Tue</td><td>Holiday club or free meal scheme</td><td>Park picnic</td></tr><tr><td>Wed</td><td>Baking together</td><td>Scratch or drawing</td></tr><tr><td>Thu</td><td>Nature walk with spot list</td><td>Family quiz</td></tr><tr><td>Fri</td><td>Free museum</td><td>Movie at home</td></tr></tbody></table></div>
 <p>Change it to suit your children's ages and your local options.</p>
 <h2 id="7-look-after-yourself-too">7. Look after yourself too</h2>
 <p>Holidays can be stressful, especially on a tight budget. It is fine if every day is not exciting. Children often remember the simple things most.</p>
