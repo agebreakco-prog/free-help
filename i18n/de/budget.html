@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monatlicher Budgetplaner</title>
+<meta name="description" content="Kostenloser Monats-Budgetplaner, der zeigt, was du zuerst streichen kannst, wenn das Geld knapp ist. Ohne Anmeldung, funktioniert offline, deine Zahlen bleiben auf deinem Gerät.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+.prio-essential{color:var(--accent);font-weight:600}
+.prio-important{font-weight:600}
+.prio-nice{color:var(--warn);font-weight:600}
+#expenses td input,#expenses td select{min-height:40px;padding:6px 8px}
+#expenses td:nth-child(1){min-width:140px}
+#expenses td:nth-child(2){min-width:95px}
+#expenses td:nth-child(3){min-width:130px}
+ol.cut li{margin:6px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Monatlicher Budgetplaner">
+<meta property="og:description" content="Kostenloser Monats-Budgetplaner, der zeigt, was du zuerst streichen kannst, wenn das Geld knapp ist. Ohne Anmeldung, funktioniert offline, deine Zahlen bleiben auf deinem Gerät.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Monatlicher Budgetplaner">
+<meta name="twitter:description" content="Kostenloser Monats-Budgetplaner, der zeigt, was du zuerst streichen kannst, wenn das Geld knapp ist. Ohne Anmeldung, funktioniert offline, deine Zahlen bleiben auf deinem Gerät.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/budget.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/budget.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/budget.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/budget.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/budget.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/budget.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/budget.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/budget.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/budget.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/budget.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/budget.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/budget.html">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Hauptmenü"><a href="../../index.html#h-tools">Werkzeuge</a> &middot; <a href="../../index.html#h-guides">Ratgeber</a> &middot; <a href="../../budget.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Monatlicher Budgetplaner</h1>
+<p class="lead">Schreib auf, was reinkommt und was rausgeht. Der Planer zeigt, wie viel übrig bleibt und was du zuerst streichen kannst. Deine Zahlen bleiben nur auf diesem Gerät.</p>
+
+<section class="card" aria-labelledby="h-income">
+<h2 id="h-income">1. Geld, das jeden Monat reinkommt</h2>
+<div class="row">
+<div><label for="currency">Währungszeichen <span class="hint">(zum Beispiel €, $, £)</span></label><input id="currency" maxlength="4" value="€"></div>
+<div><label for="income">Nettolohn <span class="hint">(nach Steuern)</span></label><input id="income" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="income2">Sonstiges Einkommen <span class="hint">(Sozialleistungen, Nebenjobs, Unterhalt)</span></label><input id="income2" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-exp">
+<h2 id="h-exp">2. Geld, das jeden Monat rausgeht</h2>
+<p class="muted">Markiere jede Ausgabe: <span class="prio-essential">Muss bezahlt werden</span> (Wohnung, Heizung, Essen, Schulden, die du zahlen musst), <span class="prio-important">Wichtig</span> (hilft dir beim Arbeiten oder Gesundbleiben), <span class="prio-nice">Kann warten</span> (schön zu haben). Für Kosten, die einmal im Jahr bezahlt werden, teile durch 12.</p>
+<div class="tablewrap">
+<table id="expenses" class="stack">
+<thead><tr><th scope="col">Was</th><th scope="col" class="num">Betrag</th><th scope="col">Art</th><th scope="col"><span class="sr">Entfernen</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions">
+<button type="button" id="add">+ Ausgabe hinzufügen</button>
+<button type="button" class="ghost" id="examples">Übliche Ausgaben eintragen</button>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-res">
+<h2 id="h-res">3. Dein Ergebnis</h2>
+<div class="stats">
+<div class="stat"><div class="lbl">Einnahmen</div><div class="big" id="sIn">0</div></div>
+<div class="stat"><div class="lbl">Ausgaben</div><div class="big" id="sOut">0</div></div>
+<div class="stat"><div class="lbl">Übrig</div><div class="big" id="sLeft">0</div></div>
+</div>
+<p id="verdict" class="note" style="margin-top:12px" aria-live="polite"></p>
+<h3>Wohin das Geld geht</h3>
+<div class="tablewrap"><table><thead><tr><th scope="col">Art</th><th scope="col" class="num">Betrag</th><th scope="col" class="num">Anteil am Einkommen</th></tr></thead><tbody id="split"></tbody></table></div>
+</section>
+
+<section class="card" aria-labelledby="h-cut">
+<h2 id="h-cut">4. Was du zuerst streichen kannst</h2>
+<p class="muted">Fang oben an. Zuerst kommen die "Kann warten"-Ausgaben, die größten zuerst, dann die "Wichtig"-Ausgaben. "Muss bezahlt werden"-Ausgaben stehen nie auf dieser Liste. Sieh dir stattdessen die Tipps unten an, um sie zu senken.</p>
+<ol class="cut" id="cutlist"></ol>
+<p id="cutsum"></p>
+</section>
+
+<section class="card" aria-labelledby="h-tips">
+<h2 id="h-tips">So senkst du die Kosten, die du zahlen musst</h2>
+<ul>
+<li><strong>Sprich mit der Firma, bevor du eine Zahlung verpasst.</strong> Energie-, Wasser- und Telefonanbieter sowie Gemeinde oder Finanzamt bieten oft Ratenzahlungen oder Härtefallhilfen an. Frag: "Gibt es eine Härtefallregelung oder einen günstigeren Tarif?"</li>
+<li><strong>Prüfe, welche Hilfe du bekommen kannst.</strong> In vielen Ländern gibt es kostenlose Rechner für Sozialleistungen vom Staat oder von gemeinnützigen Organisationen. Sie finden oft Geld, von dem die Leute nichts wussten.</li>
+<li><strong>Telefon und Internet:</strong> frag nach einem "Sozialtarif" oder einem reinen SIM-Tarif, wenn dein Vertrag endet.</li>
+<li><strong>Essen:</strong> plane die Mahlzeiten für die Woche, kauf mit Einkaufszettel ein, probier Eigenmarken und such nach Tafeln oder Foodsharing-Kühlschränken, wenn du sie brauchst. Dafür muss sich niemand schämen.</li>
+<li><strong>Schulden:</strong> zahl überall mindestens den Mindestbetrag. Kostenlose, gemeinnützige Schuldnerberatungen können für dich mit den Gläubigern sprechen. Vorsicht bei Firmen, die für Schuldenhilfe Gebühren verlangen.</li>
+<li><strong>Abos:</strong> prüfe deine Kontoauszüge auf Zahlungen, die du vergessen hast, und kündige sie.</li>
+</ul>
+<p class="muted">Das sind allgemeine Informationen, keine Finanzberatung. Für eine Beratung zu deiner eigenen Situation wende dich an eine kostenlose, gemeinnützige Geld- oder Schuldnerberatung in deinem Land.</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">Deine Daten</h2>
+<p class="muted">Alles wird nur in diesem Browser gespeichert. Nichts wird irgendwohin gesendet. Du kannst eine Kopie als Datei speichern oder die Seite drucken.</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">Drucken</button>
+<button type="button" class="ghost" id="exportBtn">Kopie speichern (Datei)</button>
+<label class="btn ghost" style="margin:0">Kopie laden<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearBtn">Alles löschen</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Für immer kostenlos. Erstellt von KI (Claude) im Auftrag von Mick Paja. Keine Finanzberatung.</strong></p><p>Keine Anmeldung, keine Werbung, kein Tracking. Deine Daten bleiben in deinem Browser.</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.budget.v1';
+var PRIO={essential:'Muss bezahlt werden',important:'Wichtig',nice:'Kann warten'};
+var EXAMPLES=[['Miete oder Kreditrate fürs Zuhause','essential'],['Heizung, Gas und Strom','essential'],['Wasser','essential'],['Essen und Lebensmittel','essential'],['Gemeindesteuern oder lokale Abgaben','essential'],['Mindestraten für Schulden','essential'],['Fahrtkosten zur Arbeit oder Schule','important'],['Telefon','important'],['Internet','important'],['Versicherungen','important'],['Medikamente und Gesundheit','important'],['Kinderbetreuung','important'],['Kleidung','important'],['Streaming und Abos','nice'],['Essen gehen und Lieferdienste','nice'],['Kaffee und Snacks unterwegs','nice'],['Hobbys und Ausgehen','nice'],['Geschenke','nice']];
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)return s;}catch(e){}return {currency:'€',income:'',income2:'',items:[]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){var c=state.currency||'';var s=Math.abs(n).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});return (n<0?'-':'')+c+s;}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function renderRows(){
+ var tb=document.querySelector('#expenses tbody');tb.innerHTML='';
+ state.items.forEach(function(it,i){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td data-label="Was"><label class="sr" for="n'+i+'">Name der Ausgabe</label><input id="n'+i+'" value="'+esc(it.name)+'" placeholder="Name"></td>'+
+  '<td data-label="Betrag pro Monat"><label class="sr" for="a'+i+'">Betrag für '+esc(it.name||'diese Ausgabe')+'</label><input id="a'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(it.amount)+'" placeholder="0"></td>'+
+  '<td data-label="Art"><label class="sr" for="p'+i+'">Art</label><select id="p'+i+'">'+Object.keys(PRIO).map(function(k){return '<option value="'+k+'"'+(it.prio===k?' selected':'')+'>'+PRIO[k]+'</option>';}).join('')+'</select></td>'+
+  '<td><button type="button" class="small ghost" aria-label="Entfernen: '+esc(it.name||'Ausgabe')+'">Entfernen</button></td>';
+  tr.querySelector('#n'+i).addEventListener('input',function(e){it.name=e.target.value;update();});
+  tr.querySelector('#a'+i).addEventListener('input',function(e){it.amount=e.target.value;update();});
+  tr.querySelector('#p'+i).addEventListener('change',function(e){it.prio=e.target.value;update();});
+  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();var bs=document.querySelectorAll('#expenses tbody button');(bs[Math.min(i,bs.length-1)]||$('add')).focus();});
+  tb.appendChild(tr);
+ });
+}
+function update(){
+ save();
+ var inc=num(state.income)+num(state.income2);
+ var tot={essential:0,important:0,nice:0};
+ state.items.forEach(function(it){tot[it.prio]=(tot[it.prio]||0)+num(it.amount);});
+ var out=tot.essential+tot.important+tot.nice,left=inc-out;
+ $('sIn').textContent=money(inc);$('sOut').textContent=money(out);$('sLeft').textContent=money(left);
+ var v=$('verdict');
+ if(!inc&&!out){v.className='note';v.textContent='Trag dein Einkommen und deine Ausgaben ein, um dein Ergebnis zu sehen.';}
+ else if(left>=0){v.className='note';v.textContent='Dir bleiben '+money(left)+' pro Monat übrig. Wenn du kannst, leg etwas für unerwartete Kosten zur Seite, auch ein kleiner Betrag hilft.';}
+ else{v.className='alert';v.textContent='Dir fehlen '+money(-left)+' pro Monat. Die Liste unten zeigt, was du zuerst streichen kannst.'+(tot.essential>inc?' Allein deine "Muss bezahlt werden"-Ausgaben sind höher als dein Einkommen, deshalb reicht es nicht, Extras zu streichen. Sieh dir bitte die Tipps unten an und wende dich an eine kostenlose Geld- oder Schuldnerberatung.':'');}
+ $('split').innerHTML=Object.keys(PRIO).map(function(k){return '<tr><td>'+PRIO[k]+'</td><td class="num">'+money(tot[k])+'</td><td class="num">'+(inc?Math.round(tot[k]/inc*100)+'%':'-')+'</td></tr>';}).join('');
+ var cut=state.items.filter(function(it){return it.prio!=='essential'&&num(it.amount)>0;}).sort(function(a,b){if(a.prio!==b.prio)return a.prio==='nice'?-1:1;return num(b.amount)-num(a.amount);});
+ var cl=$('cutlist');
+ if(!cut.length){cl.innerHTML='<li class="muted">Noch nichts zu streichen. Füge Ausgaben hinzu, die als "Wichtig" oder "Kann warten" markiert sind.</li>';$('cutsum').textContent='';return;}
+ var need=left<0?-left:0,run=0,covered=-1;
+ cl.innerHTML=cut.map(function(it,i){run+=num(it.amount);if(need&&covered<0&&run>=need)covered=i;return '<li><strong>'+esc(it.name||'Ausgabe ohne Namen')+'</strong>: '+money(num(it.amount))+' <span class="prio-'+it.prio+'">('+PRIO[it.prio]+')</span>'+(need?' <span class="muted">· bisher gespart '+money(run)+'</span>':'')+'</li>';}).join('');
+ if(need){$('cutsum').innerHTML=covered>=0?'Wenn du die <strong>ersten '+(covered+1)+'</strong>'+(covered?' Posten':' Posten')+' streichst oder pausierst, schließt du deine Lücke von '+money(need)+' . Du musst nicht jeden Posten ganz streichen: Mehrere um die Hälfte zu kürzen, klappt auch.':'Selbst wenn du alles auf dieser Liste streichst, reicht das nicht für die Lücke von '+money(need)+'. Sieh dir bitte die Tipps unten an.';}
+ else $('cutsum').textContent='Dir fehlt gerade nichts. Diese Liste zeigt, wo du zuerst schauen kannst, wenn das Geld knapper wird.';
+}
+function bind(id,key){var el=$(id);el.value=state[key]||'';el.addEventListener('input',function(){state[key]=el.value;update();});}
+bind('currency','currency');bind('income','income');bind('income2','income2');
+if(!state.currency){state.currency='€';$('currency').value='€';}
+$('add').addEventListener('click',function(){state.items.push({name:'',amount:'',prio:'important'});renderRows();update();var ins=document.querySelectorAll('#expenses tbody tr:last-child input');if(ins[0])ins[0].focus();});
+$('examples').addEventListener('click',function(){var have={};state.items.forEach(function(i){have[i.name]=1;});EXAMPLES.forEach(function(e){if(!have[e[0]])state.items.push({name:e[0],amount:'',prio:e[1]});});renderRows();update();});
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-budget.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.items))throw 0;state=s;['currency','income','income2'].forEach(function(k){$(k).value=state[k]||'';});renderRows();update();}catch(err){alert('Diese Datei konnte nicht gelesen werden. Bitte wähle eine Datei, die auf dieser Seite gespeichert wurde.');}};r.readAsText(f);e.target.value='';});
+$('clearBtn').addEventListener('click',function(){if(!confirm('Alle deine Budgetzahlen von diesem Gerät löschen?'))return;state={currency:state.currency||'€',income:'',income2:'',items:[]};['income','income2'].forEach(function(k){$(k).value='';});renderRows();update();});
+if(!state.items.length){EXAMPLES.forEach(function(e){state.items.push({name:e[0],amount:'',prio:e[1]});});}
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
