@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy Read: Learn to Use a Computer and Smartphone for Free</title>
+<meta name="description" content="!An information sign(../easy-read-icons/info.svg)">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Easy Read: Learn to Use a Computer and Smartphone for Free">
+<meta property="og:description" content="!An information sign(../easy-read-icons/info.svg)">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Easy Read: Learn to Use a Computer and Smartphone for Free">
+<meta name="twitter:description" content="!An information sign(../easy-read-icons/info.svg)">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="easy-read-learn-to-use-a-computer-and-smartphone-for-free">Easy Read: Learn to Use a Computer and Smartphone for Free</h1>
+<p><a href="../guides/learn-computer-and-smartphone-free.html">Full version of this guide</a></p>
+<h2 id="what-this-guide-is-for">What this guide is for</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="An information sign" width="48" height="48"></p>
+<p>It is never too late to learn.</p>
+<p>You do not need to be "good with technology".</p>
+<p>You only need <strong>patience</strong> and a few free lessons.</p>
+<p>This guide is for:</p>
+<ul><li>people who are just starting</li><li>older people</li><li>anyone who helps them</li></ul>
+<h2 id="what-you-will-be-able-to-do">What you will be able to do</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="A checklist" width="48" height="48"></p>
+<p>Practise a little at a time, for a few weeks.</p>
+<p>After that, most people can:</p>
+<ul><li>Send emails and messages.</li><li>Make <strong>video calls</strong>.</li><li>Search the internet and read news.</li><li>Fill in online forms.</li><li>For example: for <strong>benefits</strong>, appointments and job applications.</li><li>Use <strong>online banking</strong> and shopping safely.</li><li>Spot <strong>scams</strong>.</li><li>Keep <strong>accounts</strong> safe.</li></ul>
+<h2 id="step-1-start-with-free-online-lessons">Step 1: Start with free online lessons</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="A computer" width="48" height="48"></p>
+<p>These websites are free.</p>
+<p>They are made for people who are just starting.</p>
+<ul><li><strong>LearnFree</strong></li><li>Its old name was GCFGlobal or GCF LearnFree.</li><li>Free lessons with pictures and videos.</li><li>You learn at your own speed.</li><li>Good places to start:</li><li>Computers 101.</li><li>The parts of a computer.</li><li>Using a <strong>mouse</strong>.</li><li>Computer Basics.</li><li>Android Basics. This is for <strong>Android</strong> phones.</li><li>Internet Safety.</li><li>There is also Windows Basics, a typing lesson, Word and Excel.</li><li><strong>DigitalLearn.org</strong></li><li>Free courses.</li><li>You learn at your own speed.</li><li>They build your skills and <strong>confidence</strong> online.</li><li><strong>Learn My Way (UK)</strong></li><li>Free online learning for people who are just starting.</li><li>It includes how to use the internet.</li><li><strong>Digital Unite</strong></li><li>Free guides about technology.</li><li>Short free courses, such as "Stay Safe Online".</li><li><strong>Applied Digital Skills (Google)</strong></li><li>Free video lessons on useful computer skills.</li><li>For example: documents and looking for a job.</li></ul>
+<p><strong>Tip:</strong></p>
+<p>Do 1 short lesson a day.</p>
+<p>Do it for 15 to 20 minutes.</p>
+<p>Practise what you learned straight away.</p>
+<h2 id="step-2-get-free-help-from-a-real-person">Step 2: Get free help from a real person</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="Two friends" width="48" height="48"></p>
+<p>Many people learn faster with someone beside them.</p>
+<ul><li><strong>Public libraries:</strong></li><li>Many run free computer classes.</li><li>Or they run free help sessions.</li><li>There is 1 helper for 1 learner.</li><li>Ask at the desk.</li><li><strong>UK, older people:</strong></li><li><strong>Age UK</strong> has free online guides.</li><li>The guides are about email, WhatsApp, video calls and online banking.</li><li>Many local Age UKs give help with computers.</li><li>Age UK Advice Line: <strong>0800 678 1602</strong>.</li><li>It is free.</li><li>It is open 8am to 7pm every day.</li><li><strong>UK, everyone:</strong></li><li><strong>Good Things Foundation</strong> has a map called "Find support near you".</li><li>It shows local <strong>community hubs</strong>.</li><li>They help with computer skills.</li><li><strong>US, aged 60 or over:</strong></li><li><strong>Senior Planet from AARP</strong> has free live technology classes.</li><li>They are online, by video or by phone.</li><li>Some are in person.</li><li>Hotline: <strong>888-713-3495</strong>.</li><li><strong>US, everyone:</strong></li><li><strong>EveryoneOn</strong> helps you find computer skills classes.</li><li>You search by <strong>ZIP code</strong>.</li><li><strong>Anywhere:</strong></li><li>Ask at community centres.</li><li>Ask at <strong>adult education</strong> colleges.</li><li>Ask at <strong>places of worship</strong>.</li><li>Ask at job centres.</li><li>Search "[your town] free computer class".</li><li><strong>Family and friends:</strong></li><li>Ask a younger relative to sit with you.</li><li>Do this for 1 hour a week.</li><li>Ask them to let you press the buttons yourself.</li></ul>
+<h2 id="step-3-practise-the-basics-in-this-order">Step 3: Practise the basics in this order</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="A checklist" width="48" height="48"></p>
+<p>Go slowly.</p>
+<p>Tick each one when you can do it alone.</p>
+<p><strong>Computer</strong></p>
+<ul><li>☐ Turn it on and off safely.</li><li>☐ Use the mouse or <strong>touchpad</strong>.</li><li>Click, double-click and <strong>scroll</strong>.</li><li>☐ Type a short sentence and fix a mistake.</li><li>☐ Open a <strong>web browser</strong> and search for something.</li><li>☐ Make a free email account and send an email.</li><li>☐ <strong>Attach</strong> a photo or document to an email.</li><li>☐ Save a file and find it again.</li></ul>
+<p><strong>Smartphone</strong></p>
+<ul><li>☐ Unlock the phone.</li><li>☐ Make the text bigger.</li><li>Look in Settings, Display or Accessibility.</li><li>☐ Make and answer calls.</li><li>☐ Add a contact.</li><li>☐ Send a text message and a photo.</li><li>☐ Connect to <strong>Wi-Fi</strong>.</li><li>☐ Put a free <strong>app</strong> on the phone.</li><li>Get it from the official app store.</li><li>☐ Make a video call.</li><li>☐ <strong>Update</strong> the phone when it asks.</li></ul>
+<h2 id="step-4-make-technology-easier-to-use">Step 4: Make technology easier to use</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="A mobile phone" width="48" height="48"></p>
+<ul><li>Make text and <strong>icons</strong> bigger in Settings.</li><li>Is typing hard?</li><li>Then turn on <strong>voice typing</strong>.</li><li>This is the <strong>microphone</strong> on the keyboard.</li><li>Are your fingers not exact on a <strong>touchscreen</strong>?</li><li>Then use a <strong>stylus</strong>.</li><li>Is your eyesight poor?</li><li>Then turn on <strong>screen reading</strong> or <strong>magnification</strong>.</li><li>Write down the steps on paper in your own words.</li></ul>
+<h2 id="step-5-stay-safe-from-day-1">Step 5: Stay safe from day 1</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="A shield" width="48" height="48"></p>
+<ul><li><strong>Never share passwords or codes sent by text.</strong></li><li>Not even with someone who says they are from your bank.</li><li>Banks do not ask for these.</li><li><strong>Do not trust urgent messages straight away.</strong></li><li>For example: "Your account is blocked".</li><li>Or "You won a prize".</li><li>Or "Pay now".</li><li>Close them.</li><li>Contact the company using a number you trust.</li><li><strong>Use different passwords</strong> for email and banking.</li><li>Does it help you?</li><li>Then write them in a notebook you keep at home.</li><li><strong>Turn on two-step verification</strong> for your email.</li><li><strong>Install updates.</strong></li><li>They fix safety problems.</li></ul>
+<p>See our guide on online safety for older relatives for more.</p>
+<h2 id="where-to-practise-if-you-have-no-computer">Where to practise if you have no computer</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="A place on a map" width="48" height="48"></p>
+<ul><li>Public libraries have free computers and Wi-Fi.</li><li>Community centres.</li><li>Adult education centres.</li><li>Some <strong>charities</strong> give free or <strong>refurbished</strong> devices.</li><li>See our guide on keeping phone and internet access.</li></ul>
+<h2 id="tips-for-helpers">Tips for helpers</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="A heart" width="48" height="48"></p>
+<ul><li>Let the learner hold the mouse or phone.</li><li>Explain 1 thing at a time.</li><li>Repeat without sighing.</li><li>Avoid <strong>jargon</strong>.</li><li>Say "the button with the arrow".</li><li>Do not say "the back icon".</li><li>Celebrate small wins.</li></ul>
+<h2 id="checklist">Checklist</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="A checklist" width="48" height="48"></p>
+<ul><li>☐ I picked 1 free course: LearnFree, DigitalLearn or Learn My Way.</li><li>☐ I found a local class or a helper.</li><li>☐ I set a time to practise for 15 minutes every day.</li><li>☐ I made the text bigger on my phone or computer.</li><li>☐ I made an email account.</li><li>☐ I learned the safety rules.</li></ul>
+<h2 id="hard-words">Hard words</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="A book" width="48" height="48"></p>
+<ul><li><strong>Patience:</strong> being calm when something takes time.</li><li><strong>Video call:</strong> a call where you can see each other.</li><li><strong>Benefits:</strong> money or help you can ask for.</li><li><strong>Online banking:</strong> using your bank on the internet.</li><li><strong>Scam:</strong> a trick to take your money or your details.</li><li><strong>Account:</strong> your own space on a website or app. You log in to it.</li><li><strong>Mouse:</strong> a small tool you move to point on the screen.</li><li><strong>Android:</strong> a type of phone system.</li><li><strong>Confidence:</strong> feeling sure you can do it.</li><li><strong>Community hub:</strong> a local place where people can get help.</li><li><strong>ZIP code:</strong> the US postcode.</li><li><strong>Adult education:</strong> classes for adults.</li><li><strong>Place of worship:</strong> a church, mosque, temple or other religious building.</li><li><strong>Touchpad:</strong> the flat part on a laptop that moves the pointer.</li><li><strong>Scroll:</strong> move up or down on the screen.</li><li><strong>Web browser:</strong> the program you use to look at websites.</li><li><strong>Attach:</strong> add a file to an email.</li><li><strong>Wi-Fi:</strong> internet without a cable.</li><li><strong>App:</strong> a program on a phone or tablet.</li><li><strong>Update:</strong> put in the newest version.</li><li><strong>Icon:</strong> a small picture on the screen.</li><li><strong>Voice typing:</strong> you speak and the phone types.</li><li><strong>Microphone:</strong> the part that picks up your voice.</li><li><strong>Touchscreen:</strong> a screen you touch to use.</li><li><strong>Stylus:</strong> a pen for a touchscreen.</li><li><strong>Screen reading:</strong> the device reads the screen out loud.</li><li><strong>Magnification:</strong> making things on the screen bigger.</li><li><strong>Two-step verification:</strong> an extra check when you log in.</li><li><strong>Charity:</strong> a group that helps people.</li><li><strong>Refurbished:</strong> used, then fixed up.</li><li><strong>Jargon:</strong> hard words that only experts use.</li></ul>
+<h2 id="links">Links</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="A computer" width="48" height="48"></p>
+<ul><li>LearnFree (formerly GCFGlobal): <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li>LearnFree, Computers 101: <a href="https://www.learnfree.org/explore/computers-101" rel="noopener noreferrer">https://www.learnfree.org/explore/computers-101</a></li><li>LearnFree, Computer Basics: <a href="https://www.learnfree.org/series/computer-basics" rel="noopener noreferrer">https://www.learnfree.org/series/computer-basics</a></li><li>LearnFree, Android Basics: <a href="https://www.learnfree.org/series/android-basics" rel="noopener noreferrer">https://www.learnfree.org/series/android-basics</a></li><li>LearnFree, Internet Safety: <a href="https://www.learnfree.org/series/internet-safety" rel="noopener noreferrer">https://www.learnfree.org/series/internet-safety</a></li><li>DigitalLearn.org: <a href="https://www.digitallearn.org/" rel="noopener noreferrer">https://www.digitallearn.org/</a></li><li>Learn My Way (UK): <a href="https://www.learnmyway.com/" rel="noopener noreferrer">https://www.learnmyway.com/</a></li><li>Digital Unite, Free technology guides: <a href="https://www.digitalunite.com/technology-guides" rel="noopener noreferrer">https://www.digitalunite.com/technology-guides</a></li><li>Applied Digital Skills (Google): <a href="https://applieddigitalskills.withgoogle.com/" rel="noopener noreferrer">https://applieddigitalskills.withgoogle.com/</a></li><li>Age UK, Technology and internet: <a href="https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/</a></li><li>Good Things Foundation, Find support near you: <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>Senior Planet from AARP (US): <a href="https://seniorplanet.org/" rel="noopener noreferrer">https://seniorplanet.org/</a></li><li>EveryoneOn (US): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li></ul>
+<h2 id="where-this-comes-from">Where this comes from</h2>
+<p>This Easy Read guide uses only facts from the full guide.</p>
+<p>It follows the Easy Read rules of <strong>Inclusion Europe</strong>.</p>
+<p>Their rules are called "Information for all".</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Learning to Use a Computer and Smartphone for Free</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
