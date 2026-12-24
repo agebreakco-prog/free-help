@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leitura Fácil: Tirar a segunda via de documentos perdidos, e conseguir documentos sem endereço</title>
+<meta name="description" content="Procure o serviço oficial do seu país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Leitura Fácil: Tirar a segunda via de documentos perdidos, e conseguir documentos sem endereço">
+<meta property="og:description" content="Procure o serviço oficial do seu país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leitura Fácil: Tirar a segunda via de documentos perdidos, e conseguir documentos sem endereço">
+<meta name="twitter:description" content="Procure o serviço oficial do seu país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="leitura-f-cil-tirar-a-segunda-via-de-documentos-perdidos-e-c">Leitura Fácil: Tirar a segunda via de documentos perdidos, e conseguir documentos sem endereço</h1>
+<p><strong>Observação:</strong> os serviços dos EUA, Reino Unido, Canadá, Austrália e outros países neste guia são exemplos.</p>
+<p>Procure o serviço oficial do seu país.</p>
+<h2 id="seu-documento-foi-roubado-aja-r-pido">Seu documento foi roubado? Aja rápido</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="Uma placa de aviso" width="48" height="48"></p>
+<ul><li>☐ Seu <strong>passaporte</strong> ou sua <strong>carteira de identidade</strong> foi roubado?</li><li>Avise o órgão que emitiu o documento.</li><li>Isso impede que outras pessoas usem o documento.</li><li>☐ Avise a <strong>polícia</strong> sobre o roubo.</li><li>Faça isso se o seu país espera isso.</li><li>Peça um <strong>número de protocolo</strong>.</li><li>☐ Seus cartões do banco também foram levados?</li><li>Avise o seu banco.</li><li>☐ Cuidado com ligações ou mensagens de <strong>golpe</strong>.</li><li>Elas podem usar os seus dados.</li></ul>
+<p>Alguém usou o seu nome e os seus dados?</p>
+<p>Veja o nosso guia "Depois de um golpe ou roubo de identidade".</p>
+<h2 id="para-que-serve-este-guia">Para que serve este guia</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Uma placa de informação" width="48" height="48"></p>
+<p>Perder seus <strong>documentos</strong> pode parecer como perder tudo.</p>
+<p>Você pode precisar de documentos para:</p>
+<ul><li>um emprego</li><li>uma conta no banco</li><li><strong>benefícios</strong></li><li>moradia</li><li>um médico</li></ul>
+<p>A boa notícia: quase sempre existe um jeito de recuperar.</p>
+<p>Pode levar tempo.</p>
+<p>Por isso, comece cedo.</p>
+<p>As regras são diferentes em cada país.</p>
+<p>Muitas vezes, também são diferentes em cada estado ou região.</p>
+<p>Este guia dá passos gerais.</p>
+<p>Ele mostra lugares oficiais onde procurar.</p>
+<p>Ele não pode prometer nenhum resultado.</p>
+<h2 id="1-qual-documento-tirar-primeiro">1. Qual documento tirar primeiro</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="Um documento de papel" width="48" height="48"></p>
+<p>Alguns papéis ajudam você a conseguir outros papéis.</p>
+<p>Esta é uma ordem comum:</p>
+<ol><li><strong>Certidão de nascimento.</strong> Ou o <strong>registro civil</strong> do seu país. Muitas vezes é o documento "de partida".</li><li><strong>Carteira de identidade nacional, identidade estadual ou carteira de motorista.</strong></li><li><strong>Passaporte.</strong></li><li><strong>Números de previdência social, de imposto ou de cartão de saúde.</strong></li></ol>
+<p>Pergunte no órgão:</p>
+<p>"Quais documentos vocês aceitam para provar quem eu sou?"</p>
+<p>Anote a resposta.</p>
+<h2 id="2-junte-tudo-o-que-prova-quem-voc">2. Junte tudo o que prova quem você é</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="Uma pasta" width="48" height="48"></p>
+<p>Papéis antigos podem ajudar.</p>
+<p>Papéis <strong>vencidos</strong> também podem ajudar.</p>
+<p>Procure:</p>
+<ul><li>☐ Um passaporte ou carteira de identidade vencido.</li><li>☐ Uma cópia ou foto do seu documento antigo. Olhe no seu celular e no seu e-mail.</li><li>☐ Uma certidão de nascimento ou um registro de <strong>batismo</strong>.</li><li>☐ Cartas de um órgão do governo, escola, médico ou banco.</li><li>☐ Holerites, formulários de imposto ou cartas de benefícios.</li><li>☐ Uma carteirinha de estudante, um crachá de trabalho ou uma carteirinha do plano de saúde.</li><li>☐ Uma pessoa que conhece você. Ela pode assinar como <strong>testemunha</strong>, se isso for permitido.</li></ul>
+<h2 id="3-lugares-oficiais-para-come-ar">3. Lugares oficiais para começar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Um computador" width="48" height="48"></p>
+<h3 id="eua">EUA</h3>
+<ul><li>O <strong>USAGov</strong> explica como substituir documentos perdidos ou roubados.</li><li>Isso inclui identidade estadual e cartão do Social Security.</li><li>Inclui certidões de nascimento e passaportes.</li><li><a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li><strong>Cópias da certidão de nascimento:</strong></li><li>Elas vêm do <strong>escritório de registros vitais</strong>.</li><li>É o do estado onde você nasceu.</li><li><a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li><strong>Cartão do Social Security:</strong></li><li><a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li><strong>Passaporte perdido ou roubado:</strong></li><li><a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li><strong>Carteiras de motorista e identidades estaduais:</strong></li><li>Elas vêm da <strong>agência de veículos do seu estado</strong>.</li></ul>
+<h3 id="reino-unido">Reino Unido</h3>
+<ul><li><strong>Cancelar um passaporte perdido ou roubado:</strong></li><li><a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li><strong>Tirar a segunda via da carteira de motorista:</strong></li><li><a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li><strong>Pedir uma cópia de certidão de nascimento:</strong></li><li><a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<h3 id="uni-o-europeia">União Europeia</h3>
+<ul><li>O <strong>Your Europe</strong> (A sua Europa) explica os documentos de viagem para cidadãos da UE.</li><li><a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Você perdeu seu passaporte fora da UE?</li><li>O seu país tem uma <strong>embaixada</strong> lá?</li><li>Se não tiver, a embaixada de outro país da UE pode ajudar.</li><li><a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<h3 id="outros-pa-ses">Outros países</h3>
+<ul><li>Procure o site oficial do seu governo.</li><li>Pesquise "segunda via de documento" ou "registro civil".</li><li>Confira o endereço do site com cuidado.</li><li>Fique longe de sites pagos de "ajuda".</li><li>Eles cobram dinheiro extra.</li></ul>
+<h3 id="voc-est-no-exterior-ou-refugiado">Você está no exterior ou é refugiado?</h3>
+<ul><li>Entre em contato com a embaixada ou o <strong>consulado</strong> do seu país.</li><li>Você é <strong>refugiado</strong> ou <strong>solicitante de asilo</strong>?</li><li>O UNHCR Help (ACNUR) tem ajuda para cada país.</li><li><a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<h2 id="4-conseguir-documentos-sem-endere-o-fixo">4. Conseguir documentos sem endereço fixo</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="Uma casa" width="48" height="48"></p>
+<p>Muitos formulários de documentos pedem um endereço.</p>
+<p>Talvez você esteja <strong>em situação de rua</strong>.</p>
+<p>Talvez você esteja <strong>dormindo na casa de outras pessoas</strong> ou em um <strong>abrigo</strong>.</p>
+<p>Então isso é um problema real.</p>
+<p>Vale a pena perguntar sobre estas coisas:</p>
+<ul><li><strong>Use um endereço "aos cuidados de".</strong></li><li>Alguns lugares deixam você receber correspondência lá.</li><li>Por exemplo: abrigos, centros-dia, instituições de caridade ou centros de orientação.</li><li>Pergunte antes.</li><li><strong>Peça ajuda a um profissional de apoio.</strong></li><li>Assistentes sociais, agentes de moradia e equipes de instituições de caridade podem ajudar.</li><li>Muitas vezes eles conhecem as regras locais.</li><li>Eles podem escrever uma carta sobre quem você é.</li><li>Ou uma carta sobre onde você fica.</li><li><strong>Pergunte sobre isenção de taxas.</strong></li><li>Alguns lugares deixam o documento mais barato ou de graça.</li><li>Isso pode valer para pessoas em situação de rua.</li><li>Ou para pessoas de baixa renda.</li><li>Pergunte diretamente no órgão.</li><li><strong>Pergunte no órgão o que eles aceitam.</strong></li><li>Alguns aceitam uma carta de um abrigo ou serviço de apoio.</li><li>Eles aceitam isso no lugar de uma <strong>conta de consumo</strong>.</li><li><strong>Guarde cópias em lugar seguro.</strong></li><li>Quando tiver seus papéis, tire fotos deles.</li><li>Guarde as fotos em um e-mail seguro ou em uma conta na <strong>nuvem</strong>.</li></ul>
+<h3 id="orienta-o-gratuita">Orientação gratuita</h3>
+<ul><li><strong>Reino Unido:</strong> instituições para pessoas em situação de rua dão orientação gratuita.</li><li>Crisis: <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter, na Inglaterra: <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li><strong>EUA:</strong> ligue ou mande mensagem para o <strong>211</strong> para achar serviços locais.</li><li>Ou visite <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<h2 id="5-muitas-vezes-voc-pode-receber-alguma-ajuda-sem-documentos">5. Muitas vezes você pode receber alguma ajuda sem documentos</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="Uma porta aberta" width="48" height="48"></p>
+<p>Não espere ter documentos para pedir ajuda.</p>
+<p>Por exemplo:</p>
+<ul><li><strong>Inglaterra:</strong> você pode se cadastrar em um <strong>clínico geral (GP)</strong> sem:</li><li>documentos</li><li>comprovante de endereço</li><li>comprovante de <strong>situação migratória</strong></li><li>O NHS diz isso.</li><li><a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Muitos bancos de alimentos, abrigos e serviços de orientação ajudam você primeiro.</li><li>Eles resolvem a papelada depois.</li></ul>
+<h2 id="6-dicas-que-economizam-tempo">6. Dicas que economizam tempo</h2>
+<p><img class="er-icon" src="../easy-read-icons/clock.svg" alt="Um relógio" width="48" height="48"></p>
+<ul><li>☐ Tenha uma pasta para cada carta e cada <strong>recibo</strong>. Pode ser de papel ou digital.</li><li>☐ Em cada ligação, anote a data.</li><li>☐ Anote o nome da pessoa.</li><li>☐ Anote o número de protocolo.</li><li>☐ Peça as coisas por escrito.</li><li>☐ Leve cópias, não o seu único <strong>original</strong>.</li><li>Leve um original só se eles precisarem.</li><li>☐ Seja educado, mas continue perguntando.</li><li>☐ Travou? Peça para falar com um <strong>supervisor</strong>.</li></ul>
+<h2 id="lista-de-verifica-o">Lista de verificação</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Uma lista de verificação" width="48" height="48"></p>
+<ul><li>☐ Avisei sobre os papéis roubados.</li><li>☐ Encontrei meu documento "de partida". Muitas vezes é um registro de nascimento.</li><li>☐ Juntei papéis que provam quem eu sou.</li><li>☐ Usei só sites oficiais do governo.</li><li>☐ Perguntei sobre endereços "aos cuidados de" e isenção de taxas.</li><li>☐ Já estou recebendo ajuda, mesmo antes de o meu documento chegar.</li></ul>
+<h2 id="palavras-dif-ceis">Palavras difíceis</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Um livro" width="48" height="48"></p>
+<ul><li><strong>Documento:</strong> um papel ou cartão que mostra quem você é.</li><li><strong>Passaporte:</strong> um documento em forma de livrinho que você usa para viajar.</li><li><strong>Número de protocolo:</strong> um número para achar o seu caso de novo.</li><li><strong>Golpe:</strong> um truque para roubar seu dinheiro ou seus dados.</li><li><strong>Benefícios:</strong> dinheiro ou ajuda do governo.</li><li><strong>Certidão de nascimento:</strong> um papel sobre quando e onde você nasceu.</li><li><strong>Registro civil:</strong> o registro oficial de fatos da vida, como o nascimento.</li><li><strong>Vencido:</strong> velho demais para usar agora.</li><li><strong>Registro de batismo:</strong> um papel da igreja de quando você foi batizado.</li><li><strong>Testemunha:</strong> uma pessoa que assina para dizer que algo é verdade.</li><li><strong>Escritório de registros vitais:</strong> o escritório que guarda registros como os nascimentos.</li><li><strong>Agência de veículos do estado:</strong> ela emite carteiras de motorista e identidades estaduais.</li><li><strong>Embaixada:</strong> o escritório do seu país em outro país.</li><li><strong>Consulado:</strong> um escritório pequeno do seu país no exterior.</li><li><strong>Refugiado:</strong> uma pessoa que teve que fugir do seu país.</li><li><strong>Solicitante de asilo:</strong> uma pessoa que pede proteção a outro país.</li><li><strong>Em situação de rua:</strong> não ter uma casa sua.</li><li><strong>Dormir na casa de outras pessoas:</strong> dormir na casa de amigos por pouco tempo.</li><li><strong>Abrigo:</strong> um lugar seguro para dormir.</li><li><strong>Endereço "aos cuidados de":</strong> outro lugar para onde a sua correspondência pode ir.</li><li><strong>Isenção de taxas:</strong> quando você não precisa pagar.</li><li><strong>Conta de consumo:</strong> uma conta de gás, luz ou água.</li><li><strong>Conta na nuvem:</strong> um lugar seguro na internet para guardar arquivos.</li><li><strong>Clínico geral (GP):</strong> o consultório do seu médico local.</li><li><strong>Situação migratória:</strong> o seu direito de ficar em um país.</li><li><strong>Recibo:</strong> um papel que mostra que você pagou ou enviou algo.</li><li><strong>Original:</strong> o papel verdadeiro, não uma cópia.</li><li><strong>Supervisor:</strong> um chefe.</li></ul>
+<h2 id="links">Links</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Um computador" width="48" height="48"></p>
+<ul><li>USAGov, How to replace lost or stolen ID cards: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Birth certificates: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Social Security card: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Lost or stolen passports: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Cancel a lost or stolen passport: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Replace a driving licence: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Order a birth certificate: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Travel documents for EU nationals: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Consular protection outside the EU: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Register with a GP surgery (Inglaterra): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (Reino Unido): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (Inglaterra): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (EUA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<h2 id="de-onde-vem-esta-informa-o">De onde vem esta informação</h2>
+<p>Este guia em Leitura Fácil usa só fatos do guia completo.</p>
+<p>Ele segue as regras de Leitura Fácil da <strong>Inclusion Europe</strong>.</p>
+<p>As regras deles se chamam "Information for all" (Informação para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Livre para compartilhar (CC0). Criado por IA (Claude) a pedido de Mick Paja. Informação geral, não é aconselhamento profissional. Esta é uma versão em Leitura Fácil de: Tirar a segunda via de documentos perdidos e conseguir documentos sem endereço fixo</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Replacing Lost ID, and Getting ID With No Fixed Address English version: free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

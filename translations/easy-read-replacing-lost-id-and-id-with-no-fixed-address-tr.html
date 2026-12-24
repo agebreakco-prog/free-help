@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Kaybolan Kimliği Yenilemek ve Adressiz Kimlik Almak</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Kaybolan Kimliği Yenilemek ve Adressiz Kimlik Almak">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Kaybolan Kimliği Yenilemek ve Adressiz Kimlik Almak">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="kolay-okunur-kaybolan-kimli-i-yenilemek-ve-adressiz-kimlik-a">Kolay Okunur: Kaybolan Kimliği Yenilemek ve Adressiz Kimlik Almak</h1>
+<p><strong>Not:</strong> Bu rehberdeki ABD, Birleşik Krallık, Kanada, Avustralya ve diğer ülkelerin hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="kimli-iniz-al-nd-m-h-zl-davran-n">Kimliğiniz çalındı mı? Hızlı davranın</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="Bir uyarı işareti" width="48" height="48"></p>
+<ul><li>☐ <strong>Pasaportunuz</strong> veya <strong>kimlik kartınız</strong> mı çalındı?</li><li>Onu size veren kuruma bildirin.</li><li>Bu, başkalarının onu kullanmasını engeller.</li><li>☐ Hırsızlığı <strong>polise</strong> bildirin.</li><li>Ülkeniz bunu bekliyorsa bunu yapın.</li><li>Bir <strong>başvuru numarası</strong> isteyin.</li><li>☐ Banka kartlarınız da mı alındı?</li><li>Bankanıza bildirin.</li><li>☐ <strong>Dolandırıcılık</strong> amaçlı aramalara veya mesajlara dikkat edin.</li><li>Bilgilerinizi kullanabilirler.</li></ul>
+<p>Biri adınızı ve bilgilerinizi kullandı mı?</p>
+<p>"Dolandırıcılık veya kimlik hırsızlığından sonra" rehberimize bakın.</p>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Bir bilgi işareti" width="48" height="48"></p>
+<p><strong>Kimliğinizi</strong> kaybetmek, her şeyi kaybetmek gibi hissettirebilir.</p>
+<p>Kimliğe şunlar için ihtiyacınız olabilir:</p>
+<ul><li>bir iş</li><li>bir banka hesabı</li><li><strong>sosyal yardımlar</strong></li><li>konut</li><li>bir doktor</li></ul>
+<p>İyi haber: neredeyse her zaman bir çıkış yolu vardır.</p>
+<p>Bu zaman alabilir.</p>
+<p>Bu yüzden erken başlayın.</p>
+<p>Kurallar her ülkede farklıdır.</p>
+<p>Çoğu zaman her eyalette veya bölgede de farklıdır.</p>
+<p>Bu rehber genel adımlar verir.</p>
+<p>Size bakabileceğiniz resmî yerleri gösterir.</p>
+<p>Hiçbir sonucu garanti edemez.</p>
+<h2 id="1-nce-hangi-belgeyi-almal">1. Önce hangi belgeyi almalı</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="Bir kâğıt belge" width="48" height="48"></p>
+<p>Bazı belgeler başka belgeleri almanıza yardım eder.</p>
+<p>Yaygın bir sıra şöyledir:</p>
+<ol><li><strong>Doğum belgesi.</strong> Ya da ülkenizin <strong>nüfus kaydı</strong> belgesi. Bu çoğu zaman "başlangıç" belgesidir.</li><li><strong>Ulusal kimlik kartı, eyalet kimliği veya sürücü belgesi.</strong></li><li><strong>Pasaport.</strong></li><li><strong>Sosyal güvenlik, vergi veya sağlık kartı numaraları.</strong></li></ol>
+<p>Kuruma sorun:</p>
+<p>"Kim olduğumu kanıtlamak için hangi belgeleri kabul ediyorsunuz?"</p>
+<p>Cevabı yazın.</p>
+<h2 id="2-kim-oldu-unuzu-kan-tlayan-her-eyi-toplay-n">2. Kim olduğunuzu kanıtlayan her şeyi toplayın</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="Bir dosya klasörü" width="48" height="48"></p>
+<p>Eski belgeler işe yarayabilir.</p>
+<p><strong>Süresi dolmuş</strong> belgeler de işe yarayabilir.</p>
+<p>Şunlara bakın:</p>
+<ul><li>☐ Süresi dolmuş bir pasaport veya kimlik kartı.</li><li>☐ Eski kimliğinizin bir kopyası veya fotoğrafı. Telefonunuza ve e-postanıza bakın.</li><li>☐ Bir doğum belgesi veya <strong>vaftiz kaydı</strong>.</li><li>☐ Bir devlet kurumundan, okuldan, doktordan veya bankadan gelen mektuplar.</li><li>☐ Maaş bordroları, vergi formları veya sosyal yardım mektupları.</li><li>☐ Bir öğrenci kartı, iş kartı veya sağlık sigortası kartı.</li><li>☐ Sizi tanıyan bir kişi. İzin veriliyorsa <strong>tanık</strong> olarak imza atabilir.</li></ul>
+<h2 id="3-ba-lamak-i-in-resm-yerler">3. Başlamak için resmî yerler</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Bir bilgisayar" width="48" height="48"></p>
+<h3 id="abd">ABD</h3>
+<ul><li><strong>USAGov</strong>, kaybolan veya çalınan kimliğin nasıl yenileneceğini açıklar.</li><li>Buna eyalet kimliği ve Social Security kartları dahildir.</li><li>Doğum belgeleri ve pasaportlar da dahildir.</li><li><a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li><strong>Doğum belgesi örnekleri:</strong></li><li>Bunlar <strong>nüfus kayıt ofisinden</strong> (vital records office) alınır.</li><li>Bu ofis, doğduğunuz eyalettedir.</li><li><a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li><strong>Social Security kartı:</strong></li><li><a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li><strong>Kaybolan veya çalınan pasaport:</strong></li><li><a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li><strong>Sürücü belgeleri ve eyalet kimlik kartları:</strong></li><li>Bunlar <strong>eyaletinizin motorlu taşıtlar kurumundan</strong> alınır.</li></ul>
+<h3 id="birle-ik-krall-k">Birleşik Krallık</h3>
+<ul><li><strong>Kaybolan veya çalınan bir pasaportu iptal ettirin:</strong></li><li><a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li><strong>Kaybolan bir sürücü belgesini yenileyin:</strong></li><li><a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li><strong>Doğum belgesi örneği sipariş edin:</strong></li><li><a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<h3 id="avrupa-birli-i">Avrupa Birliği</h3>
+<ul><li><strong>Your Europe</strong>, AB vatandaşları için seyahat belgelerini açıklar.</li><li><a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Pasaportunuzu AB dışında mı kaybettiniz?</li><li>Ülkenizin orada bir <strong>büyükelçiliği</strong> var mı?</li><li>Yoksa başka bir AB ülkesinin büyükelçiliği yardım edebilir.</li><li><a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<h3 id="di-er-lkeler">Diğer ülkeler</h3>
+<ul><li>Devletinizin resmî web sitesini arayın.</li><li>"Kaybolan kimliği yenileme" veya "nüfus kaydı" gibi ifadeleri arayın.</li><li>Web adresini dikkatle kontrol edin.</li><li>Ücretli "yardımcı" web sitelerinden uzak durun.</li><li>Bunlar fazladan para alır.</li></ul>
+<h3 id="yurt-d-nda-m-s-n-z-veya-m-lteci-misiniz">Yurt dışında mısınız veya mülteci misiniz?</h3>
+<ul><li>Ülkenizin büyükelçiliğiyle veya <strong>konsolosluğuyla</strong> iletişime geçin.</li><li><strong>Mülteci</strong> veya <strong>sığınmacı</strong> mısınız?</li><li>UNHCR Help'te her ülke için yardım vardır.</li><li><a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<h2 id="4-sabit-adresiniz-olmadan-kimlik-almak">4. Sabit adresiniz olmadan kimlik almak</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="Bir ev" width="48" height="48"></p>
+<p>Pek çok kimlik formu adres ister.</p>
+<p>Belki <strong>evsizsiniz</strong>.</p>
+<p>Belki <strong>tanıdıklarınızın yanında kalıyorsunuz</strong> veya bir <strong>barınaktasınız</strong>.</p>
+<p>O zaman bu gerçek bir sorundur.</p>
+<p>Şunları sormaya değer:</p>
+<ul><li><strong>"Eliyle" (care-of) bir adres kullanın.</strong></li><li>Bazı yerler postanızı orada almanıza izin verir.</li><li>Örneğin: barınaklar, gündüz merkezleri, hayır kurumları veya danışma merkezleri.</li><li>Önce sorun.</li><li><strong>Bir destek görevlisinden yardım isteyin.</strong></li><li>Sosyal hizmet uzmanları, konut görevlileri ve hayır kurumu çalışanları yardım edebilir.</li><li>Çoğu zaman yerel kuralları bilirler.</li><li>Kim olduğunuz hakkında bir mektup yazabilirler.</li><li>Ya da nerede kaldığınız hakkında bir mektup.</li><li><strong>Ücret muafiyetini sorun.</strong></li><li>Bazı yerler kimliği daha ucuz veya ücretsiz yapar.</li><li>Bu, evsiz kişiler için olabilir.</li><li>Ya da düşük gelirli kişiler için.</li><li>Doğrudan kuruma sorun.</li><li><strong>Kuruma neleri kabul ettiğini sorun.</strong></li><li>Bazıları bir barınaktan veya destek hizmetinden gelen bir mektubu kabul eder.</li><li>Bunu bir <strong>fatura</strong> yerine kabul ederler.</li><li><strong>Kopyaları güvende tutun.</strong></li><li>Belgeleriniz elinize geçince fotoğraflarını çekin.</li><li>Onları güvenli bir e-posta veya <strong>bulut</strong> hesabında saklayın.</li></ul>
+<h3 id="cretsiz-dan-manl-k">Ücretsiz danışmanlık</h3>
+<ul><li><strong>Birleşik Krallık:</strong> evsizlere yönelik hayır kurumları ücretsiz danışmanlık verir.</li><li>Crisis: <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter, İngiltere'de: <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li><strong>ABD:</strong> yerel hizmetleri bulmak için <strong>211</strong>'i arayın veya 211'e mesaj gönderin.</li><li>Ya da <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> adresini ziyaret edin.</li></ul>
+<h2 id="5-o-u-zaman-kimlik-olmadan-da-biraz-yard-m-alabilirsiniz">5. Çoğu zaman kimlik olmadan da biraz yardım alabilirsiniz</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="Açık bir kapı" width="48" height="48"></p>
+<p>Yardım istemeden önce kimliği beklemeyin.</p>
+<p>Örneğin:</p>
+<ul><li><strong>İngiltere:</strong> bir <strong>aile hekimi (GP) muayenehanesine</strong> şunlar olmadan kaydolabilirsiniz:</li><li>kimlik</li><li>adres kanıtı</li><li><strong>göçmenlik statüsü</strong> kanıtı</li><li>Bunu NHS söylüyor.</li><li><a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Pek çok gıda bankası, barınak ve danışma hizmeti önce size yardım eder.</li><li>Belge işlerini sonra hallederler.</li></ul>
+<h2 id="6-zaman-kazand-ran-ipu-lar">6. Zaman kazandıran ipuçları</h2>
+<p><img class="er-icon" src="../easy-read-icons/clock.svg" alt="Bir saat" width="48" height="48"></p>
+<ul><li>☐ Her mektup ve <strong>makbuz</strong> için bir dosya tutun. Kâğıt veya dijital olabilir.</li><li>☐ Her aramada tarihi yazın.</li><li>☐ Görüştüğünüz kişinin adını yazın.</li><li>☐ Başvuru numarasını yazın.</li><li>☐ Bilgileri yazılı olarak isteyin.</li><li>☐ Tek <strong>aslınızı</strong> değil, kopyaları götürün.</li><li>Aslını yalnızca gerekiyorsa götürün.</li><li>☐ Kibar olun ama sormaya devam edin.</li><li>☐ Takıldınız mı? Bir <strong>yöneticiyle</strong> görüşmek isteyin.</li></ul>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Bir kontrol listesi" width="48" height="48"></p>
+<ul><li>☐ Çalınan belgeleri bildirdim.</li><li>☐ "Başlangıç" belgemi buldum. Bu çoğu zaman bir doğum kaydıdır.</li><li>☐ Kim olduğumu kanıtlayan belgeleri topladım.</li><li>☐ Yalnızca resmî devlet web sitelerini kullandım.</li><li>☐ "Eliyle" adresleri ve ücret muafiyetlerini sordum.</li><li>☐ Kimliğim gelmeden önce bile şimdi yardım alıyorum.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Bir kitap" width="48" height="48"></p>
+<ul><li><strong>Kimlik:</strong> kim olduğunuzu gösteren bir kâğıt veya kart.</li><li><strong>Pasaport:</strong> seyahat etmek için kullandığınız bir kimlik defteri.</li><li><strong>Başvuru numarası:</strong> dosyanızı yeniden bulmak için bir numara.</li><li><strong>Dolandırıcılık:</strong> paranızı veya bilgilerinizi çalmak için bir hile.</li><li><strong>Sosyal yardımlar:</strong> devletten gelen para veya yardım.</li><li><strong>Doğum belgesi:</strong> ne zaman ve nerede doğduğunuzu gösteren bir kâğıt.</li><li><strong>Nüfus kaydı:</strong> doğum gibi yaşam olaylarının resmî kaydı.</li><li><strong>Süresi dolmuş:</strong> artık kullanılamayacak kadar eski.</li><li><strong>Vaftiz kaydı:</strong> vaftiz edildiğiniz zamandan kalan bir kilise belgesi.</li><li><strong>Tanık:</strong> bir şeyin doğru olduğunu söylemek için imza atan kişi.</li><li><strong>Nüfus kayıt ofisi:</strong> doğum gibi kayıtları tutan ofis.</li><li><strong>Eyalet motorlu taşıtlar kurumu:</strong> sürücü belgesi ve eyalet kimliği verir.</li><li><strong>Büyükelçilik:</strong> ülkenizin başka bir ülkedeki ofisi.</li><li><strong>Konsolosluk:</strong> ülkenizin yurt dışındaki küçük bir ofisi.</li><li><strong>Mülteci:</strong> ülkesinden kaçmak zorunda kalan kişi.</li><li><strong>Sığınmacı:</strong> başka bir ülkeden güvenlik isteyen kişi.</li><li><strong>Evsiz:</strong> kendine ait bir evi olmayan.</li><li><strong>Tanıdıkların yanında kalmak:</strong> kısa süre arkadaşların evinde uyumak.</li><li><strong>Barınak:</strong> uyumak için güvenli bir yer.</li><li><strong>"Eliyle" adres:</strong> postanızın gidebileceği başka bir yer.</li><li><strong>Ücret muafiyeti:</strong> ödeme yapmak zorunda olmadığınız durum.</li><li><strong>Fatura:</strong> gaz, elektrik veya su faturası.</li><li><strong>Bulut hesabı:</strong> dosyaları saklamak için internette güvenli bir yer.</li><li><strong>Aile hekimi (GP) muayenehanesi:</strong> yerel doktorunuzun muayenehanesi.</li><li><strong>Göçmenlik statüsü:</strong> bir ülkede kalma hakkınız.</li><li><strong>Makbuz:</strong> ödeme yaptığınızı veya bir şey gönderdiğinizi gösteren bir kâğıt.</li><li><strong>Asıl:</strong> kopya değil, gerçek belge.</li><li><strong>Yönetici:</strong> bir amir.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Bir bilgisayar" width="48" height="48"></p>
+<ul><li>USAGov, How to replace lost or stolen ID cards (Kaybolan veya çalınan kimlik kartları nasıl yenilenir): <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Birth certificates (Doğum belgeleri): <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Social Security card (Social Security kartı): <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Lost or stolen passports (Kaybolan veya çalınan pasaportlar): <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Cancel a lost or stolen passport (Kaybolan veya çalınan pasaportu iptal ettirin): <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Replace a driving licence (Sürücü belgesini yenileyin): <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Order a birth certificate (Doğum belgesi sipariş edin): <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Travel documents for EU nationals (AB vatandaşları için seyahat belgeleri): <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Consular protection outside the EU (AB dışında konsolosluk koruması): <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Register with a GP surgery (Aile hekimine kaydolun) (İngiltere): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (Birleşik Krallık): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (İngiltere): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (ABD): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşmak serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Kaybolan Kimliği Yenilemek ve Sabit Bir Adresiniz Olmadan Kimlik Almak</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Replacing Lost ID, and Getting ID With No Fixed Address English version: free-help/guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
