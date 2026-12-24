@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paranız Yokken Telefonunuzu ve İnternet Erişiminizi Korumak</title>
+<meta name="description" content="Telefon ya da internet olmadan işlere başvurmak, sosyal yardım almak, doktora görünmek ya da insanlarla iletişimde kalmak zordur. Bu rehber, para bittiğinde…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Paranız Yokken Telefonunuzu ve İnternet Erişiminizi Korumak">
+<meta property="og:description" content="Telefon ya da internet olmadan işlere başvurmak, sosyal yardım almak, doktora görünmek ya da insanlarla iletişimde kalmak zordur. Bu rehber, para bittiğinde…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Paranız Yokken Telefonunuzu ve İnternet Erişiminizi Korumak">
+<meta name="twitter:description" content="Telefon ya da internet olmadan işlere başvurmak, sosyal yardım almak, doktora görünmek ya da insanlarla iletişimde kalmak zordur. Bu rehber, para bittiğinde…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="paran-z-yokken-telefonunuzu-ve-i-nternet-eri-iminizi-korumak">Paranız Yokken Telefonunuzu ve İnternet Erişiminizi Korumak</h1>
+<p>Telefon ya da internet olmadan işlere başvurmak, sosyal yardım almak, doktora görünmek ya da insanlarla iletişimde kalmak zordur. Bu rehber, para bittiğinde <strong>bağlantıda kalmakla</strong> ilgilidir. Mevcut bir faturayı düşürmenin yolları için "Telefon ve İnternet Masraflarınızı Nasıl Azaltırsınız" rehberimize bakın.</p>
+<h2 id="1-ad-m-telefon-numaran-z-koruyun">1. adım: Telefon numaranızı koruyun</h2>
+<p>Numaranız bankanıza, sosyal yardımlarınıza, doktorunuza ve iş başvurularınıza bağlıdır. Onu kaybetmek sorun yaratır.</p>
+<ul><li>☐ <strong>Sözleşmeniz kesilmeden önce en ucuz ön ödemeli (kontörlü/faturasız) seçeneğe geçin.</strong> Birçok operatör, geçiş yaptığınızda aynı numarayı korumanıza izin verir.</li><li>☐ <strong>Ön ödemeli bir numaranın yükleme yapılmadan ne kadar süre aktif kaldığını öğrenin.</strong> Bazı operatörler aylarca kullanılmayan numaraları kapatır. Operatörünüze sorun ve süre dolmadan en düşük tutarı yükleyin.</li><li>☐ <strong>Ödemelerinizde geride kaldıysanız</strong>, operatörünüzü erkenden arayın ve bir zor durum (hardship) ödeme planı ya da daha düşük bir tarife isteyin. Hat kesilmeden önce bu daha kolaydır.</li><li>☐ <strong>Numaranızı ve önemli giriş bilgilerinizi kâğıda yazın</strong>, telefonunuz bozulursa ya da kaybolursa diye. Kâğıdı cüzdanınızda ya da telefon kılıfınızda değil, evde güvenli bir yerde saklayın.</li></ul>
+<h2 id="2-ad-m-cretsiz-wi-fi-g-venle-kullan-n">2. adım: Ücretsiz Wi-Fi'ı güvenle kullanın</h2>
+<p>Birçok ülkede en iyi ücretsiz seçenek <strong>halk kütüphaneleridir</strong>. Çoğu ücretsiz Wi-Fi sunar; birçoğunda ayrıca ücretsiz bilgisayar, çıktı alma desteği ve internete bağlanmanıza yardım edebilecek personel vardır. Genellikle yalnızca ücretsiz bir kütüphane kartı gerekir.</p>
+<ul><li><strong>İngiltere ve Galler:</strong> GOV.UK'te "Find your local library" (Yerel kütüphanenizi bulun) hizmeti vardır. Kütüphanelerin ücretsiz internet erişimi sunduğunu belirtir.</li><li><strong>Her yerde:</strong> WorldCat'in kütüphane bulucusu, yakınınızdaki kütüphaneleri bulmanıza yardımcı olabilir.</li></ul>
+<p>Ücretsiz Wi-Fi olan diğer yerler:</p>
+<ul><li>Toplum merkezleri ve iş ve işçi bulma kurumları</li><li>Bazı kafeler, fast-food restoranları ve alışveriş merkezleri</li><li>Bazı toplu taşıma araçları ve şehir merkezleri</li></ul>
+<p><strong>Halka açık Wi-Fi'da güvenlik:</strong></p>
+<ul><li>Yalnızca "https" ile başlayan web sitelerini kullanın</li><li>Mümkünse açık ağlarda internet bankacılığından kaçının; bunun için mobil veri kullanın</li><li>Ortak bir bilgisayarda işiniz bitince oturumu kapatın</li><li>Halka açık bir bilgisayara asla şifre kaydetmeyin</li></ul>
+<h2 id="3-ad-m-telefonunuzu-yaln-zca-wi-fi-ile-al-r-hale-getirin">3. adım: Telefonunuzu yalnızca Wi-Fi ile çalışır hale getirin</h2>
+<p>Hiç krediniz (kontörünüz) olmasa bile Wi-Fi'a bağlı bir akıllı telefon yine de çok şey yapabilir:</p>
+<ul><li><strong>Aramalar ve mesajlar:</strong> WhatsApp, Signal, Messenger, FaceTime ve benzeri uygulamalar Wi-Fi üzerinden ücretsiz çalışır.</li><li><strong>Wi-Fi araması:</strong> Tarifeniz destekliyorsa normal aramalar Wi-Fi üzerinden yapılabilir. Telefonunuzun ayarlarına bakın.</li><li><strong>E-posta ve iş uygulamaları</strong> Wi-Fi'da çalışır.</li><li><strong>Wi-Fi'dayken indirin:</strong> daha sonra ihtiyaç duyacağınız haritaları, otobüs saatlerini ve belgeleri.</li></ul>
+<p><strong>İpucu:</strong> Bankanıza, doktorunuza ve sosyal yardım ofisinize, sizinle yalnızca SMS ile değil, e-posta ya da uygulama üzerinden de iletişim kurup kuramayacaklarını sorun.</p>
+<h2 id="4-ad-m-cretsiz-veri-cretsiz-sim-kart-ya-da-cihaz-edinin">4. adım: Ücretsiz veri, ücretsiz SIM kart ya da cihaz edinin</h2>
+<p>Bazı programlar ücretsiz veri ya da cihaz verir. Çoğu doğrudan değil, yerel kuruluşlar aracılığıyla işler.</p>
+<h3 id="birle-ik-krall-k">Birleşik Krallık</h3>
+<ul><li><strong>National Databank (Good Things Foundation):</strong> düşük gelirli hanelerden olup internete bağlanamayan ya da yükleme yapmaya gücü yetmeyen 18 yaş üstü kişilere SIM kartlarda ücretsiz mobil veri. Bunu yerel bir topluluk merkezinden alırsınız. "Find support near you" (Yakınınızda destek bulun) haritasını kullanın.</li><li><strong>National Device Bank (Good Things Foundation):</strong> uygun bir cihazı olmayan kişilere yenilenmiş dizüstü bilgisayar, telefon ve tabletler; bunlar da yerel merkezler aracılığıyla dağıtılır. Talep yüksektir, bu yüzden cihaz garanti değildir.</li></ul>
+<h3 id="amerika-birle-ik-devletleri">Amerika Birleşik Devletleri</h3>
+<ul><li><strong>Lifeline:</strong> geliriniz federal yoksulluk sınırının %135'i veya altındaysa ya da SNAP veya Medicaid gibi programlara katılıyorsanız telefon ya da internette aylık 9,25 dolara kadar indirim (Kabile topraklarında 34,25 dolara kadar).</li><li><strong>EveryoneOn:</strong> yakınınızdaki uygun fiyatlı internet, düşük maliyetli bilgisayar ve dijital beceri derslerini bulmak için posta kodunuzu (ZIP code) girin.</li></ul>
+<h3 id="di-er-lkeler">Diğer ülkeler</h3>
+<ul><li>Yerel kütüphanenize, iş ve işçi bulma kurumuna, sosyal hizmetler ofisine ya da bir dijital kapsayıcılık hayır kurumuna sorun: "Ücretsiz SIM kart, veri ya da cihazınız var mı?"</li><li>Şöyle arayın: "[ülkeniz] düşük gelir ücretsiz SIM kart" ya da "[ülkeniz] dijital kapsayıcılık".</li><li>Resmi düşük gelir programları için ülkenizin telekomünikasyon düzenleyici kurumunun sitesine bakın.</li></ul>
+<p>Not: Yukarıdaki Birleşik Krallık ve ABD programları örnektir. Kendi ülkenizdeki resmi karşılığını arayın (sosyal tarife, internet erişim desteği, telekomünikasyon düzenleyici kurumu).</p>
+<h2 id="5-ad-m-d-k-maliyetle-telefon-edinmenin-yollar">5. adım: Düşük maliyetle telefon edinmenin yolları</h2>
+<ul><li>Arkadaşlarınızdan ya da ailenizden artık kullanmadıkları eski bir telefonu isteyin. Birkaç yıllık bir telefon aramalar, mesajlar ve iş uygulamaları için yeterlidir.</li><li>Ücretsiz yeniden kullanım gruplarına bakın (Freecycle, Buy Nothing, Freegle). Ücretsiz ikinci el eşya bulma rehberimize bakın.</li><li>Kısa bir garanti veren bir satıcıdan yenilenmiş ya da ikinci el alın.</li><li>İkinci el bir telefonu kullanmadan önce başka bir operatöre ya da hesaba kilitli olmadığını kontrol edin ve fabrika ayarlarına sıfırlayın.</li></ul>
+<h2 id="6-ad-m-hi-telefonunuz-yoksa">6. adım: Hiç telefonunuz yoksa</h2>
+<ul><li><strong>Kütüphaneler ve toplum merkezleri</strong>, e-posta ve formlar için bilgisayar kullanmanıza izin verir.</li><li><strong>İş ve işçi bulma kurumları ve danışma hizmetleri</strong> çoğu zaman zorunlu aramaları yapmanıza izin verebilir.</li><li><strong>Ücretsiz bir e-posta hesabı açın.</strong> Herhangi bir bilgisayardan erişebileceğiniz bir iletişim noktasıdır.</li><li><strong>Kurumlara telefonunuz olmadığını söyleyin.</strong> Bunun yerine mektup ya da e-posta göndermelerini isteyin.</li><li><strong>Acil durum:</strong> AB'de <strong>112</strong> ücretsiz acil durum numarasıdır. Yerel acil durum numaranızı ve kullanabileceğiniz en yakın telefonun nerede olduğunu öğrenin.</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<ul><li>☐ En ucuz ön ödemeli seçeneğe geçtim ve numaramı korudum</li><li>☐ Numaramın yükleme yapılmadan ne kadar aktif kaldığını biliyorum</li><li>☐ Ücretsiz bir kütüphane kartı aldım ve ücretsiz Wi-Fi'ın nerede olduğunu biliyorum</li><li>☐ Ücretsiz arama uygulamalarını ve Wi-Fi aramasını kurdum</li><li>☐ Yerel olarak ücretsiz SIM, veri ya da cihaz sordum</li><li>☐ Numaramı ve önemli giriş bilgilerimi kâğıda yazdım</li><li>☐ Kurumlardan benimle e-postayla da iletişim kurmalarını istedim</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>GOV.UK, Yerel kütüphanenizi bulun (İngiltere ve Galler): <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>WorldCat, Kütüphane bulun: <a href="https://search.worldcat.org/libraries" rel="noopener noreferrer">https://search.worldcat.org/libraries</a></li><li>Good Things Foundation, National Databank (Birleşik Krallık): <a href="https://www.goodthingsfoundation.org/our-services/national-databank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-databank/</a></li><li>Good Things Foundation, National Device Bank (Birleşik Krallık): <a href="https://www.goodthingsfoundation.org/our-services/national-device-bank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-device-bank/</a></li><li>Good Things Foundation, Yakınınızda destek bulun (harita): <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>USAC, Lifeline (ABD): <a href="https://www.usac.org/lifeline/" rel="noopener noreferrer">https://www.usac.org/lifeline/</a></li><li>EveryoneOn (ABD): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li><li>Avrupa Komisyonu, 112 acil durum numarası: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li></ul>
+<hr>
+<p>Paylaşmak serbesttir (CC0). Yapay zekâ (Claude) tarafından Mick Paja'nın yönlendirmesiyle oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/keep-phone-and-internet-access-when-broke.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/keep-phone-and-internet-access-when-broke.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bilgisayar ve Akıllı Telefon Kullanmayı Ücretsiz Öğrenmek</title>
+<meta name="description" content="Öğrenmek için asla geç değildir. &quot;Teknolojiyle aranızın iyi olması&quot; gerekmez. Yalnızca sabra ve birkaç ücretsiz derse ihtiyacınız var. Bu rehber, sıfırdan…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bilgisayar ve Akıllı Telefon Kullanmayı Ücretsiz Öğrenmek">
+<meta property="og:description" content="Öğrenmek için asla geç değildir. &quot;Teknolojiyle aranızın iyi olması&quot; gerekmez. Yalnızca sabra ve birkaç ücretsiz derse ihtiyacınız var. Bu rehber, sıfırdan…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bilgisayar ve Akıllı Telefon Kullanmayı Ücretsiz Öğrenmek">
+<meta name="twitter:description" content="Öğrenmek için asla geç değildir. &quot;Teknolojiyle aranızın iyi olması&quot; gerekmez. Yalnızca sabra ve birkaç ücretsiz derse ihtiyacınız var. Bu rehber, sıfırdan…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/learn-computer-and-smartphone-free.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/learn-computer-and-smartphone-free-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/learn-computer-and-smartphone-free.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="bilgisayar-ve-ak-ll-telefon-kullanmay-cretsiz-renmek">Bilgisayar ve Akıllı Telefon Kullanmayı Ücretsiz Öğrenmek</h1>
+<p>Öğrenmek için asla geç değildir. "Teknolojiyle aranızın iyi olması" gerekmez. Yalnızca sabra ve birkaç ücretsiz derse ihtiyacınız var. Bu rehber, sıfırdan başlayanlar, yaşlılar ve onlara yardım eden herkes içindir.</p>
+<h2 id="neler-yapabileceksiniz">Neler yapabileceksiniz</h2>
+<p>Birkaç haftalık kısa pratikle çoğu kişi şunları yapabilir:</p>
+<ul><li>E-posta ve mesaj göndermek, görüntülü arama yapmak</li><li>İnternette arama yapmak ve haber okumak</li><li>Çevrim içi formları doldurmak (sosyal yardımlar, randevular, iş başvuruları)</li><li>İnternet bankacılığını ve çevrim içi alışverişi güvenle kullanmak</li><li>Dolandırıcılıkları fark etmek ve hesapları güvende tutmak</li></ul>
+<h2 id="1-ad-m-cretsiz-evrim-i-i-derslerle-ba-lay-n">1. adım: Ücretsiz çevrim içi derslerle başlayın</h2>
+<p>Bu siteler ücretsizdir ve yeni başlayanlar için hazırlanmıştır.</p>
+<ul><li><strong>LearnFree (eski adıyla GCFGlobal / GCF LearnFree):</strong> resimli ve videolu, kendi hızınızda ilerleyebileceğiniz ücretsiz dersler. İyi başlangıç noktaları:</li><li>Computers 101 (bilgisayarın parçaları, fare kullanımı)</li><li>Computer Basics (Bilgisayar Temelleri)</li><li>Android Basics (Android telefonlar için)</li><li>Internet Safety (İnternet Güvenliği)</li><li>Ayrıca Windows Basics, klavye kullanma dersi, Word ve Excel</li><li><strong>DigitalLearn.org:</strong> çevrim içi beceri ve özgüven kazanmak için kendi hızınızda ilerleyebileceğiniz ücretsiz kurslar.</li><li><strong>Learn My Way (Birleşik Krallık):</strong> internet kullanımı dahil, yeni başlayanlar için ücretsiz çevrim içi öğrenme.</li><li><strong>Digital Unite:</strong> ücretsiz teknoloji rehberleri ve "Stay Safe Online" (İnternette Güvende Kalın) gibi kısa ücretsiz kurslar.</li><li><strong>Applied Digital Skills (Google):</strong> belgeler ve iş arama gibi pratik dijital beceriler üzerine ücretsiz video dersler.</li></ul>
+<p><strong>İpucu:</strong> Her gün 15-20 dakikalık kısa bir ders yapın. Öğrendiğinizi hemen uygulayın.</p>
+<h2 id="2-ad-m-ger-ek-bir-ki-iden-yard-m-al-n-cretsiz">2. adım: Gerçek bir kişiden yardım alın (ücretsiz)</h2>
+<p>Pek çok kişi yanında biri olduğunda daha hızlı öğrenir.</p>
+<ul><li><strong>Halk kütüphaneleri:</strong> birçoğu ücretsiz bilgisayar dersleri ya da birebir yardım saatleri düzenler. Danışma masasına sorun.</li><li><strong>Birleşik Krallık, yaşlılar:</strong> Age UK'in ücretsiz çevrim içi rehberleri vardır (e-posta, WhatsApp, görüntülü arama, internet bankacılığı) ve birçok yerel Age UK şubesi bilgisayar desteği sunar. Age UK Danışma Hattı: <strong>0800 678 1602</strong>, ücretsiz, her gün 08:00-19:00.</li><li><strong>Birleşik Krallık, herkes:</strong> Good Things Foundation'ın "Find support near you" (Yakınınızda destek bulun) haritası, dijital beceri desteği sunan yerel topluluk merkezlerini gösterir.</li><li><strong>ABD, 60 yaş üstü:</strong> AARP'nin Senior Planet programı çevrim içi, görüntülü ya da telefonla ve bazıları yüz yüze olmak üzere ücretsiz canlı teknoloji dersleri sunar. Yardım hattı: <strong>888-713-3495</strong>.</li><li><strong>ABD, herkes:</strong> EveryoneOn, posta kodunuza (ZIP code) göre dijital beceri dersleri bulmanıza yardımcı olur.</li><li><strong>Her yerde:</strong> toplum merkezlerine, halk eğitim merkezlerine, ibadethanelere ve iş ve işçi bulma kurumlarına sorun. "[şehriniz] ücretsiz bilgisayar kursu" diye arayın.</li><li><strong>Aile ve arkadaşlar:</strong> genç bir akrabanızdan haftada bir saat yanınızda oturmasını isteyin. Düğmelere sizin basmanıza izin vermesini rica edin.</li></ul>
+<p>Not: Birleşik Krallık ve ABD hizmetleri örnektir. Kendi ülkenizdeki resmi karşılığını arayın (kütüphaneler, halk eğitim merkezleri, yaşlılara yönelik kuruluşlar, dijital beceri programları).</p>
+<h2 id="3-ad-m-temel-becerileri-bu-s-rayla-al-n">3. adım: Temel becerileri bu sırayla çalışın</h2>
+<p>Yavaş gidin. Her birini tek başınıza yapabildiğinizde işaretleyin.</p>
+<p><strong>Bilgisayar</strong></p>
+<ul><li>☐ Güvenli şekilde açıp kapatmak</li><li>☐ Fareyi ya da dokunmatik yüzeyi kullanmak: tıklamak, çift tıklamak, kaydırmak</li><li>☐ Kısa bir cümle yazıp bir hatayı düzeltmek</li><li>☐ Bir web tarayıcısı açıp bir şey aramak</li><li>☐ Ücretsiz bir e-posta hesabı açıp e-posta göndermek</li><li>☐ Bir e-postaya fotoğraf ya da belge eklemek</li><li>☐ Bir dosyayı kaydedip yeniden bulmak</li></ul>
+<p><strong>Akıllı telefon</strong></p>
+<ul><li>☐ Telefonun kilidini açmak ve yazıyı büyütmek (Ayarlar, Ekran ya da Erişilebilirlik)</li><li>☐ Arama yapmak ve yanıtlamak, kişi eklemek</li><li>☐ Kısa mesaj ve fotoğraf göndermek</li><li>☐ Wi-Fi'a bağlanmak</li><li>☐ Resmi uygulama mağazasından ücretsiz bir uygulama yüklemek</li><li>☐ Görüntülü arama yapmak</li><li>☐ Telefon istediğinde güncellemek</li></ul>
+<h2 id="4-ad-m-teknolojiyi-kullanmay-kolayla-t-r-n">4. adım: Teknolojiyi kullanmayı kolaylaştırın</h2>
+<ul><li>Ayarlar'dan yazıları ve simgeleri büyütün</li><li>Yazmak zorsa sesle yazmayı (klavyedeki mikrofon) açın</li><li>Parmaklarınız dokunmatik ekranda hassas değilse bir dokunmatik kalem kullanın</li><li>Görme gücünüz zayıfsa ekran okuyucuyu ya da büyüteci açın</li><li>Adımları kendi sözcüklerinizle kâğıda yazın</li></ul>
+<h2 id="5-ad-m-i-lk-g-nden-g-vende-kal-n">5. adım: İlk günden güvende kalın</h2>
+<ul><li><strong>Kısa mesajla gelen şifreleri ya da kodları asla paylaşmayın</strong>, bankanızdan aradığını söyleyen biriyle bile. Bankalar bunları istemez.</li><li><strong>Acele ettiren mesajlardan şüphelenin:</strong> "Hesabınız bloke edildi", "Ödül kazandınız", "Hemen ödeyin". Kapatın ve şirketle güvendiğiniz bir numaradan iletişime geçin.</li><li>E-posta ve bankacılık için <strong>farklı şifreler kullanın</strong>. İşinize yarayacaksa evde tuttuğunuz bir deftere yazın.</li><li>E-postanız için <strong>iki adımlı doğrulamayı açın</strong>.</li><li><strong>Güncellemeleri yükleyin.</strong> Güvenlik sorunlarını giderirler.</li></ul>
+<p>Daha fazlası için yaşlı yakınlar için internet güvenliği rehberimize bakın.</p>
+<h2 id="bilgisayar-n-z-yoksa-nerede-pratik-yapabilirsiniz">Bilgisayarınız yoksa nerede pratik yapabilirsiniz</h2>
+<ul><li>Halk kütüphanelerinde ücretsiz bilgisayar ve Wi-Fi vardır</li><li>Toplum merkezleri ve halk eğitim merkezleri</li><li>Bazı hayır kurumları ücretsiz ya da yenilenmiş cihaz verir (telefon ve internet erişimini koruma rehberimize bakın)</li></ul>
+<h2 id="yard-m-edenler-i-in-ipu-lar">Yardım edenler için ipuçları</h2>
+<ul><li>Fareyi ya da telefonu öğrenen kişi tutsun</li><li>Bir seferde tek bir şey anlatın; iç çekmeden tekrarlayın</li><li>Teknik terimlerden kaçının: "geri simgesi" değil, "üzerinde ok olan düğme" deyin</li><li>Küçük başarıları kutlayın</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<ul><li>☐ Ücretsiz bir kurs seçtim (LearnFree, DigitalLearn ya da Learn My Way)</li><li>☐ Yerel bir kurs ya da bana yardım edecek birini buldum</li><li>☐ Günlük 15 dakikalık bir pratik zamanı belirledim</li><li>☐ Telefonumda ya da bilgisayarımda yazıyı büyüttüm</li><li>☐ Bir e-posta hesabı açtım</li><li>☐ Güvenlik kurallarını öğrendim</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>LearnFree (eski adıyla GCFGlobal): <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li>LearnFree, Computers 101: <a href="https://www.learnfree.org/explore/computers-101" rel="noopener noreferrer">https://www.learnfree.org/explore/computers-101</a></li><li>LearnFree, Computer Basics: <a href="https://www.learnfree.org/series/computer-basics" rel="noopener noreferrer">https://www.learnfree.org/series/computer-basics</a></li><li>LearnFree, Android Basics: <a href="https://www.learnfree.org/series/android-basics" rel="noopener noreferrer">https://www.learnfree.org/series/android-basics</a></li><li>LearnFree, Internet Safety: <a href="https://www.learnfree.org/series/internet-safety" rel="noopener noreferrer">https://www.learnfree.org/series/internet-safety</a></li><li>DigitalLearn.org: <a href="https://www.digitallearn.org/" rel="noopener noreferrer">https://www.digitallearn.org/</a></li><li>Learn My Way (Birleşik Krallık): <a href="https://www.learnmyway.com/" rel="noopener noreferrer">https://www.learnmyway.com/</a></li><li>Digital Unite, Ücretsiz teknoloji rehberleri: <a href="https://www.digitalunite.com/technology-guides" rel="noopener noreferrer">https://www.digitalunite.com/technology-guides</a></li><li>Applied Digital Skills (Google): <a href="https://applieddigitalskills.withgoogle.com/" rel="noopener noreferrer">https://applieddigitalskills.withgoogle.com/</a></li><li>Age UK, Teknoloji ve internet: <a href="https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/</a></li><li>Good Things Foundation, Yakınınızda destek bulun: <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>Senior Planet from AARP (ABD): <a href="https://seniorplanet.org/" rel="noopener noreferrer">https://seniorplanet.org/</a></li><li>EveryoneOn (ABD): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li></ul>
+<hr>
+<p>Paylaşmak serbesttir (CC0). Yapay zekâ (Claude) tarafından Mick Paja'nın yönlendirmesiyle oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/learn-computer-and-smartphone-free.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/learn-computer-and-smartphone-free.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
