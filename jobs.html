@@ -77,7 +77,7 @@ nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accen
 .app .meta{color:var(--muted);font-size:.93rem}
 .entry{border:1px dashed var(--line);border-radius:8px;padding:10px;margin:10px 0}
 .paper{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:28px;font-family:Georgia,"Times New Roman",serif;line-height:1.45}
-.paper h1{font-family:inherit;font-size:1.8rem;margin:0}
+.paper .cvname{font-size:1.8rem;font-weight:700;line-height:1.2;margin:0}
 .paper h2{font-family:inherit;font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid #999;padding-bottom:2px;margin:1.1em 0 .5em}
 .paper .sub{color:#444;margin:.2em 0}
 .paper .job{margin:0 0 .7em}
@@ -300,7 +300,7 @@ function lines(s){return String(s||'').split('\n').map(function(x){return x.repl
 function renderCv(){var c=S.cv;var contact=[c.email,c.phone,c.location,c.link].filter(Boolean).map(esc).join(' &middot; ');
  var exp=c.exp.filter(function(e){return e.role||e.org;}),edu=c.edu.filter(function(e){return e.what||e.where;});
  var skills=String(c.skills||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
- $('cvPaper').innerHTML='<h1>'+(esc(c.name)||'Your Name')+'</h1>'+(c.headline?'<p class="sub">'+esc(c.headline)+'</p>':'')+(contact?'<p class="sub">'+contact+'</p>':'')+
+ $('cvPaper').innerHTML='<div class="cvname">'+(esc(c.name)||'Your Name')+'</div>'+(c.headline?'<p class="sub">'+esc(c.headline)+'</p>':'')+(contact?'<p class="sub">'+contact+'</p>':'')+
  (c.summary?'<h2>Profile</h2><p>'+esc(c.summary)+'</p>':'')+
  (exp.length?'<h2>Experience</h2>'+exp.map(function(e){var p=lines(e.points);return '<div class="job"><div class="head"><span>'+esc(e.role)+(e.org?', '+esc(e.org):'')+'</span><span>'+esc(e.dates)+'</span></div>'+(p.length?'<ul>'+p.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'')+'</div>';}).join(''):'')+
  (edu.length?'<h2>Education and training</h2>'+edu.map(function(e){return '<div class="job"><div class="head"><span>'+esc(e.what)+(e.where?', '+esc(e.where):'')+'</span><span>'+esc(e.dates)+'</span></div></div>';}).join(''):'')+
