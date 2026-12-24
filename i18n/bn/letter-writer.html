@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>বিনামূল্যের চিঠি লেখক</title>
+<meta name="description" content="পূরণ করার টেমপ্লেটসহ বিনামূল্যের চিঠি লেখক: পাওনাদারকে কিস্তির প্রস্তাব, বাড়িওয়ালার কাছে মেরামতের অনুরোধ, বিলের পুরো বিবরণ চাওয়া, চাকরির আবেদনের ফলো-আপ। কপি বা প্রিন্ট করুন। অফলাইনে চলে।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+.home{font-weight:700}
+td.best{font-weight:700;background:var(--ok-bg)}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+ul.checks input{width:24px;height:24px;min-height:24px;flex:0 0 24px;margin:2px 0 0;accent-color:var(--accent)}
+ul.checks label{font-weight:400;margin:0;flex:1}
+#shoplist ul.checks input:checked+label{text-decoration:line-through;color:var(--muted)}
+fieldset.plain{border:0;padding:0;margin:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label{margin:0;border:1px solid var(--accent);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--accent);display:inline-flex;align-items:center}
+.seg input:checked+label{background:var(--accent);color:var(--accent-ink)}
+.seg input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.level-high{border-left-width:6px}
+#printout{display:none}
+textarea#out{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem;line-height:1.5}
+@media (max-width:640px){table.stack tbody th{display:block;padding:2px 0 6px;border:none;color:var(--ink);font-size:1.05rem}}
+@media print{#out{display:none}#printout{display:block;white-space:pre-wrap;font:12pt/1.5 Georgia,serif;margin:0}#letterwrap h2{display:none}}</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="বিনামূল্যের চিঠি লেখক">
+<meta property="og:description" content="পূরণ করার টেমপ্লেটসহ বিনামূল্যের চিঠি লেখক: পাওনাদারকে কিস্তির প্রস্তাব, বাড়িওয়ালার কাছে মেরামতের অনুরোধ, বিলের পুরো বিবরণ চাওয়া, চাকরির আবেদনের ফলো-আপ। কপি বা প্রিন্ট করুন। অফলাইনে চলে।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="বিনামূল্যের চিঠি লেখক">
+<meta name="twitter:description" content="পূরণ করার টেমপ্লেটসহ বিনামূল্যের চিঠি লেখক: পাওনাদারকে কিস্তির প্রস্তাব, বাড়িওয়ালার কাছে মেরামতের অনুরোধ, বিলের পুরো বিবরণ চাওয়া, চাকরির আবেদনের ফলো-আপ। কপি বা প্রিন্ট করুন। অফলাইনে চলে।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/letter-writer.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/letter-writer.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/letter-writer.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/letter-writer.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/letter-writer.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/letter-writer.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/letter-writer.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/letter-writer.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/letter-writer.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/letter-writer.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/letter-writer.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/letter-writer.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/letter-writer.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/letter-writer.html">
+</head>
+<body>
+<a class="skip" href="#main">সরাসরি মূল লেখায় যান</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="মূল"><a href="../../index.html#h-tools">টুল</a> &middot; <a href="../../index.html#h-guides">গাইড</a> &middot; <a href="../../letter-writer.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>চিঠি লেখক</h1>
+<p class="lead">একটি চিঠি বাছুন, ঘরগুলো পূরণ করুন, তারপর কপি, প্রিন্ট বা সেভ করুন। খালি ঘরগুলো [বন্ধনী]-তে দেখায়, যাতে বোঝা যায় কী বাকি আছে।</p>
+
+<div class="card noprint">
+<label for="tpl">আপনার কোন চিঠি দরকার?</label>
+<select id="tpl"></select>
+<p id="tplhelp" class="hint"></p>
+</div>
+
+<div class="card noprint">
+<h2>আপনার তথ্য</h2>
+<form id="fields" onsubmit="return false"></form>
+<div class="actions"><button type="button" class="danger" id="reset">এই চিঠির ঘরগুলো মুছুন</button></div>
+</div>
+
+<div class="card">
+<h2 class="noprint">আপনার লেটার</h2>
+<label class="noprint" for="out">কপি করার আগে এখানে লেখাটি বদলেও নিতে পারেন। <span class="hint">(ওপরের ঘর বদলালে এখানের পরিবর্তনগুলো থাকবে না।)</span></label>
+<textarea id="out" rows="22" spellcheck="true"></textarea>
+<pre id="printout" aria-hidden="true"></pre>
+<div class="actions noprint">
+<button type="button" id="copy">চিঠি কপি করুন</button>
+<button type="button" class="ghost" id="print">প্রিন্ট করুন</button>
+<button type="button" class="ghost" id="dl">টেক্সট ফাইল হিসেবে সেভ করুন</button>
+<span id="msg" class="muted" role="status"></span>
+</div>
+<div id="tips" class="note noprint"></div>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>চিরকাল বিনামূল্যে। Mick Paja-র নির্দেশে AI (Claude) দিয়ে তৈরি। আর্থিক বা আইনি পরামর্শ নয়।</strong></p><p>কোনো সাইন-আপ নেই, কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকিং নেই। আপনার ডেটা আপনার ব্রাউজারেই থাকে।</p></div></footer>
+<script>
+(function(){
+'use strict';
+var KEY='fh-letters-v1';
+var COMMON=[
+ {k:'myname',l:'আপনার পুরো নাম'},
+ {k:'myaddress',l:'আপনার ঠিকানা',t:'area'},
+ {k:'mycontact',l:'আপনার ফোন বা ইমেইল',h:'ঐচ্ছিক'},
+ {k:'date',l:'তারিখ',h:'যেমন 24 ডিসেম্বর 2026'}
+];
+var T={
+ payplan:{
+  title:'পাওনাদারকে কিস্তির প্রস্তাব দিন',
+  help:'এমন বিল বা ঋণের জন্য যা আপনি পুরোটা দিতে পারছেন না। বাসা ভাড়া, খাবার আর বিলের পরে সত্যিই যতটা দিতে পারবেন, ততটার প্রস্তাব দিন।',
+  fields:[
+   {k:'to',l:'আপনি কাকে লিখছেন?',h:'প্রতিষ্ঠান বা ব্যক্তির নাম'},
+   {k:'toaddress',l:'তাদের ঠিকানা',t:'area',h:'ঐচ্ছিক'},
+   {k:'ref',l:'অ্যাকাউন্ট বা রেফারেন্স নম্বর'},
+   {k:'owed',l:'বাকি পাওনা',h:'যেমন ৳64,000'},
+   {k:'reason',l:'কেন এখন পুরোটা দিতে পারছেন না',t:'area',h:'এক বা দুটি বাক্য, যেমন নভেম্বরে আমার চাকরি চলে গেছে'},
+   {k:'offer',l:'প্রতি মাসে যত দিতে পারবেন',h:'যেমন ৳4,000'},
+   {k:'start',l:'প্রথম কিস্তির তারিখ',h:'যেমন 15 জানুয়ারি 2027'},
+   {k:'review',l:'কবে পরিকল্পনাটি আবার দেখবেন',h:'যেমন 6 মাস পরে'}
+  ],
+  body:function(f){return [
+   'বিষয়: অ্যাকাউন্ট নম্বর {ref}','',
+   'প্রিয় {to},','',
+   'ওপরের অ্যাকাউন্টে বাকি থাকা {owed} টাকার বিষয়ে লিখছি।','',
+   'আমি আমার দেনা শোধ করতে চাই, কিন্তু একবারে পুরোটা দিতে পারছি না। {reason}','',
+   'আমি আমার আয় আর জরুরি খরচগুলো মনোযোগ দিয়ে দেখেছি। আমি প্রতি মাসে {offer} দিতে পারব, {start} থেকে শুরু করে। আমি এই ব্যবস্থাটি {review} আবার পর্যালোচনা করতে চাই, অথবা আমার অবস্থা বদলালে তার আগেই।','',
+   'অনুগ্রহ করে:',
+   '- লিখিতভাবে নিশ্চিত করুন যে আপনি এই কিস্তি পরিকল্পনা মেনে নিচ্ছেন,',
+   '- যতদিন আমি পরিকল্পনা মেনে চলি, ততদিন আর কোনো সুদ ও চার্জ বন্ধ রাখুন বা কমান, এবং',
+   '- আদায়ের যেকোনো পদক্ষেপ স্থগিত রাখুন।','',
+   'দরকার হলে আমি আমার আয় ও খরচের একটি বিবরণ দিতে পারি।','',
+   'আপনার সাহায্যের জন্য ধন্যবাদ। অনুগ্রহ করে ওপরের ঠিকানায় লিখিতভাবে উত্তর দিন।','',
+   'বিনীত,','','{myname}'
+  ];},
+  tips:'চিঠির একটি কপি রেখে দিন। যতটা পারবেন তার বেশি প্রস্তাব দেবেন না: ভেঙে যাওয়া পরিকল্পনার চেয়ে ছোট কিন্তু টিকে থাকা পরিকল্পনা ভালো। বিনামূল্যের ঋণ-পরামর্শ সংস্থা আপনার সাধ্যমতো পরিমাণ ঠিক করতে সাহায্য করতে পারে।'
+ },
+ repair:{
+  title:'বাড়িওয়ালার কাছে মেরামত চান',
+  help:'স্যাঁতসেঁতে ভাব, ছত্রাক, নষ্ট হিটার বা গিজার, পানি চুঁইয়ে পড়া বা নষ্ট তালার মতো সমস্যার জন্য। লিখে জানালে রেকর্ড থাকে আপনি কবে জানিয়েছিলেন।',
+  fields:[
+   {k:'to',l:'বাড়িওয়ালা বা ভাড়া এজেন্টের নাম'},
+   {k:'toaddress',l:'তাদের ঠিকানা',t:'area',h:'ঐচ্ছিক'},
+   {k:'property',l:'ভাড়া বাসার ঠিকানা',t:'area',h:'আপনার ঠিকানার মতোই হলে খালি রাখুন'},
+   {k:'problem',l:'সমস্যাটা কী?',t:'area',h:'যেমন গিজার কাজ করছে না, গরম পানি বা হিটিং নেই'},
+   {k:'since',l:'কবে থেকে?',h:'যেমন 10 ডিসেম্বর 2026'},
+   {k:'effect',l:'এতে আপনার কী অসুবিধা হচ্ছে?',t:'area',h:'ঐচ্ছিক, যেমন আমার বাচ্চার হাঁপানি আছে আর ফ্ল্যাটটা খুব ঠান্ডা'},
+   {k:'told',l:'আগে কি তাদের জানিয়েছিলেন? কীভাবে ও কবে?',h:'ঐচ্ছিক, যেমন 12 ডিসেম্বর ফোনে'},
+   {k:'deadline',l:'কবের মধ্যে মেরামত হওয়া উচিত?',h:'যেমন 7 দিনের মধ্যে, বা হিটিং না থাকলে 24 ঘণ্টার মধ্যে'},
+   {k:'access',l:'কেউ কখন ভেতরে আসতে পারবে?',h:'যেমন সাপ্তাহিক কাজের দিনে বিকেল 3টার পরে'}
+  ],
+  body:function(f){return [
+   'বিষয়: {property}-এ মেরামত প্রয়োজন','',
+   'প্রিয় {to},','',
+   'আপনার কাছ থেকে ভাড়া নেওয়া বাসায় একটি মেরামত করানোর অনুরোধ জানাতে লিখছি।','',
+   'সমস্যা: {problem}','',
+   'এটি শুরু হয়েছে {since} থেকে।'+(f.effect?' {effect}':''),
+   f.told?'আমি প্রথমে এটি জানিয়েছিলাম {told}, কিন্তু এখনো ঠিক করা হয়নি।':'',
+   '',
+   'অনুগ্রহ করে {deadline} এটি মেরামতের ব্যবস্থা করুন। কেউ {access} আসতে পারবেন। সময় ঠিক করতে আমার সাথে যোগাযোগ করুন।','',
+   'আমি সমস্যাটির ছবি তুলে রেখেছি এবং এই চিঠির একটি কপি রেখেছি।','',
+   'মেরামত কবে হবে তা নিশ্চিত করে অনুগ্রহ করে লিখিতভাবে উত্তর দিন।','',
+   'বিনীত,','','{myname}'
+  ];},
+  tips:'তারিখসহ ছবি তুলুন। অপেক্ষার সময়ও ভাড়া দিতে থাকুন, আর সব চিঠি ও মেসেজের কপি রাখুন। সমস্যা বিপজ্জনক হলে (গ্যাসের গন্ধ, শীতে হিটিং নেই, বিদ্যুতের ত্রুটি), সঙ্গে সঙ্গে বাড়িওয়ালা, গ্যাস বা বিদ্যুৎ সেবার জরুরি নম্বরে ফোন করুন। আপনার স্থানীয় পৌরসভা বা ভাড়াটিয়া পরামর্শ সেবা আপনার অধিকার জানাতে পারে।'
+ },
+ billbreakdown:{
+  title:'বিলের পুরো বিবরণ চান',
+  help:'যখন বিল আশার চেয়ে বেশি আসে বা চার্জগুলো বুঝতে পারেন না। অনেকেই ভুলে ভরা বিল পরিশোধ করে ফেলেন।',
+  fields:[
+   {k:'to',l:'প্রতিষ্ঠানের নাম'},
+   {k:'toaddress',l:'তাদের ঠিকানা',t:'area',h:'ঐচ্ছিক'},
+   {k:'ref',l:'অ্যাকাউন্ট বা গ্রাহক নম্বর'},
+   {k:'billdate',l:'বিলের তারিখ',h:'যেমন 1 ডিসেম্বর 2026'},
+   {k:'amount',l:'বিলের পরিমাণ',h:'যেমন ৳31,250'},
+   {k:'concern',l:'কী ভুল বা অস্পষ্ট মনে হচ্ছে?',t:'area',h:'যেমন বিল স্বাভাবিকের দ্বিগুণ আর তাতে আনুমানিক মিটার রিডিং দেখানো'},
+   {k:'reading',l:'আপনার নিজের মিটার রিডিং ও তারিখ',h:'ঐচ্ছিক, বিদ্যুৎ বা পানির বিলের জন্য'}
+  ],
+  body:function(f){return [
+   'বিষয়: অ্যাকাউন্ট নম্বর {ref}, বিলের তারিখ {billdate}','',
+   'প্রিয় {to},','',
+   'আমি {billdate} তারিখের {amount} টাকার একটি বিল পেয়েছি। {concern}','',
+   'অনুগ্রহ করে এই বিলের একটি পূর্ণ, খাতওয়ারি বিবরণ পাঠান, যাতে থাকবে:',
+   '- প্রতিটি চার্জ এবং সেটা কিসের জন্য,',
+   '- প্রতিটি চার্জ কোন কোন তারিখের,',
+   '- প্রতিটি পরিমাণ কীভাবে হিসাব করা হয়েছে (মিটার রিডিংসহ, আর সেগুলো আনুমানিক নাকি আসল), এবং',
+   '- যেকোনো ফি, সুদ বা দেরির চার্জ, এবং কেন সেগুলো যোগ করা হয়েছে।',
+   f.reading?'\nউল্লিখিত তারিখে আমার নিজের মিটার রিডিং {reading}। দরকার হলে অনুগ্রহ করে এটি দিয়ে বিল সংশোধন করুন।':'',
+   '',
+   'এই বিবরণ না পাওয়া পর্যন্ত আমি এই পরিমাণটিকে বিতর্কিত হিসেবে ধরছি। আমার প্রশ্নের নিষ্পত্তি না হওয়া পর্যন্ত অনুগ্রহ করে কোনো চার্জ যোগ করবেন না বা অ্যাকাউন্টটি আদায়ের জন্য পাঠাবেন না।','',
+   'অনুগ্রহ করে লিখিতভাবে উত্তর দিন।','',
+   'বিনীত,','','{myname}'
+  ];},
+  tips:'বিলের যে অংশের সাথে আপনি একমত, সেটা দিতে থাকুন। চিঠিটা কোন তারিখে পাঠালেন লিখে রাখুন। প্রতিষ্ঠান উত্তর না দিলে বা উত্তরে একমত না হলে, তাদের অভিযোগ প্রক্রিয়া ব্যবহার করুন, তারপর আপনার দেশে ওই খাতের বিনামূল্যের ন্যায়পাল (ombudsman) বা নিয়ন্ত্রক সংস্থার কাছে যান।'
+ },
+ jobfollow:{
+  title:'চাকরির আবেদনের ফলো-আপ করুন',
+  help:'আবেদন বা ইন্টারভিউয়ের প্রায় 1-2 সপ্তাহ পরে পাঠান। ভদ্র আর ছোট হলেই সবচেয়ে ভালো।',
+  fields:[
+   {k:'to',l:'ব্যক্তি বা টিমের নাম',h:'যেমন মিসেস রহমান, বা নিয়োগ টিম'},
+   {k:'company',l:'প্রতিষ্ঠানের নাম'},
+   {k:'role',l:'পদের নাম'},
+   {k:'applied',l:'কবে আবেদন করেছিলেন বা ইন্টারভিউ দিয়েছিলেন?',h:'যেমন 10 ডিসেম্বর'},
+   {k:'stage',l:'কী হয়েছিল?',t:'select',o:['আমি আবেদন করেছি','আমার ইন্টারভিউ হয়েছে']},
+   {k:'strength',l:'আপনি উপযুক্ত হওয়ার একটি কারণ',t:'area',h:'যেমন গ্রাহক সেবায় আমার তিন বছরের অভিজ্ঞতা'}
+  ],
+  body:function(f){var iv=f.stage==='আমার ইন্টারভিউ হয়েছে';return [
+   'বিষয়: {role} পদে আমার আবেদনের ফলো-আপ','',
+   'প্রিয় {to},','',
+   iv?'{company}-এ {role} পদ নিয়ে কথা বলতে {applied} আমার সাথে দেখা করার জন্য আবারও ধন্যবাদ। টিম সম্পর্কে আরও জানতে পেরে ভালো লেগেছে।':'আমি {applied} {company}-এ {role} পদের জন্য আবেদন করেছিলাম, এবং আমার আবেদনের অবস্থা জানতে চাইছিলাম।',
+   '',
+   'এই পদে আমি এখনো খুবই আগ্রহী। আমার মনে হয় {strength} এই কাজটি ভালোভাবে করতে আমাকে সাহায্য করবে।','',
+   iv?'আপনারা কবে নাগাদ সিদ্ধান্ত নেবেন, বা আমার কাছ থেকে আর কিছু লাগবে কি না, জানাতে পারবেন?':'আমার কাছ থেকে আর কোনো তথ্য লাগবে কি না, আর আপনারা কবে নাগাদ প্রার্থীদের সাথে যোগাযোগ করবেন, জানাতে পারবেন?',
+   '','আপনার সময়ের জন্য ধন্যবাদ।','',
+   'শুভেচ্ছান্তে,','',
+   '{myname}','{mycontact}'
+  ];},
+  tips:'একটি ফলো-আপ পাঠান, তারপর দ্বিতীয় ছোট মেসেজ পাঠানোর আগে আরও এক-দুই সপ্তাহ অপেক্ষা করুন। উত্তর "না" এলে, ভদ্রভাবে ফিডব্যাক চাওয়া ঠিক আছে।'
+ }
+};
+var state={tpl:'payplan',vals:{}};
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.vals&&T[s.tpl])state=s;}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function v(k){var x=state.vals[k];return (x===undefined?'':String(x)).trim();}
+function fieldsFor(id){return COMMON.concat(T[id].fields);}
+// Pure-ish: build letter text for template id and values object.
+function build(id,vals){
+  var t=T[id],f={};
+  fieldsFor(id).forEach(function(d){f[d.k]=(vals[d.k]===undefined?'':String(vals[d.k])).trim();});
+  if(id==='repair'&&!f.property)f.property=f.myaddress?f.myaddress.replace(/\s*\n\s*/g,', '):'';
+  if(id==='jobfollow'&&!f.stage)f.stage='আমি আবেদন করেছি';
+  var labels={};fieldsFor(id).forEach(function(d){labels[d.k]=d.l;});
+  var head=[];
+  if(id!=='jobfollow'){
+    head.push(f.myname||'[Your full name]');
+    head.push(f.myaddress||'[Your address]');
+    if(f.mycontact)head.push(f.mycontact);
+    head.push('');head.push(f.date||'[Date]');head.push('');
+    if(f.to)head.push(f.to);else head.push('['+labels.to+']');
+    if(f.toaddress)head.push(f.toaddress);
+    head.push('');
+  }
+  var lines=t.body(f).filter(function(x){return x!==null;});
+  var text=head.concat(lines).join('\n');
+  text=text.replace(/\{(\w+)\}/g,function(m,k){return f[k]?f[k]:'['+(labels[k]||k)+']';});
+  return text.replace(/\n{3,}/g,'\n\n').replace(/\s+$/,'')+'\n';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function renderFields(){
+  var form=document.getElementById('fields'),h='';
+  fieldsFor(state.tpl).forEach(function(d){
+    var id='f-'+d.k,lab='<label for="'+id+'">'+esc(d.l)+(d.h?' <span class="hint">('+esc(d.h)+')</span>':'')+'</label>';
+    if(d.t==='area')h+=lab+'<textarea id="'+id+'" data-k="'+d.k+'" rows="3">'+esc(v(d.k))+'</textarea>';
+    else if(d.t==='select')h+=lab+'<select id="'+id+'" data-k="'+d.k+'">'+d.o.map(function(o){return '<option'+(v(d.k)===o?' selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    else h+=lab+'<input id="'+id+'" data-k="'+d.k+'" value="'+esc(v(d.k))+'">';
+  });
+  form.innerHTML=h;
+  form.querySelectorAll('[data-k]').forEach(function(el){
+    if(el.tagName==='SELECT'&&!state.vals[el.getAttribute('data-k')])state.vals[el.getAttribute('data-k')]=el.value;
+    el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){state.vals[el.getAttribute('data-k')]=el.value;save();renderOut();});
+  });
+  document.getElementById('tplhelp').textContent=T[state.tpl].help;
+  document.getElementById('tips').innerHTML='<strong>টিপস:</strong> '+esc(T[state.tpl].tips);
+  renderOut();
+}
+function renderOut(){var t=build(state.tpl,state.vals);document.getElementById('out').value=t;document.getElementById('printout').textContent=t;}
+function flash(m){var el=document.getElementById('msg');el.textContent=m;setTimeout(function(){el.textContent='';},3000);}
+var sel=document.getElementById('tpl');
+Object.keys(T).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=T[k].title;sel.appendChild(o);});
+load();sel.value=state.tpl;
+sel.addEventListener('change',function(){state.tpl=sel.value;save();renderFields();});
+document.getElementById('out').addEventListener('input',function(){document.getElementById('printout').textContent=this.value;});
+document.getElementById('reset').addEventListener('click',function(){
+  if(!confirm('এই চিঠির ঘরগুলো মুছে ফেলবেন? আপনার নাম ও ঠিকানা থেকে যাবে।'))return;
+  T[state.tpl].fields.forEach(function(d){delete state.vals[d.k];});save();renderFields();
+});
+document.getElementById('copy').addEventListener('click',function(){
+  var t=document.getElementById('out').value;
+  function fb(){var ta=document.getElementById('out');ta.focus();ta.select();try{document.execCommand('copy');flash('কপি হয়েছে।');}catch(e){flash('লেখাটি সিলেক্ট করে নিজে কপি করুন।');}}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){flash('কপি হয়েছে।');},fb);else fb();
+});
+document.getElementById('print').addEventListener('click',function(){window.print();});
+document.getElementById('dl').addEventListener('click',function(){
+  var blob=new Blob([document.getElementById('out').value],{type:'text/plain;charset=utf-8'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-'+state.tpl+'.txt';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+});
+renderFields();
+window.__fh={build:build,T:T};
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

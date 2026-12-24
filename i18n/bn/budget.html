@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>মাসিক বাজেট প্ল্যানার</title>
+<meta name="description" content="বিনামূল্যের মাসিক বাজেট প্ল্যানার, যা দেখায় টাকা টানাটানি হলে আগে কী কমাবেন। কোনো সাইন-আপ নেই, অফলাইনে চলে, আপনার হিসাব আপনার ডিভাইসেই থাকে।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+.prio-essential{color:var(--accent);font-weight:600}
+.prio-important{font-weight:600}
+.prio-nice{color:var(--warn);font-weight:600}
+#expenses td input,#expenses td select{min-height:40px;padding:6px 8px}
+#expenses td:nth-child(1){min-width:140px}
+#expenses td:nth-child(2){min-width:95px}
+#expenses td:nth-child(3){min-width:130px}
+ol.cut li{margin:6px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="মাসিক বাজেট প্ল্যানার">
+<meta property="og:description" content="বিনামূল্যের মাসিক বাজেট প্ল্যানার, যা দেখায় টাকা টানাটানি হলে আগে কী কমাবেন। কোনো সাইন-আপ নেই, অফলাইনে চলে, আপনার হিসাব আপনার ডিভাইসেই থাকে।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="মাসিক বাজেট প্ল্যানার">
+<meta name="twitter:description" content="বিনামূল্যের মাসিক বাজেট প্ল্যানার, যা দেখায় টাকা টানাটানি হলে আগে কী কমাবেন। কোনো সাইন-আপ নেই, অফলাইনে চলে, আপনার হিসাব আপনার ডিভাইসেই থাকে।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/budget.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/budget.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/i18n/bn/budget.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/i18n/de/budget.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/budget.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/budget.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/budget.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/budget.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/budget.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/i18n/ru/budget.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/i18n/sw/budget.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/i18n/tr/budget.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/i18n/ur/budget.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/i18n/zh/budget.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/budget.html">
+</head>
+<body>
+<a class="skip" href="#main">সরাসরি মূল লেখায় যান</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="মূল"><a href="../../index.html#h-tools">টুল</a> &middot; <a href="../../index.html#h-guides">গাইড</a> &middot; <a href="../../budget.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>মাসিক বাজেট প্ল্যানার</h1>
+<p class="lead">লিখে রাখুন কত টাকা আসে আর কত টাকা যায়। প্ল্যানার দেখাবে কত বাকি থাকে আর আগে কী কমাতে হবে। আপনার হিসাব শুধু এই ডিভাইসেই থাকে।</p>
+
+<section class="card" aria-labelledby="h-income">
+<h2 id="h-income">1. প্রতি মাসে আসা টাকা</h2>
+<div class="row">
+<div><label for="currency">মুদ্রার চিহ্ন <span class="hint">(যেমন ৳, $, €)</span></label><input id="currency" maxlength="4" value="৳"></div>
+<div><label for="income">হাতে পাওয়া বেতন <span class="hint">(কর কাটার পরে)</span></label><input id="income" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="income2">অন্য আয় <span class="hint">(সরকারি ভাতা, বাড়তি কাজ, পরিবারের সাহায্য)</span></label><input id="income2" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-exp">
+<h2 id="h-exp">2. প্রতি মাসে যাওয়া টাকা</h2>
+<p class="muted">প্রতিটি খরচ চিহ্নিত করুন: <span class="prio-essential">দিতেই হবে</span> (বাসা, বিদ্যুৎ-গ্যাস, খাবার, যে ঋণ দিতেই হবে), <span class="prio-important">জরুরি</span> (কাজ করতে বা সুস্থ থাকতে সাহায্য করে), <span class="prio-nice">অপেক্ষা করতে পারে</span> (থাকলে ভালো)। যে খরচ বছরে একবার হয়, সেটাকে 12 দিয়ে ভাগ করুন।</p>
+<div class="tablewrap">
+<table id="expenses" class="stack">
+<thead><tr><th scope="col">কী</th><th scope="col" class="num">পরিমাণ</th><th scope="col">ধরন</th><th scope="col"><span class="sr">সরান</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions">
+<button type="button" id="add">+ খরচ যোগ করুন</button>
+<button type="button" class="ghost" id="examples">সাধারণ খরচগুলো বসান</button>
+</div>
+</section>
+
+<section class="card" aria-labelledby="h-res">
+<h2 id="h-res">3. আপনার ফলাফল</h2>
+<div class="stats">
+<div class="stat"><div class="lbl">আয়</div><div class="big" id="sIn">0</div></div>
+<div class="stat"><div class="lbl">খরচ</div><div class="big" id="sOut">0</div></div>
+<div class="stat"><div class="lbl">বাকি থাকে</div><div class="big" id="sLeft">0</div></div>
+</div>
+<p id="verdict" class="note" style="margin-top:12px" aria-live="polite"></p>
+<h3>টাকা কোথায় যায়</h3>
+<div class="tablewrap"><table><thead><tr><th scope="col">ধরন</th><th scope="col" class="num">পরিমাণ</th><th scope="col" class="num">আয়ের অংশ</th></tr></thead><tbody id="split"></tbody></table></div>
+</section>
+
+<section class="card" aria-labelledby="h-cut">
+<h2 id="h-cut">4. আগে কী কমাবেন</h2>
+<p class="muted">ওপর থেকে শুরু করুন। আগে আসে "অপেক্ষা করতে পারে" খরচগুলো, বড়টা আগে, তারপর "জরুরি" খরচগুলো। "দিতেই হবে" খরচ কখনো এই তালিকায় থাকে না। সেগুলো কমাতে নিচের পরামর্শগুলো দেখুন।</p>
+<ol class="cut" id="cutlist"></ol>
+<p id="cutsum"></p>
+</section>
+
+<section class="card" aria-labelledby="h-tips">
+<h2 id="h-tips">যে খরচ দিতেই হবে, তা কমানোর উপায়</h2>
+<ul>
+<li><strong>কিস্তি বাদ পড়ার আগেই কোম্পানির সাথে কথা বলুন।</strong> বিদ্যুৎ, পানি, ফোন কোম্পানি আর পৌরসভা বা কর অফিস প্রায়ই কিস্তিতে পরিশোধ বা কঠিন সময়ের জন্য সহায়তা দেয়। জিজ্ঞেস করুন: "কঠিন সময়ের জন্য আপনাদের কোনো সহায়তা বা সস্তা প্ল্যান আছে কি?"</li>
+<li><strong>দেখুন আপনি কী কী সাহায্য পেতে পারেন।</strong> অনেক দেশে সরকার বা দাতব্য সংস্থা বিনামূল্যে ভাতা হিসাবের ক্যালকুলেটর চালায়। এগুলো প্রায়ই এমন টাকা খুঁজে দেয় যার কথা মানুষ জানতই না।</li>
+<li><strong>ফোন ও ইন্টারনেট:</strong> সস্তা বা ছাড়ের প্ল্যান চান, অথবা চুক্তি শেষ হলে শুধু-সিম প্ল্যান নিন।</li>
+<li><strong>খাবার:</strong> সপ্তাহের খাবার আগে থেকে ঠিক করুন, তালিকা নিয়ে বাজার করুন, দোকানের নিজস্ব ব্র্যান্ড চেষ্টা করুন, আর দরকার হলে ফুড ব্যাংক বা কমিউনিটি ফ্রিজ খুঁজুন। এগুলো ব্যবহার করায় লজ্জার কিছু নেই।</li>
+<li><strong>ঋণ:</strong> প্রতিটি ঋণে অন্তত ন্যূনতম কিস্তি দিন। বিনামূল্যের, অলাভজনক ঋণ-পরামর্শ সেবা আপনার হয়ে ঋণদাতার সাথে কথা বলতে পারে। ঋণে সাহায্যের জন্য ফি নেয় এমন কোম্পানি থেকে সাবধান থাকুন।</li>
+<li><strong>সাবস্ক্রিপশন:</strong> ব্যাংক স্টেটমেন্টে এমন পেমেন্ট খুঁজুন যার কথা ভুলে গেছেন, আর সেগুলো বাতিল করুন।</li>
+</ul>
+<p class="muted">এটি সাধারণ তথ্য, আর্থিক পরামর্শ নয়। নিজের অবস্থা নিয়ে পরামর্শের জন্য আপনার দেশের কোনো বিনামূল্যের, অলাভজনক টাকা বা ঋণ-পরামর্শ সেবার সাথে যোগাযোগ করুন।</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">আপনার ডেটা</h2>
+<p class="muted">সবকিছু শুধু এই ব্রাউজারে সেভ হয়। কিছুই কোথাও পাঠানো হয় না। আপনি ফাইল হিসেবে একটি কপি সেভ করতে বা পেজটি প্রিন্ট করতে পারেন।</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">প্রিন্ট করুন</button>
+<button type="button" class="ghost" id="exportBtn">কপি সেভ করুন (ফাইল)</button>
+<label class="btn ghost" style="margin:0">কপি খুলুন<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearBtn">সব মুছে ফেলুন</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>চিরকাল বিনামূল্যে। Mick Paja-র নির্দেশে AI (Claude) দিয়ে তৈরি। আর্থিক পরামর্শ নয়।</strong></p><p>কোনো সাইন-আপ নেই, কোনো বিজ্ঞাপন নেই, কোনো ট্র্যাকিং নেই। আপনার ডেটা আপনার ব্রাউজারেই থাকে।</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.budget.v1';
+var PRIO={essential:'দিতেই হবে',important:'জরুরি',nice:'অপেক্ষা করতে পারে'};
+var EXAMPLES=[['বাসা ভাড়া বা হোম লোনের কিস্তি','essential'],['বিদ্যুৎ, গ্যাস ও হিটিং','essential'],['পানি','essential'],['খাবার ও বাজার','essential'],['হোল্ডিং ট্যাক্স বা স্থানীয় কর','essential'],['ঋণের ন্যূনতম কিস্তি','essential'],['কাজ বা স্কুলে যাতায়াত','important'],['ফোন','important'],['ইন্টারনেট','important'],['বীমা','important'],['ওষুধ ও স্বাস্থ্য','important'],['শিশুর দেখাশোনা','important'],['জামাকাপড়','important'],['স্ট্রিমিং ও সাবস্ক্রিপশন','nice'],['বাইরে খাওয়া ও টেকঅ্যাওয়ে','nice'],['বাইরে চা-কফি ও নাস্তা','nice'],['শখ ও ঘোরাঘুরি','nice'],['উপহার','nice']];
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)return s;}catch(e){}return {currency:'৳',income:'',income2:'',items:[]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){var c=state.currency||'';var s=Math.abs(n).toLocaleString('bn-BD-u-nu-latn',{minimumFractionDigits:2,maximumFractionDigits:2});return (n<0?'-':'')+c+s;}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function renderRows(){
+ var tb=document.querySelector('#expenses tbody');tb.innerHTML='';
+ state.items.forEach(function(it,i){
+  var tr=document.createElement('tr');
+  tr.innerHTML='<td data-label="কী"><label class="sr" for="n'+i+'">খরচের নাম</label><input id="n'+i+'" value="'+esc(it.name)+'" placeholder="নাম"></td>'+
+  '<td data-label="প্রতি মাসের পরিমাণ"><label class="sr" for="a'+i+'">পরিমাণ: '+esc(it.name||'এই খরচ')+'</label><input id="a'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(it.amount)+'" placeholder="0"></td>'+
+  '<td data-label="ধরন"><label class="sr" for="p'+i+'">ধরন</label><select id="p'+i+'">'+Object.keys(PRIO).map(function(k){return '<option value="'+k+'"'+(it.prio===k?' selected':'')+'>'+PRIO[k]+'</option>';}).join('')+'</select></td>'+
+  '<td><button type="button" class="small ghost" aria-label="সরান: '+esc(it.name||'খরচ')+'">সরান</button></td>';
+  tr.querySelector('#n'+i).addEventListener('input',function(e){it.name=e.target.value;update();});
+  tr.querySelector('#a'+i).addEventListener('input',function(e){it.amount=e.target.value;update();});
+  tr.querySelector('#p'+i).addEventListener('change',function(e){it.prio=e.target.value;update();});
+  tr.querySelector('button').addEventListener('click',function(){state.items.splice(i,1);renderRows();update();var bs=document.querySelectorAll('#expenses tbody button');(bs[Math.min(i,bs.length-1)]||$('add')).focus();});
+  tb.appendChild(tr);
+ });
+}
+function update(){
+ save();
+ var inc=num(state.income)+num(state.income2);
+ var tot={essential:0,important:0,nice:0};
+ state.items.forEach(function(it){tot[it.prio]=(tot[it.prio]||0)+num(it.amount);});
+ var out=tot.essential+tot.important+tot.nice,left=inc-out;
+ $('sIn').textContent=money(inc);$('sOut').textContent=money(out);$('sLeft').textContent=money(left);
+ var v=$('verdict');
+ if(!inc&&!out){v.className='note';v.textContent='ফলাফল দেখতে আপনার আয় ও খরচ লিখুন।';}
+ else if(left>=0){v.className='note';v.textContent='আপনার প্রতি মাসে '+money(left)+' বাকি থাকে। পারলে হঠাৎ আসা খরচের জন্য কিছু আলাদা রাখুন, অল্প টাকাও কাজে লাগে।';}
+ else{v.className='alert';v.textContent='আপনার প্রতি মাসে '+money(-left)+' ঘাটতি আছে। নিচের তালিকা দেখায় আগে কী কমাতে হবে।'+(tot.essential>inc?' শুধু আপনার "দিতেই হবে" খরচগুলোই আপনার আয়ের চেয়ে বেশি, তাই বাড়তি খরচ কমালেও যথেষ্ট হবে না। দয়া করে নিচের পরামর্শগুলো দেখুন এবং কোনো বিনামূল্যের টাকা বা ঋণ-পরামর্শ সেবার সাথে যোগাযোগ করুন।':'');}
+ $('split').innerHTML=Object.keys(PRIO).map(function(k){return '<tr><td>'+PRIO[k]+'</td><td class="num">'+money(tot[k])+'</td><td class="num">'+(inc?Math.round(tot[k]/inc*100)+'%':'-')+'</td></tr>';}).join('');
+ var cut=state.items.filter(function(it){return it.prio!=='essential'&&num(it.amount)>0;}).sort(function(a,b){if(a.prio!==b.prio)return a.prio==='nice'?-1:1;return num(b.amount)-num(a.amount);});
+ var cl=$('cutlist');
+ if(!cut.length){cl.innerHTML='<li class="muted">এখনো কমানোর মতো কিছু নেই। "জরুরি" বা "অপেক্ষা করতে পারে" চিহ্নিত খরচ যোগ করুন।</li>';$('cutsum').textContent='';return;}
+ var need=left<0?-left:0,run=0,covered=-1;
+ cl.innerHTML=cut.map(function(it,i){run+=num(it.amount);if(need&&covered<0&&run>=need)covered=i;return '<li><strong>'+esc(it.name||'নামহীন খরচ')+'</strong>: '+money(num(it.amount))+' <span class="prio-'+it.prio+'">('+PRIO[it.prio]+')</span>'+(need?' <span class="muted">· এ পর্যন্ত সাশ্রয় '+money(run)+'</span>':'')+'</li>';}).join('');
+ if(need){$('cutsum').innerHTML=covered>=0?'<strong>প্রথম '+(covered+1)+'</strong>'+(covered?' টি খরচ':' টি খরচ')+' কমালে বা স্থগিত রাখলে আপনার '+money(need)+' ঘাটতি মিটে যাবে। প্রতিটি পুরোপুরি বাদ দিতে হবে না: কয়েকটি অর্ধেক কমালেও কাজ হয়।':'এই তালিকার সবকিছু কমালেও '+money(need)+'ঘাটতি মিটবে না। দয়া করে নিচের পরামর্শগুলো দেখুন।';}
+ else $('cutsum').textContent='এই মুহূর্তে আপনার কোনো ঘাটতি নেই। টাকা আরও টানাটানি হলে আগে কোথায় দেখবেন, এই তালিকা তা দেখায়।';
+}
+function bind(id,key){var el=$(id);el.value=state[key]||'';el.addEventListener('input',function(){state[key]=el.value;update();});}
+bind('currency','currency');bind('income','income');bind('income2','income2');
+if(!state.currency){state.currency='৳';$('currency').value='৳';}
+$('add').addEventListener('click',function(){state.items.push({name:'',amount:'',prio:'important'});renderRows();update();var ins=document.querySelectorAll('#expenses tbody tr:last-child input');if(ins[0])ins[0].focus();});
+$('examples').addEventListener('click',function(){var have={};state.items.forEach(function(i){have[i.name]=1;});EXAMPLES.forEach(function(e){if(!have[e[0]])state.items.push({name:e[0],amount:'',prio:e[1]});});renderRows();update();});
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-budget.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.items))throw 0;state=s;['currency','income','income2'].forEach(function(k){$(k).value=state[k]||'';});renderRows();update();}catch(err){alert('ফাইলটি পড়া গেল না। দয়া করে এই পেজ থেকে সেভ করা একটি ফাইল বেছে নিন।');}};r.readAsText(f);e.target.value='';});
+$('clearBtn').addEventListener('click',function(){if(!confirm('এই ডিভাইস থেকে বাজেটের সব হিসাব মুছে ফেলবেন?'))return;state={currency:state.currency||'৳',income:'',income2:'',items:[]};['income','income2'].forEach(function(k){$(k).value='';});renderRows();update();});
+if(!state.items.length){EXAMPLES.forEach(function(e){state.items.push({name:e[0],amount:'',prio:e[1]});});}
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
