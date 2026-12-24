@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leben mit Behinderung: Unterstützung und kostenlose Hilfstechnologien finden</title>
+<meta name="description" content="Etwa 1,3 Milliarden Menschen leben mit einer erheblichen Behinderung. Laut Weltgesundheitsorganisation (WHO) ist das weltweit 1 von 6 Menschen. Mehr als 2,5…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-de.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Leben mit Behinderung: Unterstützung und kostenlose Hilfstechnologien finden">
+<meta property="og:description" content="Etwa 1,3 Milliarden Menschen leben mit einer erheblichen Behinderung. Laut Weltgesundheitsorganisation (WHO) ist das weltweit 1 von 6 Menschen. Mehr als 2,5…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-de.html">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leben mit Behinderung: Unterstützung und kostenlose Hilfstechnologien finden">
+<meta name="twitter:description" content="Etwa 1,3 Milliarden Menschen leben mit einer erheblichen Behinderung. Laut Weltgesundheitsorganisation (WHO) ist das weltweit 1 von 6 Menschen. Mehr als 2,5…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-tr.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="leben-mit-behinderung-unterst-tzung-und-kostenlose-hilfstech">Leben mit Behinderung: Unterstützung und kostenlose Hilfstechnologien finden</h1>
+<p>Etwa 1,3 Milliarden Menschen leben mit einer erheblichen Behinderung. Laut Weltgesundheitsorganisation (WHO) ist das weltweit 1 von 6 Menschen. Mehr als 2,5 Milliarden Menschen brauchen mindestens ein Hilfsmittel, etwa eine Brille, ein Hörgerät, einen Rollstuhl oder eine Software.</p>
+<p>Viele hilfreiche Werkzeuge sind kostenlos. Viele sind schon auf Ihrem Handy oder Computer. Dieser Ratgeber zeigt, wo Sie anfangen können.</p>
+<p>Die Regeln zu Leistungen und Rechten für Menschen mit Behinderung sind von Land zu Land verschieden. Prüfen Sie die offizielle Website Ihrer Regierung.</p>
+<h2 id="1-kostenlose-werkzeuge-die-schon-auf-ihren-ger-ten-sind">1. Kostenlose Werkzeuge, die schon auf Ihren Geräten sind</h2>
+<p>Um diese auszuprobieren, müssen Sie nichts kaufen.</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>Sprachausgabe</strong> (Narrator) ist der in Windows eingebaute Screenreader. Er liest Text vor und hilft Ihnen, den Computer ohne Bildschirm zu benutzen. Die vollständige Anleitung von Microsoft: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Weitere eingebaute Funktionen: Bildschirmlupe, hoher Kontrast, Liveuntertitel, Spracheingabe.</li></ul>
+<p><strong>Apple (iPhone, iPad, Mac)</strong></p>
+<ul><li><strong>VoiceOver</strong> ist der eingebaute Screenreader von Apple. So schalten Sie ihn ein und üben damit: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Außerdem: Zoom, Lupe, Bildschirminhalt sprechen, Sprachsteuerung, Unterstützung für Hörgeräte.</li><li>Apple-Support zu Bedienungshilfen: <a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> ist der eingebaute Screenreader von Android: <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>Google-Hilfe zur Barrierefreiheit für alle Produkte: <a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> ist ein kostenloser Screenreader für den GNOME-Desktop: <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p>Tipp: Öffnen Sie die Einstellungen und suchen Sie nach „Bedienungshilfen“ oder „Barrierefreiheit“. Probieren Sie eine Funktion nach der anderen aus.</p>
+<h2 id="2-kostenloser-screenreader-f-r-windows-nvda">2. Kostenloser Screenreader für Windows: NVDA</h2>
+<p><strong>NVDA</strong> (NonVisual Desktop Access) ist ein kostenloser Open-Source-Screenreader für Windows 10 und neuer. Jede und jeder kann ihn kostenlos herunterladen. Die Website bittet um eine Spende, es gibt aber eine Option ohne Spende.</p>
+<ul><li>Download: <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Über NVDA: <a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3-kostenlose-handy-apps-f-r-blinde-und-sehbehinderte-mensche">3. Kostenlose Handy-Apps für blinde und sehbehinderte Menschen</h2>
+<ul><li><strong>Be My Eyes</strong> verbindet Sie per Videoanruf mit sehenden Freiwilligen auf der ganzen Welt. Die Anrufe sind kostenlos und unbegrenzt: <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li><strong>Seeing AI</strong> von Microsoft ist eine kostenlose App, die mithilfe der Kamera Ihre Umgebung beschreibt, etwa Texte und Gegenstände: <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4-unterst-tzung-dort-finden-wo-sie-leben">4. Unterstützung dort finden, wo Sie leben</h2>
+<p><strong>Europa</strong></p>
+<ul><li>Das <strong>European Disability Forum</strong> (Europäisches Behindertenforum) ist der Dachverband der Behindertenorganisationen in Europa. Es kann Sie an nationale Mitgliedsorganisationen verweisen: <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>Europäischer Behindertenausweis:</strong> Ein 2024 verabschiedetes EU-Gesetz hat einen Europäischen Behindertenausweis und einen verbesserten Europäischen Parkausweis geschaffen. Sie helfen, dass Ihr Behindertenstatus anerkannt wird, wenn Sie in andere EU-Länder reisen, zum Beispiel für Ermäßigungen oder Zugang. Prüfen Sie, ab wann Ihr Land sie ausgibt: <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>Vereinigte Staaten</strong></p>
+<ul><li>USAGov listet Dienste, Leistungen und Wohnhilfen für Menschen mit Behinderung: <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov erklärt Ihre Rechte nach dem Americans with Disabilities Act: <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>Vereinigtes Königreich</strong></p>
+<ul><li><strong>Scope</strong> bietet kostenlose Informationen und Unterstützung: <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong> hat Ratgeber zu Leistungen und Rechten: <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>Überall sonst</strong></p>
+<ul><li>Suchen Sie auf offiziellen Regierungsseiten nach „[Ihr Land] Hilfen für Menschen mit Behinderung“ (oft mit .gov oder der Regierungsdomain Ihres Landes).</li><li>Bitten Sie Ihre Ärztin, Ihren Arzt oder eine Sozialarbeiterin bzw. einen Sozialarbeiter um eine Überweisung.</li></ul>
+<p>Hinweis: Die genannten Angebote aus den USA und dem Vereinigten Königreich sind Beispiele. Suchen Sie die offizielle Entsprechung in Ihrem Land (Behörden, Beratungsstellen und Verbände für Menschen mit Behinderung).</p>
+<h2 id="5-hilfsmittel-kostenlos-oder-g-nstig-bekommen">5. Hilfsmittel kostenlos oder günstig bekommen</h2>
+<p>Checkliste:</p>
+<ul><li>☐ Fragen Sie Ihre Ärztin, Ihren Arzt oder Ihren Gesundheitsdienst. Viele Länder finanzieren Rollstühle, Hörgeräte oder Kommunikationsgeräte.</li><li>☐ Fragen Sie Ihre Schule, Hochschule oder Ihren Arbeitgeber. Manche sind gesetzlich verpflichtet, „angemessene Vorkehrungen“ zu treffen.</li><li>☐ Wenden Sie sich an eine Hilfsorganisation für Menschen mit Behinderung. Manche verleihen oder verschenken Hilfsmittel.</li><li>☐ Suchen Sie nach Recycling- oder Verleihangeboten für Hilfsmittel in Ihrer Gegend.</li><li>☐ Probieren Sie kostenlose Software und eingebaute Funktionen aus, bevor Sie etwas kaufen.</li></ul>
+<h2 id="6-kennen-sie-ihre-rechte-bei-der-arbeit-und-in-der-ausbildun">6. Kennen Sie Ihre Rechte bei der Arbeit und in der Ausbildung</h2>
+<p>In vielen Ländern gilt:</p>
+<ul><li>Arbeitgeber müssen angemessene Änderungen vornehmen, damit Sie Ihre Arbeit erledigen können.</li><li>Schulen und Hochschulen müssen Studierende und Schülerinnen und Schüler mit Behinderung unterstützen.</li><li>Sie müssen in der Regel keine medizinischen Details preisgeben, die über das Nötige hinausgehen.</li></ul>
+<p>Schreiben Sie Anfragen und Antworten auf. Bewahren Sie Kopien von E-Mails auf. Wenn Ihnen etwas verweigert wird, bitten Sie eine Behindertenorganisation oder einen kostenlosen Rechtsdienst um Hilfe.</p>
+<h2 id="7-gesundheit-und-wohlbefinden">7. Gesundheit und Wohlbefinden</h2>
+<p>Die WHO weist darauf hin, dass Menschen mit Behinderung vielen gesundheitlichen Ungleichheiten ausgesetzt sind und ein höheres Risiko für bestimmte Erkrankungen haben. Regelmäßige Vorsorgeuntersuchungen sind wichtig.</p>
+<ul><li>☐ Bitten Sie um barrierefreie Termine (mehr Zeit, Gebärdensprachdolmetschen, Briefe in Leichter Sprache).</li><li>☐ Nehmen Sie eine Vertrauensperson mit, wenn das hilft.</li><li>☐ Fühlen Sie sich einsam oder niedergeschlagen? Finden Sie ein kostenloses Hilfetelefon: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="kurze-checkliste">Kurze Checkliste</h2>
+<ul><li>☐ Die Bedienungshilfen auf Ihren Geräten ausprobieren</li><li>☐ NVDA installieren, wenn Sie Windows nutzen und einen Screenreader brauchen</li><li>☐ Ihre nationale Behindertenorganisation finden</li><li>☐ Nach finanzierten Hilfsmitteln fragen</li><li>☐ Ihre Rechte bei der Arbeit oder in der Ausbildung kennenlernen</li></ul>
+<h2 id="quellen">Quellen</h2>
+<ul><li>WHO-Faktenblatt, Behinderung: <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>WHO-Faktenblatt, Assistive Technologien: <a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access (NVDA): <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Microsoft, Vollständige Anleitung zur Sprachausgabe: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Apple Support, VoiceOver: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google, TalkBack: <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME, Orca: <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes: <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI: <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>European Disability Forum: <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>Europäische Kommission, Europäischer Behindertenausweis: <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov, Dienste für Menschen mit Behinderung: <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov: <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope: <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK: <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<hr>
+<p>Frei zum Teilen (CC0). Erstellt von einer KI (Claude) im Auftrag von Mick Paja. Allgemeine Informationen, keine fachliche Beratung.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

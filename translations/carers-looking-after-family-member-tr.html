@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bir Aile Üyesine Bakmak: Mola, Destek ve Tükenmişlik Uyarı İşaretleri</title>
+<meta name="description" content="Hasta, engelli veya yaşlı bir eşe, anneye ya da babaya, çocuğa veya arkadaşa mı bakıyorsunuz? O zaman bir bakım verensiniz (bazı ülkelerde &quot;caregiver&quot; veya…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bir Aile Üyesine Bakmak: Mola, Destek ve Tükenmişlik Uyarı İşaretleri">
+<meta property="og:description" content="Hasta, engelli veya yaşlı bir eşe, anneye ya da babaya, çocuğa veya arkadaşa mı bakıyorsunuz? O zaman bir bakım verensiniz (bazı ülkelerde &quot;caregiver&quot; veya…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bir Aile Üyesine Bakmak: Mola, Destek ve Tükenmişlik Uyarı İşaretleri">
+<meta name="twitter:description" content="Hasta, engelli veya yaşlı bir eşe, anneye ya da babaya, çocuğa veya arkadaşa mı bakıyorsunuz? O zaman bir bakım verensiniz (bazı ülkelerde &quot;caregiver&quot; veya…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/carers-looking-after-family-member.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/carers-looking-after-family-member-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/carers-looking-after-family-member.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="bir-aile-yesine-bakmak-mola-destek-ve-t-kenmi-lik-uyar-i-are">Bir Aile Üyesine Bakmak: Mola, Destek ve Tükenmişlik Uyarı İşaretleri</h1>
+<p>Hasta, engelli veya yaşlı bir eşe, anneye ya da babaya, çocuğa veya arkadaşa mı bakıyorsunuz? O zaman bir bakım verensiniz (bazı ülkelerde "caregiver" veya "carer" denir). Pek çok bakım veren kendini böyle görmez. Ama bunu adlandırmak işe yarar, çünkü desteğin kapısını açar.</p>
+<p>Bu rehber; mola almayı (geçici bakım / respite), bakım veren kuruluşlarını bulmayı ve tükenmişliği erken fark etmeyi ele alır. Destekler ve yardımlar ülkeden ülkeye değişir, bu yüzden resmî yerel kaynaklarınızı da kontrol edin.</p>
+<h2 id="1-her-bak-m-veren-i-in-ilk-ad-mlar">1. Her bakım veren için ilk adımlar</h2>
+<ul><li>☐ Doktorunuza bakım veren olduğunuzu söyleyin. Bunu kayıtlarınıza not etmesini isteyin.</li><li>☐ Ülkeniz böyle bir şey sunuyorsa yerel belediyenizden, şehrinizden veya sağlık hizmetinizden bir <strong>bakım veren değerlendirmesi</strong> veya ihtiyaç değerlendirmesi isteyin.</li><li>☐ Baktığınız kişi için de bir değerlendirme isteyin. Evde yardım, ekipman veya gündüz hizmetleri için uygun olabilir.</li><li>☐ Ülkenizdeki bakım veren ödemelerini veya yardımlarını kontrol edin.</li><li>☐ İşvereninizin bakım izni veya esnek çalışma politikası olup olmadığını öğrenin.</li><li>☐ İlaçları, doktorları ve acil durum kişilerini tek bir yere yazın.</li></ul>
+<h2 id="2-mola-almak-ge-ici-bak-m-respite">2. Mola almak: geçici bakım (respite)</h2>
+<p>Geçici bakım, dinlenebilmeniz için bakımı bir süreliğine başka birinin üstlenmesi demektir. Birkaç saat, bir gün ya da bir hafta veya daha uzun olabilir.</p>
+<p>Yaygın türleri:</p>
+<ul><li><strong>Refakat hizmeti:</strong> eğitimli bir kişi, baktığınız kişiyle evde kalır.</li><li><strong>Gündüz merkezleri:</strong> kişi günü etkinliklerin olduğu bir merkezde geçirir.</li><li><strong>Kısa süreli konaklama:</strong> bir bakımevinde veya yatılı bir hizmette kısa bir konaklama.</li><li><strong>Aile ve arkadaşlar:</strong> güvendiğiniz birinin bakımı üstlendiği düzenli bir zaman dilimi.</li><li><strong>Acil durum planları:</strong> aniden hastalanırsanız kimin devreye gireceğini gösteren yazılı bir plan.</li></ul>
+<p>Daha fazla bilgi için:</p>
+<ul><li><strong>Birleşik Krallık:</strong> NHS, bakım verenlerin molalarını ve geçici bakımı ve bunların nasıl alınacağını açıklar: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/</a></li><li><strong>Birleşik Krallık:</strong> Bakım verenler için destek ve yardımlara NHS genel bakışı: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/</a></li><li><strong>ABD:</strong> ARCH National Respite Network, geçici bakım sağlayıcıları bulmanıza yardım eder ve geçici bakımın nasıl ödeneceğini açıklar: <a href="https://archrespite.org/" rel="noopener noreferrer">https://archrespite.org/</a></li></ul>
+<p>İpucu: mola almak bencillik değildir. Bakıma daha uzun süre devam edebilmenize yardım eder.</p>
+<h2 id="3-bak-m-veren-kurulu-lar">3. Bakım veren kuruluşları</h2>
+<p>Bu gruplar bilgi, tavsiye ve benzer durumdaki insanlardan destek sağlar. Birçoğu ücretsizdir.</p>
+<ul><li><strong>Eurocarers (Avrupa):</strong> gayriresmî bakım verenlerin Avrupa'daki sesi; birçok ülkedeki üye gruplara yönlendirebilir: <a href="https://eurocarers.org/" rel="noopener noreferrer">https://eurocarers.org/</a></li><li><strong>Carers UK:</strong> haklar, para ve pratik yardım konusunda tavsiye: <a href="https://www.carersuk.org/help-and-advice/" rel="noopener noreferrer">https://www.carersuk.org/help-and-advice/</a></li><li><strong>Family Caregiver Alliance (ABD):</strong> bakım becerileri, iyi oluş ve hizmetler hakkında rehberler: <a href="https://www.caregiver.org/" rel="noopener noreferrer">https://www.caregiver.org/</a></li><li><strong>Alzheimer's Association (demans hastalarına bakanlar için):</strong> <a href="https://www.alz.org/help-support/caregiving" rel="noopener noreferrer">https://www.alz.org/help-support/caregiving</a></li><li><strong>Her yerde:</strong> "[ülkeniz] bakım verenler derneği" diye arayın veya doktorunuza ya da yerel sosyal hizmetlere sorun.</li></ul>
+<p>Not: Bu rehberde adı geçen Birleşik Krallık ve ABD hizmetleri ve kuruluşları örnektir. Kendi ülkenizdeki resmî karşılığını arayın (sosyal hizmetler, bakım veren yardımları, geçici bakım hizmetleri, bakım veren dernekleri).</p>
+<h2 id="4-t-kenmi-lik-uyar-i-aretlerini-bilin">4. Tükenmişlik: uyarı işaretlerini bilin</h2>
+<p>Bakım veren tükenmişliği çok yaygındır. Cleveland Clinic, araştırmaların bakım verenlerin %60'ından fazlasında tükenmişlik belirtileri olduğunu gösterdiğini söylüyor. İşaretler stres ve depresyona benzer:</p>
+<ul><li>☐ Fiziksel ve duygusal olarak bitkin hissetmek</li><li>☐ Arkadaşlardan ve aileden uzaklaşmak</li><li>☐ Eskiden keyif aldığınız şeylere ilgiyi kaybetmek</li><li>☐ Umutsuz veya çaresiz hissetmek</li><li>☐ İştahta veya kiloda değişiklikler</li><li>☐ Çok daha fazla veya çok daha az uyumak</li><li>☐ Konsantrasyon güçlüğü</li><li>☐ Daha sık hastalanmak</li><li>☐ Başkalarına karşı sinirli, hayal kırıklığına uğramış veya öfkeli hissetmek</li></ul>
+<p>Birkaç kutuyu işaretlediyseniz doktorunuzla konuşun. Daha fazla yardıma veya bir molaya ihtiyacınız olabilir.</p>
+<p>Kendinize veya baktığınız kişiye zarar vermeyi düşündüğünüz olursa hemen yardım alın. Acil durum numaranızı arayın veya <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> adresinde ücretsiz bir kriz hattı bulun.</p>
+<h2 id="5-i-e-yarayan-k-k-g-nl-k-al-kanl-klar">5. İşe yarayan küçük günlük alışkanlıklar</h2>
+<ul><li><strong>Yardımı kabul edin.</strong> Başkalarının yapabileceği küçük işlerin bir listesini tutun: alışveriş, bir yemek, 1 saatlik bir ziyaret.</li><li><strong>Sağlığınızı koruyun.</strong> Kendi doktor ve diş hekimi randevularınıza gidin.</li><li><strong>Biraz hareket edin.</strong> 10 dakikalık bir yürüyüş de sayılır.</li><li><strong>Uyuyun.</strong> Geceleriniz bölünüyorsa gece desteği hakkında soru sorun.</li><li><strong>Konuşun.</strong> Çevrimiçi veya yüz yüze bir bakım veren destek grubu can simidi olabilir.</li><li><strong>Kendiniz için bir şey planlayın.</strong> Her hafta sadece kendiniz için bir şey yapın.</li></ul>
+<h2 id="6-para-ve-i">6. Para ve iş</h2>
+<ul><li>☐ Ülkenizdeki bakım veren yardımlarını, ödeneklerini veya vergi indirimlerini kontrol edin.</li><li>☐ Baktığınız kişi için indirimler veya ücretsiz hizmetler olup olmadığını sorun.</li><li>☐ Esnek çalışma saatleri hakkında işvereninizle konuşun. Bazı ülkeler bakım verenlere bunu talep etme konusunda yasal hak tanır.</li><li>☐ Paranız çok kısıtlıysa ücretsiz borç veya sosyal yardım danışmanlığı alın.</li></ul>
+<h2 id="7-i-leriyi-planlay-n">7. İleriyi planlayın</h2>
+<ul><li>☐ Bir acil bakım planı yazın ve paylaşın.</li><li>☐ Baktığınız kişiye gelecekle ilgili isteklerini sorun.</li><li>☐ Karar verme yetisini kaybederse onun adına karar vermeye yönelik yasal seçenekleri araştırın. Mümkün olduğunda ücretsiz hukuki danışmanlık alın.</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<ul><li>☐ Doktorunuza bakım veren olduğunuzu söyleyin</li><li>☐ Bir bakım veren değerlendirmesi isteyin</li><li>☐ Bir mola ayarlayın (kısa da olsa)</li><li>☐ Bir bakım veren kuruluşuna veya grubuna katılın</li><li>☐ Tükenmişlik işaretlerini ayda bir kontrol edin</li><li>☐ Bir acil durum planı yazın</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>NHS, Bakım verenlerin molaları ve geçici bakım: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/carer-breaks-and-respite-care/</a></li><li>NHS, Bakım verenler için destek ve yardımlar: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/</a></li><li>ARCH National Respite Network (ABD): <a href="https://archrespite.org/" rel="noopener noreferrer">https://archrespite.org/</a></li><li>Eurocarers: <a href="https://eurocarers.org/" rel="noopener noreferrer">https://eurocarers.org/</a></li><li>Carers UK: <a href="https://www.carersuk.org/help-and-advice/" rel="noopener noreferrer">https://www.carersuk.org/help-and-advice/</a></li><li>Family Caregiver Alliance: <a href="https://www.caregiver.org/" rel="noopener noreferrer">https://www.caregiver.org/</a></li><li>Alzheimer's Association: <a href="https://www.alz.org/help-support/caregiving" rel="noopener noreferrer">https://www.alz.org/help-support/caregiving</a></li><li>Cleveland Clinic, Bakım veren tükenmişliği: <a href="https://my.clevelandclinic.org/health/diseases/9225-caregiver-burnout" rel="noopener noreferrer">https://my.clevelandclinic.org/health/diseases/9225-caregiver-burnout</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/carers-looking-after-family-member.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/carers-looking-after-family-member.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
