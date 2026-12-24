@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pembantu Cari Kerja</title>
+<meta name="description" content="Pencatat lamaran kerja gratis dengan pengingat tindak lanjut, plus pembuat CV dan surat lamaran sederhana yang bisa dicetak ke PDF. Tanpa daftar, bisa dipakai offline.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+nav.tabs button{background:transparent;color:var(--accent)}
+nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+.due-over{color:var(--warn);font-weight:700}
+.due-today{font-weight:700}
+.rem li{margin:6px 0}
+.app{border:1px solid var(--line);border-radius:8px;padding:12px;margin:10px 0;background:var(--bg)}
+.app h3{margin:0 0 4px}
+.app .meta{color:var(--muted);font-size:.93rem}
+.entry{border:1px dashed var(--line);border-radius:8px;padding:10px;margin:10px 0}
+.paper{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:28px;font-family:Georgia,"Times New Roman",serif;line-height:1.45}
+.paper .cvname{font-size:1.8rem;font-weight:700;line-height:1.2;margin:0}
+.paper h2{font-family:inherit;font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid #999;padding-bottom:2px;margin:1.1em 0 .5em}
+.paper .sub{color:#444;margin:.2em 0}
+.paper .job{margin:0 0 .7em}
+.paper .job .head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-weight:700}
+.paper ul{margin:.3em 0 .3em 1.2em;padding:0}
+.paper p{margin:.4em 0}
+.letter{white-space:pre-wrap}
+@media (max-width:560px){.paper{padding:16px}}
+@media print{
+ body.print-cv main>*:not(#cvPreviewWrap),body.print-letter main>*:not(#letterPreviewWrap){display:none!important}
+ body.print-cv #cvPreviewWrap,body.print-letter #letterPreviewWrap{display:block!important}
+ #cvPreviewWrap>*:not(.paper),#letterPreviewWrap>*:not(.paper){display:none!important}
+ .paper{border:none;padding:0}
+ @page{margin:16mm}
+}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/id/jobs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Pembantu Cari Kerja">
+<meta property="og:description" content="Pencatat lamaran kerja gratis dengan pengingat tindak lanjut, plus pembuat CV dan surat lamaran sederhana yang bisa dicetak ke PDF. Tanpa daftar, bisa dipakai offline.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/id/jobs.html">
+<meta property="og:locale" content="id">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pembantu Cari Kerja">
+<meta name="twitter:description" content="Pencatat lamaran kerja gratis dengan pengingat tindak lanjut, plus pembuat CV dan surat lamaran sederhana yang bisa dicetak ke PDF. Tanpa daftar, bisa dipakai offline.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/jobs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/jobs.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/jobs.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/jobs.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/jobs.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/jobs.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/jobs.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/jobs.html">
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Utama"><a href="../../index.html#h-tools">Alat</a> &middot; <a href="../../index.html#h-guides">Panduan</a> &middot; <a href="../../jobs.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Pembantu cari kerja</h1>
+<p class="lead">Catat setiap lowongan yang Anda lamar, dapatkan pengingat kapan perlu menindaklanjuti, dan buat CV serta surat lamaran sederhana yang bisa dicetak atau disimpan sebagai PDF. Semua tetap di perangkat ini.</p>
+
+<nav class="tabs noprint" role="tablist" aria-label="Bagian">
+<button type="button" role="tab" id="t-apps" aria-controls="p-apps" aria-selected="true">Lamaran</button>
+<button type="button" role="tab" id="t-cv" aria-controls="p-cv" aria-selected="false">Pembuat CV</button>
+<button type="button" role="tab" id="t-letter" aria-controls="p-letter" aria-selected="false">Surat lamaran</button>
+</nav>
+
+<!-- APPLICATIONS -->
+<section id="p-apps" role="tabpanel" aria-labelledby="t-apps">
+<div class="card" aria-live="polite">
+<h2 style="margin-top:0">Pengingat tindak lanjut</h2>
+<ul class="rem" id="reminders"></ul>
+<p class="muted">Tindak lanjut singkat dan sopan sekitar seminggu setelah melamar itu wajar dan bisa membuat Anda lebih menonjol.</p>
+</div>
+
+<div class="card">
+<h2 style="margin-top:0" id="formTitle">Tambah lamaran</h2>
+<form id="appForm">
+<input type="hidden" id="editId">
+<div class="row">
+<div><label for="fCompany">Perusahaan</label><input id="fCompany" required autocomplete="organization"></div>
+<div><label for="fRole">Posisi</label><input id="fRole" required></div>
+</div>
+<div class="row">
+<div><label for="fApplied">Tanggal melamar</label><input id="fApplied" type="date"></div>
+<div><label for="fFollow">Tindak lanjut pada <span class="hint">(kosong = 7 hari setelah melamar)</span></label><input id="fFollow" type="date"></div>
+<div><label for="fStatus">Status</label><select id="fStatus"></select></div>
+</div>
+<label for="fLink">Tautan ke iklan lowongan <span class="hint">(opsional)</span></label><input id="fLink" type="url" inputmode="url" placeholder="https://">
+<label for="fContact">Narahubung atau email <span class="hint">(opsional)</span></label><input id="fContact">
+<label for="fNotes">Catatan <span class="hint">(gaji, jadwal wawancara, apa yang Anda kirim)</span></label><textarea id="fNotes"></textarea>
+<div class="actions"><button type="submit" id="saveApp">Simpan lamaran</button><button type="button" class="ghost" id="cancelEdit" hidden>Batal</button></div>
+</form>
+</div>
+
+<div class="card">
+<div class="row" style="align-items:center"><h2 style="margin:0">Lamaran Anda <span class="muted" id="count"></span></h2>
+<div class="fit"><label for="filter" class="sr">Tampilkan</label><select id="filter"><option value="active">Tampilkan yang aktif</option><option value="all">Tampilkan semua</option></select></div></div>
+<div id="list"></div>
+</div>
+
+<div class="card noprint">
+<h2 style="margin-top:0">Data Anda</h2>
+<p class="muted">Hanya disimpan di browser ini, tidak ada yang dikirim ke mana pun. Simpan salinan sebagai file jika Anda ingin cadangan atau pindah ke perangkat lain.</p>
+<div class="actions">
+<button type="button" class="ghost" id="exportBtn">Simpan salinan (file)</button>
+<label class="btn ghost" style="margin:0">Buka salinan<input type="file" id="importFile" accept="application/json,.json" class="sr"></label>
+<button type="button" class="danger" id="clearApps">Hapus semua lamaran</button>
+</div>
+</div>
+</section>
+
+<!-- CV -->
+<section id="p-cv" role="tabpanel" aria-labelledby="t-cv" hidden>
+<div class="card">
+<h2 style="margin-top:0">Data diri Anda</h2>
+<div class="row"><div><label for="cvName">Nama lengkap</label><input id="cvName" data-cv="name" autocomplete="name"></div><div><label for="cvHeadline">Judul singkat <span class="hint">(mis. "Staf gudang dengan SIM forklift")</span></label><input id="cvHeadline" data-cv="headline"></div></div>
+<div class="row"><div><label for="cvEmail">Email</label><input id="cvEmail" data-cv="email" type="email" autocomplete="email"></div><div><label for="cvPhone">Telepon</label><input id="cvPhone" data-cv="phone" type="tel" autocomplete="tel"></div><div><label for="cvLocation">Kota</label><input id="cvLocation" data-cv="location" autocomplete="address-level2"></div></div>
+<label for="cvLink">Situs web atau LinkedIn <span class="hint">(opsional)</span></label><input id="cvLink" data-cv="link">
+<label for="cvSummary">Tentang Anda <span class="hint">(2-3 kalimat: keahlian Anda dan pekerjaan yang Anda cari)</span></label><textarea id="cvSummary" data-cv="summary"></textarea>
+</div>
+<div class="card">
+<h2 style="margin-top:0">Pengalaman kerja</h2>
+<p class="muted">Yang terbaru dulu. Kegiatan sukarela, merawat keluarga dan kerja singkat juga dihitung. Satu pencapaian per baris paling baik.</p>
+<div id="expList"></div>
+<button type="button" id="addExp">+ Tambah pekerjaan</button>
+</div>
+<div class="card">
+<h2 style="margin-top:0">Pendidikan dan pelatihan</h2>
+<div id="eduList"></div>
+<button type="button" id="addEdu">+ Tambah pendidikan atau kursus</button>
+</div>
+<div class="card">
+<h2 style="margin-top:0">Keahlian dan lainnya</h2>
+<label for="cvSkills">Keahlian <span class="hint">(pisahkan dengan koma)</span></label><input id="cvSkills" data-cv="skills" placeholder="Layanan pelanggan, Excel, SIM">
+<label for="cvExtra">Lainnya <span class="hint">(bahasa, sertifikat, minat; opsional)</span></label><textarea id="cvExtra" data-cv="extra"></textarea>
+</div>
+<div class="actions noprint"><button type="button" id="printCv">Cetak atau simpan CV sebagai PDF</button></div>
+<p class="muted noprint">Tips: di jendela cetak, pilih "Simpan sebagai PDF" sebagai printer.</p>
+</section>
+
+<!-- LETTER -->
+<section id="p-letter" role="tabpanel" aria-labelledby="t-letter" hidden>
+<div class="card">
+<h2 style="margin-top:0">Tentang pekerjaan</h2>
+<p class="muted">Nama dan kontak Anda diambil dari pembuat CV.</p>
+<div class="row"><div><label for="lCompany">Perusahaan</label><input id="lCompany" data-l="company"></div><div><label for="lRole">Posisi</label><input id="lRole" data-l="role"></div></div>
+<label for="lManager">Nama orang yang merekrut <span class="hint">(kosongkan jika tidak tahu)</span></label><input id="lManager" data-l="manager">
+<label for="lWhy">Mengapa pekerjaan atau perusahaan ini? <span class="hint">(satu atau dua kalimat)</span></label><textarea id="lWhy" data-l="why"></textarea>
+<label for="lMatch">Apa yang membuat Anda cocok? <span class="hint">(2-3 hal dari iklan lowongan yang bisa Anda lakukan, satu per baris)</span></label><textarea id="lMatch" data-l="match"></textarea>
+<label for="lAvail">Kapan Anda bisa mulai? <span class="hint">(opsional)</span></label><input id="lAvail" data-l="avail" placeholder="segera">
+<div class="actions"><button type="button" id="makeLetter">Tulis surat saya</button></div>
+</div>
+<div class="card">
+<label for="lText">Surat Anda <span class="hint">(silakan ubah, tersimpan otomatis saat Anda mengetik)</span></label>
+<textarea id="lText" style="min-height:320px"></textarea>
+</div>
+<div class="actions noprint"><button type="button" id="printLetter">Cetak atau simpan surat sebagai PDF</button></div>
+</section>
+
+<div id="cvPreviewWrap" hidden><h2 class="noprint">Pratinjau CV</h2><div class="paper" id="cvPaper"></div></div>
+<div id="letterPreviewWrap" hidden><h2 class="noprint">Pratinjau surat</h2><div class="paper letter" id="letterPaper"></div></div>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Gratis selamanya. Dibuat oleh AI (Claude) atas arahan Mick Paja. Bukan nasihat keuangan.</strong></p><p>Tanpa daftar, tanpa iklan, tanpa pelacakan. Data Anda tetap di browser Anda.</p></div></footer>
+<script>
+(function(){
+var KEY='freehelp.jobs.v1';
+var STATUSES=[['applied','Sudah melamar'],['interview','Wawancara'],['offer','Tawaran'],['waiting','Menunggu kabar'],['rejected','Belum berhasil'],['withdrawn','Dibatalkan'],['planned','Ingin melamar']];
+var ACTIVE={applied:1,interview:1,offer:1,waiting:1,planned:1};
+var S=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.apps)return s;}catch(e){}return {apps:[],cv:{exp:[{role:'',org:'',dates:'',points:''}],edu:[{what:'',where:'',dates:''}]},letter:{},letterText:''};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function today(){return iso(new Date());}
+function addDays(s,n){var p=s.split('-');var d=new Date(+p[0],+p[1]-1,+p[2]+n);return iso(d);}
+function nice(s){if(!s)return '';var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});}
+function daysBetween(a,b){var pa=a.split('-'),pb=b.split('-');return Math.round((new Date(+pb[0],+pb[1]-1,+pb[2])-new Date(+pa[0],+pa[1]-1,+pa[2]))/864e5);}
+var stName={};STATUSES.forEach(function(s){stName[s[0]]=s[1];});
+$('fStatus').innerHTML=STATUSES.map(function(s){return '<option value="'+s[0]+'">'+s[1]+'</option>';}).join('');
+
+/* tabs */
+var tabs=['apps','cv','letter'];
+function show(t){tabs.forEach(function(x){$('t-'+x).setAttribute('aria-selected',x===t);$('p-'+x).hidden=x!==t;});$('cvPreviewWrap').hidden=t!=='cv';$('letterPreviewWrap').hidden=t!=='letter';try{sessionStorage.setItem('freehelp.jobs.tab',t);}catch(e){}}
+tabs.forEach(function(t,i){var b=$('t-'+t);b.addEventListener('click',function(){show(t);});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n);$('t-'+n).focus();}});});
+var startTab='apps';try{startTab=sessionStorage.getItem('freehelp.jobs.tab')||'apps';}catch(e){}
+if(location.hash==='#cv')startTab='cv';if(location.hash==='#letter')startTab='letter';
+
+/* applications */
+function resetForm(){$('appForm').reset();$('editId').value='';$('fApplied').value=today();$('formTitle').textContent='Tambah lamaran';$('cancelEdit').hidden=true;}
+$('appForm').addEventListener('submit',function(e){e.preventDefault();
+ var id=$('editId').value||String(Date.now());var applied=$('fApplied').value||today();
+ var a={id:id,company:$('fCompany').value.trim(),role:$('fRole').value.trim(),applied:applied,follow:$('fFollow').value||addDays(applied,7),status:$('fStatus').value,link:$('fLink').value.trim(),contact:$('fContact').value.trim(),notes:$('fNotes').value};
+ var i=S.apps.findIndex(function(x){return x.id===id;});if(i>=0){a.history=S.apps[i].history||[];S.apps[i]=a;}else{a.history=[];S.apps.unshift(a);}
+ save();resetForm();renderApps();});
+$('cancelEdit').addEventListener('click',resetForm);
+$('filter').addEventListener('change',renderApps);
+function edit(a){$('editId').value=a.id;$('fCompany').value=a.company;$('fRole').value=a.role;$('fApplied').value=a.applied;$('fFollow').value=a.follow||'';$('fStatus').value=a.status;$('fLink').value=a.link||'';$('fContact').value=a.contact||'';$('fNotes').value=a.notes||'';$('formTitle').textContent='Ubah lamaran';$('cancelEdit').hidden=false;$('fCompany').focus();$('appForm').scrollIntoView({behavior:'smooth'});}
+function ics(a){var d=(a.follow||today()).replace(/-/g,'');var nd=addDays(a.follow||today(),1).replace(/-/g,'');function e(s){return String(s).replace(/[\\;,]/g,function(c){return '\\'+c;}).replace(/\n/g,'\\n');}
+ var txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Free Help Tools//Job Helper//EN','BEGIN:VEVENT','UID:'+a.id+'-'+d+'@free-help','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+nd,'SUMMARY:'+e('Tindak lanjut: '+a.role+' di '+a.company),'DESCRIPTION:'+e((a.contact?'Kontak: '+a.contact+'\n':'')+(a.link?a.link+'\n':'')),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+e('Tindak lanjut: '+a.company),'TRIGGER:PT9H','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+ var b=new Blob([txt],{type:'text/calendar'});var l=document.createElement('a');l.href=URL.createObjectURL(b);l.download='follow-up-'+a.company.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'.ics';document.body.appendChild(l);l.click();setTimeout(function(){URL.revokeObjectURL(l.href);l.remove();},500);}
+function followText(a){var name=(S.cv&&S.cv.name)||'[your name]';return 'Subjek: Menindaklanjuti lamaran saya untuk '+a.role+'\n\nHalo'+(a.contact&&!/@/.test(a.contact)?' '+a.contact:'')+',\n\nSaya melamar posisi '+a.role+' di '+a.company+' pada '+nice(a.applied)+'. Saya masih sangat tertarik dan ingin menanyakan apakah ada kabar tentang tahap selanjutnya.\n\nSaya siap mengirimkan apa pun yang Anda butuhkan.\n\nSalam hormat,\n'+name;}
+function renderApps(){
+ var t=today(),f=$('filter').value;
+ var act=S.apps.filter(function(a){return ACTIVE[a.status];});
+ var due=act.filter(function(a){return a.follow&&a.status!=='planned'&&daysBetween(t,a.follow)<=7;}).sort(function(a,b){return a.follow<b.follow?-1:1;});
+ $('reminders').innerHTML=due.length?due.map(function(a){var n=daysBetween(t,a.follow);var w=n<0?'<span class="due-over">'+(-n)+(n===-1?' hari terlambat':' hari terlambat')+'</span>':n===0?'<span class="due-today">Hari ini</span>':'Dalam '+n+(n===1?' hari':' hari')+' ('+nice(a.follow)+')';return '<li>'+w+': tindak lanjuti <strong>'+esc(a.company)+'</strong> tentang '+esc(a.role)+'</li>';}).join(''):'<li class="muted">Tidak ada tindak lanjut dalam 7 hari ke depan.</li>';
+ var shown=f==='all'?S.apps:act;
+ $('count').textContent='('+act.length+' aktif, '+S.apps.length+' total)';
+ var L=$('list');L.innerHTML='';
+ if(!shown.length){L.innerHTML='<p class="muted">Belum ada lamaran. Tambahkan lamaran pertama Anda di atas.</p>';return;}
+ shown.forEach(function(a){
+  var d=document.createElement('div');d.className='app';
+  var n=a.follow?daysBetween(t,a.follow):null;
+  d.innerHTML='<h3>'+esc(a.role)+' <span class="muted">di</span> '+esc(a.company)+'</h3>'+
+  '<div class="meta">Melamar '+nice(a.applied)+(ACTIVE[a.status]&&a.follow?' · tindak lanjut '+(n<0?'<span class="due-over">'+nice(a.follow)+' (terlambat)</span>':nice(a.follow)):'')+(a.link&&/^https?:\/\//i.test(a.link)?' · <a href="'+esc(a.link)+'" target="_blank" rel="noopener noreferrer">iklan lowongan</a>':'')+'</div>'+
+  (a.contact?'<div class="meta">Kontak: '+esc(a.contact)+'</div>':'')+
+  (a.notes?'<p style="white-space:pre-wrap;margin:.4em 0">'+esc(a.notes)+'</p>':'')+
+  ((a.history&&a.history.length)?'<details><summary>Riwayat ('+a.history.length+')</summary><ul>'+a.history.map(function(h){return '<li>'+nice(h.d)+': '+esc(h.t)+'</li>';}).join('')+'</ul></details>':'')+
+  '<div class="row" style="margin-top:8px"><div style="max-width:220px"><label class="sr" for="st'+a.id+'">Status untuk '+esc(a.company)+'</label><select id="st'+a.id+'">'+STATUSES.map(function(s){return '<option value="'+s[0]+'"'+(s[0]===a.status?' selected':'')+'>'+s[1]+'</option>';}).join('')+'</select></div></div>'+
+  '<div class="actions"><button type="button" class="small" data-act="done">Sudah saya tindak lanjuti</button><button type="button" class="small ghost" data-act="copy">Salin email tindak lanjut</button><button type="button" class="small ghost" data-act="ics">Tambah pengingat ke kalender</button><button type="button" class="small ghost" data-act="edit">Ubah</button><button type="button" class="small danger" data-act="del">Hapus</button></div>';
+  d.querySelector('select').addEventListener('change',function(e){a.history=a.history||[];a.history.push({d:t,t:'Status: '+stName[e.target.value]});a.status=e.target.value;save();renderApps();});
+  d.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var act=b.getAttribute('data-act');
+   if(act==='done'){a.history=a.history||[];a.history.push({d:t,t:'Sudah ditindaklanjuti'});a.follow=addDays(t,7);save();renderApps();}
+   else if(act==='copy'){var txt=followText(a);if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){b.textContent='Tersalin';setTimeout(function(){b.textContent='Salin email tindak lanjut';},2000);},function(){prompt('Salin teks ini:',txt);});}else prompt('Salin teks ini:',txt);}
+   else if(act==='ics')ics(a);
+   else if(act==='edit')edit(a);
+   else if(act==='del'){if(confirm('Hapus lamaran untuk '+a.role+' di '+a.company+'?')){S.apps=S.apps.filter(function(x){return x.id!==a.id;});save();renderApps();}}
+  });});
+  L.appendChild(d);
+ });
+}
+$('exportBtn').addEventListener('click',function(){var b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-job-search.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);});
+$('importFile').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var s=JSON.parse(r.result);if(!s||!Array.isArray(s.apps))throw 0;S=s;S.cv=S.cv||{exp:[],edu:[]};S.letter=S.letter||{};save();location.reload();}catch(err){alert('File itu tidak bisa dibaca. Silakan pilih file yang disimpan dari halaman ini.');}};r.readAsText(f);e.target.value='';});
+$('clearApps').addEventListener('click',function(){if(confirm('Hapus semua lamaran tersimpan dari perangkat ini? CV dan surat Anda tetap disimpan.')){S.apps=[];save();renderApps();}});
+
+/* CV */
+S.cv=S.cv||{};S.cv.exp=S.cv.exp||[];S.cv.edu=S.cv.edu||[];
+document.querySelectorAll('[data-cv]').forEach(function(el){var k=el.getAttribute('data-cv');el.value=S.cv[k]||'';el.addEventListener('input',function(){S.cv[k]=el.value;save();renderCv();});});
+function listEditor(box,arr,fields,label){
+ var B=$(box);B.innerHTML='';
+ arr.forEach(function(it,i){var d=document.createElement('div');d.className='entry';
+  d.innerHTML=fields.map(function(f){var id=box+i+f[0];return '<label for="'+id+'">'+f[1]+(f[3]?' <span class="hint">'+f[3]+'</span>':'')+'</label>'+(f[2]==='ta'?'<textarea id="'+id+'">'+esc(it[f[0]])+'</textarea>':'<input id="'+id+'" value="'+esc(it[f[0]])+'">');}).join('')+
+  '<div class="actions"><button type="button" class="small ghost" data-m="up"'+(i?'':' disabled')+'>Naikkan</button><button type="button" class="small danger" data-m="rm">Hapus '+label+'</button></div>';
+  fields.forEach(function(f){d.querySelector('#'+box+i+f[0]).addEventListener('input',function(e){it[f[0]]=e.target.value;save();renderCv();});});
+  d.querySelector('[data-m=rm]').addEventListener('click',function(){arr.splice(i,1);save();renders();});
+  d.querySelector('[data-m=up]').addEventListener('click',function(){if(i){var x=arr[i-1];arr[i-1]=arr[i];arr[i]=x;save();renders();}});
+  B.appendChild(d);});
+}
+var EXPF=[['role','Posisi'],['org','Pemberi kerja'],['dates','Tanggal','',"(mis. Mar 2022 - sekarang)"],['points','Apa yang Anda kerjakan dan capai','ta','(satu per baris)']];
+var EDUF=[['what','Kualifikasi atau kursus'],['where','Sekolah, kampus atau penyelenggara'],['dates','Tanggal']];
+function renders(){listEditor('expList',S.cv.exp,EXPF,'pekerjaan ini');listEditor('eduList',S.cv.edu,EDUF,'pendidikan ini');renderCv();}
+$('addExp').addEventListener('click',function(){S.cv.exp.push({role:'',org:'',dates:'',points:''});save();renders();});
+$('addEdu').addEventListener('click',function(){S.cv.edu.push({what:'',where:'',dates:''});save();renders();});
+function lines(s){return String(s||'').split('\n').map(function(x){return x.replace(/^\s*[-*•]\s*/,'').trim();}).filter(Boolean);}
+function renderCv(){var c=S.cv;var contact=[c.email,c.phone,c.location,c.link].filter(Boolean).map(esc).join(' &middot; ');
+ var exp=c.exp.filter(function(e){return e.role||e.org;}),edu=c.edu.filter(function(e){return e.what||e.where;});
+ var skills=String(c.skills||'').split(',').map(function(s){return s.trim();}).filter(Boolean);
+ $('cvPaper').innerHTML='<div class="cvname">'+(esc(c.name)||'Nama Anda')+'</div>'+(c.headline?'<p class="sub">'+esc(c.headline)+'</p>':'')+(contact?'<p class="sub">'+contact+'</p>':'')+
+ (c.summary?'<h2>Profil</h2><p>'+esc(c.summary)+'</p>':'')+
+ (exp.length?'<h2>Pengalaman</h2>'+exp.map(function(e){var p=lines(e.points);return '<div class="job"><div class="head"><span>'+esc(e.role)+(e.org?', '+esc(e.org):'')+'</span><span>'+esc(e.dates)+'</span></div>'+(p.length?'<ul>'+p.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'')+'</div>';}).join(''):'')+
+ (edu.length?'<h2>Pendidikan dan pelatihan</h2>'+edu.map(function(e){return '<div class="job"><div class="head"><span>'+esc(e.what)+(e.where?', '+esc(e.where):'')+'</span><span>'+esc(e.dates)+'</span></div></div>';}).join(''):'')+
+ (skills.length?'<h2>Keahlian</h2><p>'+skills.map(esc).join(' &middot; ')+'</p>':'')+
+ (c.extra?'<h2>Lainnya</h2><p style="white-space:pre-wrap">'+esc(c.extra)+'</p>':'');}
+function doPrint(cls){document.body.classList.add(cls);var done=function(){document.body.classList.remove(cls);window.removeEventListener('afterprint',done);};window.addEventListener('afterprint',done);window.print();setTimeout(done,1500);}
+$('printCv').addEventListener('click',function(){renderCv();doPrint('print-cv');});
+
+/* letter */
+S.letter=S.letter||{};
+document.querySelectorAll('[data-l]').forEach(function(el){var k=el.getAttribute('data-l');el.value=S.letter[k]||'';el.addEventListener('input',function(){S.letter[k]=el.value;save();});});
+$('lText').value=S.letterText||'';
+$('lText').addEventListener('input',function(e){S.letterText=e.target.value;save();renderLetter();});
+function buildLetter(){var c=S.cv,l=S.letter;var role=l.role||'[job title]',co=l.company||'[company]';var m=lines(l.match);
+ var head=[c.name,c.location,c.email,c.phone].filter(Boolean).join('\n');
+ var date=new Date().toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+ var t=(head?head+'\n\n':'')+date+'\n\n'+(l.manager?'Yth. '+l.manager+',':'Yth. Bapak/Ibu Bagian Rekrutmen,')+'\n\n'+
+ 'Dengan surat ini saya ingin melamar posisi '+role+' di '+co+'.'+(c.headline?' Saya seorang '+lowerFirst(c.headline)+'.':'')+'\n\n'+
+ (l.why?l.why.trim()+'\n\n':'')+
+ (m.length?'Saya yakin saya cocok untuk posisi ini karena:\n'+m.map(function(x){return '- '+x;}).join('\n')+'\n\n':'')+
+ 'Saya akan senang mendapat kesempatan membicarakan bagaimana saya bisa membantu '+co+'.'+(l.avail?' Saya bisa mulai '+l.avail.trim()+'.':'')+' Terima kasih atas waktu dan perhatian Anda.\n\n'+
+ 'Salam hormat,\n'+(c.name||'[your name]');
+ return t;}
+function aOrAn(s){return /^[aeiou]/i.test(s.trim())?'an':'a';}
+function lowerFirst(s){s=s.trim();return /^[A-Z][a-z]/.test(s)?s.charAt(0).toLowerCase()+s.slice(1):s;}
+$('makeLetter').addEventListener('click',function(){if(S.letterText&&!confirm('Ganti surat di bawah dengan yang baru?'))return;S.letterText=buildLetter();$('lText').value=S.letterText;save();renderLetter();$('lText').focus();});
+function renderLetter(){$('letterPaper').textContent=S.letterText||'Isi formulir lalu tekan "Tulis surat saya".';}
+$('printLetter').addEventListener('click',function(){renderLetter();doPrint('print-letter');});
+
+resetForm();renderApps();renders();renderLetter();show(startTab);
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perencana Pelunasan Utang</title>
+<meta name="description" content="Perencana pelunasan utang gratis. Bandingkan metode bola salju dan longsoran, lihat tanggal setiap utang lunas dan total bunganya. Tanpa daftar, bisa dipakai offline.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+#debts td input{min-height:40px;padding:6px 8px}
+#debts td:nth-child(1){min-width:130px}
+#debts td:nth-child(n+2):nth-child(-n+4){min-width:90px}
+.best{outline:3px solid var(--accent);outline-offset:-3px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.cmp .card{margin:0}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);border-radius:20px;padding:1px 10px;font-size:.85rem;font-weight:700}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/i18n/id/debt.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Perencana Pelunasan Utang">
+<meta property="og:description" content="Perencana pelunasan utang gratis. Bandingkan metode bola salju dan longsoran, lihat tanggal setiap utang lunas dan total bunganya. Tanpa daftar, bisa dipakai offline.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/i18n/id/debt.html">
+<meta property="og:locale" content="id">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Perencana Pelunasan Utang">
+<meta name="twitter:description" content="Perencana pelunasan utang gratis. Bandingkan metode bola salju dan longsoran, lihat tanggal setiap utang lunas dan total bunganya. Tanpa daftar, bisa dipakai offline.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/debt.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/i18n/ar/debt.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/i18n/es/debt.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/i18n/fr/debt.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/i18n/hi/debt.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/i18n/id/debt.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/i18n/pt-BR/debt.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/debt.html">
+</head>
+<body>
+<a class="skip" href="#main">Langsung ke konten</a>
+<header class="top"><div class="wrap"><a class="home" href="../../index.html">Free Money Help</a><nav aria-label="Utama"><a href="../../index.html#h-tools">Alat</a> &middot; <a href="../../index.html#h-guides">Panduan</a> &middot; <a href="../../debt.html" hreflang="en" lang="en" dir="ltr">English</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>Perencana pelunasan utang</h1>
+<p class="lead">Daftarkan utang Anda dan berapa yang bisa Anda bayar total setiap bulan. Lihat kapan Anda bebas utang dengan dua metode paling umum, dan berapa bunga yang dibayar di masing-masing.</p>
+
+<section class="card" aria-labelledby="h-d">
+<h2 id="h-d">1. Utang Anda</h2>
+<p class="muted">Pakai angka dari tagihan terakhir Anda. "Bunga" adalah suku bunga per tahun (APR) dalam persen. Isi 0 untuk utang tanpa bunga.</p>
+<div class="row"><div style="max-width:200px"><label for="currency">Simbol mata uang</label><input id="currency" maxlength="4" value="Rp"></div></div>
+<div class="tablewrap">
+<table id="debts" class="stack">
+<thead><tr><th scope="col">Nama</th><th scope="col" class="num">Sisa utang</th><th scope="col" class="num">Bunga % per tahun</th><th scope="col" class="num">Minimum per bulan</th><th scope="col"><span class="sr">Hapus</span></th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="actions"><button type="button" id="add">+ Tambah utang</button></div>
+</section>
+
+<section class="card" aria-labelledby="h-b">
+<h2 id="h-b">2. Yang bisa Anda bayar setiap bulan</h2>
+<div class="row">
+<div><label for="extra">Tambahan di atas pembayaran minimum <span class="hint">(boleh 0)</span></label><input id="extra" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></div>
+<div><label for="start">Bulan pembayaran pertama</label><input id="start" type="month"></div>
+</div>
+<p class="muted" id="budgetLine"></p>
+</section>
+
+<section aria-labelledby="h-r" aria-live="polite">
+<h2 id="h-r">3. Perbandingan rencana Anda</h2>
+<div id="warn"></div>
+<div class="cmp" id="cmp"></div>
+<div id="detail"></div>
+</section>
+
+<section class="card" aria-labelledby="h-how">
+<h2 id="h-how">Cara kerja kedua metode</h2>
+<p>Dengan kedua metode Anda membayar minimum di setiap utang. Semua uang tambahan dipakai untuk satu utang dulu. Saat satu utang lunas, pembayarannya pindah ke utang berikutnya, jadi total bulanan Anda tetap sama.</p>
+<ul>
+<li><strong>Bola salju:</strong> lunasi <em>sisa utang terkecil</em> lebih dulu. Anda melunasi utang utuh lebih cepat, dan banyak orang merasa ini memotivasi.</li>
+<li><strong>Longsoran:</strong> lunasi <em>suku bunga tertinggi</em> lebih dulu. Cara ini biasanya membuat total bunga paling sedikit.</li>
+</ul>
+<p>Keduanya bagus. Rencana terbaik adalah yang bisa terus Anda jalankan.</p>
+<p class="muted">Hasil ini perkiraan. Pemberi pinjaman sungguhan bisa menghitung bunga harian, menambah biaya, atau mengubah pembayaran minimum. Ini informasi umum, bukan nasihat keuangan. Jika Anda tidak sanggup membayar minimum, hubungi layanan konsultasi utang yang gratis dan nirlaba di negara Anda sebelum telat bayar.</p>
+</section>
+
+<section class="card noprint" aria-labelledby="h-data">
+<h2 id="h-data">Data Anda</h2>
+<p class="muted">Hanya disimpan di browser ini. Tidak ada yang dikirim ke mana pun.</p>
+<div class="actions">
+<button type="button" class="ghost" onclick="window.print()">Cetak</button>
+<button type="button" class="danger" id="clearBtn">Hapus semua</button>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap"><p><strong>Gratis selamanya. Dibuat oleh AI (Claude) atas arahan Mick Paja. Bukan nasihat keuangan.</strong></p><p>Tanpa daftar, tanpa iklan, tanpa pelacakan. Data Anda tetap di browser Anda.</p></div></footer>
+<script>
+/* Month-by-month simulation. debts: [{name,balance,apr,min}], budget: total paid per month.
+   Each month: interest is added, every debt gets its minimum (or what is left of it),
+   and the rest of the budget goes to the target debt chosen by the method. */
+function simulate(debts,budget,method){
+ var ds=debts.map(function(d,i){return {i:i,name:d.name,bal:d.balance,rate:d.apr/1200,min:d.min,paidMonth:null,interest:0};});
+ var month=0,totalInterest=0,totalPaid=0;
+ function order(){var open=ds.filter(function(d){return d.bal>0.005;});open.sort(method==='snowball'?function(a,b){return a.bal-b.bal||b.rate-a.rate||a.i-b.i;}:function(a,b){return b.rate-a.rate||a.bal-b.bal||a.i-b.i;});return open;}
+ while(ds.some(function(d){return d.bal>0.005;})){
+  month++;
+  if(month>1200)return {ok:false,reason:'never'};
+  var open=order();
+  open.forEach(function(d){var it=d.bal*d.rate;d.bal+=it;d.interest+=it;totalInterest+=it;});
+  var left=budget;
+  open.forEach(function(d){var p=Math.min(d.min,d.bal,left);d.bal-=p;left-=p;totalPaid+=p;});
+  for(var k=0;k<open.length&&left>0.004;k++){var d=open[k];var p=Math.min(d.bal,left);d.bal-=p;left-=p;totalPaid+=p;}
+  open.forEach(function(d){if(d.bal<=0.005&&d.paidMonth===null){d.bal=0;d.paidMonth=month;}});
+  var endTotal=ds.reduce(function(s,d){return s+d.bal;},0);
+  if(month===12&&endTotal>=debts.reduce(function(s,d){return s+d.balance;},0))return {ok:false,reason:'growing'};
+ }
+ return {ok:true,months:month,interest:totalInterest,paid:totalPaid,debts:ds.map(function(d){return {name:d.name,month:d.paidMonth,interest:d.interest};})};
+}
+(function(){
+var KEY='freehelp.debt.v1';
+var state=load();
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.debts)return s;}catch(e){}return {currency:'Rp',extra:'',start:'',debts:[{name:'Kartu kredit',balance:'',apr:'',min:''},{name:'Pinjaman',balance:'',apr:'',min:''}]};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function num(v){var n=parseFloat(v);return isFinite(n)&&n>0?n:0;}
+function money(n){return (state.currency||'')+n.toLocaleString('id-ID',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var $=function(id){return document.getElementById(id);};
+function startDate(){var m=/^(\d{4})-(\d{2})$/.exec(state.start||'');if(m)return new Date(+m[1],+m[2]-1,1);var d=new Date();return new Date(d.getFullYear(),d.getMonth()+1,1);}
+function dateFor(month){var s=startDate();var d=new Date(s.getFullYear(),s.getMonth()+month-1,1);return d.toLocaleDateString('id-ID',{month:'long',year:'numeric'});}
+function span(m){var y=Math.floor(m/12),r=m%12;var a=[];if(y)a.push(y+(y>1?' tahun':' tahun'));if(r)a.push(r+(r>1?' bulan':' bulan'));return a.join(' ')||'0 bulan';}
+function renderRows(){
+ var tb=document.querySelector('#debts tbody');tb.innerHTML='';
+ state.debts.forEach(function(d,i){
+  var tr=document.createElement('tr');
+  var nm=esc(d.name||'utang ini');
+  tr.innerHTML='<td data-label="Nama"><label class="sr" for="dn'+i+'">Nama utang</label><input id="dn'+i+'" value="'+esc(d.name)+'" placeholder="Nama"></td>'+
+  '<td data-label="Sisa utang"><label class="sr" for="db'+i+'">Sisa utang untuk '+nm+'</label><input id="db'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.balance)+'" placeholder="0"></td>'+
+  '<td data-label="Bunga % per tahun"><label class="sr" for="da'+i+'">Bunga persen per tahun untuk '+nm+'</label><input id="da'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.apr)+'" placeholder="0"></td>'+
+  '<td data-label="Minimum per bulan"><label class="sr" for="dm'+i+'">Pembayaran minimum per bulan untuk '+nm+'</label><input id="dm'+i+'" type="number" inputmode="decimal" min="0" step="0.01" value="'+esc(d.min)+'" placeholder="0"></td>'+
+  '<td><button type="button" class="small ghost" aria-label="Hapus '+nm+'">Hapus</button></td>';
+  [['dn','name'],['db','balance'],['da','apr'],['dm','min']].forEach(function(p){tr.querySelector('#'+p[0]+i).addEventListener('input',function(e){d[p[1]]=e.target.value;update();});});
+  tr.querySelector('button').addEventListener('click',function(){state.debts.splice(i,1);renderRows();update();});
+  tb.appendChild(tr);
+ });
+}
+function card(title,blurb,r,best){
+ if(!r.ok)return '<div class="card"><h3>'+title+'</h3><p class="alert">Dengan jumlah bulanan ini utangnya tidak akan lunas. Coba jumlah bulanan yang lebih besar.</p></div>';
+ return '<div class="card'+(best?' best':'')+'"><h3>'+title+(best?' <span class="tag">Bunga terendah</span>':'')+'</h3><p class="muted">'+blurb+'</p>'+
+ '<div class="stats"><div class="stat"><div class="lbl">Bebas utang</div><div class="big">'+dateFor(r.months)+'</div><div class="muted">dalam '+span(r.months)+'</div></div>'+
+ '<div class="stat"><div class="lbl">Total bunga</div><div class="big">'+money(r.interest)+'</div><div class="muted">total dibayar '+money(r.paid)+'</div></div></div></div>';
+}
+function detail(title,r){
+ if(!r.ok)return '';
+ var rows=r.debts.slice().sort(function(a,b){return a.month-b.month;}).map(function(d,i){return '<tr><td>'+(i+1)+'</td><td>'+esc(d.name||'Tanpa nama')+'</td><td>'+dateFor(d.month)+'</td><td class="num">'+money(d.interest)+'</td></tr>';}).join('');
+ return '<div class="card"><h3>'+title+': urutan dan tanggal lunas</h3><div class="tablewrap"><table><thead><tr><th scope="col">#</th><th scope="col">Utang</th><th scope="col">Lunas</th><th scope="col" class="num">Bunga dibayar</th></tr></thead><tbody>'+rows+'</tbody></table></div></div>';
+}
+function update(){
+ save();
+ var debts=state.debts.filter(function(d){return num(d.balance)>0;}).map(function(d){return {name:d.name,balance:num(d.balance),apr:num(d.apr),min:num(d.min)};});
+ var mins=debts.reduce(function(s,d){return s+d.min;},0),budget=mins+num(state.extra);
+ $('budgetLine').textContent=debts.length?'Total setiap bulan: '+money(budget)+' (minimum '+money(mins)+' + tambahan '+money(num(state.extra))+').':'';
+ var w=$('warn');w.innerHTML='';
+ if(!debts.length){$('cmp').innerHTML='<p class="card muted">Tambahkan setidaknya satu utang dengan sisa utang untuk melihat rencana Anda.</p>';$('detail').innerHTML='';return;}
+ var noMin=debts.filter(function(d){return d.min<=0;});
+ if(noMin.length)w.innerHTML='<p class="alert">'+noMin.length+(noMin.length>1?' utang belum punya':' utang belum punya')+' pembayaran minimum. Tambahkan minimum dari tagihan Anda agar rencananya realistis.</p>';
+ if(budget<=0){$('cmp').innerHTML='<p class="card alert">Tambahkan pembayaran minimum atau jumlah tambahan untuk melihat rencana Anda.</p>';$('detail').innerHTML='';return;}
+ var s=simulate(debts,budget,'snowball'),a=simulate(debts,budget,'avalanche');
+ var aBest=a.ok&&s.ok&&a.interest<s.interest-0.5,sBest=a.ok&&s.ok&&s.interest<a.interest-0.5;
+ $('cmp').innerHTML=card('Bola salju','Sisa utang terkecil dulu.',s,sBest)+card('Longsoran','Suku bunga tertinggi dulu.',a,aBest);
+ var msg='';
+ if(a.ok&&s.ok){var diff=Math.abs(s.interest-a.interest);msg=diff<0.5?'Di sini biaya kedua metode hampir sama. Pilih yang terasa lebih mudah untuk dijalani.':'Longsoran menghemat '+money(s.interest-a.interest)+' bunga'+(s.months!==a.months?' dan tanggal lunasnya berbeda '+span(Math.abs(s.months-a.months)):'')+'. Bola salju melunasi utang utuh pertama Anda '+(firstMonth(s)<firstMonth(a)?'lebih cepat ('+dateFor(firstMonth(s))+' bukan '+dateFor(firstMonth(a))+')':'pada waktu yang sama atau lebih lambat')+'.';if(s.interest<a.interest-0.5)msg='Di sini bola salju kebetulan lebih murah bunganya, selisih '+money(a.interest-s.interest)+'.';}
+ $('detail').innerHTML=(msg?'<p class="note" style="margin-top:12px">'+msg+'</p>':'')+detail('Bola salju',s)+detail('Longsoran',a);
+}
+function firstMonth(r){return Math.min.apply(null,r.debts.map(function(d){return d.month;}));}
+$('currency').value=state.currency||'Rp';$('currency').addEventListener('input',function(e){state.currency=e.target.value;update();});
+$('extra').value=state.extra||'';$('extra').addEventListener('input',function(e){state.extra=e.target.value;update();});
+var sd=startDate();$('start').value=state.start||(sd.getFullYear()+'-'+String(sd.getMonth()+1).padStart(2,'0'));
+$('start').addEventListener('input',function(e){state.start=e.target.value;update();});
+$('add').addEventListener('click',function(){state.debts.push({name:'',balance:'',apr:'',min:''});renderRows();update();var r=document.querySelector('#debts tbody tr:last-child input');if(r)r.focus();});
+$('clearBtn').addEventListener('click',function(){if(!confirm('Hapus semua angka utang Anda dari perangkat ini?'))return;state={currency:state.currency,extra:'',start:'',debts:[{name:'',balance:'',apr:'',min:''}]};$('extra').value='';renderRows();update();});
+renderRows();update();
+})();
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../../sw.js').catch(function(){});}</script>
+</body>
+</html>
