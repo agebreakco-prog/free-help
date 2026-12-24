@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bezpieczeństwo w internecie: poradnik dla starszych członków rodziny (i osób, które im pomagają)</title>
+<meta name="description" content="Oszuści atakują każdego. Starsze osoby często są atakowane częściej, bo oszuści liczą na to, że będą uprzejme i ufne. Ten poradnik opisuje trzy rzeczy, które…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bezpieczeństwo w internecie: poradnik dla starszych członków rodziny (i osób, które im pomagają)">
+<meta property="og:description" content="Oszuści atakują każdego. Starsze osoby często są atakowane częściej, bo oszuści liczą na to, że będą uprzejme i ufne. Ten poradnik opisuje trzy rzeczy, które…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bezpieczeństwo w internecie: poradnik dla starszych członków rodziny (i osób, które im pomagają)">
+<meta name="twitter:description" content="Oszuści atakują każdego. Starsze osoby często są atakowane częściej, bo oszuści liczą na to, że będą uprzejme i ufne. Ten poradnik opisuje trzy rzeczy, które…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/online-safety-for-older-relatives-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/online-safety-for-older-relatives.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="bezpiecze-stwo-w-internecie-poradnik-dla-starszych-cz-onk-w-">Bezpieczeństwo w internecie: poradnik dla starszych członków rodziny (i osób, które im pomagają)</h1>
+<p>Oszuści atakują każdego. Starsze osoby często są atakowane częściej, bo oszuści liczą na to, że będą uprzejme i ufne. Ten poradnik opisuje trzy rzeczy, które powstrzymują większość ataków: rozpoznawanie phishingu, używanie dobrych haseł i włączenie weryfikacji dwuetapowej.</p>
+<p>Możesz go czytać razem z kimś z rodziny. Nie spiesz się. W razie potrzeby przerabiajcie jedną część podczas jednej wizyty.</p>
+<h2 id="1-rozpoznawanie-phishingu-fa-szywych-wiadomo-ci">1. Rozpoznawanie phishingu (fałszywych wiadomości)</h2>
+<p>Phishing to fałszywy e-mail, SMS, telefon albo wiadomość w mediach społecznościowych. Jego celem jest skłonienie cię do kliknięcia w link, otwarcia pliku, zapłacenia pieniędzy albo podania danych.</p>
+<h3 id="sygna-y-ostrzegawcze">Sygnały ostrzegawcze</h3>
+<ul><li><strong>Pośpiech.</strong> „Twoje konto zostanie dziś zamknięte.” „Działaj natychmiast.”</li><li><strong>Strach albo ekscytacja.</strong> Problem z paczką, zwrot podatku, nagroda, ostrzeżenie od policji.</li><li><strong>Prośba o dane.</strong> Hasła, kody PIN, numery kart, kody jednorazowe.</li><li><strong>Dziwne metody płatności.</strong> Karty podarunkowe, kryptowaluty, przelew bankowy na „bezpieczne konto”.</li><li><strong>Dziwny nadawca.</strong> Nazwa wygląda prawidłowo, ale adres e-mail albo numer już nie.</li><li><strong>Nagła sprawa rodzinna z nowego numeru.</strong> „Cześć mamo, telefon mi zginął, możesz przesłać pieniądze?”</li></ul>
+<h3 id="z-ota-zasada">Złota zasada</h3>
+<p><strong>Zatrzymaj się. Nie klikaj. Sprawdź w inny sposób.</strong></p>
+<p>Jeśli wiadomość podaje, że jest od twojego banku, zamknij ją. Potem skontaktuj się z bankiem pod numerem z twojej karty albo przez oficjalną stronę, której adres wpiszesz samodzielnie. Nigdy nie używaj numeru telefonu ani linku z wiadomości.</p>
+<p>Prawdziwy bank ani urząd nigdy nie poprosi o twoje pełne hasło ani o kod jednorazowy.</p>
+<h3 id="je-li-kto-z-rodziny-prosi-o-pieni-dze">Jeśli „ktoś z rodziny” prosi o pieniądze</h3>
+<ul><li>Zadzwoń do tej osoby pod stary numer, który już masz.</li><li>Albo zadaj pytanie, na które odpowiedź zna tylko prawdziwa osoba.</li><li>Ustalcie wcześniej rodzinne „hasło bezpieczeństwa”.</li></ul>
+<h2 id="2-has-a-kt-re-naprawd-ci-chroni">2. Hasła, które naprawdę cię chronią</h2>
+<p>Słabe i powtarzane hasła to duże ryzyko. Jeśli jedna strona internetowa zostanie zhakowana, przestępcy próbują tego samego hasła wszędzie.</p>
+<h3 id="proste-zasady">Proste zasady</h3>
+<ul><li><strong>Jedno hasło do jednego konta.</strong> Nigdy nie używaj hasła do poczty e-mail nigdzie indziej.</li><li><strong>Niech będzie długie.</strong> Brytyjskie National Cyber Security Centre (NCSC) proponuje trzy losowe słowa, na przykład „czajnik-rzeka-skrzypce”. Amerykańska agencja CISA zaleca co najmniej 16 znaków.</li><li><strong>Najpierw chroń pocztę e-mail.</strong> Kto kontroluje twoją pocztę e-mail, może zresetować większość twoich pozostałych haseł.</li><li><strong>Używaj menedżera haseł</strong>, jeśli możesz. Zapamiętuje hasła za ciebie. Wiele telefonów i przeglądarek internetowych ma go wbudowanego.</li><li><strong>Zapisywanie haseł w notesie</strong> trzymanym bezpiecznie w domu jest lepsze niż używanie wszędzie jednego słabego hasła. Nie noś go w portfelu.</li></ul>
+<h3 id="sprawd-czy-twoje-has-a-wyciek-y">Sprawdź, czy twoje hasła wyciekły</h3>
+<p>Bezpłatna strona Have I Been Pwned pozwala wpisać adres e-mail. Pokazuje, czy ten adres pojawił się w znanym wycieku danych. Jeśli tak, zmień to hasło oraz hasło do każdego innego konta, które używa tego samego.</p>
+<h2 id="3-weryfikacja-dwuetapowa-2sv-2fa">3. Weryfikacja dwuetapowa (2SV / 2FA)</h2>
+<p>Weryfikacja dwuetapowa dodaje drugie sprawdzenie po wpisaniu hasła. Nawet jeśli przestępca ukradnie hasło, i tak nie dostanie się do konta.</p>
+<p>Drugim krokiem może być:</p>
+<ul><li>kod wysłany SMS-em,</li><li>kod z aplikacji uwierzytelniającej (zmienia się co 30-60 sekund),</li><li>odcisk palca albo rozpoznawanie twarzy,</li><li>dotknięcie przycisku zatwierdzenia w telefonie.</li></ul>
+<h3 id="gdzie-w-czy-j-najpierw">Gdzie włączyć ją najpierw</h3>
+<ol><li>Konto poczty e-mail</li><li>Aplikacje bankowe i płatnicze</li><li>Media społecznościowe (Facebook, WhatsApp, Instagram)</li><li>Konta w sklepach z zapisanymi kartami</li></ol>
+<p>W ustawieniach konta szukaj opcji „Security” („Bezpieczeństwo”), „Sign-in and security” („Logowanie i bezpieczeństwo”) albo „Two-step verification” („Weryfikacja dwuetapowa”).</p>
+<p><strong>Ważne:</strong> Kod jest tylko dla ciebie. Nigdy nie odczytuj go nikomu, kto do ciebie dzwoni albo pisze, nawet jeśli ta osoba twierdzi, że jest z banku.</p>
+<h2 id="4-codzienne-nawyki">4. Codzienne nawyki</h2>
+<ul><li>Aktualizuj telefon, tablet i komputer, gdy pojawi się prośba o aktualizację. Aktualizacje łatają luki w zabezpieczeniach.</li><li>Instaluj aplikacje tylko z oficjalnego sklepu z aplikacjami.</li><li>Blokuj telefon kodem PIN, odciskiem palca albo rozpoznawaniem twarzy.</li><li>Uważaj w publicznych sieciach Wi-Fi. Unikaj korzystania w nich z banku.</li><li>Rozłączaj się, gdy ktoś niespodziewanie dzwoni w sprawie „wirusów na twoim komputerze”. Prawdziwe firmy tak nie dzwonią.</li><li>Nigdy nie pozwalaj obcej osobie „przejąć kontroli” nad twoim komputerem zdalnie.</li></ul>
+<h2 id="5-je-li-co-posz-o-nie-tak">5. Jeśli coś poszło nie tak</h2>
+<p>Nie ma się czego wstydzić. Oszustwa są projektowane przez profesjonalistów. Działaj szybko:</p>
+<ul><li>☐ <strong>Wysłane pieniądze albo podane dane karty?</strong> Natychmiast zadzwoń do banku pod numer z twojej karty.</li><li>☐ <strong>Podane komuś hasło?</strong> Zmień je teraz, a także hasło do każdego konta, które używa tego samego hasła.</li><li>☐ <strong>Kliknięcie w link albo zainstalowanie czegoś?</strong> Uruchom program zabezpieczający albo poproś zaufaną osobę, która pomaga, o sprawdzenie urządzenia.</li><li>☐ <strong>Zgłoś to.</strong> W Wielkiej Brytanii przesyłaj e-maile od oszustów na report@phishing.gov.uk. W Anglii, Walii i Irlandii Północnej zgłaszaj oszustwa do Report Fraud (zastąpił Action Fraud) na reportfraud.police.uk lub pod numerem 0300 123 2040. W Szkocji zadzwoń na Police Scotland pod numer 101. W USA zgłoś na ReportFraud.ftc.gov. W innych krajach poszukaj strony zgłaszania oszustw krajowej policji albo urzędu ochrony konsumentów.</li><li>☐ <strong>Powiedz o tym komuś zaufanemu.</strong> Rozmowa o tym ostrzega też innych.</li></ul>
+<h2 id="szybka-lista-kontrolna-dla-os-b-pomagaj-cych">Szybka lista kontrolna dla osób pomagających</h2>
+<ul><li>☐ Hasło do poczty e-mail długie i niepowtarzalne</li><li>☐ Weryfikacja dwuetapowa włączona dla poczty e-mail i banku</li><li>☐ Urządzenia aktualizują się automatycznie</li><li>☐ Rodzinne hasło bezpieczeństwa ustalone</li><li>☐ Bliska osoba zna zasadę: „Zatrzymaj się. Nie klikaj. Sprawdź w inny sposób.”</li><li>☐ Bliska osoba wie, do kogo zadzwonić w razie wątpliwości (przyklej swój numer na lodówce)</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>NCSC, Najważniejsze wskazówki, jak zachować bezpieczeństwo w internecie: <a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online</a></li><li>NCSC, Trzy losowe słowa: <a href="https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0" rel="noopener noreferrer">https://www.ncsc.gov.uk/blog-post/three-random-words-or-thinkrandom-0</a></li><li>NCSC, Zgłoś e-mail od oszusta: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>NCSC, Phishing: jak go rozpoznać i zgłosić: <a href="https://www.ncsc.gov.uk/collection/phishing-scams" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams</a></li><li>CISA, Używaj silnych haseł: <a href="https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/use-strong-passwords</a></li><li>CISA, Włącz uwierzytelnianie wieloskładnikowe: <a href="https://www.cisa.gov/audiences/individuals-and-families/mfa" rel="noopener noreferrer">https://www.cisa.gov/audiences/individuals-and-families/mfa</a></li><li>Have I Been Pwned: <a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Report Fraud (Anglia, Walia i Irlandia Północna; zastąpił Action Fraud): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a></li><li>US Federal Trade Commission, zgłoszenia oszustw: <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>Age UK, Oszustwa i wyłudzenia: <a href="https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/money-legal/scams-fraud/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/online-safety-for-older-relatives.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/online-safety-for-older-relatives.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

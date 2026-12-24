@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budżet przy nieregularnych dochodach (praca dorywcza, sezonowa i freelance)</title>
+<meta name="description" content="Kiedy twoje zarobki zmieniają się co tydzień albo co miesiąc, zwykłe porady budżetowe nie pasują. Jeden miesiąc jest dobry. Następny jest pusty. Ten poradnik…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Budżet przy nieregularnych dochodach (praca dorywcza, sezonowa i freelance)">
+<meta property="og:description" content="Kiedy twoje zarobki zmieniają się co tydzień albo co miesiąc, zwykłe porady budżetowe nie pasują. Jeden miesiąc jest dobry. Następny jest pusty. Ten poradnik…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Budżet przy nieregularnych dochodach (praca dorywcza, sezonowa i freelance)">
+<meta name="twitter:description" content="Kiedy twoje zarobki zmieniają się co tydzień albo co miesiąc, zwykłe porady budżetowe nie pasują. Jeden miesiąc jest dobry. Następny jest pusty. Ten poradnik…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="bud-et-przy-nieregularnych-dochodach-praca-dorywcza-sezonowa">Budżet przy nieregularnych dochodach (praca dorywcza, sezonowa i freelance)</h1>
+<p>Kiedy twoje zarobki zmieniają się co tydzień albo co miesiąc, zwykłe porady budżetowe nie pasują. Jeden miesiąc jest dobry. Następny jest pusty. Ten poradnik pokazuje prosty sposób na wygładzenie wzlotów i spadków.</p>
+<h2 id="1-ustal-swoj-kwot-absolutnego-minimum">1. Ustal swoją kwotę „absolutnego minimum”</h2>
+<p>Twoja kwota absolutnego minimum to najmniejsza suma pieniędzy, jakiej potrzebujesz, żeby przetrwać jeden miesiąc.</p>
+<p>Zapisz tylko to, co niezbędne:</p>
+<ul><li>☐ Czynsz albo rata kredytu hipotecznego</li><li>☐ Energia i woda</li><li>☐ Jedzenie (podstawowe zakupy, nie jedzenie na wynos)</li><li>☐ Dojazd do pracy</li><li>☐ Telefon</li><li>☐ Minimalne spłaty długów</li><li>☐ Ubezpieczenia, które musisz mieć</li><li>☐ Opieka nad dziećmi</li><li>☐ Podatek do zapłacenia (zobacz punkt 5)</li></ul>
+<p>Zsumuj te pozycje. To jest twoja kwota absolutnego minimum. To najważniejsza liczba w tym poradniku.</p>
+<h2 id="2-przyjrzyj-si-swoim-dawnym-dochodom">2. Przyjrzyj się swoim dawnym dochodom</h2>
+<p>Zbierz wyciągi bankowe albo potwierdzenia wpłat z ostatnich 6 do 12 miesięcy.</p>
+<ol><li>Zapisz, ile wpłynęło w każdym miesiącu.</li><li>Znajdź swój <strong>najsłabszy</strong> miesiąc.</li><li>Znajdź swój <strong>przeciętny</strong> miesiąc.</li></ol>
+<p>Planuj wydatki na podstawie najsłabszego miesiąca, a nie przeciętnego. Wtedy dobre miesiące stają się premią, a nie pułapką.</p>
+<p>Jeśli dopiero zaczynasz tę pracę, planuj według niskiego szacunku. Miła niespodzianka jest lepsza niż brak pieniędzy.</p>
+<h2 id="3-wyp-acaj-sobie-pensj">3. Wypłacaj sobie „pensję”</h2>
+<p>To najważniejszy trik przy nieregularnych dochodach.</p>
+<ol><li>Otwórz osobne konto (albo oszczędnościową „skarbonkę”, pot) tylko na dochody. Nazwij je swoim <strong>kontem przejściowym</strong> (holding account).</li><li>Każda wpłata za pracę trafia najpierw na konto przejściowe.</li><li>Raz w miesiącu przelewaj stałą kwotę na swoje konto codzienne. To jest twoja „pensja”.</li><li>Na początku ustaw pensję blisko swojej kwoty absolutnego minimum.</li></ol>
+<p>W dobrych miesiącach pieniądze gromadzą się na koncie przejściowym. W złych miesiącach nadal wypłacasz sobie pensję z tego, co zostało odłożone.</p>
+<p>Wiele aplikacji bankowych pozwala tworzyć bezpłatne skarbonki albo subkonta. Zapytaj w swoim banku.</p>
+<h2 id="4-krok-po-kroku-zbuduj-poduszk-finansow">4. Krok po kroku zbuduj poduszkę finansową</h2>
+<p>Twoja poduszka finansowa to pieniądze, które pokrywają słabe miesiące.</p>
+<ul><li><strong>Krok 1:</strong> Odłóż równowartość jednego miesiąca swojej kwoty absolutnego minimum.</li><li><strong>Krok 2:</strong> Stopniowo dojdź do trzech miesięcy.</li><li><strong>Krok 3:</strong> Jeśli twoja praca jest sezonowa, odłóż tyle, żeby pokryć cały okres poza sezonem.</li></ul>
+<p>Nawet małe kwoty się liczą. Odkładanie ustalonego procentu każdej wpłaty, np. 10%, jest łatwiejsze niż odkładanie stałej sumy.</p>
+<h2 id="5-od-razu-odk-adaj-pieni-dze-na-podatek">5. Od razu odkładaj pieniądze na podatek</h2>
+<p>Jeśli pracujesz na własny rachunek, podatek często nie jest potrącany z twoich zarobków. Wysoki rachunek podatkowy może przyjść kilka miesięcy później.</p>
+<ul><li>☐ Przelewaj część każdej wpłaty do osobnej skarbonki na podatek.</li><li>☐ Sprawdź w urzędzie skarbowym swojego kraju, ile odkładać.</li><li>☐ Poznaj terminy płatności i wpisz je do kalendarza.</li><li>☐ Zachowuj paragony za koszty związane z pracą. Niektóre mogą obniżyć twój podatek.</li></ul>
+<p>Oficjalna pomoc:</p>
+<ul><li><strong>Wielka Brytania:</strong> GOV.UK „Working for yourself” (praca na własny rachunek): <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a> oraz Self Assessment (samodzielne rozliczenie podatku): <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>USA:</strong> IRS Gig economy tax center (podatki w pracy dorywczej): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a> oraz Estimated taxes (podatki szacunkowe): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<h2 id="6-wydawaj-wed-ug-priorytet-w">6. Wydawaj według priorytetów</h2>
+<p>Kiedy przychodzą pieniądze, płać w tej kolejności:</p>
+<ol><li>Mieszkanie</li><li>Energia i woda</li><li>Jedzenie</li><li>Podatki i ewentualne grzywny sądowe</li><li>Dojazd do pracy</li><li>Inne długi</li><li>Wszystko inne</li></ol>
+<p>W niektórych krajach zaległości w opłatach za mieszkanie, energię albo podatki mają poważniejsze skutki niż zaległości w innych rachunkach.</p>
+<h2 id="7-zaplanuj-znane-nieregularne-du-e-wydatki">7. Zaplanuj znane, nieregularne duże wydatki</h2>
+<p>Niektóre koszty pojawiają się raz w roku. Bolą, kiedy się o nich zapomni.</p>
+<ul><li>☐ Podatek drogowy, ubezpieczenie i naprawy samochodu</li><li>☐ Wymiana telefonu albo laptopa (twoich narzędzi pracy)</li><li>☐ Urodziny i święta</li><li>☐ Wydatki szkolne</li><li>☐ Roczne subskrypcje albo licencje</li></ul>
+<p>Zsumuj kwotę roczną. Podziel ją przez 12. Odkładaj tę kwotę co miesiąc.</p>
+<h2 id="8-wyr-wnaj-same-dochody">8. Wyrównaj same dochody</h2>
+<ul><li>Poproś stałych klientów o miesięczny ryczałt (retainer) zamiast jednorazowych zleceń.</li><li>Wysyłaj faktury na czas i uprzejmie przypominaj o płatności.</li><li>Przed rozpoczęciem pracy uzgodnij na piśmie jasne warunki płatności.</li><li>W słabych miesiącach szukaj krótkiej dodatkowej pracy w swojej okolicy.</li><li>Sprawdź, czy możesz dostać wsparcie między zleceniami. Niektóre kraje oferują świadczenia dla osób pracujących albo dopłaty podatkowe (tax credits) przy niskich lub nierównych dochodach.</li></ul>
+<h2 id="9-prosta-comiesi-czna-rutyna-20-minut">9. Prosta comiesięczna rutyna (20 minut)</h2>
+<ul><li>☐ Zsumuj, ile wpłynęło w tym miesiącu.</li><li>☐ Przelej swoją pensję na konto codzienne.</li><li>☐ Przelej część na podatek do skarbonki na podatek.</li><li>☐ Dodaj ewentualną nadwyżkę do poduszki finansowej.</li><li>☐ Sprawdź rachunki, które przyjdą w przyszłym miesiącu.</li><li>☐ Zaktualizuj listę osób i firm, które nadal są ci winne pieniądze.</li></ul>
+<h2 id="10-je-li-masz-ju-zaleg-o-ci">10. Jeśli masz już zaległości</h2>
+<ul><li>Skontaktuj się wcześnie z osobami i firmami, wobec których masz dług. Poproś o plan spłaty.</li><li>Skorzystaj z bezpłatnych porad w sprawie długów. Są poufne.</li><li><strong>Wielka Brytania:</strong> StepChange: <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a> oraz pomoc Citizens Advice w planowaniu budżetu: <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>Australia:</strong> narzędzia budżetowe Moneysmart: <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>USA:</strong> Zadzwoń lub wyślij SMS pod <strong>211</strong> albo wejdź na <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a>, żeby znaleźć lokalną pomoc.</li><li>Unikaj pożyczek chwilówek (payday loans) i ofert „szybkiej gotówki”. Ich koszty są zwykle bardzo wysokie.</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Ustal swoją kwotę absolutnego minimum</li><li>☐ Znajdź swój najsłabszy miesiąc pod względem dochodów</li><li>☐ Otwórz konto przejściowe i wypłacaj sobie pensję</li><li>☐ Zacznij budować poduszkę finansową, nawet małą</li><li>☐ Odkładaj pieniądze na podatek z każdej wpłaty</li><li>☐ Wykonuj 20-minutową comiesięczną rutynę</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>GOV.UK, Praca na własny rachunek: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK, Zeznania podatkowe Self Assessment: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS, Centrum podatkowe dla pracy dorywczej (USA): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS, Podatki szacunkowe (USA): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (Wielka Brytania): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice, Planowanie budżetu (Wielka Brytania): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart, Planowanie budżetu (Australia): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way, USA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
