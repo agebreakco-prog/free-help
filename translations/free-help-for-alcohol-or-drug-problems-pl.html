@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bezpłatna pomoc w problemach z alkoholem lub narkotykami</title>
+<meta name="description" content="Jeśli picie alkoholu lub używanie narkotyków niepokoi ciebie albo kogoś, na kim ci zależy, nie zostajesz z tym w pojedynkę. Masz prawo do pomocy tak jak każda…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bezpłatna pomoc w problemach z alkoholem lub narkotykami">
+<meta property="og:description" content="Jeśli picie alkoholu lub używanie narkotyków niepokoi ciebie albo kogoś, na kim ci zależy, nie zostajesz z tym w pojedynkę. Masz prawo do pomocy tak jak każda…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bezpłatna pomoc w problemach z alkoholem lub narkotykami">
+<meta name="twitter:description" content="Jeśli picie alkoholu lub używanie narkotyków niepokoi ciebie albo kogoś, na kim ci zależy, nie zostajesz z tym w pojedynkę. Masz prawo do pomocy tak jak każda…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-for-alcohol-or-drug-problems.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-for-alcohol-or-drug-problems-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-for-alcohol-or-drug-problems.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="bezp-atna-pomoc-w-problemach-z-alkoholem-lub-narkotykami">Bezpłatna pomoc w problemach z alkoholem lub narkotykami</h1>
+<p>Jeśli picie alkoholu lub używanie narkotyków niepokoi ciebie albo kogoś, na kim ci zależy, nie zostajesz z tym w pojedynkę. Masz prawo do pomocy tak jak każda inna osoba z problemem zdrowotnym. Ten poradnik podaje bezpłatne, poufne infolinie, wyjaśnia, co się dzieje, gdy zadzwonisz, opisuje, co robić w nagłym wypadku, i pokazuje, gdzie rodziny mogą uzyskać wsparcie. Usługi różnią się w zależności od kraju, więc sprawdź oficjalne strony dla miejsca, w którym mieszkasz.</p>
+<h2 id="w-nag-ym-wypadku-zadzwo-teraz">W nagłym wypadku: zadzwoń teraz</h2>
+<p><strong>Jeśli ktoś mógł przedawkować lub ma zatrucie alkoholem, natychmiast zadzwoń pod numer alarmowy:</strong> <strong>999</strong> (Wielka Brytania), <strong>112 lub 999</strong> (Irlandia), <strong>911</strong> (USA i Kanada), <strong>000</strong> (Australia).</p>
+<p>Zadzwoń, jeśli ktoś:</p>
+<ul><li>jest nieprzytomny lub nie da się go obudzić</li><li>ma trudności z oddychaniem albo przestał oddychać</li><li>ma sine usta lub opuszki palców</li><li>ma napad drgawek (atak drgawkowy)</li></ul>
+<p>Możesz zadzwonić, nawet jeśli nie masz pewności. Irlandzka służba zdrowia (HSE) mówi, że ratownicy medyczni wolą zastać szczerą pomyłkę niż przyjechać za późno.</p>
+<p>Podczas oczekiwania (według FRANK, NHS i HSE):</p>
+<ul><li><strong>Zostań z tą osobą.</strong> Nie zostawiaj jej samej.</li><li><strong>Powiedz dyspozytorowi wszystko, co wiesz:</strong> co ta osoba wzięła lub wypiła i gdzie jesteś. Włącz głośnik w telefonie. Dyspozytor powie ci, co robić, w tym jak wykonać resuscytację (CPR), jeśli ta osoba nie oddycha.</li><li><strong>Jeśli ta osoba jest nieprzytomna, ale oddycha,</strong> ułóż ją w pozycji bezpiecznej (na boku), żeby mogła oddychać.</li><li><strong>Jeśli myślisz, że to przedawkowanie opioidów, i masz nalokson (naloxone),</strong> użyj go i postępuj zgodnie z instrukcją w zestawie. Powiedz załodze karetki, że nalokson został przez ciebie podany.</li><li><strong>Po wypiciu zbyt dużej ilości alkoholu</strong> NHS mówi: nie dawaj tej osobie kawy, nie wkładaj jej pod zimny prysznic ani do zimnej kąpieli, nie próbuj wywoływać u niej wymiotów i nie pozwalaj jej pić więcej alkoholu.</li></ul>
+<p><strong>Martwisz się policją?</strong> FRANK (Wielka Brytania) mówi, że w większości sytuacji pogotowie ratunkowe nie powiadomi policji, a twoje bezpieczeństwo jest najważniejsze. W Kanadzie Good Samaritan Drug Overdose Act chroni każdą osobę, która wzywa pomocy ratunkowej podczas przedawkowania, w tym osobę, która przedawkowuje, i inne osoby na miejscu, przed zarzutami zwykłego posiadania narkotyków (ale nie chroni przed zaległymi nakazami aresztowania, zarzutami produkcji lub handlu ani zarzutami innych przestępstw). W USA CDC podaje, że przepisy Good Samaritan laws w większości stanów chronią osoby, które przedawkowują, i każdego, kto im pomaga, przed karami w postępowaniu karnym. Przepisy się różnią, więc nie pozwól, żeby strach powstrzymał cię przed telefonem.</p>
+<p><strong>Czujesz beznadzieję albo myślisz o odebraniu sobie życia?</strong> Wielka Brytania i Irlandia: Samaritans <strong>116 123</strong>, bezpłatnie, w dzień i w nocy. USA i Kanada: zadzwoń lub wyślij SMS pod <strong>988</strong>. Australia: Lifeline, zadzwoń pod <strong>13 11 14</strong> (24/7) lub wyślij SMS pod <strong>0477 13 11 14</strong>.</p>
+<h2 id="bezp-atne-poufne-infolinie">Bezpłatne, poufne infolinie</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Bezpłatne, poufne infolinie"><table><thead><tr><th scope="col">Kraj</th><th scope="col">Usługa</th><th scope="col">Jak się skontaktować</th><th scope="col">Kiedy</th></tr></thead><tbody><tr><td>USA</td><td>SAMHSA National Helpline</td><td><strong>1-800-662-HELP (4357)</strong>, TTY <strong>1-800-487-4889</strong> lub wyślij SMS ze swoim kodem pocztowym (ZIP code) pod <strong>435748</strong> (HELP4U)</td><td>Bezpłatnie, poufnie, 24/7, 365 dni w roku, po angielsku i hiszpańsku</td></tr><tr><td>Wielka Brytania</td><td>FRANK</td><td><strong>0300 123 6600</strong>, telefon tekstowy <strong>0300 123 1099</strong> lub SMS pod <strong>82111</strong></td><td>Połączenia 24 godziny na dobę, 7 dni w tygodniu</td></tr><tr><td>Irlandia</td><td>HSE Drugs and Alcohol Helpline</td><td>Bezpłatny numer <strong>1800 459 459</strong> lub e-mail helpline@hse.ie</td><td>Od poniedziałku do piątku, od 9.30 rano do 5.30 po południu. W nagłym wypadku zadzwoń pod 112 lub 999.</td></tr><tr><td>Kanada (Ontario)</td><td>ConnexOntario</td><td><strong>1-866-531-2600</strong> lub SMS o treści CONNEX pod <strong>247247</strong></td><td>Bezpłatnie, 24/7</td></tr><tr><td>Kanada (Kolumbia Brytyjska)</td><td>Alcohol &amp; Drug Information Referral Service</td><td><strong>1-800-663-1441</strong></td><td>24 godziny na dobę</td></tr><tr><td>Kanada (Alberta)</td><td>Alberta Health Services Addiction Helpline</td><td><strong>1-866-332-2322</strong></td><td>Poufnie, 24/7</td></tr><tr><td>Australia</td><td>Infolinia informacyjna o alkoholu i innych narkotykach (Alcohol and other drug information line, podana przez Alcohol and Drug Foundation)</td><td><strong>1800 250 015</strong></td><td>Poufnie. Porozmawiasz z prawdziwą osobą o praktycznych kolejnych krokach.</td></tr><tr><td>Australia</td><td>Counselling Online</td><td>Czat na żywo na counsellingonline.org.au</td><td>Bezpłatnie, anonimowo, poufnie, 24/7</td></tr></tbody></table></div>
+<p>Warto wiedzieć:</p>
+<ul><li><strong>Wielka Brytania:</strong> połączenia z FRANK nie są bezpłatne. Z telefonu stacjonarnego kosztują nie więcej niż zwykłe połączenie krajowe, a koszt z komórki zależy od twojej sieci. Połączenie może pojawić się na rachunku telefonicznym. SMS-y kosztują tyle co zwykły SMS.</li><li><strong>Kanada:</strong> Health Canada nie podaje jednej krajowej infolinii w sprawie alkoholu i narkotyków. Podaje usługi dla każdej prowincji i każdego terytorium. Opcje dla całej Kanady to m.in. Kids Help Phone (<strong>1-800-668-6868</strong> lub SMS pod <strong>686868</strong>, 24/7, dla młodych ludzi), Hope for Wellness Help Line (<strong>1-855-242-3310</strong>, 24/7, dla rdzennej ludności) i National Overdose Response Service (<strong>1-888-688-6677</strong>), poufna, nieoceniająca linia zapobiegania przedawkowaniu dla osób używających narkotyków.</li><li><strong>Australia:</strong> każdy stan ma usługę Alcohol and Drug Information Service (ADIS) czynną 24 godziny na dobę. Counselling Online podaje te numery.</li></ul>
+<h2 id="co-si-dzieje-gdy-zadzwonisz">Co się dzieje, gdy zadzwonisz</h2>
+<ul><li><strong>USA (SAMHSA):</strong> odbierają przeszkoleni specjaliści do spraw informacji. To usługa kierowania do pomocy, a nie poradnictwo psychologiczne. Kontaktują cię z lokalnym leczeniem, grupami wsparcia i organizacjami społecznymi. Nie będą pytać o dane osobowe, ale mogą zapytać o kod pocztowy (ZIP code), żeby znaleźć pomoc w pobliżu. Nie potrzebujesz ubezpieczenia: jeśli go nie masz, mogą skierować cię do finansowanych przez stan programów oraz do miejsc, które pobierają opłaty według ruchomej skali (sliding fee scale) lub przyjmują Medicare albo Medicaid.</li><li><strong>Irlandia (HSE):</strong> pracownik zapyta o ciebie i o to, dlaczego dzwonisz, żeby zrozumieć, jakiego wsparcia możesz potrzebować. Wyjaśni twoje możliwości, a ty decydujesz, co ci odpowiada. Rozmowa jest poufna i nie musisz podawać swojego imienia i nazwiska. Możesz zadzwonić, jeśli chcesz ograniczyć picie lub używanie albo przestać, martwisz się o kogoś innego, chcesz pomocy w zapobieganiu nawrotowi lub potrzebujesz pomocy w problemach takich jak długi.</li><li><strong>Wielka Brytania (FRANK):</strong> jeśli dzwonisz, gdy obok są znajomi, pracownicy FRANK mogą poprosić cię o ponowny telefon, gdy będziesz w pojedynkę.</li></ul>
+<h2 id="jak-dosta-leczenie">Jak dostać leczenie</h2>
+<ul><li><strong>Wielka Brytania:</strong> NHS mówi, że lekarz rodzinny (GP) może być dobrym miejscem na początek. Możesz też samodzielnie zgłosić się do lokalnej poradni leczenia uzależnień od narkotyków. Strona FRANK może pomóc ci znaleźć wsparcie w pobliżu. Większość leczenia uzależnień od narkotyków zapewniają NHS i organizacje charytatywne. Prywatne leczenie jest płatne.</li><li><strong>USA:</strong> internetowa wyszukiwarka SAMHSA, findtreatment.gov, pomaga znaleźć leczenie w pobliżu.</li><li><strong>Irlandia:</strong> infolinia HSE może wyjaśnić twoje możliwości leczenia i wsparcia.</li><li><strong>Kanada i Australia:</strong> zacznij od usługi dla twojej prowincji lub stanu z powyższej tabeli.</li></ul>
+<h2 id="wa-ne-nag-e-odstawienie-alkoholu-mo-e-by-niebezpieczne">Ważne: nagłe odstawienie alkoholu może być niebezpieczne</h2>
+<p>Jeśli twój organizm uzależnił się od alkoholu, NHS mówi, że <strong>nagłe przerwanie picia może być bardzo niebezpieczne</strong>. Objawy odstawienia (alkoholowy zespół abstynencyjny) mogą obejmować drżenie, pocenie się, przyspieszone bicie serca, splątanie, halucynacje i napady drgawek. <strong>Jeśli masz objawy odstawienia, uzyskaj pomoc medyczną, zanim spróbujesz przestać pić.</strong> Nie przerywaj picia nagle i samodzielnie. NHS mówi, żeby zgłosić się do lekarza rodzinnego lub poradni wsparcia w uzależnieniu od alkoholu, jeśli przy próbie przerwania picia masz objawy takie jak lęk, problemy ze snem, pocenie się albo mdłości i wymioty. Pomoc przy odstawieniu może odbywać się w domu lub w szpitalu. Jeśli picie jest już przerwane i masz objawy, skontaktuj się z lekarzem rodzinnym lub poradnią wsparcia w uzależnieniu od alkoholu jeszcze dziś. Nie czekaj.</p>
+<p>Zadzwoń pod numer alarmowy, jeśli ktoś ma ciężkie objawy odstawienia, takie jak widoczne drżenie, splątanie, widzenie lub słyszenie rzeczy, których nie ma, albo napad drgawek.</p>
+<h2 id="zmniejszanie-ryzyka-oficjalne-podstawy-redukcji-szk-d">Zmniejszanie ryzyka (oficjalne podstawy redukcji szkód)</h2>
+<p>HSE mówi, że najbezpieczniej jest nie używać narkotyków. Jeśli jednak ich używasz, oficjalne służby zdrowia mówią, że te kroki mogą zmniejszyć ryzyko szkód:</p>
+<ul><li><strong>Unikaj mieszania</strong> narkotyków z innymi narkotykami, alkoholem lub lekami. Mieszanie zwiększa ryzyko przedawkowania (HSE).</li><li><strong>Twoja tolerancja może spaść</strong>, jeśli przez jakiś czas nie używasz, co zwiększa ryzyko przedawkowania (HSE).</li><li><strong>Nie używaj w pojedynkę</strong> ani w odosobnionym miejscu. Bądź z ludźmi, którym ufasz (HSE).</li><li><strong>Zaczynaj od małej dawki i nie spiesz się.</strong> Nigdy nie możesz mieć pełnej pewności, co jest w narkotyku ani jak jest silny (HSE).</li><li><strong>Wiedz, co robić w nagłym wypadku</strong> (patrz początek tego poradnika).</li></ul>
+<h3 id="nalokson">Nalokson</h3>
+<p>Nalokson (naloxone) to lek, który może odwrócić skutki przedawkowania opioidów (na przykład heroiny, fentanylu lub niektórych leków przeciwbólowych na receptę). Nie działa na inne narkotyki, ale HSE mówi, że można go bezpiecznie użyć, nawet jeśli nie masz pewności, czy ta osoba przyjęła opioidy. W nagłym wypadku każdy może go podać. Zawsze dzwoń też pod numer alarmowy.</p>
+<ul><li><strong>USA:</strong> nalokson jest dostępny bez recepty we wszystkich 50 stanach (CDC). Rozdają go też lokalne programy naloksonowe (community naloxone programs).</li><li><strong>Kanada:</strong> zestawy naloksonu do domu są dostępne w większości aptek bez recepty. Niektóre prowincje oferują bezpłatne zestawy (Health Canada).</li><li><strong>Australia:</strong> nalokson jest bezpłatny i bez recepty w uczestniczących aptekach dla osób, które mogą doświadczyć przedawkowania opioidów lub być jego świadkami (Alcohol and Drug Foundation).</li><li><strong>Wielka Brytania:</strong> lokalne służby mogą wydać nalokson wraz z przeszkoleniem z jego użycia, również rodzinie i znajomym (FRANK).</li></ul>
+<h2 id="je-li-bliska-ci-osoba-pije-lub-u-ywa-narkotyk-w">Jeśli bliska ci osoba pije lub używa narkotyków</h2>
+<p>Patrzenie, jak ktoś, kogo kochasz, zmaga się z problemem, może być bardzo trudne. Ty też zasługujesz na wsparcie, nawet jeśli ta osoba nie jest gotowa na zmianę.</p>
+<ul><li><strong>Infolinie przyjmują też twoje telefony.</strong> SAMHSA (USA) jest dla osób indywidualnych i członków rodzin. Infolinia HSE (Irlandia) pomaga, jeśli martwisz się o kogoś innego, także o osoby, które nie są gotowe na zmianę. NHS mówi, że możesz zgłosić się do lekarza rodzinnego, jeśli martwisz się piciem innej osoby.</li><li><strong>Wsparcie dla rodzin:</strong></li><li><strong>Wielka Brytania:</strong> NHS podaje Adfam i Al-Anon UK, które oferują wsparcie dla rodzin i przyjaciół.</li><li><strong>Irlandia:</strong> Family Addiction Support Network, <strong>042 935 5251</strong>, infolinia czynna 24 godziny na dobę, dla rodzin dotkniętych używaniem substancji lub hazardem bliskiej osoby.</li><li><strong>Kanada:</strong> Families for Addiction Recovery, <strong>1-855-377-6677</strong>, bezpłatne wsparcie rówieśnicze dla rodzin, w dni robocze od 1 do 3 po południu (czasu wschodniego).</li><li><strong>Australia:</strong> Family Drug Support, National Support Line <strong>1300 368 186</strong>, 24/7 (całą dobę).</li><li><strong>Jeśli czujesz strach lub zagrożenie</strong> z powodu czyjegoś picia lub używania narkotyków, możesz uzyskać pomoc. Jeśli grozi ci teraz niebezpieczeństwo, zadzwoń pod <strong>999</strong> (Wielka Brytania), <strong>112 lub 999</strong> (Irlandia), <strong>911</strong> (USA i Kanada) lub <strong>000</strong> (Australia). Infolinie w sprawie przemocy domowej:</li><li><strong>Wielka Brytania:</strong> National Domestic Abuse Helpline <strong>0808 2000 247</strong> (bezpłatnie, 24 godziny na dobę). Men's Advice Line <strong>0808 801 0327</strong> (bezpłatnie, od poniedziałku do piątku od 10 rano do 5 po południu).</li><li><strong>Irlandia:</strong> Women's Aid <strong>1800 341 900</strong> (bezpłatnie, 24 godziny na dobę).</li><li><strong>USA:</strong> National Domestic Violence Hotline <strong>1-800-799-7233</strong> (800-799-SAFE) lub SMS o treści START pod <strong>88788</strong>.</li><li><strong>Kanada:</strong> znajdź lokalne schronisko na sheltersafe.ca.</li><li><strong>Australia:</strong> 1800RESPECT <strong>1800 737 732</strong> (bezpłatnie, 24 godziny na dobę, 7 dni w tygodniu).</li><li><strong>Zadbaj o siebie</strong> i pamiętaj o powyższych krokach na wypadek nagłej sytuacji.</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Numer alarmowy i jeden numer infolinii zapisane w telefonie</li><li>☐ Znam objawy przedawkowania i wiem, że trzeba od razu dzwonić</li><li>☐ Jeśli pojawią się objawy odstawienia, uzyskam pomoc medyczną przed odstawieniem alkoholu</li><li>☐ Wiem, gdzie dostać nalokson, jeśli w grę wchodzą opioidy</li><li>☐ Rozmowa z infolinią, lekarzem lub zaufaną osobą za mną</li><li>☐ Członkowie rodziny też wiedzą, gdzie mogą uzyskać wsparcie</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>SAMHSA (USA), National Helpline: <a href="https://www.samhsa.gov/find-help/helplines/national-helpline" rel="noopener noreferrer">https://www.samhsa.gov/find-help/helplines/national-helpline</a></li><li>FindTreatment.gov (USA): <a href="https://findtreatment.gov/" rel="noopener noreferrer">https://findtreatment.gov/</a></li><li>CDC (USA), Lifesaving naloxone: <a href="https://www.cdc.gov/stop-overdose/caring/naloxone.html" rel="noopener noreferrer">https://www.cdc.gov/stop-overdose/caring/naloxone.html</a></li><li>FRANK (Wielka Brytania), Contact FRANK: <a href="https://www.talktofrank.com/contact-frank" rel="noopener noreferrer">https://www.talktofrank.com/contact-frank</a></li><li>FRANK (Wielka Brytania), What to do in an emergency: <a href="https://www.talktofrank.com/get-help/what-to-do-in-an-emergency" rel="noopener noreferrer">https://www.talktofrank.com/get-help/what-to-do-in-an-emergency</a></li><li>NHS, Drug addiction, getting help: <a href="https://www.nhs.uk/live-well/addiction-support/drug-addiction-getting-help/" rel="noopener noreferrer">https://www.nhs.uk/live-well/addiction-support/drug-addiction-getting-help/</a></li><li>NHS, Alcohol misuse, treatment: <a href="https://www.nhs.uk/conditions/alcohol-misuse/treatment/" rel="noopener noreferrer">https://www.nhs.uk/conditions/alcohol-misuse/treatment/</a></li><li>NHS, Alcohol poisoning: <a href="https://www.nhs.uk/conditions/alcohol-poisoning/" rel="noopener noreferrer">https://www.nhs.uk/conditions/alcohol-poisoning/</a></li><li>HSE (Irlandia), Drugs and Alcohol Helpline: <a href="https://www2.hse.ie/services/habit-addiction/drugs-and-alcohol-helpline/" rel="noopener noreferrer">https://www2.hse.ie/services/habit-addiction/drugs-and-alcohol-helpline/</a></li><li>HSE (Irlandia), What to do in a drug emergency: <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li><li>HSE (Irlandia), Overdose causes and prevention: <a href="https://www2.hse.ie/living-well/drugs/emergencies/prevention/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/prevention/</a></li><li>HSE (Irlandia), Reducing risks if you use drugs: <a href="https://www2.hse.ie/living-well/drugs/health/reducing-harm/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/health/reducing-harm/</a></li><li>Gambling Regulatory Authority of Ireland, Get help (Family Addiction Support Network): <a href="https://www.grai.ie/gambling-safety/get-support/get-help" rel="noopener noreferrer">https://www.grai.ie/gambling-safety/get-support/get-help</a></li><li>Health Canada, Get help with substance use: <a href="https://www.canada.ca/en/health-canada/services/substance-use/get-help/get-help-problematic-substance-use.html" rel="noopener noreferrer">https://www.canada.ca/en/health-canada/services/substance-use/get-help/get-help-problematic-substance-use.html</a></li><li>Health Canada, Naloxone: <a href="https://www.canada.ca/en/health-canada/services/opioids/naloxone.html" rel="noopener noreferrer">https://www.canada.ca/en/health-canada/services/opioids/naloxone.html</a></li><li>Health Canada, About the Good Samaritan Drug Overdose Act: <a href="https://www.canada.ca/en/health-canada/services/opioids/about-good-samaritan-drug-overdose-act.html" rel="noopener noreferrer">https://www.canada.ca/en/health-canada/services/opioids/about-good-samaritan-drug-overdose-act.html</a></li><li>ConnexOntario: <a href="https://www.connexontario.ca/" rel="noopener noreferrer">https://www.connexontario.ca/</a></li><li>Alcohol and Drug Foundation (Australia), Support services directory: <a href="https://adf.org.au/help-support/support-services-directory/" rel="noopener noreferrer">https://adf.org.au/help-support/support-services-directory/</a></li><li>Alcohol and Drug Foundation (Australia), Naloxone saves lives: <a href="https://adf.org.au/insights/naloxone-saves/" rel="noopener noreferrer">https://adf.org.au/insights/naloxone-saves/</a></li><li>Counselling Online (Australia): <a href="https://www.counsellingonline.org.au/" rel="noopener noreferrer">https://www.counsellingonline.org.au/</a></li><li>Family Drug Support (Australia): <a href="https://www.fds.org.au/" rel="noopener noreferrer">https://www.fds.org.au/</a></li><li>National Domestic Abuse Helpline (Wielka Brytania): <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>Men's Advice Line (Wielka Brytania): <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>Women's Aid (Irlandia): <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>National Domestic Violence Hotline (USA): <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>ShelterSafe (Kanada): <a href="https://sheltersafe.ca/" rel="noopener noreferrer">https://sheltersafe.ca/</a></li><li>1800RESPECT (Australia): <a href="https://www.1800respect.org.au/" rel="noopener noreferrer">https://www.1800respect.org.au/</a></li><li>Samaritans (Wielka Brytania i Irlandia): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (USA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Kanada): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-for-alcohol-or-drug-problems.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-for-alcohol-or-drug-problems.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
