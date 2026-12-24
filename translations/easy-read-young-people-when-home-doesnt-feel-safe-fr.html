@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Quand vous ne vous sentez pas en sécurité à la maison (pour les jeunes)</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Quand vous ne vous sentez pas en sécurité à la maison (pour les jeunes)">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Quand vous ne vous sentez pas en sécurité à la maison (pour les jeunes)">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-ar.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-fr.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-young-people-when-home-doesnt-feel-safe-pt-br.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-quand-vous-ne-vous-sentez-pas-en-s-curit-la-maison-pour">FALC : Quand vous ne vous sentez pas en sécurité à la maison (pour les jeunes)</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="tes-vous-en-danger-maintenant">Êtes-vous en danger maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="Une lumière d&#x27;urgence" width="48" height="48"></p>
+<p><strong>Si vous êtes en danger, appelez votre numéro d'urgence maintenant.</strong></p>
+<ul><li>Dans l'Union européenne, appelez le <strong>112</strong>. C'est gratuit depuis tous les téléphones.</li><li>Aux États-Unis et au Canada, appelez le <strong>911</strong>.</li><li>Au Royaume-Uni, appelez le <strong>999</strong> ou le <strong>112</strong>.</li><li>En Australie, appelez le <strong>000</strong>.</li></ul>
+<p><strong>Au Royaume-Uni :</strong> peut-être que vous appelez le 999 avec un téléphone portable.</p>
+<p>Peut-être que vous ne pouvez pas parler.</p>
+<p>Toussez ou tapotez le téléphone.</p>
+<p>Ensuite, appuyez sur <strong>55</strong> quand on vous le demande.</p>
+<h2 id="pour-qui-est-ce-guide">Pour qui est ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Ce guide est pour vous si vous avez moins de 18 ans.</p>
+<p>Il est aussi pour les jeunes adultes.</p>
+<p>Il est pour vous si la maison vous fait <strong>peur</strong> ou si vous ne vous y sentez <strong>pas en sécurité</strong>.</p>
+<p>Vous n'êtes pas seul.</p>
+<p>Beaucoup de jeunes ressentent la même chose.</p>
+<p>L'aide est gratuite.</p>
+<p>Vous pouvez demander de l'aide.</p>
+<h2 id="1-ce-n-est-pas-votre-faute">1. Ce n'est pas votre faute</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<p>Personne n'a le droit de vous faire du mal.</p>
+<p>Rien de ce que vous avez fait ne rend cela acceptable.</p>
+<p>Pas vos notes à l'école.</p>
+<p>Pas vos paroles.</p>
+<p>Pas vos erreurs.</p>
+<p>Les <strong>adultes</strong> sont responsables de la façon dont ils vous traitent.</p>
+<p>C'est normal de ne plus savoir quoi penser.</p>
+<p>Vous aimez peut-être encore cette personne.</p>
+<p>Vous pouvez aimer quelqu'un <strong>et</strong> avoir besoin d'être protégé de cette personne.</p>
+<h2 id="2-qu-est-ce-que-la-maltraitance">2. Qu'est-ce que la maltraitance ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/question.svg" alt="Un point d&#x27;interrogation" width="48" height="48"></p>
+<p>La <strong>maltraitance</strong> veut dire que quelqu'un vous fait du mal exprès.</p>
+<p>La maltraitance veut aussi dire que quelqu'un ne s'occupe pas de vous.</p>
+<p>La maltraitance peut arriver de plusieurs façons.</p>
+<ul><li><strong>Faire du mal à votre corps.</strong> Par exemple : vous frapper, vous donner des coups de pied, vous secouer ou vous brûler.</li><li><strong>Faire du mal à vos émotions.</strong> Par exemple : vous crier dessus, vous insulter, vous menacer. Ou vous faire sentir tout le temps que vous ne valez rien.</li><li><strong>Les violences sexuelles.</strong> N'importe qui qui vous touche de façon sexuelle. Ou qui vous oblige à faire des choses sexuelles. Ce n'est jamais acceptable.</li><li><strong>Ne pas prendre soin de vous.</strong> Par exemple : pas assez de nourriture, de vêtements ou pas de lit sûr. Ou pas de médecin quand vous êtes malade. On appelle cela la <strong>négligence</strong>.</li><li><strong>Vous contrôler.</strong> Par exemple : vous empêcher de voir vos amis. Vous surveiller tout le temps. Vous faire peur de ce qui va arriver.</li></ul>
+<p>Vous n'avez pas besoin d'être sûr que c'est « assez grave ».</p>
+<p>Si vous ne vous sentez pas en sécurité, cela suffit.</p>
+<p>Vous pouvez demander de l'aide.</p>
+<h2 id="3-parlez-un-adulte-de-confiance">3. Parlez à un adulte de confiance</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="Deux bulles de parole" width="48" height="48"></p>
+<p>Un <strong>adulte de confiance</strong> est quelqu'un qui vous écoute.</p>
+<p>Un adulte de confiance veut que vous soyez en sécurité.</p>
+<p>Cela peut être :</p>
+<ul><li>un conseiller ou une infirmière de l'école</li><li>un professeur ou un entraîneur que vous aimez bien</li><li>un médecin</li><li>le parent d'un ami</li><li>quelqu'un de votre famille, comme une tante, un oncle ou un grand-parent</li><li>un éducateur ou un animateur pour les jeunes</li></ul>
+<p>Vous pouvez commencer petit.</p>
+<p>Vous pouvez dire :</p>
+<blockquote><p>« C'est vraiment difficile à la maison. Est-ce que je peux vous en parler ? »</p></blockquote>
+<p>Ou vous pouvez écrire un mot.</p>
+<p>Ensuite, donnez-lui le mot.</p>
+<p>Peut-être que le premier adulte ne vous aide pas.</p>
+<p>Alors essayez avec un autre adulte.</p>
+<p>Continuez jusqu'à ce que quelqu'un vous écoute.</p>
+<p><strong>Bon à savoir.</strong></p>
+<p>Les professeurs, les conseillers et les médecins doivent parfois prévenir d'autres personnes.</p>
+<p>Ils préviennent d'autres personnes pour vous protéger.</p>
+<p>Vous pouvez leur demander d'abord : « À qui est-ce que vous le diriez ? »</p>
+<h2 id="4-appelez-une-ligne-d-coute-pour-enfants-ou-discutez-avec-el">4. Appelez une ligne d'écoute pour enfants ou discutez avec elle</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="Un téléphone" width="48" height="48"></p>
+<p>Une <strong>ligne d'écoute pour enfants</strong> est un service gratuit pour les jeunes.</p>
+<p>Vous pouvez parler de tout.</p>
+<p>C'est <strong>confidentiel</strong>.</p>
+<p>Confidentiel veut dire qu'ils gardent secret ce que vous dites.</p>
+<p>Beaucoup de lignes d'écoute vous laissent appeler, discuter par écrit ou envoyer un SMS.</p>
+<p>Certaines sont ouvertes jour et nuit.</p>
+<p><strong>Trouvez la ligne d'écoute de votre pays :</strong></p>
+<ul><li><strong>Child Helpline International</strong> a une barre de recherche.</li><li>Tapez le nom de votre pays.</li><li>Vous verrez les lignes d'écoute.</li><li>Ses lignes d'écoute aident les jeunes jusqu'à 25 ans.</li><li><a href="https://childhelplineinternational.org/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/find-a-child-helpline/</a></li><li><strong>Find A Helpline</strong> donne la liste des lignes d'écoute gratuites dans plus de 175 pays.</li><li>Vous pouvez choisir un sujet, comme la maltraitance ou la famille.</li><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Dans beaucoup de pays d'Europe, le numéro est le <strong>116 111</strong>.</li><li>Environ 30 pays d'Europe l'utilisent.</li><li>Vérifiez votre pays dans les listes ci-dessus.</li></ul>
+<p><strong>Des lignes d'écoute dans certains pays.</strong></p>
+<p>Chaque ligne d'écoute est seulement pour son propre pays.</p>
+<ul><li><strong>Royaume-Uni : Childline</strong></li><li>Appelez le <strong>0800 1111</strong>. C'est gratuit.</li><li>L'appel n'apparaît pas sur la plupart des factures de téléphone.</li><li><a href="https://www.childline.org.uk/" rel="noopener noreferrer">https://www.childline.org.uk/</a></li><li><strong>États-Unis : Childhelp National Child Abuse Hotline</strong></li><li>Appelez ou envoyez un SMS au <strong>1-800-422-4453</strong>.</li><li><a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></li><li><strong>États-Unis : 1-800-RUNAWAY (National Runaway Safeline)</strong></li><li>C'est pour les jeunes qui pensent à partir de chez eux.</li><li>Appelez le <strong>1-800-786-2929</strong>.</li><li><a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li><strong>Canada : Kids Help Phone (Jeunesse, J'écoute)</strong></li><li>Appelez le <strong>1-800-668-6868</strong>.</li><li>Ou envoyez <strong>CONNECT</strong> par SMS au <strong>686868</strong>.</li><li><a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></li><li><strong>Australie : Kids Helpline</strong></li><li>Appelez le <strong>1800 55 1800</strong>.</li><li>C'est ouvert toute la journée et toute la nuit (24/7).</li><li><a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></li></ul>
+<p><strong>Que se passe-t-il quand vous appelez ?</strong></p>
+<p>Une personne formée vous écoute.</p>
+<p>Vous pouvez rester silencieux un moment.</p>
+<p>Vous pouvez raccrocher à tout moment.</p>
+<p>La plupart du temps, vous n'avez pas besoin de dire votre nom.</p>
+<p>Ils vous aident à réfléchir à ce que vous pouvez faire ensuite.</p>
+<h2 id="5-faites-un-petit-plan-de-s-curit">5. Faites un petit plan de sécurité</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="Un bouclier" width="48" height="48"></p>
+<p>Un <strong>plan de sécurité</strong> est une petite liste.</p>
+<p>Il dit quoi faire si les choses tournent mal.</p>
+<p>Childline a un guide :</p>
+<p><a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></p>
+<p>Si vous pouvez, faites votre plan avec un adulte de confiance.</p>
+<p>Des idées pour votre plan :</p>
+<ol><li><strong>Un endroit sûr.</strong> Où pouvez-vous aller si vous devez quitter la pièce ? Ou la maison ? Par exemple : chez un ami, chez un voisin ou chez quelqu'un de votre famille.</li><li><strong>Un mot code.</strong> Choisissez un mot avec un ami de confiance. Vous envoyez ou vous dites ce mot. Alors il sait que vous avez besoin d'aide. Mettez-vous d'accord sur ce qu'il fera. Par exemple : appeler un adulte ou appeler les secours.</li><li><strong>Les numéros importants.</strong> Apprenez 1 ou 2 numéros par cœur. Écrivez les autres numéros sur un papier. Gardez le papier dans un endroit sûr.</li><li><strong>Votre téléphone.</strong> Essayez de le garder chargé quand vous pouvez.</li><li><strong>À qui le dire.</strong> Choisissez 1 adulte qui n'habite pas chez vous. Cet adulte sait ce qui se passe.</li></ol>
+<h2 id="6-rester-en-s-curit-en-ligne-quand-quelqu-un-peut-voir-votre">6. Rester en sécurité en ligne quand quelqu'un peut voir votre téléphone</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Un téléphone portable" width="48" height="48"></p>
+<p>Parfois, un parent peut voir votre téléphone, votre ordinateur ou vos comptes.</p>
+<p>Alors cela peut être difficile de demander de l'aide.</p>
+<p>Voici quelques idées pour rester en sécurité.</p>
+<ul><li><strong>Utilisez un téléphone ou un ordinateur de confiance.</strong></li><li>Un ordinateur de l'école peut être plus sûr.</li><li>Un ordinateur de la bibliothèque peut être plus sûr.</li><li>Le téléphone d'un ami de confiance peut être plus sûr.</li><li><strong>La navigation privée aide un peu, pas complètement.</strong></li><li>La <strong>navigation privée</strong> s'appelle aussi le <strong>mode incognito</strong>.</li><li>Elle empêche le navigateur de garder votre historique sur cet appareil.</li><li>Elle ne cache <strong>pas</strong> tout.</li><li><strong>Cherchez le bouton de sortie rapide.</strong></li><li>Beaucoup de sites d'aide ont ce bouton.</li><li>Il ferme la page vite si quelqu'un entre.</li><li><strong>Apprenez-en plus avec Childline.</strong></li><li>Sa page « Cover your tracks » (effacer vos traces) explique la vie privée en ligne.</li><li>Elle utilise des mots simples.</li><li><a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li><strong>Demandez de l'aide pour vos comptes.</strong></li><li>Peut-être qu'un parent contrôle votre téléphone ou vos comptes.</li><li>N'essayez <strong>pas</strong> de casser ou d'enlever les contrôles.</li><li>Quelqu'un pourrait le remarquer.</li><li>Parlez-en plutôt à un conseiller ou à une ligne d'écoute.</li><li>Ils peuvent vous aider à réfléchir à vos choix en sécurité.</li></ul>
+<p><strong>Votre sécurité passe en premier.</strong></p>
+<p>Peut-être qu'utiliser un téléphone ou un ordinateur vous semble risqué.</p>
+<p>Alors attendez.</p>
+<p>Demandez à un adulte de confiance, en face à face.</p>
+<h2 id="7-si-vous-pensez-fuguer">7. Si vous pensez à fuguer</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="Une porte ouverte" width="48" height="48"></p>
+<p>Partir de chez soi d'un coup peut être risqué.</p>
+<p>Vous n'aurez peut-être pas d'endroit sûr pour dormir.</p>
+<p>Avant de partir, parlez à quelqu'un, s'il vous plaît.</p>
+<ul><li>une ligne d'écoute pour enfants de la partie 4</li><li>un conseiller de l'école ou un adulte de confiance</li><li>aux États-Unis : 1-800-RUNAWAY (<strong>1-800-786-2929</strong>)</li><li>au Royaume-Uni : Childline a une page sur la fugue : <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li></ul>
+<p>Ils peuvent vous aider à trouver un plan plus sûr.</p>
+<p>Peut-être que vous êtes déjà parti.</p>
+<p>Ils peuvent quand même vous aider.</p>
+<h2 id="8-prenez-soin-de-vous">8. Prenez soin de vous</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<p>Ce qui se passe n'est pas votre faute.</p>
+<p>Ce que vous ressentez est normal.</p>
+<p>De petites choses peuvent aider un peu.</p>
+<ul><li>Écrivez ce que vous ressentez dans un carnet ou une application de notes.</li><li>Passez du temps avec des amis qui sont gentils avec vous.</li><li>Respirez lentement. Inspirez pendant 4 secondes. Retenez pendant 4 secondes. Expirez pendant 4 secondes.</li><li>Bougez votre corps. Par exemple : allez marcher ou bougez sur de la musique.</li></ul>
+<p><strong>Vous pensez parfois à vous faire du mal ? Demandez de l'aide maintenant, s'il vous plaît.</strong></p>
+<p>Utilisez une ligne d'écoute de la partie 4.</p>
+<p>Ou appelez votre numéro d'urgence.</p>
+<p>Vous comptez.</p>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ Je connais mon numéro d'urgence.</li><li>☐ J'ai trouvé la ligne d'écoute pour enfants de mon pays.</li><li>☐ J'ai choisi 1 adulte de confiance à qui parler.</li><li>☐ J'ai un endroit sûr.</li><li>☐ J'ai un mot code avec un ami.</li><li>☐ Je connais un téléphone ou un ordinateur plus sûr pour demander de l'aide.</li></ul>
+<h2 id="mots-difficiles">Mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Maltraitance :</strong> quelqu'un vous fait du mal exprès. Ou quelqu'un ne s'occupe pas de vous.</li><li><strong>Négligence :</strong> pas assez de nourriture, de vêtements, pas de lit sûr ou pas de médecin.</li><li><strong>Confidentiel :</strong> ils gardent secret ce que vous dites.</li><li><strong>Ligne d'écoute :</strong> un service par téléphone, par discussion écrite ou par SMS qui vous aide.</li><li><strong>Plan de sécurité :</strong> une petite liste pour quand les choses tournent mal.</li><li><strong>Navigation privée (mode incognito) :</strong> un réglage qui arrête de garder votre historique. Elle ne cache pas tout.</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>Child Helpline International, Find a Child Helpline : <a href="https://childhelplineinternational.org/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/find-a-child-helpline/</a></li><li>Child Helpline International, "116 111: Same number, same service" : <a href="https://childhelplineinternational.org/116-111-same-number-same-service/" rel="noopener noreferrer">https://childhelplineinternational.org/116-111-same-number-same-service/</a></li><li>Find A Helpline (ThroughLine) : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>European Commission, 112 emergency number : <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (UK), Silent Solution (press 55) : <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>Childline (UK), What is abuse? : <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/</a></li><li>Childline (UK), Making a safety plan : <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></li><li>Childline (UK), Cover your tracks : <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li>Childline (UK), Running away : <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li><li>Childhelp National Child Abuse Hotline (USA) : <a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></li><li>1-800-RUNAWAY, National Runaway Safeline (USA) : <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li>Kids Help Phone (Canada) : <a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></li><li>Kids Helpline (Australia) : <a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></li><li>WHO, Child maltreatment fact sheet : <a href="https://www.who.int/news-room/fact-sheets/detail/child-maltreatment" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/child-maltreatment</a></li><li>UNICEF, Violence against children : <a href="https://www.unicef.org/protection/violence-against-children" rel="noopener noreferrer">https://www.unicef.org/protection/violence-against-children</a></li></ul>
+<h2 id="d-o-vient-ce-guide">D'où vient ce guide</h2>
+<p>Ce guide FALC utilise seulement des informations du guide complet.</p>
+<p>Il suit les règles FALC d'<strong>Inclusion Europe</strong>.</p>
+<p>Leurs règles s'appellent "Information for all".</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Si vous êtes en danger, appelez votre numéro d'urgence local maintenant. Ceci est une version FALC (facile à lire et à comprendre) de : Pour les jeunes : quand tu ne te sens pas en sécurité à la maison</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you are in danger, call your local emergency number now. This is an Easy Read version of: For Young People: When Home Doesn't Feel Safe English version: free-help/guides/easy-read-young-people-when-home-doesnt-feel-safe.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-young-people-when-home-doesnt-feel-safe.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
