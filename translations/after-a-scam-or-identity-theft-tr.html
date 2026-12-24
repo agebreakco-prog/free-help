@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dolandırıldınız mı veya Kimliğiniz mi Çalındı? İlk Saatiniz ve İlk Gününüz</title>
+<meta name="description" content="Dolandırılmak sizin suçunuz değildir. Dolandırıcılar beceriklidir ve her gün akıllı insanları kandırırlar. Şimdi önemli olan hızlı davranmaktır. Ne kadar çabuk…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Dolandırıldınız mı veya Kimliğiniz mi Çalındı? İlk Saatiniz ve İlk Gününüz">
+<meta property="og:description" content="Dolandırılmak sizin suçunuz değildir. Dolandırıcılar beceriklidir ve her gün akıllı insanları kandırırlar. Şimdi önemli olan hızlı davranmaktır. Ne kadar çabuk…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dolandırıldınız mı veya Kimliğiniz mi Çalındı? İlk Saatiniz ve İlk Gününüz">
+<meta name="twitter:description" content="Dolandırılmak sizin suçunuz değildir. Dolandırıcılar beceriklidir ve her gün akıllı insanları kandırırlar. Şimdi önemli olan hızlı davranmaktır. Ne kadar çabuk…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/after-a-scam-or-identity-theft.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-fr.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-tr.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/after-a-scam-or-identity-theft-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/after-a-scam-or-identity-theft.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="doland-r-ld-n-z-m-veya-kimli-iniz-mi-al-nd-i-lk-saatiniz-ve-">Dolandırıldınız mı veya Kimliğiniz mi Çalındı? İlk Saatiniz ve İlk Gününüz</h1>
+<p>Dolandırılmak sizin suçunuz değildir. Dolandırıcılar beceriklidir ve her gün akıllı insanları kandırırlar. Şimdi önemli olan hızlı davranmaktır. Ne kadar çabuk harekete geçerseniz, daha fazla kaybı önleme ve paranızı geri alma şansınız o kadar artar. Bu kontrol listesini sırayla uygulayın.</p>
+<h2 id="i-lk-saat">İlk saat</h2>
+<h3 id="1-i-leti-imi-kesin">1. İletişimi kesin</h3>
+<ul><li>☐ Dolandırıcıya cevap vermeyi bırakın. Sizi tehdit etseler bile daha fazla para göndermeyin.</li><li>☐ Paranızı "geri almayı" teklif eden hiç kimseye ödeme yapmayın. Bu çoğu zaman ikinci bir dolandırıcılıktır.</li></ul>
+<h3 id="2-bankan-z-veya-kart-irketinizi-aray-n">2. Bankanızı veya kart şirketinizi arayın</h3>
+<ul><li>☐ Kartınızın arkasında yazan telefon numarasını veya bankanın resmî web sitesindeki numarayı kullanın. Dolandırıcının mesajındaki numarayı kullanmayın.</li><li>☐ "Dolandırıldım" veya "Hesabımın ele geçirildiğini düşünüyorum" deyin.</li><li>☐ <strong>Kartları bloke etmelerini, ödemeleri durdurmalarını ve</strong> herhangi bir havaleyi <strong>geri çağırmaya çalışmalarını</strong> isteyin.</li><li>☐ <strong>Birleşik Krallık:</strong> çoğu bankaya güvenli şekilde ulaşmak için <strong>159</strong>'u arayın. Bu numara dolandırıcılar tarafından taklit edilemez.</li><li>☐ Saati, görüştüğünüz kişinin adını ve bir referans numarasını yazın.</li></ul>
+<h3 id="3-ifreleri-de-i-tirin">3. Şifreleri değiştirin</h3>
+<ul><li>☐ <strong>E-postanızla</strong> başlayın. E-postanızı kontrol eden kişi diğer her şeyin şifresini sıfırlayabilir.</li><li>☐ Ardından banka, telefon şirketi, alışveriş ve sosyal medya hesapları.</li><li>☐ Her biri için yeni ve uzun bir şifre kullanın. İki adımlı doğrulamayı açın.</li><li>☐ Her hesabın güvenlik ayarlarından tüm cihazlarda oturumu kapatın.</li></ul>
+<h3 id="4-birine-bilgisayar-n-za-veya-telefonunuza-eri-im-mi-verdini">4. Birine bilgisayarınıza veya telefonunuza erişim mi verdiniz?</h3>
+<ul><li>☐ Cihazın internet bağlantısını kesin.</li><li>☐ Sizden yüklemenizi istedikleri uzaktan erişim uygulamasını kaldırın.</li><li>☐ İnternet bankacılığını yeniden kullanmadan önce cihazı kontrol ettirin veya sıfırlayın.</li></ul>
+<h2 id="i-lk-g-n">İlk gün</h2>
+<h3 id="5-ik-yette-bulunun">5. Şikâyette bulunun</h3>
+<p>Şikâyetler, polisin vakaları birbirine bağlamasına yardımcı olur. Bankanız için bir referans numarasına ihtiyacınız olabilir.</p>
+<div class="tablewrap"><table><thead><tr><th scope="col">Nerede</th><th scope="col">Nereye bildirilir</th></tr></thead><tbody><tr><td>ABD, dolandırıcılık</td><td>ReportFraud.ftc.gov</td></tr><tr><td>ABD, kimlik hırsızlığı</td><td>IdentityTheft.gov veya 1-877-438-4338'i arayın. Size özel bir kurtarma planı alırsınız.</td></tr><tr><td>ABD, internet suçları</td><td>FBI'ın IC3'ü</td></tr><tr><td>İngiltere, Galler, Kuzey İrlanda</td><td><strong>Report Fraud</strong> (Action Fraud'un yerini aldı) veya 0300 123 2040'ı arayın</td></tr><tr><td>İskoçya</td><td>101 numarasından Police Scotland</td></tr><tr><td>Kanada</td><td>Canadian Anti-Fraud Centre (Kanada Dolandırıcılıkla Mücadele Merkezi)</td></tr><tr><td>Avustralya ve Yeni Zelanda</td><td>IDCARE, kimlik hırsızlığında ücretsiz destek verir</td></tr><tr><td>AB</td><td>Ulusal polisinize bildirin. Europol, her ülkenin çevrim içi şikâyet sitesini listeler.</td></tr><tr><td>Sınır ötesi çevrim içi alışveriş</td><td>econsumer.gov</td></tr></tbody></table></div>
+<p><strong>Birleşik Krallık için ek bilgi:</strong> dolandırıcılık SMS'lerini <strong>7726</strong>'ya (ücretsiz) iletin. Dolandırıcılık e-postalarını <strong>report@phishing.gov.uk</strong> adresine iletin.</p>
+<p>Not: Burada adı geçen ABD, Birleşik Krallık, Kanada, Avustralya ve AB hizmetleri yalnızca örnektir. Ülkenizdeki resmî karşılığını bulun (polis, dolandırıcılık bildirim hizmeti, tüketici koruma kurumu).</p>
+<h3 id="6-kimli-inizi-koruyun">6. Kimliğinizi koruyun</h3>
+<p>Birinin elinde kimliğiniz, banka bilgileriniz veya sosyal güvenlik ya da ulusal sigorta numaranız varsa:</p>
+<ul><li>☐ <strong>ABD:</strong> üç kredi bürosunun (Equifax, Experian, TransUnion) her birinde <strong>kredi dondurma (credit freeze)</strong> başlatın. Ücretsizdir. Adınıza yeni kredi açılmasını engeller.</li><li>☐ <strong>ABD:</strong> ücretsiz kredi raporlarınızı AnnualCreditReport.com'dan alın ve tanımadığınız hesaplar olup olmadığına bakın.</li><li>☐ <strong>Birleşik Krallık:</strong> Cifas <strong>Protective Registration</strong> hizmetini değerlendirin. Kredi verenleri ek kontrol yapmaları konusunda uyarır.</li><li>☐ <strong>Başka yerlerde:</strong> kredi büronuza veya bankanıza dolandırıcılık uyarısı (fraud alert) koyup koyamayacağınızı sorun.</li><li>☐ Pasaportunuzu veya kimlik kartınızı mı kaybettiniz? İptal edilmesi için düzenleyen kuruma bildirin.</li></ul>
+<h3 id="7-e-postan-z-n-s-zd-r-l-p-s-zd-r-lmad-n-kontrol-edin">7. E-postanızın sızdırılıp sızdırılmadığını kontrol edin</h3>
+<ul><li>☐ E-posta adresinizi <strong>Have I Been Pwned</strong> sitesine girin. Bilinen veri ihlallerini gösterir.</li><li>☐ Listede çıkan her sitedeki şifrenizi değiştirin.</li></ul>
+<h3 id="8-kay-t-tutun">8. Kayıt tutun</h3>
+<ul><li>☐ Mesajların, web sitelerinin ve profillerin ekran görüntüleri</li><li>☐ Ödemeleri gösteren banka hesap dökümleri</li><li>☐ Her referans numarası ve kiminle görüştüğünüz</li><li>☐ Tarih ve saatleriyle kısa bir olaylar dizisi</li></ul>
+<h2 id="sonraki-haftalar">Sonraki haftalar</h2>
+<ul><li>☐ Banka ve kart hesap dökümlerinizi birkaç günde bir kontrol edin.</li><li>☐ Açmadığınız hesaplar veya krediler hakkında gelen postalara dikkat edin.</li><li>☐ <strong>Ardından gelecek dolandırıcılıklara hazırlıklı olun.</strong> Sahte "polis", "banka" veya "para iadesi" aramaları çoğu zaman mağdurları yeniden hedef alır.</li><li>☐ Paranızı geri almak için bankanıza danışın. Birleşik Krallık'ta banka havalesi dolandırıcılığı mağdurlarının çoğu artık paralarını geri alabiliyor. Bunun sizin için nasıl geçerli olduğunu bankanıza sorun.</li><li>☐ Banka hayır derse nasıl şikâyette bulunabileceğinizi sorun, ardından ülkenizdeki finansal ombudsmana başvurun.</li></ul>
+<h2 id="kendinize-iyi-bak-n">Kendinize iyi bakın</h2>
+<p>Dolandırıcılık sizi utanmış, öfkeli veya kaygılı hissettirebilir. Bu normaldir. Güvendiğiniz biriyle konuşun. Mağdur destek kuruluşları yardımcı olabilir. Kendinizi umutsuz hissediyorsanız findahelpline.com'da ücretsiz bir yardım hattı bulun.</p>
+<h2 id="k-sa-kontrol-listesi">Kısa kontrol listesi</h2>
+<ul><li>☐ Dolandırıcıyla iletişimi kestim</li><li>☐ Bankamı resmî numarasından aradım</li><li>☐ Önce e-posta şifremi, sonra diğerlerini değiştirdim</li><li>☐ Resmî dolandırıcılık bildirim hizmetine bildirdim</li><li>☐ Kredimi dondurdum veya dolandırıcılık uyarısı koydum</li><li>☐ Ekran görüntülerini ve referans numaralarını kaydettim</li><li>☐ Ardından gelebilecek dolandırıcılık aramalarına hazırım</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>IdentityTheft.gov (ABD FTC): <a href="https://www.identitytheft.gov/" rel="noopener noreferrer">https://www.identitytheft.gov/</a></li><li>ReportFraud.ftc.gov (ABD): <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>FBI İnternet Suçları Şikâyet Merkezi (IC3): <a href="https://www.ic3.gov/" rel="noopener noreferrer">https://www.ic3.gov/</a></li><li>USA.gov, Kimlik hırsızlığı: <a href="https://www.usa.gov/identity-theft" rel="noopener noreferrer">https://www.usa.gov/identity-theft</a></li><li>USA.gov, Kredi dondurma: <a href="https://www.usa.gov/credit-freeze" rel="noopener noreferrer">https://www.usa.gov/credit-freeze</a></li><li>USA.gov, Dolandırıcılık nereye bildirilir: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></li><li>AnnualCreditReport.com (ABD): <a href="https://www.annualcreditreport.com/" rel="noopener noreferrer">https://www.annualcreditreport.com/</a></li><li>Report Fraud (Birleşik Krallık): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a></li><li>Stop Scams UK, 159: <a href="https://stopscamsuk.org.uk/159" rel="noopener noreferrer">https://stopscamsuk.org.uk/159</a></li><li>NCSC (Birleşik Krallık), Dolandırıcılık SMS'i bildirme: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message</a></li><li>NCSC (Birleşik Krallık), Dolandırıcılık e-postası bildirme: <a href="https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email" rel="noopener noreferrer">https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email</a></li><li>Citizens Advice (Birleşik Krallık), Dolandırıldıysanız ne yapmalısınız: <a href="https://www.citizensadvice.org.uk/consumer/scams/what-to-do-if-youve-been-scammed/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/what-to-do-if-youve-been-scammed/</a></li><li>Cifas (Birleşik Krallık), Protective Registration: <a href="https://www.cifas.org.uk/services/identity-protection/protective-registration" rel="noopener noreferrer">https://www.cifas.org.uk/services/identity-protection/protective-registration</a></li><li>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></li><li>IDCARE (Avustralya ve Yeni Zelanda): <a href="https://www.idcare.org/" rel="noopener noreferrer">https://www.idcare.org/</a></li><li>Europol, Siber suçu çevrim içi bildirin: <a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online" rel="noopener noreferrer">https://www.europol.europa.eu/report-a-crime/report-cybercrime-online</a></li><li>econsumer.gov: <a href="https://www.econsumer.gov/" rel="noopener noreferrer">https://www.econsumer.gov/</a></li><li>Have I Been Pwned: <a href="https://haveibeenpwned.com/" rel="noopener noreferrer">https://haveibeenpwned.com/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/after-a-scam-or-identity-theft.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/after-a-scam-or-identity-theft.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

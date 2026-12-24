@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mektup Yazmak ve Form Doldurmak İçin Ücretsiz Yapay Zekâ ve Ofis Araçlarını Kullanmak</title>
+<meta name="description" content="Pek çok kişi önemli mektupları ve formları erteler. İfadelerden emin olamazlar ya da Microsoft Word&#x27;leri yoktur. Hiçbir şey için para ödemenize gerek yok.…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Mektup Yazmak ve Form Doldurmak İçin Ücretsiz Yapay Zekâ ve Ofis Araçlarını Kullanmak">
+<meta property="og:description" content="Pek çok kişi önemli mektupları ve formları erteler. İfadelerden emin olamazlar ya da Microsoft Word&#x27;leri yoktur. Hiçbir şey için para ödemenize gerek yok.…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mektup Yazmak ve Form Doldurmak İçin Ücretsiz Yapay Zekâ ve Ofis Araçlarını Kullanmak">
+<meta name="twitter:description" content="Pek çok kişi önemli mektupları ve formları erteler. İfadelerden emin olamazlar ya da Microsoft Word&#x27;leri yoktur. Hiçbir şey için para ödemenize gerek yok.…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="mektup-yazmak-ve-form-doldurmak-i-in-cretsiz-yapay-zek-ve-of">Mektup Yazmak ve Form Doldurmak İçin Ücretsiz Yapay Zekâ ve Ofis Araçlarını Kullanmak</h1>
+<p>Pek çok kişi önemli mektupları ve formları erteler. İfadelerden emin olamazlar ya da Microsoft Word'leri yoktur. Hiçbir şey için para ödemenize gerek yok. Ücretsiz araçlar; açık bir mektup yazmanıza, yazımınızı kontrol etmenize ve düzenli bir kopya saklamanıza yardım edebilir.</p>
+<p>Bu rehber hangi ücretsiz araçları kullanacağınızı, bir yapay zekâ asistanından nasıl yardım isteyeceğinizi ve bunu yaparken nasıl güvende kalacağınızı açıklar.</p>
+<h2 id="cretsiz-ofis-ara-lar-deme-gerekmez">Ücretsiz ofis araçları (ödeme gerekmez)</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Araç</th><th scope="col">Nedir</th><th scope="col">Neye ihtiyacınız var</th></tr></thead><tbody><tr><td>Google Docs</td><td>Web tarayıcısında veya telefon uygulamasında belge yazma</td><td>Ücretsiz bir Google hesabı</td></tr><tr><td>Microsoft 365 for the web</td><td>Ücretsiz çevrimiçi Word, Excel ve PowerPoint</td><td>Ücretsiz bir Microsoft hesabı</td></tr><tr><td>LibreOffice</td><td>Bilgisayara kurduğunuz ücretsiz ofis paketi</td><td>Windows, Mac veya Linux bilgisayar</td></tr></tbody></table></div>
+<p>Üçü de şunları yapabilir:</p>
+<ul><li>mektup yazmak ve biçimlendirmek,</li><li>yazımı kontrol etmek,</li><li>çalışmanızı PDF olarak kaydetmek (göndermek veya yazdırmak için en güvenli format),</li><li>size gönderilen Word (.docx) dosyalarını açmak.</li></ul>
+<p><strong>İpucu:</strong> Google Docs'ta güncel Chrome, Edge ve Safari tarayıcılarında ücretsiz sesle yazma özelliği vardır (Araçlar &gt; Sesle yazma). Word for the web'de bir Dikte düğmesi bulunur. Yazı yazmak sizin için zorsa bu işe yarar.</p>
+<h2 id="cretsiz-yapay-zek-asistanlar">Ücretsiz yapay zekâ asistanları</h2>
+<p>Ücretsiz yapay zekâ sohbet araçları arasında ChatGPT, Google Gemini, Microsoft Copilot ve Claude vardır. İsteğinizi sade kelimelerle yazarsınız, onlar da sizin için metin taslağı hazırlar.</p>
+<p>Şunlarda iyidirler:</p>
+<ul><li>notlarınızı kibar ve açık bir mektuba dönüştürmek,</li><li>bir mektubu kısaltmak veya daha resmî hâle getirmek,</li><li>bir formdaki veya resmî bir yazıdaki kafa karıştırıcı kelimeleri açıklamak,</li><li>dil bilgisini ve üslubu kontrol etmek,</li><li>anlamanız için bir taslağı çevirmek (önemli çevirileri mutlaka o dili akıcı konuşan birine kontrol ettirin).</li></ul>
+<p>Şunlarda <strong>iyi değildirler</strong>:</p>
+<ul><li>yaşadığınız yerdeki yasaları veya kuralları tam olarak bilmek,</li><li>son tarihlerinizi, referans numaralarınızı veya kişisel bilgilerinizi bilmek,</li><li>her seferinde haklı çıkmak. Kendinden emin görünen ama uydurma bilgiler üretebilirler.</li></ul>
+<h2 id="yapay-zek-dan-mektup-istemek-basit-bir-tarif">Yapay zekâdan mektup istemek: basit bir tarif</h2>
+<p>Yapay zekâya beş şey verin:</p>
+<ol><li>Mektubun <strong>kime</strong> yazıldığı (örneğin "ev sahibime", "enerji şirketime").</li><li>Birkaç kısa maddede <strong>ne olduğu</strong>.</li><li><strong>Ne istediğiniz</strong> (para iadesi, onarım, ödeme için ek süre, bir görüşme).</li><li><strong>Üslup</strong> (kibar ve kararlı, samimi, resmî).</li><li><strong>Uzunluk</strong> (örneğin "200 kelimeden az").</li></ol>
+<h3 id="rnek-istek">Örnek istek</h3>
+<blockquote><p>Ev sahibime kısa, kibar ama kararlı bir mektup yaz. Mutfak musluğu üç haftadır su sızdırıyor. 2 Mart'ta telefonla bildirdim ve kimse gelmedi. 14 gün içinde bir onarım tarihi istiyorum. 200 kelimenin altında tut. Adım, adresim ve tarih için boşluk bırak.</p></blockquote>
+<p>Ardından sonucu dikkatle okuyun. Değişiklik isteyin: "Daha kısa yap", "Daha az öfkeli yap", "Daha basit kelimeler kullan".</p>
+<h3 id="i-e-yarayan-devam-istekleri">İşe yarayan devam istekleri</h3>
+<ul><li>"Bunu daha güçlü kılmak için eklemem gereken bilgileri listele."</li><li>"Formumun bu paragrafını sade bir Türkçeyle açıkla." (Kişisel bilgilerinizi değil, yalnızca formun talimatlarını yapıştırın.)</li><li>"Bunun yerine bunu kısa bir e-postaya dönüştür."</li><li>"Bunu yalnızca yazım ve dil bilgisi açısından kontrol et. Anlamı değiştirme."</li></ul>
+<h2 id="g-vende-ve-gizli-kalmak">Güvende ve gizli kalmak</h2>
+<p>Yapay zekâ sohbetleri özel bir günlük değildir. Google'ın kendi Gemini yardım sayfası, bazı konuşmaları insan incelemecilerin okuyabileceğini söylüyor ve kullanıcılardan gizli bilgi girmemelerini istiyor.</p>
+<p><strong>Bir yapay zekâ sohbetine asla şunları yapıştırmayın:</strong></p>
+<ul><li>☐ şifreler veya tek kullanımlık kodlar</li><li>☐ banka kartı veya hesap numaraları</li><li>☐ kimlik numarası, sosyal güvenlik numarası veya pasaport numarası</li><li>☐ tam sağlık kayıtları</li><li>☐ başkalarının özel bilgileri</li></ul>
+<p>Taslakta [AD], [HESAP NUMARASI] gibi boşluklar kullanın. Gerçek bilgileri daha sonra belgenize kendiniz girin.</p>
+<h2 id="form-doldurmak">Form doldurmak</h2>
+<ol><li><strong>Önce formun tamamını okuyun.</strong> Son tarihi ve hangi belgelerin ekleneceğini not edin.</li><li><strong>Yalnızca resmî formu kullanın.</strong> Kurumun gerçek web sitesinden indirin.</li><li><strong>Bir deneme kopyası yapın.</strong> Cevaplarınızı önce bir belgeye yazın, sonra forma aktarın.</li><li><strong>Yapay zekâyı uydurmak için değil, açıklamak için kullanın.</strong> "Böyle bir formda 'hane geliri' genellikle ne anlama gelir?" diye sorun. Sonra formun kendi açıklama notlarını kontrol edin. Formun notları yapay zekâdan önce gelir.</li><li><strong>Doğru ve kesin olun.</strong> Resmî formlardaki yanlış cevaplar büyük sorunlara yol açabilir.</li><li><strong>PDF formlarını</strong> ücretsiz bir PDF okuyucuda veya çoğu zaman form kutularına yazı yazabilen bir web tarayıcısında doldurun. LibreOffice Draw da birçok PDF'yi açıp düzenleyebilir.</li><li>Gönderdiğiniz her şeyin tarihiyle birlikte <strong>bir kopyasını saklayın</strong>.</li></ol>
+<h2 id="herhangi-bir-mektubu-g-ndermeden-nce-kontrol-listesi">Herhangi bir mektubu göndermeden önce kontrol listesi</h2>
+<ul><li>☐ Adınız, adresiniz ve tarih doğru</li><li>☐ Varsa referans veya hesap numarası eklenmiş ve doğru</li><li>☐ Bilgiler ve tarihler doğru (yapay zekâ hiçbirini uydurmamış)</li><li>☐ Ne istediğinizi ve ne zamana kadar istediğinizi açıkça söylüyorsunuz</li><li>☐ Üslup kibar. Öfkeli mektuplar daha geç cevap alır.</li><li>☐ Yazım kontrol edilmiş</li><li>☐ PDF olarak kaydedilmiş ve bir kopyası saklanmış</li><li>☐ Kanıtlayabileceğiniz bir yöntemle gönderilmiş (e-posta, takipli posta, çevrimiçi form alındısı)</li></ul>
+<h2 id="ne-zaman-insan-yard-m-almal">Ne zaman insan yardımı almalı</h2>
+<p>Yapay zekâ ve şablonlar günlük mektuplar için uygundur. Hukuki anlaşmazlıklar, mahkeme belgeleri, göç, ödeyemediğiniz borçlar veya sosyal yardım itirazları için yerel bir danışmanlık merkezinden, adli yardım hizmetinden, sendikadan veya kütüphaneden ücretsiz danışmanlık alın. Birçok ülkede ücretsiz danışmanlık veren yardım kuruluşları vardır.</p>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>Microsoft 365 for the web (ücretsiz): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Google Docs sesle yazma yardımı: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Microsoft Word dikte yardımı: <a href="https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web" rel="noopener noreferrer">https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>LibreOffice Draw yardımı: <a href="https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html" rel="noopener noreferrer">https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html</a></li><li>Gemini Uygulamaları gizlilik yardımı (insan incelemesi bildirimi): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-ai-and-office-tools-for-letters-and-forms.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

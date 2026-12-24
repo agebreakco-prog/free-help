@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kostenlose KI- und Office-Programme nutzen, um Briefe zu schreiben und Formulare auszufüllen</title>
+<meta name="description" content="Viele Menschen schieben wichtige Briefe und Formulare vor sich her. Sie sind sich bei der Formulierung unsicher oder haben kein Microsoft Word. Sie müssen für…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-de.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kostenlose KI- und Office-Programme nutzen, um Briefe zu schreiben und Formulare auszufüllen">
+<meta property="og:description" content="Viele Menschen schieben wichtige Briefe und Formulare vor sich her. Sie sind sich bei der Formulierung unsicher oder haben kein Microsoft Word. Sie müssen für…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-de.html">
+<meta property="og:locale" content="de">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kostenlose KI- und Office-Programme nutzen, um Briefe zu schreiben und Formulare auszufüllen">
+<meta name="twitter:description" content="Viele Menschen schieben wichtige Briefe und Formulare vor sich her. Sie sind sich bei der Formulierung unsicher oder haben kein Microsoft Word. Sie müssen für…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="kostenlose-ki-und-office-programme-nutzen-um-briefe-zu-schre">Kostenlose KI- und Office-Programme nutzen, um Briefe zu schreiben und Formulare auszufüllen</h1>
+<p>Viele Menschen schieben wichtige Briefe und Formulare vor sich her. Sie sind sich bei der Formulierung unsicher oder haben kein Microsoft Word. Sie müssen für nichts bezahlen. Kostenlose Programme helfen Ihnen, einen klaren Brief zu schreiben, Ihre Rechtschreibung zu prüfen und eine ordentliche Kopie aufzubewahren.</p>
+<p>Dieser Ratgeber erklärt, welche kostenlosen Programme Sie nutzen können, wie Sie einen KI-Assistenten um Hilfe bitten und wie Sie dabei sicher bleiben.</p>
+<h2 id="kostenlose-office-programme-ohne-bezahlung">Kostenlose Office-Programme (ohne Bezahlung)</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Programm</th><th scope="col">Was es ist</th><th scope="col">Was Sie brauchen</th></tr></thead><tbody><tr><td>Google Docs</td><td>Dokumente im Webbrowser oder in der Handy-App schreiben</td><td>Ein kostenloses Google-Konto</td></tr><tr><td>Microsoft 365 im Web</td><td>Kostenloses Word, Excel und PowerPoint online</td><td>Ein kostenloses Microsoft-Konto</td></tr><tr><td>LibreOffice</td><td>Kostenloses Office-Paket, das Sie auf einem Computer installieren</td><td>Einen Computer mit Windows, Mac oder Linux</td></tr></tbody></table></div>
+<p>Alle drei können:</p>
+<ul><li>Briefe schreiben und formatieren,</li><li>die Rechtschreibung prüfen,</li><li>Ihre Arbeit als PDF speichern (das sicherste Format zum Versenden oder Drucken),</li><li>Word-Dateien (.docx) öffnen, die Ihnen jemand schickt.</li></ul>
+<p><strong>Tipp:</strong> Google Docs hat in aktuellen Versionen der Browser Chrome, Edge und Safari eine kostenlose Spracheingabe (Tools &gt; Spracheingabe, englisch „Tools &gt; Voice typing“). Word im Web hat eine Schaltfläche „Diktieren“. Das hilft, wenn Ihnen das Tippen schwerfällt.</p>
+<h2 id="kostenlose-ki-assistenten">Kostenlose KI-Assistenten</h2>
+<p>Zu den kostenlosen KI-Chatprogrammen gehören ChatGPT, Google Gemini, Microsoft Copilot und Claude. Sie tippen eine Anfrage in einfachen Worten ein, und sie entwerfen einen Text für Sie.</p>
+<p>Sie sind gut darin:</p>
+<ul><li>Ihre Notizen in einen höflichen, klaren Brief zu verwandeln,</li><li>einen Brief kürzer oder förmlicher zu machen,</li><li>verwirrende Wörter in einem Formular oder amtlichen Brief zu erklären,</li><li>Grammatik und Ton zu prüfen,</li><li>einen Entwurf zu übersetzen, damit Sie ihn verstehen (lassen Sie wichtige Übersetzungen immer von einer Person prüfen, die die Sprache fließend spricht).</li></ul>
+<p>Sie sind <strong>nicht</strong> gut darin:</p>
+<ul><li>das genaue Recht oder die Regeln an Ihrem Wohnort zu kennen,</li><li>Ihre Fristen, Aktenzeichen oder persönlichen Daten zu kennen,</li><li>jedes Mal richtig zu liegen. Sie können Fakten erfinden, die selbstsicher klingen.</li></ul>
+<h2 id="so-bitten-sie-eine-ki-um-einen-brief-ein-einfaches-rezept">So bitten Sie eine KI um einen Brief: ein einfaches Rezept</h2>
+<p>Geben Sie der KI fünf Dinge an:</p>
+<ol><li><strong>An wen</strong> der Brief geht (zum Beispiel „meinen Vermieter“, „meinen Energieversorger“).</li><li><strong>Was passiert ist</strong>, in ein paar kurzen Punkten.</li><li><strong>Was Sie möchten</strong> (eine Erstattung, eine Reparatur, mehr Zeit zum Zahlen, ein Treffen).</li><li><strong>Den Ton</strong> (höflich und bestimmt, freundlich, förmlich).</li><li><strong>Die Länge</strong> (zum Beispiel „unter 200 Wörtern“).</li></ol>
+<h3 id="beispielanfrage">Beispielanfrage</h3>
+<blockquote><p>Schreibe einen kurzen, höflichen, aber bestimmten Brief an meinen Vermieter. Der Wasserhahn in der Küche tropft seit drei Wochen. Ich habe es am 2. März telefonisch gemeldet, und niemand ist gekommen. Ich möchte innerhalb von 14 Tagen einen Reparaturtermin. Halte ihn unter 200 Wörtern. Lass Lücken für meinen Namen, meine Adresse und das Datum.</p></blockquote>
+<p>Lesen Sie das Ergebnis dann sorgfältig. Bitten Sie um Änderungen: „Mach ihn kürzer“, „Mach ihn weniger verärgert“, „Verwende einfachere Wörter“.</p>
+<h3 id="n-tzliche-folgeanfragen">Nützliche Folgeanfragen</h3>
+<ul><li>„Liste die Fakten auf, die ich ergänzen sollte, um den Brief stärker zu machen.“</li><li>„Erkläre diesen Absatz meines Formulars in einfachem Deutsch.“ (Fügen Sie nur die Anleitung des Formulars ein, nicht Ihre persönlichen Daten.)</li><li>„Mach stattdessen eine kurze E-Mail daraus.“</li><li>„Prüfe nur Rechtschreibung und Grammatik. Ändere nicht den Sinn.“</li></ul>
+<h2 id="sicher-und-privat-bleiben">Sicher und privat bleiben</h2>
+<p>KI-Chats sind kein privates Tagebuch. Googles eigene Hilfeseite zu Gemini sagt, dass menschliche Prüferinnen und Prüfer manche Unterhaltungen lesen können, und bittet Nutzer, keine vertraulichen Informationen einzugeben.</p>
+<p><strong>Fügen Sie niemals in einen KI-Chat ein:</strong></p>
+<ul><li>☐ Passwörter oder Einmalcodes</li><li>☐ Bankkarten- oder Kontonummern</li><li>☐ Personalausweis-, Sozialversicherungs- oder Reisepassnummern</li><li>☐ vollständige medizinische Unterlagen</li><li>☐ private Daten anderer Menschen</li></ul>
+<p>Verwenden Sie im Entwurf Platzhalter wie [NAME], [KONTONUMMER]. Tragen Sie die echten Daten danach selbst in Ihr Dokument ein.</p>
+<h2 id="formulare-ausf-llen">Formulare ausfüllen</h2>
+<ol><li><strong>Lesen Sie zuerst das ganze Formular.</strong> Notieren Sie die Frist und welche Unterlagen Sie beilegen müssen.</li><li><strong>Verwenden Sie nur das offizielle Formular.</strong> Laden Sie es von der echten Website der Organisation herunter.</li><li><strong>Machen Sie eine Übungskopie.</strong> Schreiben Sie Ihre Antworten zuerst in ein Dokument und übertragen Sie sie dann.</li><li><strong>Nutzen Sie die KI zum Erklären, nicht zum Erfinden.</strong> Fragen Sie: „Was bedeutet ‚Haushaltseinkommen‘ normalerweise auf einem Formular wie diesem?“ Prüfen Sie dann die Ausfüllhinweise des Formulars selbst. Die Hinweise des Formulars haben Vorrang vor der KI.</li><li><strong>Seien Sie ehrlich und genau.</strong> Falsche Angaben auf amtlichen Formularen können große Probleme verursachen.</li><li><strong>Füllen Sie PDF-Formulare</strong> in einem kostenlosen PDF-Reader oder einem Webbrowser aus, mit denen man oft direkt in die Formularfelder tippen kann. Auch LibreOffice Draw kann viele PDFs öffnen und bearbeiten.</li><li><strong>Bewahren Sie eine Kopie</strong> von allem auf, was Sie verschicken, mit Datum.</li></ol>
+<h2 id="checkliste-bevor-sie-einen-brief-abschicken">Checkliste, bevor Sie einen Brief abschicken</h2>
+<ul><li>☐ Ihr Name, Ihre Adresse und das Datum sind korrekt</li><li>☐ Ein Aktenzeichen oder eine Kundennummer ist angegeben und korrekt</li><li>☐ Fakten und Daten stimmen (die KI hat nichts erfunden)</li><li>☐ Sie sagen klar, was Sie möchten und bis wann</li><li>☐ Der Ton ist höflich. Verärgerte Briefe werden langsamer beantwortet.</li><li>☐ Die Rechtschreibung ist geprüft</li><li>☐ Als PDF gespeichert und eine Kopie aufbewahrt</li><li>☐ Auf einem nachweisbaren Weg verschickt (E-Mail, Einschreiben bzw. Sendung mit Sendungsverfolgung, Eingangsbestätigung eines Online-Formulars)</li></ul>
+<h2 id="wann-sie-menschliche-hilfe-holen-sollten">Wann Sie menschliche Hilfe holen sollten</h2>
+<p>KI und Vorlagen sind für alltägliche Briefe in Ordnung. Bei Rechtsstreitigkeiten, Gerichtsunterlagen, Einwanderungsfragen, Schulden, die Sie nicht zahlen können, oder Widersprüchen gegen Leistungsbescheide holen Sie sich kostenlose Beratung bei einer örtlichen Beratungsstelle, einem Rechtshilfedienst, einer Gewerkschaft oder einer Bibliothek. Viele Länder haben gemeinnützige kostenlose Beratungsstellen.</p>
+<h2 id="quellen">Quellen</h2>
+<ul><li>Microsoft 365 im Web (kostenlos): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Hilfe zur Spracheingabe in Google Docs: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Hilfe zum Diktieren in Microsoft Word: <a href="https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web" rel="noopener noreferrer">https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Hilfe zu LibreOffice Draw: <a href="https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html" rel="noopener noreferrer">https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html</a></li><li>Datenschutzhilfe zu Gemini-Apps (Hinweis auf menschliche Prüfung): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Frei zum Teilen (CC0). Erstellt von einer KI (Claude) im Auftrag von Mick Paja. Allgemeine Informationen, keine fachliche Beratung.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-ai-and-office-tools-for-letters-and-forms.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
