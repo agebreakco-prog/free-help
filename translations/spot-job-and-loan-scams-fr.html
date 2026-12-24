@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repérer les arnaques à l&#x27;emploi et au crédit</title>
+<meta name="description" content="Quand l&#x27;argent manque, les offres de « travail facile » ou de « prêt garanti » peuvent ressembler à une bouée de sauvetage. Les escrocs le savent. Ils ciblent…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="rep-rer-les-arnaques-l-emploi-et-au-cr-dit">Repérer les arnaques à l'emploi et au crédit</h1>
+<p>Quand l'argent manque, les offres de « travail facile » ou de « prêt garanti » peuvent ressembler à une bouée de sauvetage. Les escrocs le savent. Ils ciblent les personnes qui cherchent un emploi ou qui ont des dettes. Ce guide montre les signaux d'alerte et ce qu'il faut faire.</p>
+<h2 id="la-r-gle-d-or">La règle d'or</h2>
+<p><strong>Vous ne devriez jamais avoir à payer pour obtenir un emploi, ni payer un prêt avant de l'avoir reçu.</strong></p>
+<p>La Federal Trade Commission américaine (FTC) affirme que les employeurs honnêtes ne vous font jamais payer pour obtenir un emploi. L'autorité financière britannique (FCA) met en garde contre la « fraude aux frais de prêt », où vous payez des frais pour un prêt qui n'arrive jamais.</p>
+<h2 id="signaux-d-alerte-des-arnaques-l-emploi">Signaux d'alerte des arnaques à l'emploi</h2>
+<ul><li>☐ <strong>On vous demande de l'argent.</strong> Pour une formation, un « kit de démarrage », du matériel, une vérification d'antécédents ou des frais de visa.</li><li>☐ <strong>Beaucoup d'argent pour peu de travail.</strong> Selon la FTC, une offre de beaucoup d'argent en peu de temps pour peu de travail est presque certainement une arnaque.</li><li>☐ <strong>On vous envoie un chèque et on vous demande d'en renvoyer une partie,</strong> ou d'acheter des cartes cadeaux avec. Le chèque sera rejeté plus tard, et vous devrez la totalité à la banque.</li><li>☐ <strong>Un contact inattendu.</strong> Un SMS, un message WhatsApp ou sur les réseaux sociaux vous proposant un emploi auquel vous n'avez jamais postulé.</li><li>☐ <strong>Les emplois à « tâches ».</strong> On vous paie pour aimer des vidéos, noter des produits ou « booster » des applis, puis on vous demande de déposer votre propre argent pour débloquer vos gains. La FTC appelle cela des arnaques aux tâches.</li><li>☐ <strong>La réexpédition de colis.</strong> Vous recevez des colis et les renvoyez ailleurs. Selon la FTC, réexpédier des marchandises n'est jamais un vrai emploi.</li><li>☐ <strong>Des données personnelles trop tôt.</strong> On vous demande votre numéro d'identité, vos coordonnées bancaires ou une copie de votre passeport avant tout entretien.</li><li>☐ <strong>Une adresse e-mail gratuite.</strong> Les recruteurs de vraies entreprises écrivent en général depuis une adresse de l'entreprise, pas depuis une messagerie gratuite.</li><li>☐ <strong>Des moyens de paiement étranges.</strong> Cartes cadeaux, cryptomonnaies, applis de paiement ou services de transfert d'argent.</li><li>☐ <strong>La pression.</strong> « Répondez aujourd'hui ou vous perdez le poste. »</li><li>☐ <strong>Un entretien uniquement par chat,</strong> sans vidéo, appel ni rencontre.</li></ul>
+<h2 id="signaux-d-alerte-des-arnaques-au-cr-dit">Signaux d'alerte des arnaques au crédit</h2>
+<ul><li>☐ <strong>Des frais à payer d'avance.</strong> On vous demande un « dépôt », des « frais de dossier » ou une « assurance » avant de recevoir le prêt (FCA).</li><li>☐ <strong>Une acceptation « garantie »,</strong> même avec un mauvais historique de crédit ou sans vérification.</li><li>☐ <strong>Une promesse de remboursement.</strong> « Les frais sont remboursables. » La FCA affirme que vous ne recevrez ni le prêt ni votre argent.</li><li>☐ <strong>Ils vous ont contacté en premier,</strong> souvent après une demande de prêt en ligne.</li><li>☐ <strong>Paiement par virement, bon d'achat ou cryptomonnaie,</strong> dans l'urgence.</li><li>☐ <strong>Pas d'enregistrement.</strong> Dans la plupart des pays, les vrais prêteurs et courtiers en crédit doivent être agréés.</li></ul>
+<p><strong>Remarque :</strong> dans certains pays, un vrai courtier en crédit agréé peut facturer des frais. Au Royaume-Uni, la FCA indique qu'il doit d'abord vous remettre un avis écrit clair avec son nom, le montant des frais et la façon dont ils sont prélevés, et que vous devez donner votre accord. Des frais sans cette procédure sont un signal d'alerte.</p>
+<h2 id="m-fiez-vous-aussi-des-arnaques-au-d-sendettement-et-aux-subv">Méfiez-vous aussi des arnaques au « désendettement » et aux « subventions »</h2>
+<ul><li>Des offres pour « effacer » votre dette contre des frais payés d'avance.</li><li>Des appels annonçant que vous avez gagné une aide de l'État, mais qu'il faut payer des frais pour la recevoir.</li><li>Des messages qui se font passer pour votre banque, les impôts ou un organisme d'aides sociales.</li></ul>
+<h2 id="comment-v-rifier-un-emploi-ou-un-pr-teur">Comment vérifier un emploi ou un prêteur</h2>
+<ol><li><strong>Cherchez le nom</strong> avec « arnaque », « avis » ou « plainte ».</li><li><strong>Contactez vous-même l'entreprise</strong> avec un numéro de téléphone ou un site trouvé par vos propres moyens, pas celui du message.</li><li><strong>Vérifiez l'agrément du prêteur.</strong> Utilisez le registre de l'autorité financière de votre pays. Exemples :</li></ol>
+<ul><li>Royaume-Uni : FCA Firm Checker (depuis <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a>)</li><li>Autres pays : cherchez « [votre pays] autorité financière registre des établissements de crédit agréés ».</li></ul>
+<ol><li><strong>Vérifiez que l'entreprise existe.</strong> Utilisez le registre officiel des entreprises de votre pays. Exemple : Companies House au Royaume-Uni : <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li><li><strong>Parlez-en à une personne de confiance</strong> avant de payer ou de partager quoi que ce soit.</li></ol>
+<h2 id="si-vous-pensez-avoir-t-arnaqu">Si vous pensez avoir été arnaqué</h2>
+<p><strong>Agissez vite :</strong></p>
+<ol><li><strong>Arrêtez de payer.</strong> N'envoyez plus d'argent, même s'ils promettent de rendre ce que vous avez payé.</li><li><strong>Appelez tout de suite votre banque ou l'émetteur de votre carte.</strong> Demandez-leur de bloquer ou d'annuler les paiements. Utilisez le numéro inscrit sur votre carte.</li><li><strong>Changez vos mots de passe</strong> si vous en avez donné. Activez la connexion en deux étapes.</li><li><strong>Gardez des preuves :</strong> captures d'écran, messages, e-mails, reçus, numéros de téléphone.</li><li><strong>Signalez-le</strong> (voir ci-dessous).</li><li><strong>Méfiez-vous des arnaques à la « récupération ».</strong> Quelqu'un peut vous contacter pour vous proposer de récupérer votre argent contre des frais. C'est souvent une deuxième arnaque.</li></ol>
+<p>Être victime d'une arnaque n'est pas de votre faute. Les escrocs sont des professionnels habiles. Parlez-en à quelqu'un. Citizens Advice (Royaume-Uni) propose une page sur le soutien émotionnel après une arnaque.</p>
+<h2 id="o-signaler">Où signaler</h2>
+<div class="tablewrap"><table><thead><tr><th scope="col">Pays</th><th scope="col">Où</th></tr></thead><tbody><tr><td>Tous pays (arnaques transfrontalières)</td><td>econsumer.gov, soutenu par des organismes de consommation de plus de 65 pays : <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></td></tr><tr><td>États-Unis</td><td>ReportFraud.ftc.gov : <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a> et l'outil de signalement de USA.gov : <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></td></tr><tr><td>Royaume-Uni</td><td>Report Fraud (anciennement Action Fraud) : <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a> et la FCA pour les arnaques financières</td></tr><tr><td>Canada</td><td>Centre antifraude du Canada : <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></td></tr><tr><td>Autres pays</td><td>Votre police locale et l'organisme national de protection des consommateurs</td></tr></tbody></table></div>
+<p>Remarque : les services américains, britanniques et canadiens cités ici sont des exemples. Cherchez l'équivalent officiel dans votre pays (police, autorité financière, organisme de protection des consommateurs, registre des entreprises).</p>
+<h2 id="test-rapide-avant-de-dire-oui">Test rapide avant de dire oui</h2>
+<p>Demandez-vous :</p>
+<ol><li>M'a-t-on demandé de payer quelque chose d'abord ? <strong>(Signe d'arnaque)</strong></li><li>M'a-t-on promis quelque chose de garanti ? <strong>(Signe d'arnaque)</strong></li><li>Est-ce qu'on me presse ? <strong>(Signe d'arnaque)</strong></li><li>Les ai-je vérifiés avec des informations trouvées moi-même ? <strong>(Si non, vérifiez d'abord)</strong></li></ol>
+<p>Si une réponse vous inquiète, arrêtez-vous et vérifiez.</p>
+<h2 id="sources">Sources</h2>
+<ul><li>Federal Trade Commission (États-Unis), articles pour les consommateurs « Job Scams » et « What To Know About Advance-Fee Loans » (consumer.ftc.gov) ; site de signalement : <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>FCA (Royaume-Uni), se protéger des arnaques : <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a></li><li>FCA (Royaume-Uni), fraude aux frais de prêt : <a href="https://www.fca.org.uk/consumers/loan-fee-fraud" rel="noopener noreferrer">https://www.fca.org.uk/consumers/loan-fee-fraud</a></li><li>Citizens Advice (Royaume-Uni), vérifier si quelque chose est peut-être une arnaque : <a href="https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/</a></li><li>Citizens Advice (Royaume-Uni), arnaques : <a href="https://www.citizensadvice.org.uk/consumer/scams/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/</a></li><li>econsumer.gov, à propos : <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></li><li>USA.gov, où signaler une arnaque : <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></li><li>Centre antifraude du Canada : <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></li><li>Companies House (Royaume-Uni) : <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/spot-job-and-loan-scams.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/spot-job-and-loan-scams.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outils gratuits pour étudiants : organisation, manuels, bibliothèques et applis de révision</title>
+<meta name="description" content="Être étudiant coûte cher. Les manuels à eux seuls peuvent revenir très cher. La bonne nouvelle : beaucoup d&#x27;excellents outils d&#x27;étude sont entièrement gratuits…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="outils-gratuits-pour-tudiants-organisation-manuels-biblioth-">Outils gratuits pour étudiants : organisation, manuels, bibliothèques et applis de révision</h1>
+<p>Être étudiant coûte cher. Les manuels à eux seuls peuvent revenir très cher. La bonne nouvelle : beaucoup d'excellents outils d'étude sont entièrement gratuits et légaux. Ce guide présente des options gratuites et fiables pour organiser votre temps, obtenir des manuels, emprunter des livres, étudier et écrire.</p>
+<h2 id="1-organisez-votre-temps-gratuit">1. Organisez votre temps (gratuit)</h2>
+<p>Un plan simple vaut mieux qu'un plan parfait que vous n'utilisez jamais.</p>
+<p><strong>Outils</strong></p>
+<ul><li><strong>Google Calendar</strong> (gratuit avec un compte Google), ou le calendrier déjà présent sur votre téléphone.</li><li>Un agenda papier ou un planning hebdomadaire gratuit à imprimer.</li><li>Une appli de notes avec une liste de tâches.</li></ul>
+<p><strong>Comment planifier votre semaine</strong></p>
+<ul><li>☐ Notez chaque date limite et chaque date d'examen dans votre calendrier dès que vous la connaissez.</li><li>☐ Ajoutez un rappel une semaine et deux jours avant chaque date limite.</li><li>☐ Bloquez des créneaux fixes pour étudier, comme des rendez-vous. Exemple : lundi/mercredi/vendredi de 18:00 à 19:30.</li><li>☐ Découpez les grosses tâches en petites étapes. « Dissertation » devient « trouver 5 sources », « faire le plan », « rédiger l'introduction ».</li><li>☐ Chaque soir, choisissez les 3 tâches prioritaires du lendemain.</li><li>☐ Gardez du temps libre. Le repos rend le travail plus efficace.</li></ul>
+<p><strong>La méthode Pomodoro :</strong> travaillez 25 minutes, puis faites une pause de 5 minutes. Après quatre cycles, faites une pause plus longue. N'importe quel minuteur de téléphone fait l'affaire.</p>
+<h2 id="2-manuels-gratuits-et-l-gaux">2. Manuels gratuits (et légaux)</h2>
+<p>Avant d'acheter un manuel, regardez ces options :</p>
+<ul><li><strong>OpenStax</strong> (openstax.org) : manuels gratuits, relus par des pairs et sous licence ouverte, de l'université Rice, une initiative à but non lucratif. Matières : mathématiques, sciences, sciences sociales, gestion et plus. Lisez-les en ligne ou téléchargez un PDF gratuitement. Des exemplaires imprimés à petit prix sont aussi disponibles.</li><li><strong>Open Textbook Library</strong> (Université du Minnesota / Open Education Network) : plus de 1 900 manuels ouverts que vous pouvez télécharger, utiliser et partager gratuitement.</li><li><strong>Project Gutenberg</strong> : environ 80 000 livres numériques gratuits, surtout des classiques anciens dont les droits d'auteur ont expiré. Parfait pour les cours de littérature.</li><li><strong>Open Library</strong> (gérée par l'organisation à but non lucratif Internet Archive) : empruntez gratuitement en ligne des millions de livres numériques.</li></ul>
+<p><strong>Conseils</strong></p>
+<ul><li>Demandez à votre enseignant si une édition plus ancienne ou un manuel ouvert convient. C'est souvent le cas.</li><li>Vérifiez la bibliothèque de votre établissement ou de votre université avant d'acheter. Beaucoup de bibliothèques ont les manuels des cours.</li><li>Évitez les sites pirates. Ils peuvent contenir des logiciels malveillants et sont illégaux.</li></ul>
+<h2 id="3-votre-carte-de-biblioth-que-est-un-super-pouvoir">3. Votre carte de bibliothèque est un super-pouvoir</h2>
+<p>Une carte de bibliothèque publique gratuite peut vous ouvrir l'accès à des milliers de livres numériques et de livres audio.</p>
+<ul><li><strong>Libby</strong> (par OverDrive) : empruntez des livres numériques et des livres audio auprès de votre bibliothèque publique. L'appli est gratuite, sans abonnement et sans pénalités de retard. Il vous faut juste une carte de bibliothèque. Certaines bibliothèques permettent d'obtenir une carte directement dans l'appli.</li><li><strong>Hoopla</strong> : si votre bibliothèque le propose, regardez ou téléchargez gratuitement des livres numériques, livres audio, bandes dessinées, films et musique avec votre carte de bibliothèque.</li><li><strong>WorldCat</strong> (search.worldcat.org) : cherchez dans les catalogues de bibliothèques pour savoir quelles bibliothèques près de chez vous ont un livre.</li></ul>
+<p>Les bibliothèques proposent aussi souvent le Wi-Fi gratuit, des ordinateurs, l'impression (parfois à petit prix), des espaces de travail calmes et l'aide des bibliothécaires. Les bibliothécaires sont experts pour trouver des sources. Demandez-leur.</p>
+<p>Remarque : toutes les bibliothèques ne proposent pas Libby ou Hoopla. Renseignez-vous auprès de votre bibliothèque ou cherchez le service officiel de prêt numérique des bibliothèques de votre pays.</p>
+<h2 id="4-outils-pour-tudier-et-r-viser">4. Outils pour étudier et réviser</h2>
+<ul><li><strong>Anki</strong> : une appli de fiches qui utilise la répétition espacée et vous montre plus souvent les fiches difficiles. La version ordinateur et AnkiDroid pour Android sont gratuites, et la synchronisation via AnkiWeb est gratuite. (L'appli officielle pour iPhone, AnkiMobile, est payante.)</li><li><strong>Khan Academy</strong> : exercices d'entraînement et explications gratuits, surtout en mathématiques et en sciences.</li><li><strong>Desmos</strong> : une calculatrice graphique gratuite en ligne.</li><li><strong>Wolfram|Alpha</strong> : répond aux questions de mathématiques et de sciences et affiche des résultats (les solutions étape par étape nécessitent un abonnement payant).</li></ul>
+<p><strong>Des méthodes de révision qui marchent</strong></p>
+<ul><li>☐ Testez-vous au lieu de relire. Fermez le livre et écrivez ce dont vous vous souvenez.</li><li>☐ Répartissez les révisions sur plusieurs jours au lieu de tout faire la veille.</li><li>☐ Expliquez le sujet à voix haute comme si vous l'enseigniez à un ami.</li><li>☐ Faites des annales en temps limité.</li></ul>
+<h2 id="5-outils-d-criture-et-de-recherche">5. Outils d'écriture et de recherche</h2>
+<ul><li><strong>Google Docs</strong> ou <strong>Microsoft 365 pour le web</strong> : traitement de texte en ligne gratuit avec un compte gratuit.</li><li><strong>LibreOffice</strong> : une suite bureautique gratuite à installer sur votre ordinateur. Fonctionne hors ligne.</li><li><strong>Zotero</strong> : un outil gratuit pour rassembler, organiser et citer vos sources. Il crée des bibliographies dans des styles comme APA et Harvard. Disponible sur Windows, Mac, Linux, iOS et Android.</li><li><strong>Google Scholar</strong> : cherchez des articles universitaires et des livres.</li><li><strong>Overleaf</strong> : un éditeur en ligne gratuit pour LaTeX, apprécié pour les textes de mathématiques et de sciences.</li></ul>
+<p><strong>À propos des outils d'IA :</strong> beaucoup d'établissements ont des règles sur l'usage de l'IA. Vérifiez les règles de votre cours avant d'utiliser l'IA pour un devoir. L'utiliser pour se faire expliquer un sujet est souvent autorisé ; rendre un travail écrit par une IA comme le vôtre ne l'est généralement pas.</p>
+<h2 id="6-liste-d-conomies-pour-tudiants">6. Liste d'économies pour étudiants</h2>
+<ul><li>☐ Cherchez un manuel ouvert avant d'acheter</li><li>☐ Prenez une carte de bibliothèque publique et installez Libby</li><li>☐ Demandez à votre établissement s'il propose des logiciels gratuits (beaucoup offrent Microsoft 365 ou d'autres outils aux étudiants)</li><li>☐ Cherchez les réductions étudiantes sur les transports et les forfaits téléphoniques</li><li>☐ Achetez des livres d'occasion, et revendez les vôtres à la fin du cours</li><li>☐ Sauvegardez votre travail (dans le cloud ou sur une clé USB) pour ne jamais perdre une dissertation</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>OpenStax : <a href="https://openstax.org/" rel="noopener noreferrer">https://openstax.org/</a></li><li>Matières OpenStax : <a href="https://openstax.org/subjects" rel="noopener noreferrer">https://openstax.org/subjects</a></li><li>Open Textbook Library : <a href="https://open.umn.edu/opentextbooks" rel="noopener noreferrer">https://open.umn.edu/opentextbooks</a></li><li>Project Gutenberg : <a href="https://www.gutenberg.org/" rel="noopener noreferrer">https://www.gutenberg.org/</a></li><li>Open Library : <a href="https://openlibrary.org/" rel="noopener noreferrer">https://openlibrary.org/</a></li><li>Libby (OverDrive) : <a href="https://www.overdrive.com/apps/libby" rel="noopener noreferrer">https://www.overdrive.com/apps/libby</a></li><li>Appli web Libby : <a href="https://libbyapp.com/" rel="noopener noreferrer">https://libbyapp.com/</a></li><li>Hoopla : <a href="https://www.hoopladigital.com/" rel="noopener noreferrer">https://www.hoopladigital.com/</a></li><li>WorldCat : <a href="https://search.worldcat.org/" rel="noopener noreferrer">https://search.worldcat.org/</a></li><li>Anki : <a href="https://apps.ankiweb.net/" rel="noopener noreferrer">https://apps.ankiweb.net/</a></li><li>Khan Academy : <a href="https://www.khanacademy.org/" rel="noopener noreferrer">https://www.khanacademy.org/</a></li><li>Calculatrice Desmos : <a href="https://www.desmos.com/calculator" rel="noopener noreferrer">https://www.desmos.com/calculator</a></li><li>Wolfram|Alpha : <a href="https://www.wolframalpha.com/" rel="noopener noreferrer">https://www.wolframalpha.com/</a></li><li>Google Calendar : <a href="https://calendar.google.com/" rel="noopener noreferrer">https://calendar.google.com/</a></li><li>Google Docs : <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Microsoft 365 pour le web : <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>LibreOffice : <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Zotero : <a href="https://www.zotero.org/" rel="noopener noreferrer">https://www.zotero.org/</a></li><li>Google Scholar : <a href="https://scholar.google.com/" rel="noopener noreferrer">https://scholar.google.com/</a></li><li>Overleaf : <a href="https://www.overleaf.com/" rel="noopener noreferrer">https://www.overleaf.com/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un conseil professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-tools-for-students.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-tools-for-students.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
