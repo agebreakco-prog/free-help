@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: বিনামূল্যে স্কুলের খাবার, ইউনিফর্ম অনুদান এবং স্কুলের খরচে সাহায্য</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: বিনামূল্যে স্কুলের খাবার, ইউনিফর্ম অনুদান এবং স্কুলের খরচে সাহায্য">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: বিনামূল্যে স্কুলের খাবার, ইউনিফর্ম অনুদান এবং স্কুলের খরচে সাহায্য">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<h1 id="">সহজ ভাষা: বিনামূল্যে স্কুলের খাবার, ইউনিফর্ম অনুদান এবং স্কুলের খরচে সাহায্য</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাজ্য, আয়ারল্যান্ড, যুক্তরাষ্ট্র, কানাডা ও অস্ট্রেলিয়ার সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">আপনার কি এখনই সাহায্য দরকার?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>আপনি কি বিপদে আছেন?</strong></p>
+<p><strong>অথবা কেউ কি আহত হয়েছেন?</strong></p>
+<p><strong>আপনার জরুরি নম্বরে কল করুন:</strong></p>
+<ul><li><strong>যুক্তরাজ্য:</strong> 999</li><li><strong>আয়ারল্যান্ড:</strong> 112 অথবা 999</li><li><strong>যুক্তরাষ্ট্র ও কানাডা:</strong> 911</li><li><strong>অস্ট্রেলিয়া:</strong> 000</li></ul>
+<p><strong>আপনার কি সব আশা শেষ বলে মনে হচ্ছে?</strong></p>
+<p><strong>আপনার কি নিজের জীবন শেষ করার চিন্তা আসছে?</strong></p>
+<p>আপনি বিনামূল্যে কারও সঙ্গে কথা বলতে পারেন:</p>
+<ul><li><strong>যুক্তরাজ্য ও আয়ারল্যান্ড:</strong> Samaritans। <strong>116 123</strong> নম্বরে কল করুন।</li><li>এটি বিনামূল্যে।</li><li>আপনি দিনে বা রাতে কল করতে পারেন।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন।</li><li><strong>কানাডা:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন।</li><li>এটি দিনে 24 ঘণ্টা খোলা।</li><li>এটি বছরের প্রতিদিন খোলা।</li><li><strong>অস্ট্রেলিয়া:</strong> Lifeline। <strong>13 11 14</strong> নম্বরে কল করুন।</li><li>আপনি 24/7 কল করতে পারেন।</li><li>অথবা <strong>0477 13 11 14</strong> নম্বরে টেক্সট করুন।</li></ul>
+<p><strong>এই সপ্তাহে কি বাড়িতে কোনো খাবার নেই?</strong></p>
+<ul><li>আমাদের গাইড "জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া" দেখুন।</li><li>অথবা আমাদের ফুড ব্যাংক গাইড দেখুন।</li><li>এর নাম "প্রথমবার ফুড ব্যাংক বা ফুড প্যান্ট্রি ব্যবহার করা"।</li></ul>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>স্কুলে পড়া বিনামূল্যে হওয়ার কথা।</p>
+<p>কিন্তু কিছু জিনিসে টাকা লাগে:</p>
+<ul><li>দুপুরের খাবার</li><li>ইউনিফর্ম</li><li>জুতা</li><li>বেড়াতে যাওয়া (ট্রিপ)</li><li>পড়াশোনার জিনিসপত্র</li></ul>
+<p>এই খরচগুলো খুব তাড়াতাড়ি বেড়ে যায়।</p>
+<p>অনেক পরিবার সাহায্য পেতে পারত।</p>
+<p>কিন্তু তারা কখনো জিজ্ঞেস করে না।</p>
+<p>প্রায়ই তারা জানে না যে এই সাহায্য আছে।</p>
+<p>অথবা তারা লজ্জা পায়।</p>
+<p>এই গাইড <strong>স্কুল খোলার সময়ের (term time)</strong> সরকারি সাহায্য নিয়ে।</p>
+<p>এটি এসব জায়গার সাহায্য নিয়ে:</p>
+<ul><li>যুক্তরাজ্য</li><li>আয়ারল্যান্ড</li><li>যুক্তরাষ্ট্র</li><li>কানাডা</li><li>অস্ট্রেলিয়া</li></ul>
+<p>এটি এসব নিয়ে:</p>
+<ul><li>বিনামূল্যের স্কুলের খাবার</li><li>ইউনিফর্ম ও পোশাকের জন্য <strong>অনুদান</strong></li><li>ট্রিপ ও অন্যান্য খরচে সাহায্য</li></ul>
+<p>স্কুলের ছুটিতে কি আপনার খাবার ও নানা কাজকর্মের (অ্যাক্টিভিটির) দরকার?</p>
+<p>আমাদের গাইড "স্কুলের ছুটিতে বিনা খরচে বাচ্চাদের পেট ভরা ও ব্যস্ত রাখা" দেখুন।</p>
+<p>নিয়ম ও টাকার পরিমাণ বদলায়।</p>
+<p>এগুলো প্রায়ই আপনি কোথায় থাকেন তার ওপর নির্ভর করে।</p>
+<p><strong>সবসময় আপনার এলাকার সরকারি পেজ দেখুন।</strong></p>
+<p>কোনো কিছু ঠিক করার আগে এটি করুন।</p>
+<h2 id="6">শুরু করার আগে: 6টি জিনিস যা সাহায্য করে</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>স্কুল অফিসের সঙ্গে কথা বলুন।</strong></li><li>কী সাহায্য আছে, স্কুল সাধারণত তা বলতে পারে।</li><li>তারা সবসময় এই প্রশ্নগুলো পায়।</li><li>কথা বলা কি কঠিন লাগে?</li><li>আপনি চিঠি বা ইমেইলে জিজ্ঞেস করতে পারেন।</li><li>☐ <strong>আপনার শিশু আগে থেকেই বিনামূল্যের খাবার পেলেও আবেদন করুন।</strong></li><li>কিছু জায়গায় প্রতিটি ছোট শিশু বিনামূল্যে দুপুরের খাবার পায়।</li><li>কিন্তু তবুও আপনাকে আবেদন করতে হবে।</li><li>এতে আপনি অন্য সাহায্যও পেতে পারেন।</li><li>যেমন, ইউনিফর্ম অনুদান।</li><li>নিচে ওয়েলস অংশটি দেখুন।</li><li>☐ <strong>কিছু বদলালেই সঙ্গে সঙ্গে আবেদন করুন।</strong></li><li>যেমন, আপনার চাকরি চলে গেল।</li><li>অথবা আপনি নতুন কোনো ভাতা পেলেন।</li><li>অথবা আপনার নতুন সন্তান হলো।</li><li>তখন হয়তো বছরের মাঝখানেও আপনি সাহায্য পেতে পারেন।</li><li>☐ <strong>প্রমাণ তৈরি রাখুন।</strong></li><li>যেমন, ভাতা মঞ্জুরির চিঠি।</li><li>অথবা বেতনের স্লিপ।</li><li>অথবা একটি <strong>কনসেশন কার্ডের</strong> নম্বর।</li><li>☐ <strong>তারিখ দেখে নিন।</strong></li><li>কিছু অনুদান প্রতি বছর নির্দিষ্ট সময়ে খোলে ও বন্ধ হয়।</li><li>☐ <strong>ভুয়া অফার থেকে সাবধান থাকুন।</strong></li><li>স্কুলের খাবার ও ইউনিফর্মের আসল সাহায্য কখনো আপনার কাছে কোনো ফি চায় না।</li><li>শুধু এগুলোর মাধ্যমে আবেদন করুন:</li><li>আপনার কাউন্সিল</li><li>আপনার স্কুল</li><li>নিচের সরকারি ওয়েবসাইটগুলো</li></ul>
+<h2 id="">যুক্তরাজ্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="">ইংল্যান্ড: বিনামূল্যের স্কুলের খাবার</h3>
+<p><strong>ছোট শিশুদের (infant) বিনামূল্যের স্কুলের খাবার</strong></p>
+<ul><li>এটি সরকারি অর্থে চলা স্কুলের শিশুদের জন্য।</li><li>তাদের অবশ্যই রিসেপশন (reception), year 1 বা year 2-এ পড়তে হবে।</li><li>GOV.UK বলে, তারা বিনামূল্যের স্কুলের খাবার পেতে পারে।</li><li>এর জন্য আপনার ভাতা পাওয়ার দরকার নেই।</li></ul>
+<p><strong>আয় ও সম্পদ যাচাইসহ (means test) বিনামূল্যের স্কুলের খাবার</strong></p>
+<p>আপনি নির্দিষ্ট কিছু ভাতা পেলে আপনার শিশু এগুলো পেতে পারে।</p>
+<p>যেমন:</p>
+<ul><li>Universal Credit</li><li>income-related Employment and Support Allowance (আয়ভিত্তিক)</li><li>নির্দিষ্ট কিছু অভিবাসন সহায়তা</li><li>Pension Credit-এর guaranteed element</li></ul>
+<p>আপনার শিশু কি নিজেই এই ভাতাগুলোর কোনো একটি পায়?</p>
+<p>তাহলে সে-ও বিনামূল্যের স্কুলের খাবার পেতে পারে।</p>
+<p><strong>আপনার পরিবারের কি "no recourse to public funds" (সরকারি তহবিল পাওয়ার সুযোগ নেই) অবস্থা?</strong></p>
+<ul><li>GOV.UK বলে, তবুও আপনার শিশু হয়তো এগুলো পেতে পারে।</li><li>স্কুল বা কাউন্সিলকে জিজ্ঞেস করুন।</li></ul>
+<p><strong>এই স্কুল বছরের একটি পরিবর্তন (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী)</strong></p>
+<ul><li>এটি <strong>2026 থেকে 2027 শিক্ষাবর্ষের</strong> শুরু থেকে।</li><li>আপনি কি <strong>Universal Credit</strong> পান?</li><li>GOV.UK বলে, আপনার শিশু বিনামূল্যের স্কুলের খাবার পেতে পারবে।</li><li>আপনার পরিবারের আয় কত, তাতে কিছু যায় আসে না।</li><li>আগে একটি আয়ের সীমা ছিল।</li><li>Universal Credit পাওয়া পরিবারের জন্য এটি ছিল বছরে £7,400।</li></ul>
+<p><strong>আপনার শিশু কি ছোট শিশুদের (infant) বিনামূল্যের স্কুলের খাবার পায়?</strong></p>
+<ul><li>আপনি কি এমন কোনো ভাতা পান, যা গণ্য হয়?</li><li>তাহলে তবুও আপনার কাউন্সিলকে জানান।</li><li>GOV.UK বলে, এতে স্কুল হয়তো বেশি টাকা পেতে পারে।</li></ul>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>আপনার স্থানীয় কাউন্সিলের ওয়েবসাইটে আবেদন করুন।</li><li>GOV.UK: gov.uk/apply-free-school-meals।</li></ul>
+<h3 id="">ইংল্যান্ড: ইউনিফর্ম</h3>
+<p>GOV.UK বলে, আপনি হয়তো ইউনিফর্মের খরচে সাহায্য পেতে পারেন।</p>
+<p><strong>আপনার স্থানীয় কাউন্সিলের সঙ্গে যোগাযোগ করুন।</strong></p>
+<p>আপনার এলাকায় কী সাহায্য আছে, তারা তা বলতে পারে।</p>
+<p><strong>আপনি কি ইউনিফর্ম বা PE কিটের (খেলাধুলার পোশাক) টাকা দিতে পারছেন না?</strong></p>
+<ul><li>GOV.UK বলে, <strong>প্রধান শিক্ষকের (headteacher) সঙ্গে যোগাযোগ করুন</strong>।</li><li>কী সহায়তা আছে, তা জিজ্ঞেস করুন।</li></ul>
+<p><strong>স্কুলগুলোকে অবশ্যই ইউনিফর্মের দাম সাধ্যের মধ্যে রাখতে হবে।</strong></p>
+<ul><li>GOV.UK বলে, ইউনিফর্মের খরচ নিয়ে স্কুলগুলোকে অবশ্যই সরকারি নিয়ম মানতে হবে।</li><li>GOV.UK বলে, "the cost should never be a barrier" (খরচ কখনো বাধা হওয়া উচিত নয়)।</li><li>এটি স্কুলে ভর্তির আবেদন নিয়ে।</li><li>এবং স্কুলে যাওয়া নিয়ে।</li><li>এটি <strong>সেপ্টেম্বর 2026</strong> থেকে শুরু।</li><li>বাবা-মাকে <strong>3টির বেশি ব্র্যান্ডেড জিনিস</strong> কিনতে বাধ্য করা উচিত নয়।</li><li>মাধ্যমিক ও মিডল স্কুল 4টি চাইতে পারে।</li><li>কিন্তু শুধু তখনই, যদি সেগুলোর একটি টাই হয়।</li></ul>
+<p><strong>স্কুল ইউনিফর্মের কোনো সমস্যা যেভাবে সামলাচ্ছে, তাতে কি আপনি অখুশি?</strong></p>
+<ul><li>স্কুলের অভিযোগ জানানোর পদ্ধতি ব্যবহার করুন।</li><li>এটি অবশ্যই স্কুলের ওয়েবসাইটে থাকতে হবে।</li></ul>
+<h3 id="">স্কটল্যান্ড: বিনামূল্যের স্কুলের খাবার</h3>
+<p>mygov.scot এটি বলে।</p>
+<p><strong>Primary 1 থেকে 5</strong></p>
+<ul><li>স্কুল খোলার সময়ে <strong>সব</strong> শিশু বিনামূল্যে স্কুলের দুপুরের খাবার পায়।</li><li>এটি কাউন্সিল-পরিচালিত স্কুলে।</li><li>অথবা Scottish Government-এর অর্থে চলা স্কুলে।</li><li>আপনার টাকাপয়সার অবস্থা কেমন, তাতে কিছু যায় আসে না।</li><li>আপনার শিশু কি এগুলো পাচ্ছে না?</li><li>আপনার কাউন্সিল বা স্কুলের সঙ্গে যোগাযোগ করুন।</li></ul>
+<p><strong>Primary 6 ও 7</strong></p>
+<p>আপনি এগুলোর যেকোনো একটি পেলে এগুলো বিনামূল্যে:</p>
+<ul><li>Scottish Child Payment</li><li>Pension Credit</li><li>income-based Employment and Support Allowance (আয়ভিত্তিক)</li><li>আশ্রয়প্রার্থী সহায়তা (asylum support)</li><li>এটি Immigration and Asylum Act 1999-এর Part VI অনুযায়ী সহায়তা।</li></ul>
+<p><strong>মাধ্যমিক স্কুল</strong></p>
+<p>আপনি এগুলোর যেকোনো একটি পেলে এগুলো বিনামূল্যে:</p>
+<ul><li>Universal Credit।</li><li>এবং আপনার মাসিক উপার্জিত আয় <strong>£995</strong>-এর বেশি নয়।</li><li>এটি 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li><li>Pension Credit।</li><li>Income-based Employment and Support Allowance।</li><li>Part VI সহায়তা।</li></ul>
+<p><strong>আপনার বয়স কি 16 থেকে 18?</strong></p>
+<ul><li>আপনি কি নিজে এই ভাতাগুলোর কোনো একটি পান?</li><li>তাহলে আপনি নিজের জন্য দাবি করতে পারেন।</li></ul>
+<p>আপনার স্থানীয় কাউন্সিলের মাধ্যমে আবেদন করুন।</p>
+<h3 id="">স্কটল্যান্ড: স্কুলের পোশাক অনুদান</h3>
+<p>mygov.scot এটি বলে, 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</p>
+<p>যারা এই অনুদান পায়, তারা সবাই পায়:</p>
+<ul><li>প্রাথমিক স্কুল বয়সী প্রতিটি শিশুর জন্য <strong>কমপক্ষে £120</strong></li><li>মাধ্যমিক স্কুল বয়সী প্রতিটি শিশুর জন্য <strong>কমপক্ষে £150</strong></li></ul>
+<p>কে আবেদন করতে পারবে, তা আপনার কাউন্সিল ঠিক করে।</p>
+<p>কাউন্সিল হয়তো বেশি টাকা দিতে পারে।</p>
+<p><strong>তারিখ:</strong></p>
+<ul><li>বেশিরভাগ কাউন্সিল জুলাই থেকে মার্চের শেষ পর্যন্ত আবেদন নেয়।</li><li>তারা বছরে একবার টাকা দেয়।</li><li>এটি সাধারণত জুলাই বা আগস্টে।</li><li>তারিখ জানতে আপনার কাউন্সিলের ওয়েবসাইট দেখুন।</li></ul>
+<h3 id="">ওয়েলস: বিনামূল্যের স্কুলের খাবার</h3>
+<p><strong>Universal Primary Free School Meals</strong></p>
+<ul><li>GOV.WALES বলে, ওয়েলসের <strong>সব প্রাথমিক স্কুলের শিশু</strong> এখন বিনামূল্যের স্কুলের খাবার পেতে পারে।</li><li>আপনাকে হয়তো আপনার শিশুকে নিবন্ধন করতে বলা হবে।</li><li>এতে স্কুল খাবারের পরিকল্পনা করতে পারে।</li></ul>
+<p><strong>Years 7 ও 8 (নতুন, 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী)</strong></p>
+<ul><li>এটি Year 7 ও 8-এর ছাত্রছাত্রীদের জন্য।</li><li>তাদের পরিবার <strong>Universal Credit</strong> পায়।</li><li>পরিবারের আয় কত, তাতে কিছু যায় আসে না।</li><li>GOV.WALES বলে, এই ছাত্রছাত্রীদের বিনামূল্যের স্কুলের খাবার দেওয়া হচ্ছে।</li><li>কাউন্সিলগুলো এটি ধাপে ধাপে শুরু করছে।</li><li>GOV.WALES বলে, সব কাউন্সিল সবচেয়ে দেরিতে <strong>জানুয়ারি 2027</strong>-এর মধ্যে এই খাবার দেবে।</li><li>এই ছাত্রছাত্রীদের বাবা-মায়ের উচিত তাদের কাউন্সিলে নিবন্ধন করা।</li></ul>
+<p><strong>আয় ও সম্পদ যাচাইসহ বিনামূল্যের স্কুলের খাবার পেতে পারেন কি না, তবুও দেখে নিন।</strong></p>
+<ul><li>GOV.WALES বলে, তবুও আপনাকে এটি দেখে নিতে হবে।</li><li>তাহলে আপনি অন্য সাহায্য পেতে পারেন।</li><li>যেমন, School Essentials Grant।</li></ul>
+<h3 id="school-essentials-grant">ওয়েলস: School Essentials Grant</h3>
+<p>GOV.WALES এটি বলে, 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</p>
+<p><strong>কত টাকা:</strong></p>
+<ul><li>প্রতিটি ছাত্রছাত্রীর জন্য <strong>£125</strong>।</li><li>অথবা year 7 শুরু করা ছাত্রছাত্রীদের জন্য <strong>£200</strong>।</li><li>প্রতিটি স্কুল বছরে প্রতিটি শিশুর জন্য আপনি একবার দাবি করতে পারেন।</li></ul>
+<p><strong>কে এটি পেতে পারে:</strong></p>
+<ul><li>রিসেপশন (reception) থেকে year 11 পর্যন্ত শিশুরা।</li><li>তাদের অবশ্যই <strong>আয় ও সম্পদ যাচাইসহ</strong> বিনামূল্যের স্কুলের খাবার পাওয়ার যোগ্য হতে হবে।</li></ul>
+<p><strong>আপনার শিশু কি local authority-র তত্ত্বাবধানে (in care) আছে?</strong></p>
+<ul><li>তাহলে সে এটি পেতে পারে।</li><li>তাকে আয় ও সম্পদ যাচাইয়ে উত্তীর্ণ হওয়ার দরকার নেই।</li></ul>
+<p><strong>কে এটি পেতে পারে না:</strong></p>
+<ul><li>আপনার শিশু শুধু সবার জন্য দেওয়া (universal) প্রাথমিক স্কুলের বিনামূল্যের খাবার পায়।</li><li>শুধু এটুকু গণ্য <strong>হয় না</strong>।</li><li>আপনার শিশু শুধু <strong>transitional protection</strong> (অন্তর্বর্তী সুরক্ষা)-এর কারণে বিনামূল্যের খাবার পায়।</li><li>এটিও গণ্য <strong>হয় না</strong>।</li></ul>
+<p><strong>এটি যেসব খরচ দিতে পারে:</strong></p>
+<ul><li>ইউনিফর্ম, কোট ও জুতাসহ</li><li>খেলাধুলার কিট</li><li>স্কুলব্যাগ</li><li>কলম</li><li>ট্রিপের জন্য পোশাক, যেমন বৃষ্টির পোশাক</li><li>ল্যাপটপ বা ট্যাবলেট</li><li>শুধু যদি স্কুল একটি ধার দিতে না পারে।</li></ul>
+<p><strong>তারিখ (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li>2026 থেকে 2027-এর অনুদান 1 জুলাই 2026 তারিখে খুলেছে।</li><li>এটি <strong>31 মে 2027 তারিখে বন্ধ হবে</strong>।</li><li>আপনার শিশু যে এলাকার স্কুলে পড়ে, সেই local authority-র কাছে আবেদন করুন।</li></ul>
+<h3 id="">উত্তর আয়ারল্যান্ড</h3>
+<ul><li><strong>Education Authority (EA)</strong> এগুলো চালায়:</li><li>বিনামূল্যের স্কুলের খাবার</li><li>ইউনিফর্ম অনুদান</li><li>nidirect বলে, ইউনিফর্ম অনুদানের নিয়ম বিনামূল্যের স্কুলের খাবারের নিয়মের মতো।</li><li>EA ওয়েবসাইট দেখুন।</li><li>সেখানে এখনকার নিয়ম আছে।</li><li>কীভাবে আবেদন করবেন, তা সেখানে বলা আছে।</li></ul>
+<p><strong>ইউনিফর্ম অনুদানের পরিমাণ (nidirect, 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li>প্রাথমিক স্কুলের একজন ছাত্রছাত্রীর জন্য <strong>£42.90</strong>।</li><li>15 বছরের কম বয়সী post-primary বা বিশেষ স্কুলের একজন ছাত্রছাত্রীর জন্য <strong>£61.20</strong>।</li><li>15 বছরের বেশি বয়সী একজনের জন্য <strong>£67.20</strong>।</li><li>এর সঙ্গে PE কিটের জন্য <strong>£26.40</strong>।</li><li>এটি post-primary বা বিশেষ স্কুলের ছাত্রছাত্রীদের জন্য।</li></ul>
+<p>ছাত্রছাত্রীরা সাধারণত প্রতি স্কুল বছরে শুধু 1টি পোশাক ভাতা (clothing allowance) পায়।</p>
+<p>নার্সারি বা রিসেপশন ক্লাসের ছাত্রছাত্রীদের জন্য আপনি ইউনিফর্ম অনুদান <strong>পেতে পারবেন না</strong>।</p>
+<h2 id="">আয়ারল্যান্ড</h2>
+<p><img class="er-icon" src="../easy-read-icons/child.svg" alt="" width="48" height="48"></p>
+<h3 id="">বিনামূল্যের স্কুলের বই</h3>
+<p>gov.ie এটি বলে।</p>
+<p><strong>স্বীকৃত প্রাথমিক ও বিশেষ স্কুল:</strong></p>
+<ul><li>বাবা-মাকে এখন আর এগুলোর জন্য টাকা দিতে হয় না:</li><li>স্কুলের বই</li><li>ওয়ার্কবুক</li><li>খাতা</li></ul>
+<p><strong>Free Education Scheme-এ থাকা post-primary স্কুল:</strong></p>
+<ul><li>বাবা-মাকে এখন আর এগুলোর জন্য টাকা দিতে হয় না:</li><li>স্কুলের বই</li><li>ক্লাসের মূল শিক্ষা উপকরণ</li></ul>
+<p>প্রকল্পের নির্দেশিকায় বিস্তারিত আছে।</p>
+<p>আপনার স্কুলে প্রকল্পে কী কী আছে, স্কুল তা আপনাকে জানাবে।</p>
+<h3 id="">স্কুলের খাবার</h3>
+<ul><li>School Meals Scheme-এর টাকা দেয় Department of Social Protection।</li><li>gov.ie বলে, 2025 থেকে <strong>সব প্রাথমিক স্কুল</strong> গরম স্কুলের খাবার পেতে পারে।</li><li>এর মানে DEIS ও non-DEIS স্কুল।</li><li>DEIS মানে Delivering Equality of Opportunity in Schools।</li><li>কিন্তু প্রতিটি স্কুলকে অবশ্যই এই টাকার জন্য আবেদন করতে হবে।</li><li>মাধ্যমিক স্কুলগুলো গরম স্কুলের খাবারের জন্য আবেদন করতে পারে না।</li><li>কিছু মাধ্যমিক স্কুল অন্য খাবারের জন্য টাকা পেতে পারে:</li><li>DEIS মাধ্যমিক স্কুল</li><li>যেসব মাধ্যমিক স্কুল আগে থেকেই স্কুলের খাবারের টাকা পায়</li></ul>
+<p>স্কুলটি এতে অংশ নেয় কি না, <strong>আপনার স্কুলকে জিজ্ঞেস করুন</strong>।</p>
+<h3 id="back-to-school-clothing-and-footwear-allowance-bscfa">Back to School Clothing and Footwear Allowance (BSCFA)</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<ul><li>এটি একবারের পেমেন্ট।</li><li>এটি স্কুলের পোশাক ও জুতার জন্য।</li><li>এতে <strong>আয় ও সম্পদ যাচাই</strong> আছে।</li></ul>
+<p><strong>2026-এর হার:</strong></p>
+<ul><li>2 থেকে 11 বছর বয়সী শিশুর জন্য <strong>€160</strong>।</li><li>12 থেকে 22 বছর বয়সী শিশুর জন্য <strong>€285</strong>।</li><li>এটি 30 সেপ্টেম্বর তারিখে তাদের বয়স।</li><li>তাদের বয়স কি 18 থেকে 22?</li><li>তাদের অবশ্যই পূর্ণকালীন second-level শিক্ষায় ফিরে যেতে হবে।</li></ul>
+<p><strong>কে এটি পেতে পারে:</strong></p>
+<p>আপনাকে অবশ্যই গণ্য হয় এমন একটি social welfare payment (সমাজকল্যাণ ভাতা) পেতে হবে।</p>
+<p>অথবা আপনাকে অবশ্যই একটি অনুমোদিত প্রকল্পে থাকতে হবে।</p>
+<ul><li>এটি একটি কর্মসংস্থান প্রকল্প হতে পারে।</li><li>অথবা একটি শিক্ষা বা প্রশিক্ষণ প্রকল্প।</li></ul>
+<p>এছাড়াও প্রতিটি শিশুর জন্য আপনাকে অবশ্যই একটি Child Support Payment পেতে হবে।</p>
+<ul><li>কিছু ব্যতিক্রম আছে।</li></ul>
+<p>আপনার পরিবারের আয় অবশ্যই সীমার নিচে হতে হবে।</p>
+<p><strong>2026-এর সাপ্তাহিক সীমা:</strong></p>
+<ul><li>1টি শিশুর জন্য €726.70</li><li>2টি শিশুর জন্য €804.70</li><li>3টি শিশুর জন্য €882.70</li><li>4টি শিশুর জন্য €960.70</li><li>এর সঙ্গে প্রতিটি বাড়তি শিশুর জন্য €78</li></ul>
+<p><strong>স্বয়ংক্রিয়ভাবে টাকা পাওয়া:</strong></p>
+<ul><li>অনেক পরিবার <strong>স্বয়ংক্রিয়ভাবে</strong> টাকা পায়।</li><li>Department একটি তারিখ জানায়।</li><li>2026-এ এটি ছিল জুন।</li><li>সেই তারিখের মধ্যে কি আপনি কিছু শোনেননি?</li><li>তাহলে আপনাকে অবশ্যই MyWelfare.ie-তে অনলাইনে আবেদন করতে হবে।</li><li>গত বছর স্বয়ংক্রিয়ভাবে টাকা পেয়ে থাকলেও এটি করুন।</li></ul>
+<p><strong>তারিখ (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li>2026-এর প্রকল্প <strong>30 সেপ্টেম্বর 2026 তারিখে বন্ধ হয়েছে</strong>।</li><li>gov.ie বলে, 2027-এর প্রকল্প <strong>জুন 2027</strong>-এ খুলবে।</li><li>প্রকল্পটি প্রতি বছর 1 জুন থেকে 30 সেপ্টেম্বর পর্যন্ত চলে।</li></ul>
+<p><strong>যোগাযোগ:</strong></p>
+<ul><li>BSCFA বিভাগ: <strong>0818 11 11 13</strong>।</li><li>অথবা <strong>(071) 919 3318</strong>।</li><li>তারা আপনাকে একটি যাচাই করা (verified) MyGovID তৈরি করতেও সাহায্য করতে পারে।</li></ul>
+<p><strong>ফর্মে বিনামূল্যে সাহায্য:</strong></p>
+<ul><li>Citizens Information: <strong>0818 07 4000</strong>।</li><li>সোমবার থেকে শুক্রবার, সকাল 9টা থেকে রাত 8টা।</li></ul>
+<h2 id="">যুক্তরাষ্ট্র</h2>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="" width="48" height="48"></p>
+<h3 id="">বিনামূল্যে ও কম দামে স্কুলের খাবার</h3>
+<p>USA.gov বলে, আপনার শিশুরা হয়তো বিনামূল্যের স্কুলের খাবার পেতে পারে।</p>
+<ul><li>এটি দুপুরের খাবার, সকালের নাস্তা বা দুধ হতে পারে।</li><li>এটি স্কুল বছরের সময়ে।</li></ul>
+<p>এগুলোর যেকোনো একটি সত্য হলে তারা হয়তো এগুলো পেতে পারে:</p>
+<ul><li>আপনার পরিবার আয়ের নিয়ম পূরণ করে।</li><li>আপনি এগুলোর কোনো একটি পান:</li><li><strong>SNAP</strong> (খাদ্য সহায়তা, food stamps)</li><li><strong>TANF</strong> (সমাজকল্যাণ ভাতা)</li><li><strong>WIC</strong></li><li><strong>Food Distribution Program on Indian Reservations (FDPIR)</strong></li><li>তারা <strong>পালিত শিশু (foster children)</strong>।</li><li>একটি foster care সংস্থা বা আদালত আইনত তাদের দায়িত্বে আছে।</li><li>তারা <strong>Head Start</strong>-এ আছে।</li></ul>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>আপনার শিশুর স্কুলের কাছে খাবারের আবেদনপত্র চান।</li><li>USA.gov বলে, আপনি স্কুল বছরের শুরুতে আবেদন করতে পারেন।</li><li><strong>অথবা আপনার অবস্থা বদলালে যেকোনো সময়।</strong></li><li>যেমন, চাকরি চলে গেলে আবার আবেদন করুন।</li><li>প্রতিটি রাজ্যে নিয়ম আলাদা হতে পারে।</li><li>তাই আপনার স্কুলের সঙ্গে কথা বলে দেখে নিন।</li></ul>
+<p><strong>জেনে রাখা ভালো:</strong></p>
+<ul><li>সেখানে সব ছাত্রছাত্রী বিনামূল্যে খায় কি না, আপনার স্কুল বা district-কে জিজ্ঞেস করুন।</li><li><strong>আপনার কি কোনো সমস্যা আছে?</strong></li><li>USA.gov বলে, প্রথমে আপনার স্থানীয় স্কুল বা school district-এর সঙ্গে যোগাযোগ করুন।</li><li>তারপর আপনার county বা state-এর board of education-এর সঙ্গে।</li><li><strong>স্কুলের ছুটি:</strong></li><li>আমাদের গাইড "স্কুলের ছুটিতে বিনা খরচে বাচ্চাদের পেট ভরা ও ব্যস্ত রাখা" দেখুন।</li><li>এটি গ্রীষ্মের খাবার ও Summer EBT নিয়ে।</li></ul>
+<h3 id="">ইউনিফর্ম, জিনিসপত্র ও ফি</h3>
+<ul><li>কোনো একক জাতীয় প্রোগ্রাম নেই।</li><li>কী সাহায্য আছে, স্কুল অফিস বা কাউন্সেলরকে জিজ্ঞেস করুন।</li><li>অনেক স্কুল ও স্থানীয় দাতব্য সংস্থা বিনামূল্যে জিনিস দেয়:</li><li>ইউনিফর্ম</li><li>কোট</li><li>পড়াশোনার জিনিসপত্র</li><li>আপনি <strong>211</strong>-এও কল করতে পারেন।</li><li>তারা আপনাকে স্থানীয় সাহায্য খুঁজে পেতে সাহায্য করতে পারে।</li></ul>
+<h2 id="">কানাডা</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="national-school-food-program">National School Food Program</h3>
+<ul><li>Government of Canada বলে, তারা এ নিয়ে অন্যদের সঙ্গে কাজ করছে।</li><li>প্রদেশ</li><li>টেরিটরি</li><li>আদিবাসী (Indigenous) অংশীদার</li><li>এটি <strong>প্রতি বছর আরও সর্বোচ্চ 400,000 শিশুকে</strong> খাবার দিতে চায়।</li><li>প্রদেশ ও টেরিটরিগুলো প্রোগ্রামগুলো চালায়।</li><li>প্রায়ই school board ও কমিউনিটি গ্রুপের মাধ্যমে।</li><li>তাই প্রতিটি জায়গায় এগুলো আলাদা।</li></ul>
+<p><strong>যেমন, canada.ca এগুলোর বর্ণনা দেয়:</strong></p>
+<ul><li>Prince Edward Island:</li><li>একটি <strong>সবার জন্য খোলা, যে যা পারেন দিন (pay-what-you-can) দুপুরের খাবারের প্রোগ্রাম</strong></li><li>বিনামূল্যে সকালের নাস্তা ও হালকা খাবারের প্রোগ্রাম</li><li>Newfoundland and Labrador:</li><li>একটি যে যা পারেন দিন (pay-what-you-can) দুপুরের খাবারের প্রোগ্রাম</li></ul>
+<p>ফেডারেল পরিকল্পনা বলে, এর লক্ষ্য হলো:</p>
+<p>"universal access to school meals without stigma or barriers" (লজ্জা বা বাধা ছাড়া সবার জন্য স্কুলের খাবার)।</p>
+<p><strong>আপনার শিশুর স্কুলকে জিজ্ঞেস করুন</strong>, তাদের কী কী খাবারের প্রোগ্রাম আছে।</p>
+<h3 id="">ইউনিফর্ম, জিনিসপত্র ও ফি</h3>
+<ul><li>সাহায্যের ব্যাপারে স্কুল বা school board-কে জিজ্ঞেস করুন।</li><li>তারা আপনার ফি মাফ করতে পারে কি না, জিজ্ঞেস করুন।</li><li>একে বলে <strong>ফি মওকুফ (fee waiver)</strong>।</li><li>আপনি <strong>211</strong>-এ কল বা মেসেজও করতে পারেন।</li><li>কানাডার বেশিরভাগ জায়গায় এটি দিনে 24 ঘণ্টা খোলা।</li><li>এটি আপনার কাছাকাছি কমিউনিটি প্রোগ্রাম খুঁজে পেতে সাহায্য করতে পারে।</li></ul>
+<h2 id="">অস্ট্রেলিয়া</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>অস্ট্রেলিয়ায় বিনামূল্যের স্কুলের খাবারের কোনো জাতীয় প্রকল্প নেই।</p>
+<p>কিন্তু রাজ্যগুলো থেকে সাহায্য আছে।</p>
+<p>এবং টাকার সমস্যায় থাকা পরিবারকে স্কুলগুলো সাহায্য করতে পারে।</p>
+<h3 id="camps-sports-and-excursions-fund-csef">ভিক্টোরিয়া: Camps, Sports and Excursions Fund (CSEF)</h3>
+<p>vic.gov.au এটি বলে।</p>
+<ul><li>এটি <strong>1 জানুয়ারি 2026</strong> থেকে।</li><li>যে পরিবারগুলো এটি পেতে পারে, তারা <strong>প্রতিটি প্রাথমিক বা মাধ্যমিক ছাত্রছাত্রীর জন্য $400</strong> পায়।</li><li>এটি এসবের জন্য:</li><li>স্কুল ক্যাম্প</li><li>ট্রিপ</li><li>শিক্ষা-ভ্রমণ (excursion)</li><li>খেলাধুলার প্রোগ্রাম</li><li>বাবা-মা বা যত্নকারীর অবশ্যই একটি <strong>কনসেশন কার্ড</strong> থাকতে হবে।</li><li>এটি অবশ্যই আয় ও সম্পদ যাচাই করা কার্ড হতে হবে।</li><li>16 বছরের বেশি বয়সী কিছু ছাত্রছাত্রী নিজের কার্ড দিয়ে আবেদন করতে পারে।</li><li>টাকা স্কুলে যায়।</li><li>এটি আপনার শিশুর কাজকর্মের (অ্যাক্টিভিটির) জন্য।</li></ul>
+<p><strong>24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী:</strong></p>
+<ul><li>2026-এর আবেদন 26 জুন 2026 তারিখে বন্ধ হয়েছে।</li><li>2027-এর তারিখ জানতে পেজটি দেখুন।</li></ul>
+<h3 id="school-breakfast-clubs">ভিক্টোরিয়া: School Breakfast Clubs</h3>
+<ul><li>ছাত্রছাত্রীরা বিনামূল্যে স্বাস্থ্যকর খাবার পায়।</li><li>এটি ভিক্টোরিয়ার সেই সরকারি স্কুলগুলোতে, যারা এতে অংশ নিতে বেছে নেয়।</li><li>আপনার স্কুলকে জিজ্ঞেস করুন।</li></ul>
+<h3 id="nsw">NSW</h3>
+<p>NSW Government বলে, সরকারি শিক্ষা বিনামূল্যে।</p>
+<ul><li>স্কুলে স্বেচ্ছায় দেওয়া চাঁদা সত্যিই <strong>স্বেচ্ছামূলক</strong>।</li><li>এটি বাবা-মা ও যত্নকারীদের ইচ্ছার ওপর নির্ভর করে।</li><li>আপনি কি স্বেচ্ছামূলক চাঁদা দেননি?</li><li>এর কারণে আপনার শিশুকে ন্যূনতম পাঠ্যক্রম থেকে বঞ্চিত করা যাবে না।</li><li>টাকার সমস্যার কারণে কি আপনি ইউনিফর্মের মতো খরচ দিতে পারছেন না?</li><li>আপনি হয়তো স্কুল থেকে সাহায্য পেতে পারেন।</li><li>অথবা হয়তো কিছু খরচ আপনাকে দিতে না-ও হতে পারে।</li><li><strong>প্রিন্সিপালের সঙ্গে যোগাযোগ করুন।</strong></li></ul>
+<h3 id="">অন্যান্য রাজ্য ও টেরিটরি</h3>
+<p>আপনার স্কুলের প্রিন্সিপাল বা business manager-কে এসব নিয়ে জিজ্ঞেস করুন:</p>
+<ul><li>আপনার টাকার সমস্যা থাকলে সাহায্য</li><li>কিস্তিতে পরিশোধের পরিকল্পনা</li><li>পুরোনো (সেকেন্ড-হ্যান্ড) ইউনিফর্মের দোকান</li></ul>
+<h3 id="no-interest-loans-nils">No Interest Loans (NILs)</h3>
+<ul><li>এগুলো এমন ঋণ, যাতে কোনো সুদ, ফি বা চার্জ নেই।</li><li>এগুলো আপনার সত্যিই দরকারি জিনিসের জন্য।</li><li>এর মধ্যে পড়াশোনার খরচও আছে।</li><li>আপনি সর্বোচ্চ $2,000 ধার নিতে পারেন।</li><li>আপনি 24 মাস ধরে এটি ফেরত দেন।</li><li>আপনি হয়তো একটি পেতে পারেন যদি, যেমন:</li><li>আপনার একটি Health Care Card থাকে</li><li>অথবা একটি Pension Card থাকে</li><li><strong>এটি তবুও একটি ঋণ।</strong></li><li>শুধু ততটুকুই ধার নিন, যতটুকু আপনি ফেরত দিতে পারবেন।</li><li>nils.com.au।</li></ul>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ কী সাহায্য আছে, আমি স্কুল অফিসকে জিজ্ঞেস করেছি।</li><li>☐ আমি বিনামূল্যের স্কুলের খাবারের জন্য আবেদন করেছি।</li><li>আমার শিশু সবার জন্য দেওয়া (universal) খাবার পেলেও।</li><li>☐ আমি ইউনিফর্ম বা পোশাক অনুদানের জন্য আবেদন করেছি।</li><li>শেষ তারিখের আগে।</li><li>☐ ট্রিপ, ক্যাম্প ও জিনিসপত্রের সাহায্য নিয়ে আমি জিজ্ঞেস করেছি।</li><li>☐ কিছু বদলানোর পরে আমি আবার আবেদন করেছি।</li><li>যেমন, আমার চাকরি চলে গেছে।</li><li>অথবা আমি নতুন একটি ভাতা পেয়েছি।</li><li>☐ আগামী বছরের খোলার তারিখের জন্য আমি একটি রিমাইন্ডার সেট করেছি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>স্কুল খোলার সময় (term time):</strong> যে সপ্তাহগুলোতে স্কুল খোলা থাকে।</li><li><strong>অনুদান:</strong> যে টাকা আপনি পান এবং ফেরত দেন না।</li><li><strong>কনসেশন কার্ড:</strong> এমন একটি কার্ড, যা দেখায় যে আপনি সাহায্য বা কম দাম পেতে পারেন।</li><li><strong>Means test (আয় ও সম্পদ যাচাই):</strong> আপনার আয় ও টাকাপয়সার একটি পরীক্ষা।</li><li><strong>ব্র্যান্ডেড জিনিস:</strong> যেসব পোশাকে স্কুলের নাম বা লোগো থাকে।</li><li><strong>Transitional protection (অন্তর্বর্তী সুরক্ষা):</strong> এমন একটি নিয়ম, যাতে নিয়ম বদলানোর পরে কিছু শিশু কিছুদিন বিনামূল্যের খাবার পেতে থাকে।</li><li><strong>ফি মওকুফ (fee waiver):</strong> যখন আপনাকে কোনো ফি দেওয়া থেকে রেহাই দেওয়া হয়।</li></ul>
+<h2 id="">লিংক</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, বিনামূল্যের স্কুলের খাবারের জন্য আবেদন (ইংল্যান্ড): <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>GOV.UK, স্কুলের পোশাকের খরচে সাহায্য: <a href="https://www.gov.uk/school-uniform" rel="noopener noreferrer">https://www.gov.uk/school-uniform</a></li><li>mygov.scot, স্কুলের খাবার: <a href="https://www.mygov.scot/school-meals" rel="noopener noreferrer">https://www.mygov.scot/school-meals</a></li><li>mygov.scot, পোশাক অনুদান: <a href="https://www.mygov.scot/clothing-grants" rel="noopener noreferrer">https://www.mygov.scot/clothing-grants</a></li><li>GOV.WALES, Universal Primary Free School Meals: <a href="https://www.gov.wales/universal-primary-free-school-meals-upfsm" rel="noopener noreferrer">https://www.gov.wales/universal-primary-free-school-meals-upfsm</a></li><li>GOV.WALES, year 7 ও 8-এর ছাত্রছাত্রীদের জন্য বিনামূল্যের স্কুলের খাবার চালু (6 নভেম্বর 2026): <a href="https://www.gov.wales/free-school-meals-rolled-out-pupils-years-7-and-8" rel="noopener noreferrer">https://www.gov.wales/free-school-meals-rolled-out-pupils-years-7-and-8</a></li><li>GOV.WALES, School Essentials Grant: <a href="https://www.gov.wales/school-essentials-grant-help-school-costs" rel="noopener noreferrer">https://www.gov.wales/school-essentials-grant-help-school-costs</a></li><li>nidirect, স্কুল ইউনিফর্ম: <a href="https://www.nidirect.gov.uk/articles/school-uniform-and-uniform-grants" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/school-uniform-and-uniform-grants</a></li><li>gov.ie, Schoolbooks Scheme তথ্য কেন্দ্র: <a href="https://www.gov.ie/en/department-of-education/publications/schoolbooks-scheme-information-hub/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-education/publications/schoolbooks-scheme-information-hub/</a></li><li>gov.ie, School Meals Scheme: <a href="https://www.gov.ie/en/department-of-social-protection/services/school-meals-scheme/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/school-meals-scheme/</a></li><li>gov.ie, School Meals Scheme: আপনার প্রশ্নের উত্তর: <a href="https://www.gov.ie/en/department-of-social-protection/publications/school-meals-scheme-your-questions-answered/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/publications/school-meals-scheme-your-questions-answered/</a></li><li>gov.ie, Back to School Clothing and Footwear Allowance: <a href="https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/</a></li><li>Citizens Information (আয়ারল্যান্ড), Back to School Clothing and Footwear Allowance: <a href="https://www.citizensinformation.ie/en/social-welfare/families-and-children/back-to-school-clothing-and-footwear-allowance/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/social-welfare/families-and-children/back-to-school-clothing-and-footwear-allowance/</a></li><li>USA.gov, স্কুলের খাবার: <a href="https://www.usa.gov/school-meals" rel="noopener noreferrer">https://www.usa.gov/school-meals</a></li><li>Government of Canada, পটভূমি: National School Food Program-এর জন্য ফেডারেল পরিকল্পনা (জুন 2026): <a href="https://www.canada.ca/en/employment-social-development/news/2026/06/backgrounder-federal-vision-for-a-national-school-food-program.html" rel="noopener noreferrer">https://www.canada.ca/en/employment-social-development/news/2026/06/backgrounder-federal-vision-for-a-national-school-food-program.html</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>211 (যুক্তরাষ্ট্র): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>vic.gov.au, Camps, Sports and Excursions Fund: <a href="https://www.vic.gov.au/camps-sports-and-excursions-fund" rel="noopener noreferrer">https://www.vic.gov.au/camps-sports-and-excursions-fund</a></li><li>vic.gov.au, School Breakfast Clubs প্রোগ্রাম: <a href="https://www.vic.gov.au/school-breakfast-clubs-program" rel="noopener noreferrer">https://www.vic.gov.au/school-breakfast-clubs-program</a></li><li>NSW Government, প্রাথমিক স্কুলের খরচে সাহায্য পাওয়া: <a href="https://www.nsw.gov.au/education-and-training/primary-and-high-school/starting-primary-school/get-help-costs" rel="noopener noreferrer">https://www.nsw.gov.au/education-and-training/primary-and-high-school/starting-primary-school/get-help-costs</a></li><li>NSW Department of Education, স্কুলে স্বেচ্ছামূলক চাঁদার নীতি: <a href="https://education.nsw.gov.au/policy-library/policies/pd-2020-0472-12" rel="noopener noreferrer">https://education.nsw.gov.au/policy-library/policies/pd-2020-0472-12</a></li><li>No Interest Loans (NILs), Good Shepherd: <a href="https://nils.com.au/" rel="noopener noreferrer">https://nils.com.au/</a></li><li>Samaritans (যুক্তরাজ্য ও আয়ারল্যান্ড): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (যুক্তরাষ্ট্র): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (কানাডা): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (আয়ারল্যান্ড), জরুরি অবস্থায় কী করবেন (112 অথবা 999-এ কল করুন): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>অবাধে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: বিনামূল্যে স্কুলের খাবার, ইউনিফর্ম অনুদান এবং স্কুলের খরচে সাহায্য</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free School Meals, Uniform Grants and Help With School Costs English version: free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-school-meals-uniforms-and-school-costs.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

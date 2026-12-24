@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Repas scolaires gratuits, aides pour l&#x27;uniforme et aide pour les frais de scolarité</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Repas scolaires gratuits, aides pour l&#x27;uniforme et aide pour les frais de scolarité">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Repas scolaires gratuits, aides pour l&#x27;uniforme et aide pour les frais de scolarité">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-school-meals-uniforms-and-school-costs-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-repas-scolaires-gratuits-aides-pour-l-uniforme-et-aide-">FALC : Repas scolaires gratuits, aides pour l'uniforme et aide pour les frais de scolarité</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li><strong>Canada :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>C'est ouvert tous les jours de l'année.</li><li><strong>Australie :</strong> Lifeline. Appelez le <strong>13 11 14</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Ou envoyez un SMS au <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Plus rien à manger à la maison cette semaine ?</strong></p>
+<ul><li>Lisez notre guide « Trouver de la nourriture, un hébergement et un soutien d'urgence en cas de crise ».</li><li>Ou lisez notre guide sur les banques alimentaires.</li><li>Il s'appelle « Aller à une banque alimentaire ou une épicerie solidaire pour la première fois ».</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>L'école est censée être gratuite.</p>
+<p>Mais certaines choses coûtent de l'argent :</p>
+<ul><li>les déjeuners</li><li>les uniformes</li><li>les chaussures</li><li>les sorties</li><li>les fournitures</li></ul>
+<p>Ces frais montent vite.</p>
+<p>Beaucoup de familles pourraient avoir de l'aide.</p>
+<p>Mais elles ne la demandent jamais.</p>
+<p>Souvent, elles ne savent pas que l'aide existe.</p>
+<p>Ou elles se sentent gênées.</p>
+<p>Ce guide parle de l'aide officielle en <strong>période scolaire</strong>.</p>
+<p>Il parle de l'aide :</p>
+<ul><li>au Royaume-Uni</li><li>en Irlande</li><li>aux États-Unis</li><li>au Canada</li><li>en Australie</li></ul>
+<p>Il parle :</p>
+<ul><li>des repas scolaires gratuits</li><li>des <strong>aides</strong> pour l'uniforme et les vêtements</li><li>de l'aide pour les sorties et les autres frais</li></ul>
+<p>Avez-vous besoin de nourriture et d'activités pendant les vacances scolaires ?</p>
+<p>Lisez notre guide « Nourrir et occuper les enfants gratuitement pendant les vacances scolaires ».</p>
+<p>Les règles et les montants changent.</p>
+<p>Ils dépendent souvent de l'endroit où vous vivez.</p>
+<p><strong>Vérifiez toujours la page officielle de votre région.</strong></p>
+<p>Faites-le avant de décider quoi que ce soit.</p>
+<h2 id="avant-de-commencer-6-choses-qui-aident">Avant de commencer : 6 choses qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Parlez au secrétariat de l'école.</strong></li><li>Les écoles peuvent généralement vous dire quelles aides existent.</li><li>On leur pose ces questions tout le temps.</li><li>Parler est difficile pour vous ?</li><li>Vous pouvez demander par lettre ou par e-mail.</li><li>☐ <strong>Faites une demande même si votre enfant a déjà un repas gratuit.</strong></li><li>Dans certains endroits, tous les jeunes enfants ont des déjeuners gratuits.</li><li>Mais vous devez quand même faire une demande.</li><li>Cela peut vous donner d'autres aides.</li><li>Par exemple, des aides pour l'uniforme.</li><li>Voir le pays de Galles plus bas.</li><li>☐ <strong>Faites une demande dès que votre situation change.</strong></li><li>Par exemple, vous perdez votre emploi.</li><li>Ou vous recevez une nouvelle prestation.</li><li>Ou vous avez un nouveau bébé.</li><li>Vous pouvez alors peut-être avoir de l'aide en cours d'année.</li><li>☐ <strong>Gardez vos justificatifs à portée de main.</strong></li><li>Par exemple, une lettre d'attribution de prestation.</li><li>Ou des fiches de paie.</li><li>Ou un numéro de <strong>carte de réduction (concession card)</strong>.</li><li>☐ <strong>Vérifiez les dates.</strong></li><li>Certaines aides ouvrent et ferment à des dates fixes chaque année.</li><li>☐ <strong>Méfiez-vous des fausses offres.</strong></li><li>Une vraie aide pour les repas scolaires et l'uniforme ne vous demande jamais de payer des frais.</li><li>Faites votre demande uniquement par ces moyens :</li><li>votre mairie (council)</li><li>votre école</li><li>les sites officiels plus bas</li></ul>
+<h2 id="royaume-uni">Royaume-Uni</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="angleterre-repas-scolaires-gratuits">Angleterre : repas scolaires gratuits</h3>
+<p><strong>Repas scolaires gratuits pour les jeunes enfants (infant free school meals)</strong></p>
+<ul><li>C'est pour les enfants d'une école financée par l'État.</li><li>Ils doivent être en reception, year 1 ou year 2.</li><li>Selon GOV.UK, ils peuvent avoir des repas scolaires gratuits.</li><li>Vous n'avez pas besoin de toucher des prestations.</li></ul>
+<p><strong>Repas scolaires gratuits sous condition de ressources</strong></p>
+<p>Votre enfant peut y avoir droit si vous touchez certaines prestations.</p>
+<p>Par exemple :</p>
+<ul><li>Universal Credit</li><li>income-related Employment and Support Allowance</li><li>certaines aides liées à l'immigration</li><li>l'élément garanti du Pension Credit</li></ul>
+<p>Votre enfant touche-t-il lui-même l'une de ces prestations ?</p>
+<p>Alors il peut aussi avoir des repas scolaires gratuits.</p>
+<p><strong>Votre famille relève-t-elle du statut « no recourse to public funds » (pas d'accès aux fonds publics) ?</strong></p>
+<ul><li>Selon GOV.UK, votre enfant pourrait quand même y avoir droit.</li><li>Renseignez-vous auprès de l'école ou de la mairie.</li></ul>
+<p><strong>Un changement pour cette année scolaire (situation au 24 décembre 2026)</strong></p>
+<ul><li>C'est à partir du début de l'<strong>année scolaire 2026 à 2027</strong>.</li><li>Vous touchez <strong>Universal Credit</strong> ?</li><li>Selon GOV.UK, votre enfant aura droit aux repas scolaires gratuits.</li><li>Les revenus de votre foyer ne comptent pas.</li><li>Avant cela, il y avait un plafond de revenus.</li><li>Il était de £7,400 par an pour les familles qui touchent Universal Credit.</li></ul>
+<p><strong>Votre enfant a des repas scolaires gratuits pour les jeunes enfants ?</strong></p>
+<ul><li>Vous touchez une prestation qui y donne droit ?</li><li>Alors informez quand même votre mairie.</li><li>Selon GOV.UK, cela peut donner plus d'argent à l'école.</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Faites la demande sur le site de votre mairie.</li><li>GOV.UK : gov.uk/apply-free-school-meals.</li></ul>
+<h3 id="angleterre-uniforme">Angleterre : uniforme</h3>
+<p>Selon GOV.UK, vous pouvez peut-être avoir de l'aide pour les frais d'uniforme.</p>
+<p><strong>Contactez votre mairie.</strong></p>
+<p>Elle peut vous dire quelles aides existent dans votre région.</p>
+<p><strong>Vous n'avez pas les moyens de payer l'uniforme ou la tenue de sport ?</strong></p>
+<ul><li>GOV.UK conseille de <strong>contacter le chef d'établissement (headteacher)</strong>.</li><li>Demandez quel soutien existe.</li></ul>
+<p><strong>Les écoles doivent garder des uniformes abordables.</strong></p>
+<ul><li>Selon GOV.UK, les écoles doivent suivre des règles officielles sur le coût des uniformes.</li><li>Selon GOV.UK, « le coût ne devrait jamais être un obstacle ».</li><li>C'est pour postuler à une école.</li><li>Et pour aller à l'école.</li><li>Cela commence à partir de <strong>septembre 2026</strong>.</li><li>Les parents ne devraient pas être obligés d'acheter plus de <strong>3 articles de marque</strong>.</li><li>Les écoles secondaires et les middle schools peuvent en demander 4.</li><li>Mais seulement si l'un d'eux est une cravate.</li></ul>
+<p><strong>La façon dont l'école gère un problème d'uniforme ne vous convient pas ?</strong></p>
+<ul><li>Utilisez la procédure de réclamation de l'école.</li><li>Elle doit figurer sur le site de l'école.</li></ul>
+<h3 id="cosse-repas-scolaires-gratuits">Écosse : repas scolaires gratuits</h3>
+<p>Voici ce que dit mygov.scot.</p>
+<p><strong>Primary 1 à 5</strong></p>
+<ul><li><strong>Tous</strong> les enfants ont des déjeuners scolaires gratuits en période scolaire.</li><li>C'est dans les écoles gérées par la mairie (council).</li><li>Ou dans les écoles financées par le Scottish Government.</li><li>Votre situation financière ne compte pas.</li><li>Votre enfant ne les reçoit pas ?</li><li>Contactez votre mairie ou l'école.</li></ul>
+<p><strong>Primary 6 et 7</strong></p>
+<p>Ils sont gratuits si vous touchez l'une de ces prestations :</p>
+<ul><li>Scottish Child Payment</li><li>Pension Credit</li><li>income-based Employment and Support Allowance</li><li>une aide pour demandeurs d'asile</li><li>C'est une aide au titre de la Part VI de l'Immigration and Asylum Act 1999.</li></ul>
+<p><strong>École secondaire</strong></p>
+<p>Ils sont gratuits si vous touchez l'une de ces prestations :</p>
+<ul><li>Universal Credit.</li><li>Et vos revenus du travail mensuels ne dépassent pas <strong>£995</strong>.</li><li>C'est la situation au 24 décembre 2026.</li><li>Pension Credit.</li><li>Income-based Employment and Support Allowance.</li><li>Une aide au titre de la Part VI.</li></ul>
+<p><strong>Vous avez entre 16 et 18 ans ?</strong></p>
+<ul><li>Vous touchez vous-même l'une de ces prestations ?</li><li>Alors vous pouvez faire la demande vous-même.</li></ul>
+<p>Faites la demande auprès de votre mairie.</p>
+<h3 id="cosse-aide-l-habillement-scolaire-school-clothing-grant">Écosse : aide à l'habillement scolaire (school clothing grant)</h3>
+<p>Voici ce que dit mygov.scot, situation au 24 décembre 2026.</p>
+<p>Toute personne qui reçoit l'aide obtient :</p>
+<ul><li><strong>au moins £120</strong> pour chaque enfant en âge du primaire</li><li><strong>au moins £150</strong> pour chaque enfant en âge du secondaire</li></ul>
+<p>Votre mairie décide qui peut faire une demande.</p>
+<p>Elle peut verser davantage.</p>
+<p><strong>Dates :</strong></p>
+<ul><li>La plupart des mairies acceptent les demandes de juillet à fin mars.</li><li>Elles versent l'aide une fois par an.</li><li>C'est généralement en juillet ou en août.</li><li>Consultez le site de votre mairie pour connaître ses dates.</li></ul>
+<h3 id="pays-de-galles-repas-scolaires-gratuits">Pays de Galles : repas scolaires gratuits</h3>
+<p><strong>Universal Primary Free School Meals</strong></p>
+<ul><li>Selon GOV.WALES, <strong>tous les enfants du primaire</strong> au pays de Galles peuvent désormais avoir des repas scolaires gratuits.</li><li>On peut vous demander d'inscrire votre enfant.</li><li>Cela aide l'école à prévoir les repas.</li></ul>
+<p><strong>Years 7 et 8 (nouveau, situation au 24 décembre 2026)</strong></p>
+<ul><li>C'est pour les élèves de Year 7 et 8.</li><li>Leur foyer touche <strong>Universal Credit</strong>.</li><li>Les revenus du foyer ne comptent pas.</li><li>Selon GOV.WALES, ces élèves reçoivent maintenant des repas scolaires gratuits.</li><li>Les mairies mettent cela en place étape par étape.</li><li>Selon GOV.WALES, toutes les mairies serviront ces repas au plus tard en <strong>janvier 2027</strong>.</li><li>Les parents de ces élèves devraient les inscrire auprès de leur mairie.</li></ul>
+<p><strong>Vérifiez quand même si vous avez droit aux repas scolaires gratuits sous condition de ressources.</strong></p>
+<ul><li>Selon GOV.WALES, vous devez quand même vérifier cela.</li><li>Vous pouvez alors avoir d'autres aides.</li><li>Par exemple, le School Essentials Grant.</li></ul>
+<h3 id="pays-de-galles-school-essentials-grant">Pays de Galles : School Essentials Grant</h3>
+<p>Voici ce que dit GOV.WALES, situation au 24 décembre 2026.</p>
+<p><strong>Combien :</strong></p>
+<ul><li><strong>£125</strong> pour chaque élève.</li><li>Ou <strong>£200</strong> pour les élèves qui entrent en year 7.</li><li>Vous pouvez faire une seule demande par enfant et par année scolaire.</li></ul>
+<p><strong>Qui peut l'avoir :</strong></p>
+<ul><li>Les enfants de reception à year 11.</li><li>Ils doivent avoir droit aux repas scolaires gratuits <strong>sous condition de ressources</strong>.</li></ul>
+<p><strong>Votre enfant est pris en charge par l'autorité locale (local authority care) ?</strong></p>
+<ul><li>Alors il peut l'avoir.</li><li>Il n'a pas besoin de remplir la condition de ressources.</li></ul>
+<p><strong>Qui ne peut pas l'avoir :</strong></p>
+<ul><li>Votre enfant a seulement les repas scolaires gratuits universels du primaire.</li><li>Cela seul ne compte <strong>pas</strong>.</li><li>Votre enfant a des repas gratuits seulement grâce à une <strong>protection transitoire (transitional protection)</strong>.</li><li>Cela ne compte <strong>pas</strong> non plus.</li></ul>
+<p><strong>Ce qu'elle peut payer :</strong></p>
+<ul><li>l'uniforme, y compris les manteaux et les chaussures</li><li>la tenue de sport</li><li>les cartables</li><li>les stylos</li><li>des vêtements pour les sorties, comme des vêtements imperméables</li><li>des ordinateurs portables ou des tablettes</li><li>Seulement si l'école ne peut pas en prêter un.</li></ul>
+<p><strong>Dates (situation au 24 décembre 2026) :</strong></p>
+<ul><li>L'aide 2026 à 2027 a ouvert le 1er juillet 2026.</li><li>Elle <strong>ferme le 31 mai 2027</strong>.</li><li>Faites la demande auprès de l'autorité locale (local authority) de la zone où votre enfant va à l'école.</li></ul>
+<h3 id="irlande-du-nord">Irlande du Nord</h3>
+<ul><li>L'<strong>Education Authority (EA)</strong> gère :</li><li>les repas scolaires gratuits</li><li>les aides pour l'uniforme</li><li>Selon nidirect, les règles pour une aide pour l'uniforme sont similaires à celles des repas scolaires gratuits.</li><li>Consultez le site de l'EA.</li><li>Il donne les règles actuelles.</li><li>Il explique comment faire la demande.</li></ul>
+<p><strong>Montants de l'aide pour l'uniforme (nidirect, situation au 24 décembre 2026) :</strong></p>
+<ul><li><strong>£42.90</strong> pour un élève du primaire.</li><li><strong>£61.20</strong> pour un élève du post-primaire ou d'une école spécialisée de moins de 15 ans.</li><li><strong>£67.20</strong> pour un élève de plus de 15 ans.</li><li>Plus <strong>£26.40</strong> pour une tenue de sport.</li><li>C'est pour les élèves du post-primaire ou des écoles spécialisées.</li></ul>
+<p>En général, les élèves reçoivent seulement 1 aide à l'habillement par année scolaire.</p>
+<p>Vous <strong>ne pouvez pas</strong> avoir d'aide pour l'uniforme pour les élèves des classes de maternelle (nursery) ou de reception.</p>
+<h2 id="irlande">Irlande</h2>
+<p><img class="er-icon" src="../easy-read-icons/child.svg" alt="" width="48" height="48"></p>
+<h3 id="manuels-scolaires-gratuits">Manuels scolaires gratuits</h3>
+<p>Voici ce que dit gov.ie.</p>
+<p><strong>Écoles primaires et spécialisées reconnues :</strong></p>
+<ul><li>Les parents n'ont plus à contribuer au coût de ces choses :</li><li>les manuels scolaires</li><li>les cahiers d'exercices</li><li>les cahiers</li></ul>
+<p><strong>Écoles post-primaires du Free Education Scheme :</strong></p>
+<ul><li>Les parents n'ont plus à contribuer au coût de ces choses :</li><li>les manuels scolaires</li><li>les ressources de base pour la classe</li></ul>
+<p>Les détails figurent dans le guide du programme.</p>
+<p>Votre école vous dira ce que le programme y couvre.</p>
+<h3 id="repas-scolaires">Repas scolaires</h3>
+<ul><li>Le School Meals Scheme est financé par le Department of Social Protection.</li><li>Selon gov.ie, <strong>toutes les écoles primaires</strong> peuvent avoir des repas scolaires chauds à partir de 2025.</li><li>Cela veut dire les écoles DEIS et non DEIS.</li><li>DEIS signifie Delivering Equality of Opportunity in Schools.</li><li>Mais chaque école doit demander le financement.</li><li>Les écoles secondaires ne peuvent pas demander de repas scolaires chauds.</li><li>Certaines écoles secondaires peuvent avoir un financement pour d'autres repas :</li><li>les écoles secondaires DEIS</li><li>les écoles secondaires qui reçoivent déjà un financement pour les repas scolaires</li></ul>
+<p><strong>Demandez à votre école</strong> si elle participe.</p>
+<h3 id="back-to-school-clothing-and-footwear-allowance-bscfa">Back to School Clothing and Footwear Allowance (BSCFA)</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<ul><li>C'est un paiement unique.</li><li>Il est pour les vêtements et les chaussures d'école.</li><li>Il est attribué <strong>sous condition de ressources</strong>.</li></ul>
+<p><strong>Montants 2026 :</strong></p>
+<ul><li><strong>€160</strong> pour un enfant de 2 à 11 ans.</li><li><strong>€285</strong> pour un enfant de 12 à 22 ans.</li><li>C'est son âge au 30 septembre.</li><li>L'enfant a entre 18 et 22 ans ?</li><li>Il doit reprendre un enseignement secondaire (second-level) à temps plein.</li></ul>
+<p><strong>Qui peut l'avoir :</strong></p>
+<p>Vous devez toucher une prestation sociale (social welfare payment) qui y donne droit.</p>
+<p>Ou vous devez suivre un programme approuvé.</p>
+<ul><li>Cela peut être un programme d'emploi.</li><li>Ou un programme d'études ou de formation.</li></ul>
+<p>Vous devez aussi toucher un Child Support Payment pour chaque enfant.</p>
+<ul><li>Il y a quelques exceptions.</li></ul>
+<p>Les revenus de votre foyer doivent être inférieurs au plafond.</p>
+<p><strong>Plafonds hebdomadaires 2026 :</strong></p>
+<ul><li>€726.70 pour 1 enfant</li><li>€804.70 pour 2 enfants</li><li>€882.70 pour 3 enfants</li><li>€960.70 pour 4 enfants</li><li>plus €78 pour chaque enfant supplémentaire</li></ul>
+<p><strong>Paiement automatique :</strong></p>
+<ul><li>Beaucoup de familles sont payées <strong>automatiquement</strong>.</li><li>Le Department donne une date.</li><li>En 2026, c'était en juin.</li><li>Vous n'avez pas eu de nouvelles à cette date ?</li><li>Alors vous devez faire la demande en ligne sur MyWelfare.ie.</li><li>Faites-le même si le paiement a été automatique l'an dernier.</li></ul>
+<p><strong>Dates (situation au 24 décembre 2026) :</strong></p>
+<ul><li>Le programme 2026 <strong>a fermé le 30 septembre 2026</strong>.</li><li>Selon gov.ie, le programme 2027 ouvrira en <strong>juin 2027</strong>.</li><li>Le programme a lieu du 1er juin au 30 septembre chaque année.</li></ul>
+<p><strong>Contact :</strong></p>
+<ul><li>BSCFA section : <strong>0818 11 11 13</strong>.</li><li>Ou <strong>(071) 919 3318</strong>.</li><li>Ce service peut aussi vous aider à créer un MyGovID vérifié.</li></ul>
+<p><strong>De l'aide gratuite pour les formulaires :</strong></p>
+<ul><li>Citizens Information : <strong>0818 07 4000</strong>.</li><li>Du lundi au vendredi, de 9am à 8pm.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="" width="48" height="48"></p>
+<h3 id="repas-scolaires-gratuits-et-prix-r-duit">Repas scolaires gratuits et à prix réduit</h3>
+<p>Selon USA.gov, vos enfants peuvent avoir droit à des repas scolaires gratuits.</p>
+<ul><li>Cela peut être le déjeuner, le petit-déjeuner ou du lait.</li><li>C'est pendant l'année scolaire.</li></ul>
+<p>Ils peuvent y avoir droit si l'une de ces choses est vraie :</p>
+<ul><li>Votre foyer respecte les plafonds de revenus.</li><li>Vous touchez l'une de ces aides :</li><li><strong>SNAP</strong> (bons alimentaires)</li><li><strong>TANF</strong> (aide sociale)</li><li><strong>WIC</strong></li><li>le <strong>Food Distribution Program on Indian Reservations (FDPIR)</strong></li><li>Ce sont des <strong>enfants placés en famille d'accueil</strong>.</li><li>Un service de placement ou un tribunal est légalement responsable d'eux.</li><li>Ils sont inscrits à <strong>Head Start</strong>.</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Demandez un formulaire de demande de repas à l'école de votre enfant.</li><li>Selon USA.gov, vous pouvez faire la demande au début de l'année scolaire.</li><li><strong>Ou à tout moment si votre situation change.</strong></li><li>Par exemple, refaites une demande si vous perdez votre emploi.</li><li>Les règles peuvent varier selon l'État.</li><li>Alors renseignez-vous auprès de votre école.</li></ul>
+<p><strong>Bon à savoir :</strong></p>
+<ul><li>Demandez à votre école ou à votre district scolaire si tous les élèves y mangent gratuitement.</li><li><strong>Vous avez un problème ?</strong></li><li>USA.gov conseille de contacter d'abord votre école ou votre district scolaire local.</li><li>Puis le conseil de l'éducation (board of education) de votre comté ou de votre État.</li><li><strong>Vacances scolaires :</strong></li><li>Lisez notre guide « Nourrir et occuper les enfants gratuitement pendant les vacances scolaires ».</li><li>Il parle des repas d'été et de Summer EBT.</li></ul>
+<h3 id="uniformes-fournitures-et-frais">Uniformes, fournitures et frais</h3>
+<ul><li>Il n'existe pas de programme national unique.</li><li>Demandez au secrétariat de l'école ou au conseiller d'orientation (counselor) quelles aides existent.</li><li>Beaucoup d'écoles et d'associations locales donnent des choses gratuites :</li><li>des uniformes</li><li>des manteaux</li><li>des fournitures</li><li>Vous pouvez aussi appeler le <strong>211</strong>.</li><li>Ce service peut vous aider à trouver de l'aide locale.</li></ul>
+<h2 id="canada">Canada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="national-school-food-program">National School Food Program</h3>
+<ul><li>Le Government of Canada indique qu'il travaille sur cela avec d'autres :</li><li>les provinces</li><li>les territoires</li><li>des partenaires autochtones</li><li>Il veut offrir des repas à <strong>jusqu'à 400,000 enfants de plus chaque année</strong>.</li><li>Les provinces et les territoires gèrent les programmes.</li><li>Souvent par l'intermédiaire des conseils scolaires et de groupes communautaires.</li><li>Donc ils sont différents d'un endroit à l'autre.</li></ul>
+<p><strong>Par exemple, canada.ca décrit ces programmes :</strong></p>
+<ul><li>Prince Edward Island (Île-du-Prince-Édouard) :</li><li>un <strong>programme universel de déjeuners à payer selon vos moyens (pay-what-you-can)</strong></li><li>des programmes gratuits de petits-déjeuners et de collations</li><li>Newfoundland and Labrador (Terre-Neuve-et-Labrador) :</li><li>un programme de déjeuners à payer selon vos moyens</li></ul>
+<p>Le plan fédéral dit qu'il vise ceci :</p>
+<p>« un accès universel aux repas scolaires, sans stigmatisation ni obstacles ».</p>
+<p><strong>Demandez à l'école de votre enfant</strong> quels programmes alimentaires elle propose.</p>
+<h3 id="uniformes-fournitures-et-frais">Uniformes, fournitures et frais</h3>
+<ul><li>Demandez de l'aide à l'école ou au conseil scolaire.</li><li>Demandez s'ils peuvent vous dispenser de frais.</li><li>Cela s'appelle une <strong>exonération de frais (fee waiver)</strong>.</li><li>Vous pouvez aussi appeler ou envoyer un SMS au <strong>211</strong>.</li><li>Dans la plus grande partie du Canada, c'est ouvert 24 heures sur 24.</li><li>Ce service peut vous aider à trouver des programmes communautaires près de chez vous.</li></ul>
+<h2 id="australie">Australie</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>L'Australie n'a pas de programme national de repas scolaires gratuits.</p>
+<p>Mais il existe des aides des États.</p>
+<p>Et les écoles peuvent aider les familles qui ont des problèmes d'argent.</p>
+<h3 id="victoria-camps-sports-and-excursions-fund-csef">Victoria : Camps, Sports and Excursions Fund (CSEF)</h3>
+<p>Voici ce que dit vic.gov.au.</p>
+<ul><li>C'est à partir du <strong>1er janvier 2026</strong>.</li><li>Les familles qui y ont droit reçoivent <strong>$400 par élève du primaire ou du secondaire</strong>.</li><li>C'est pour :</li><li>les camps scolaires</li><li>les sorties</li><li>les excursions</li><li>les programmes sportifs</li><li>Le parent ou la personne qui s'occupe de l'enfant doit avoir une <strong>carte de réduction (concession card)</strong>.</li><li>Ce doit être une carte attribuée sous condition de ressources.</li><li>Certains élèves de plus de 16 ans peuvent faire la demande avec leur propre carte.</li><li>L'argent est versé à l'école.</li><li>Il est pour les activités de votre enfant.</li></ul>
+<p><strong>Situation au 24 décembre 2026 :</strong></p>
+<ul><li>Les demandes pour 2026 ont fermé le 26 juin 2026.</li><li>Consultez la page pour les dates de 2027.</li></ul>
+<h3 id="victoria-school-breakfast-clubs">Victoria : School Breakfast Clubs</h3>
+<ul><li>Les élèves reçoivent de la nourriture saine gratuite.</li><li>C'est dans les écoles publiques du Victoria qui choisissent d'y participer.</li><li>Renseignez-vous auprès de votre école.</li></ul>
+<h3 id="nsw">NSW</h3>
+<p>Selon le NSW Government, l'enseignement public est gratuit.</p>
+<ul><li>Les contributions volontaires à l'école sont vraiment <strong>volontaires</strong>.</li><li>C'est aux parents et aux personnes qui s'occupent des enfants de décider.</li><li>Vous n'avez pas payé une contribution volontaire ?</li><li>On ne peut pas refuser à votre enfant le programme scolaire minimum pour cette raison.</li><li>Vous ne pouvez pas payer des frais comme les uniformes à cause de problèmes d'argent ?</li><li>Vous pouvez peut-être avoir de l'aide de l'école.</li><li>Ou vous n'aurez peut-être pas à payer certains frais.</li><li><strong>Contactez le chef d'établissement (principal).</strong></li></ul>
+<h3 id="autres-tats-et-territoires">Autres États et territoires</h3>
+<p>Demandez au chef d'établissement ou au responsable administratif (business manager) de votre école :</p>
+<ul><li>s'il existe une aide si vous avez des problèmes d'argent</li><li>s'il existe des plans de paiement</li><li>s'il existe des boutiques d'uniformes d'occasion</li></ul>
+<h3 id="no-interest-loans-nils">No Interest Loans (NILs)</h3>
+<ul><li>Ce sont des prêts sans intérêts, sans frais ni charges.</li><li>Ils sont pour les choses dont vous avez vraiment besoin.</li><li>Cela comprend les frais de scolarité.</li><li>Vous pouvez emprunter jusqu'à $2,000.</li><li>Vous le remboursez sur 24 mois.</li><li>Vous pouvez peut-être en avoir un si, par exemple :</li><li>vous avez une Health Care Card</li><li>ou une Pension Card</li><li><strong>Cela reste un prêt.</strong></li><li>N'empruntez que ce que vous pouvez rembourser.</li><li>nils.com.au.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai demandé au secrétariat de l'école quelles aides existent.</li><li>☐ J'ai demandé les repas scolaires gratuits.</li><li>Même si mon enfant a des repas universels.</li><li>☐ J'ai demandé une aide pour l'uniforme ou l'habillement.</li><li>Avant la date limite.</li><li>☐ J'ai posé des questions sur l'aide pour les sorties, les camps et les fournitures.</li><li>☐ J'ai refait une demande après un changement.</li><li>Par exemple, j'ai perdu mon emploi.</li><li>Ou j'ai reçu une nouvelle prestation.</li><li>☐ J'ai programmé un rappel pour la date d'ouverture de l'an prochain.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Période scolaire :</strong> les semaines où l'école est ouverte.</li><li><strong>Aide (grant) :</strong> de l'argent que vous recevez et que vous ne remboursez pas.</li><li><strong>Carte de réduction (concession card) :</strong> une carte qui montre que vous pouvez avoir de l'aide ou des prix plus bas.</li><li><strong>Condition de ressources :</strong> un contrôle de vos revenus et de votre argent.</li><li><strong>Articles de marque :</strong> des vêtements avec le nom ou le logo de l'école.</li><li><strong>Protection transitoire :</strong> une règle qui permet à certains enfants de garder des repas gratuits pendant un temps après un changement des règles.</li><li><strong>Exonération de frais :</strong> quand on vous dispense de payer des frais.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Demander des repas scolaires gratuits (Angleterre) : <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>GOV.UK, Aide pour les frais d'habillement scolaire : <a href="https://www.gov.uk/school-uniform" rel="noopener noreferrer">https://www.gov.uk/school-uniform</a></li><li>mygov.scot, Repas scolaires : <a href="https://www.mygov.scot/school-meals" rel="noopener noreferrer">https://www.mygov.scot/school-meals</a></li><li>mygov.scot, Aides à l'habillement : <a href="https://www.mygov.scot/clothing-grants" rel="noopener noreferrer">https://www.mygov.scot/clothing-grants</a></li><li>GOV.WALES, Universal Primary Free School Meals : <a href="https://www.gov.wales/universal-primary-free-school-meals-upfsm" rel="noopener noreferrer">https://www.gov.wales/universal-primary-free-school-meals-upfsm</a></li><li>GOV.WALES, Les repas scolaires gratuits étendus aux élèves de years 7 et 8 (6 novembre 2026) : <a href="https://www.gov.wales/free-school-meals-rolled-out-pupils-years-7-and-8" rel="noopener noreferrer">https://www.gov.wales/free-school-meals-rolled-out-pupils-years-7-and-8</a></li><li>GOV.WALES, School Essentials Grant : <a href="https://www.gov.wales/school-essentials-grant-help-school-costs" rel="noopener noreferrer">https://www.gov.wales/school-essentials-grant-help-school-costs</a></li><li>nidirect, Uniforme scolaire : <a href="https://www.nidirect.gov.uk/articles/school-uniform-and-uniform-grants" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/school-uniform-and-uniform-grants</a></li><li>gov.ie, Centre d'information sur le programme des manuels scolaires (Schoolbooks Scheme) : <a href="https://www.gov.ie/en/department-of-education/publications/schoolbooks-scheme-information-hub/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-education/publications/schoolbooks-scheme-information-hub/</a></li><li>gov.ie, School Meals Scheme : <a href="https://www.gov.ie/en/department-of-social-protection/services/school-meals-scheme/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/school-meals-scheme/</a></li><li>gov.ie, School Meals Scheme : réponses à vos questions : <a href="https://www.gov.ie/en/department-of-social-protection/publications/school-meals-scheme-your-questions-answered/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/publications/school-meals-scheme-your-questions-answered/</a></li><li>gov.ie, Back to School Clothing and Footwear Allowance : <a href="https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/</a></li><li>Citizens Information (Irlande), Back to School Clothing and Footwear Allowance : <a href="https://www.citizensinformation.ie/en/social-welfare/families-and-children/back-to-school-clothing-and-footwear-allowance/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/social-welfare/families-and-children/back-to-school-clothing-and-footwear-allowance/</a></li><li>USA.gov, Repas scolaires : <a href="https://www.usa.gov/school-meals" rel="noopener noreferrer">https://www.usa.gov/school-meals</a></li><li>Government of Canada, Document d'information : vision fédérale d'un National School Food Program (juin 2026) : <a href="https://www.canada.ca/en/employment-social-development/news/2026/06/backgrounder-federal-vision-for-a-national-school-food-program.html" rel="noopener noreferrer">https://www.canada.ca/en/employment-social-development/news/2026/06/backgrounder-federal-vision-for-a-national-school-food-program.html</a></li><li>211 Canada : <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>211 (États-Unis) : <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>vic.gov.au, Camps, Sports and Excursions Fund : <a href="https://www.vic.gov.au/camps-sports-and-excursions-fund" rel="noopener noreferrer">https://www.vic.gov.au/camps-sports-and-excursions-fund</a></li><li>vic.gov.au, Programme School Breakfast Clubs : <a href="https://www.vic.gov.au/school-breakfast-clubs-program" rel="noopener noreferrer">https://www.vic.gov.au/school-breakfast-clubs-program</a></li><li>NSW Government, Obtenir de l'aide pour les frais de l'école primaire : <a href="https://www.nsw.gov.au/education-and-training/primary-and-high-school/starting-primary-school/get-help-costs" rel="noopener noreferrer">https://www.nsw.gov.au/education-and-training/primary-and-high-school/starting-primary-school/get-help-costs</a></li><li>NSW Department of Education, Politique sur les contributions scolaires volontaires : <a href="https://education.nsw.gov.au/policy-library/policies/pd-2020-0472-12" rel="noopener noreferrer">https://education.nsw.gov.au/policy-library/policies/pd-2020-0472-12</a></li><li>No Interest Loans (NILs), Good Shepherd : <a href="https://nils.com.au/" rel="noopener noreferrer">https://nils.com.au/</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canada) : <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia : <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlande), Que faire en cas d'urgence (appelez le 112 ou le 999) : <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Repas scolaires gratuits, aides pour l'uniforme et aide pour les frais de scolarité</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free School Meals, Uniform Grants and Help With School Costs English version: free-help/guides/easy-read-free-school-meals-uniforms-and-school-costs.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-school-meals-uniforms-and-school-costs.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

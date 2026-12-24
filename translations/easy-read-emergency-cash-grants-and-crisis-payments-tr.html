@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Acil Nakit Hibeleri ve Kriz Ödemeleri</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Acil Nakit Hibeleri ve Kriz Ödemeleri">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Acil Nakit Hibeleri ve Kriz Ödemeleri">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-acil-nakit-hibeleri-ve-kriz-demeleri">Kolay Okunur: Acil Nakit Hibeleri ve Kriz Ödemeleri</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Tehlikede misiniz?</strong></p>
+<p><strong>Ya da biri yaralandı mı?</strong></p>
+<p><strong>Acil durum numaranızı arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>İrlanda:</strong> 112 veya 999</li><li><strong>ABD ve Kanada:</strong> 911</li><li><strong>Avustralya:</strong> 000</li></ul>
+<p><strong>Kendinizi umutsuz mu hissediyorsunuz?</strong></p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong>'ü arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li><strong>Kanada:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>Günün 24 saati açıktır.</li><li>Yılın her günü açıktır.</li><li><strong>Avustralya:</strong> Lifeline. <strong>13 11 14</strong>'ü arayın.</li><li>7/24 arayabilirsiniz.</li><li>Ya da <strong>0477 13 11 14</strong>'e mesaj gönderin.</li></ul>
+<p><strong>Evde biri size zarar mı veriyor?</strong></p>
+<ul><li>Güvenli şekilde ayrılmak için yardım alabilirsiniz.</li><li>"Evde Biri Size Zarar Veriyorsa Güvenli Şekilde Yardım Bulmak" rehberimize bakın.</li></ul>
+<p><strong>Bu gece yiyeceğiniz veya uyuyacak yeriniz yok mu?</strong></p>
+<ul><li>"Acil Gıda, Barınak ve Kriz Desteği Bulmak" rehberimize bakın.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bazen bir sonraki maaşınızdan veya sosyal yardım ödemenizden önce paranız biter.</p>
+<p>Örneğin:</p>
+<ul><li>Ocağınız bozulur.</li><li>Bir ödeme gecikir.</li><li>İşinizi kaybedersiniz.</li><li>Aniden evden ayrılmak zorunda kalırsınız.</li></ul>
+<p>Çoğu ülkede böyle zamanlar için resmî acil yardım vardır.</p>
+<p>Yardımın bir kısmı <strong>hibedir</strong>.</p>
+<ul><li>Hibeyi geri ödemezsiniz.</li></ul>
+<p>Yardımın bir kısmı <strong>avans</strong> veya <strong>faizsiz kredidir</strong>.</p>
+<ul><li>Bunu geri ödersiniz.</li><li>Genellikle gelecekteki ödemelerinizden kesilir.</li></ul>
+<p>Bu rehber şu ülkelerdeki başlıca resmî yardımlarla ilgilidir:</p>
+<ul><li>Birleşik Krallık</li><li>İrlanda</li><li>ABD</li><li>Kanada</li><li>Avustralya</li></ul>
+<p>Ayrıca yardımı nasıl isteyeceğinizi de anlatır.</p>
+<p><strong>Bilmekte fayda var:</strong></p>
+<ul><li>Yardım genellikle her kişi için ayrı ayrı değerlendirilir.</li><li>Çoğu zaman yalnızca sınırlı miktarda para vardır.</li><li>Para bitebilir.</li><li>Kimse size bir ödeme sözü veremez.</li><li>Ama sormaya her zaman değer.</li><li>Ve erken sormaya değer.</li></ul>
+<p>Kurallar ve tutarlar değişir.</p>
+<p><strong>Her zaman ülkenizin resmî sayfasına bakın.</strong></p>
+<p>Bir karar vermeden önce bunu yapın.</p>
+<h2 id="ba-vurmadan-nce-i-e-yarayan-5-ey">Başvurmadan önce: işe yarayan 5 şey</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Bunun bir hibe mi, kredi mi, yoksa avans mı olduğunu bilin.</strong></li><li>Hibeyi geri ödemek zorunda değilsiniz.</li><li>Avansı veya krediyi geri ödemek zorundasınız.</li><li>Çoğu zaman sonraki ödemelerinizden biraz kesilir.</li><li>Size hangisinin teklif edildiğini sorun.</li><li>☐ <strong>Acil durumun ne olduğunu açıkça söyleyin.</strong></li><li>Ve neye ihtiyacınız olduğunu söyleyin.</li><li>Örneğin "food until my payment on Friday" (Cuma günkü ödememe kadar yiyecek).</li><li>Ya da "a replacement cooker" (yerine yeni bir ocak).</li><li>☐ <strong>Temel bilgileri hazır bulundurun:</strong></li><li>varsa kimliğiniz</li><li>sosyal yardım veya referans numaranız</li><li>banka bilgileriniz</li><li>ne kadar paranız ve hangi faturalarınız olduğu</li><li>☐ <strong>"Is there anything else I can get?" (Alabileceğim başka bir şey var mı?) diye sorun.</strong></li><li>Personel çoğu zaman duyurulmayan yardımlardan haberdardır.</li><li>☐ <strong>Dolandırıcılığa dikkat edin.</strong></li><li>Gerçek devlet yardımı sizden önce bir ücret ödemenizi istemez.</li><li>Aşağıdaki "Hibe dolandırıcılıklarına ve tefecilere dikkat edin" bölümüne bakın.</li></ul>
+<h2 id="birle-ik-krall-k">Birleşik Krallık</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="belediyenizden-yard-m">Belediyenizden yardım</h3>
+<p>Bu, İngiltere (England), İskoçya ve Galler içindir.</p>
+<p>GOV.UK'e göre yerel belediyeniz ihtiyacınız olan şeylerde yardımcı olabilir.</p>
+<p>Örneğin:</p>
+<ul><li>enerji ve su faturaları</li><li>yiyecek</li><li>evde ihtiyacınız olan şeyler</li><li>konut masrafları</li></ul>
+<h3 id="i-ngiltere-england-crisis-and-resilience-fund">İngiltere (England): Crisis and Resilience Fund</h3>
+<p>24 Aralık 2026 itibarıyla adı budur.</p>
+<p>GOV.UK şunları söylüyor:</p>
+<ul><li>Bu fon <strong>savunmasız</strong> olan herkes içindir.</li><li>Ya da ihtiyacı olan şeyleri karşılayamayan herkes için.</li><li><strong>Sosyal yardım alıyor olmanız gerekmez.</strong></li><li>Sosyal yardım alıyor musunuz?</li><li>Bu fondan yapılan bir ödeme onları değiştirmeyecektir.</li></ul>
+<p>Her belediye kendi programını yürütür.</p>
+<p>Bu yüzden şunlar her bölgede farklıdır:</p>
+<ul><li>kurallar</li><li>nasıl başvurulacağı</li><li>paranın kime gittiği</li></ul>
+<p>Bazı belediyeler parayı yerel hayır kurumları aracılığıyla dağıtır.</p>
+<p>Bazı belediyeler her hanenin yılda yalnızca bir kez başvurmasına izin verir.</p>
+<p>Belediyenizin web sitesine bakın.</p>
+<h3 id="i-sko-ya-scottish-welfare-fund">İskoçya: Scottish Welfare Fund</h3>
+<p>mygov.scot şunları söylüyor.</p>
+<ul><li>16 yaşında veya daha büyük olmanız gerekir.</li><li>Düşük gelirli olmanız gerekir.</li><li>Ya da belirli sosyal yardımları alıyor olmanız.</li><li>Yerel belediyeniz aracılığıyla başvurun.</li></ul>
+<p>Bunlar <strong>hibedir</strong>. Geri ödemezsiniz.</p>
+<ul><li><strong>Crisis Grant</strong></li><li>Beklemediğiniz bir acil durum için.</li><li>Örneğin yangın, sel veya işinizi kaybetmek.</li><li><strong>Community Care Grant</strong></li><li>Kendi başınıza yaşamanıza yardımcı olmak için.</li><li>Ya da baktığınız birinin kendi başına yaşamasına yardımcı olmak için.</li></ul>
+<h3 id="galler-discretionary-assistance-fund">Galler: Discretionary Assistance Fund</h3>
+<p>GOV.WALES'e göre 2 <strong>hibe</strong> vardır.</p>
+<p>Bunları geri ödemezsiniz.</p>
+<p><strong>Emergency Assistance Payment</strong></p>
+<p>Gerçekten ihtiyacınız olan masraflar içindir.</p>
+<p>Örneğin:</p>
+<ul><li>yiyecek</li><li>gaz</li><li>elektrik</li><li>ısınma yakıtı (heating oil)</li><li>acil yolculuk</li></ul>
+<p>Şunlardan herhangi biri doğruysa bu ödemeyi alabilirsiniz:</p>
+<ul><li>Çok ciddi para sorunlarınız var.</li><li>İşinizi kaybettiniz.</li><li>Sosyal yardıma başvurdunuz.</li><li>Ve ilk ödemenizi bekliyorsunuz.</li></ul>
+<p>Sürekli devam eden ve ödeyemediğiniz faturalar için kullanamazsınız.</p>
+<p><strong>Individual Assistance Payment</strong></p>
+<ul><li>Kendi başınıza yaşamanıza yardımcı olmak için.</li><li>Ya da baktığınız birinin kendi başına yaşamasına yardımcı olmak için.</li><li>Örneğin:</li><li>buzdolabı veya çamaşır makinesi gibi <strong>beyaz eşya</strong></li><li>yatak gibi mobilya</li></ul>
+<h3 id="kuzey-i-rlanda-discretionary-support">Kuzey İrlanda: Discretionary Support</h3>
+<p>nidirect şunları söylüyor.</p>
+<p>Şunlar içindir:</p>
+<ul><li>çok ciddi veya olağandışı bir durum</li><li>ya da bir kriz</li></ul>
+<p>Bu durum sizi büyük risk altına sokmalıdır.</p>
+<ul><li>Ya da yakın ailenizi.</li><li>Sağlık, güvenlik veya refah için bir risk olabilir.</li></ul>
+<p>Şu konularda yardım edebilir:</p>
+<ul><li>gıda gibi kısa vadeli yaşam giderleri</li><li>ocak gibi ev için temel eşyalar</li><li>bazı diğer masraflar</li></ul>
+<p>Size <strong>faizsiz kredi</strong> veya <strong>hibe</strong> teklif edilebilir.</p>
+<p>Bu, durumunuza bağlıdır.</p>
+<p><strong>Kimler alabilir:</strong></p>
+<ul><li><strong>Kesintilerden</strong> sonraki toplam yıllık geliriniz en fazla <strong>£29,741.40</strong> olmalıdır.</li><li>Buna partnerinizin geliri de dahildir.</li><li>Bu, 24 Aralık 2026 itibarıyladır.</li><li>18 yaşından büyük olmanız gerekir.</li><li>Ya da ebeveyn desteğiniz yoksa en az 16 yaşında olmanız gerekir.</li></ul>
+<p><strong>0800 587 2750</strong> numarasını arayın.</p>
+<h3 id="universal-credit-avanslar-ve-zor-durum-demeleri">Universal Credit: avanslar ve zor durum ödemeleri</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Bu, Universal Credit alıyorsanız geçerlidir.</p>
+<p>Ya da Universal Credit için başvuruyorsanız.</p>
+<p>GOV.UK'e göre bunları geri ödersiniz.</p>
+<p>Gelecekteki Universal Credit ödemelerinizden kesilirler.</p>
+<p><strong>İlk ödemenize avans</strong></p>
+<ul><li>Bu, faturalar veya diğer masraflar için yardım içindir.</li><li>İlk ödemenizi beklediğiniz süre içindir.</li><li>Alabileceğiniz en yüksek tutar, ilk tahmini ödemenizin tutarıdır.</li><li>Genellikle <strong>24 ay</strong> boyunca geri ödersiniz.</li><li>GOV.UK'e göre sonucu genellikle aynı gün öğreneceksiniz.</li><li>Geri ödemeleri karşılayamıyor musunuz?</li><li>Bunların 3 ay ertelenmesini isteyebilirsiniz.</li></ul>
+<p><strong>Tutarın tamamını almak zorunda değilsiniz.</strong></p>
+<ul><li>Yalnızca ihtiyacınız olanı isteyin.</li><li>Geri ödemek, gelecekteki ödemelerinizi küçültür.</li></ul>
+<p><strong>Budgeting Advance</strong></p>
+<p>Tek seferlik bir masraf içindir.</p>
+<p>Örneğin:</p>
+<ul><li>mobilya</li><li>ocak veya çamaşır makinesi</li><li>giysi veya ayakkabı</li><li>ev onarımları</li><li>cenaze masrafları</li><li>taşınıyorsanız kira depozitosu veya taşınma masrafları</li></ul>
+<p>Şunlar için <strong>kullanamazsınız</strong>:</p>
+<ul><li>yiyecek</li><li>gaz veya elektrik faturaları</li><li>kira</li><li>borçları kapatmak</li></ul>
+<p><strong>Ne kadar (24 Aralık 2026 itibarıyla):</strong></p>
+<ul><li><strong>£100</strong>'den başlar.</li><li>Bekârsanız en fazla <strong>£348</strong>.</li><li>Çiftler için en fazla <strong>£464</strong>.</li><li>Çocuklarınız varsa en fazla <strong>£812</strong>.</li></ul>
+<p><strong>Kimler alabilir:</strong></p>
+<p>Genellikle şunlardan birini <strong>6 ay veya daha uzun süredir</strong> alıyor olmanız gerekir:</p>
+<ul><li>Universal Credit</li><li>Employment and Support Allowance</li><li>Pension Credit</li></ul>
+<p>Ya da işe başlamak için paraya ihtiyacınız vardır.</p>
+<p>Ya da işte kalmak için.</p>
+<p><strong>Şu durumlarda alamazsınız:</strong></p>
+<ul><li>Son 6 ayda £2,600'den fazla kazandınız.</li><li>Çiftler için bu tutar £3,600'dür.</li><li>Ya da daha önce aldığınız bir Budgeting Advance'i ödeyip bitirmediniz.</li></ul>
+<p><strong>Ödemeniz bir yaptırım (sanction) nedeniyle mi kesildi?</strong></p>
+<ul><li>Zor durum ödemesi (hardship payment) alabilirsiniz.</li><li>GOV.UK buna "recoverable" (geri alınabilir) zor durum ödemesi der.</li><li>Bu, onu geri ödediğiniz anlamına gelir.</li><li>Gelecekteki Universal Credit ödemelerinizden kesilir.</li><li>"Sosyal Yardımınız Durduruldu, Kesildi veya Geri mi İsteniyor? Yaptırımlar, Fazla Ödemeler ve İtirazlar: Ücretsiz Yardım" rehberimize bakın.</li></ul>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>Universal Credit journal'ınızı (çevrimiçi hesap günlüğü) kullanın.</li><li>Ya da iş koçunuza (work coach) sorun.</li><li>Ya da Universal Credit yardım hattını arayın: <strong>0800 328 5644</strong>.</li><li>Galce: 0800 328 1744.</li><li>Pazartesiden cumaya, 8am ile 5pm arası.</li><li>Açılış saatleri Noel ve Yılbaşı döneminde değişir.</li><li>GOV.UK'i kontrol edin.</li></ul>
+<h2 id="i-rlanda">İrlanda</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<h3 id="additional-needs-payment-anp">Additional Needs Payment (ANP)</h3>
+<p>Citizens Information şunları söylüyor.</p>
+<ul><li>Gerçekten ihtiyacınız olan bir masrafa yardımcı olur.</li><li>Haftalık gelirinizden veya birikimlerinizden karşılayamadığınız bir masraf içindir.</li><li>Eskiden başka adları olan ödemeleri de kapsar.</li><li>Exceptional Needs ödemeleri.</li><li>Urgent Needs ödemeleri.</li></ul>
+<p><strong>Kimler alabilir:</strong></p>
+<ul><li>Bir sosyal yardım ödemesi (social welfare payment) alıyorsanız bu ödemeyi alabilirsiniz.</li><li><strong>Ya da</strong> düşük gelirle çalışıyorsanız.</li><li>Kaç saat çalıştığınız fark etmez.</li></ul>
+<p><strong>Neler için yardımcı olabilir. Örneğin:</strong></p>
+<ul><li>daha yüksek yakıt veya elektrik masrafları</li><li>gerçekten gerekli onarımlar</li><li>ev aletlerinin ve mobilyaların yenilenmesi</li><li>cenaze masrafları</li><li>özel kiralık konutlar için depozitolar</li><li><strong>yangın gibi acil bir durumdan sonra gıda, giysi ve barınak</strong></li></ul>
+<p>Gerçekten ihtiyacınız olan diğer masraflar da karşılanabilir.</p>
+<p><strong>Ne kadar:</strong></p>
+<ul><li><strong>Sabit bir tutar yoktur</strong>.</li><li>Bir Community Welfare Officer (CWO) şunlara bakar:</li><li>geliriniz</li><li>birikimleriniz</li><li>masraflarınız</li><li>neye ihtiyacınız olduğu</li></ul>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>MyWelfare.ie üzerinden çevrimiçi.</li><li>Doğrulanmış bir MyGovID gerekir.</li><li>Ya da posta yoluyla.</li><li>Form SWA1'i kullanın.</li><li>Ya da yerel CWO'nuzdan randevu alın.</li></ul>
+<p>Sizden şunların belgesi istenecektir:</p>
+<ul><li>geliriniz</li><li>kimliğiniz</li><li>adresiniz</li><li>neye ihtiyacınız olduğu</li></ul>
+<p><strong>İletişim:</strong></p>
+<ul><li>National Phone Line for Community Welfare Services: <strong>0818 607080</strong>.</li></ul>
+<p><strong>Formlar için ücretsiz yardım:</strong></p>
+<ul><li>Citizens Information: <strong>0818 07 4000</strong>.</li><li>Pazartesiden cumaya, 9am ile 8pm arası.</li></ul>
+<h2 id="abd">ABD</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Bireyler için tek bir ulusal acil nakit hibesi yoktur.</p>
+<p>Yardımları eyaletler, ilçeler (counties) ve yerel hayır kurumları yürütür.</p>
+<p><strong>211'i arayın</strong></p>
+<ul><li>211 sizi yerel yardıma bağlar.</li><li>Örneğin konut, elektrik, su ve gaz faturaları ve gıda.</li><li>Aramalar gizlidir.</li><li>211.org.</li></ul>
+<p><strong>TANF (Temporary Assistance for Needy Families)</strong></p>
+<p>USA.gov şunları söylüyor:</p>
+<ul><li>Federal hükümet finanse eder.</li><li>Her eyalet onu yürütür.</li><li>Ailelerin şunları ödemesine yardımcı olur:</li><li>yiyecek</li><li>konut</li><li>ev enerjisi</li><li>çocuk bakımı</li><li>Her eyalet onu farklı şekilde yürütür.</li><li>Her eyalet ona farklı bir ad verir.</li><li>Yerel TANF ofisinizi USA.gov üzerinden bulun.</li></ul>
+<p><strong>Enerji faturaları (LIHEAP)</strong></p>
+<p>USA.gov'a göre LIHEAP size şu konularda yardımcı olabilir:</p>
+<ul><li>ısınma veya soğutma faturalarını ödemek</li><li>ya da <strong>enerji krizi sırasında acil destek hizmetleri</strong> almak</li></ul>
+<p>Kimlerin alabileceği gelire bağlıdır.</p>
+<p>Kuralları her eyalet belirler.</p>
+<p>Elektriğiniz kesildi mi?</p>
+<p>Ya da kesilebilir mi?</p>
+<ul><li>USA.gov, eyaletinizin kurallarını nasıl bulacağınızı açıklar.</li><li>Ve kiminle iletişime geçeceğinizi.</li></ul>
+<p><strong>Bir afetten sonra</strong></p>
+<ul><li>USA.gov, FEMA yardımını ve diğer programları listeler.</li><li>Bu, başkanın ilan ettiği afetler içindir.</li><li>"Ev Yangını, Sel veya Fırtınadan Sonra: Ücretsiz Acil Yardım" rehberimize bakın.</li></ul>
+<p><strong>Yerel olarak sorun</strong></p>
+<p>Bunların çoğu zaman kira veya fatura ödemeleri için küçük acil yardım fonları vardır:</p>
+<ul><li>ilçe sosyal hizmetleri</li><li>kiliseler</li><li>toplum eylem kuruluşları (community action agencies)</li></ul>
+<h2 id="kanada">Kanada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p>Acil yardımı eyaletler ve bölgeler (territories) yürütür.</p>
+<p>İşte bazı örnekler.</p>
+<h3 id="ontario-acil-yard-m-emergency-assistance">Ontario: acil yardım (emergency assistance)</h3>
+<p>Şu kişiler içindir:</p>
+<ul><li>Ontario'da yaşayan</li><li>bir kriz veya acil durum içinde olan</li><li>örneğin <strong>tahliye edilen</strong></li><li>ya da istismarcı bir ilişkiden ayrılan</li><li>gıda ve konut gibi şeyler için yeterli parası olmayan</li></ul>
+<p><strong>Ne kadar (24 Aralık 2026 itibarıyla):</strong></p>
+<ul><li>ontario.ca bir örnek verir.</li><li>Gıda ve barınma için yardıma ihtiyacı olan bekâr bir kişi <strong>bir ay için yaklaşık $733</strong> alabilir.</li><li>Çocuklarınız varsa daha fazladır.</li><li>En fazla 48 gün sürebilir.</li><li>Bu, durumunuza bağlıdır.</li></ul>
+<p><strong>Şunlardan birini zaten alıyorsanız bu yardımı alamazsınız:</strong></p>
+<ul><li>Ontario Works</li><li>ODSP (Ontario Disability Support Program)</li></ul>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>Şunların hepsi sizde varsa çevrimiçi başvurun:</li><li>bir SIN (Social Insurance Number)</li><li>bir e-posta adresi</li><li>bir telefon numarası</li><li>Bunlar sizde yok mu?</li><li>Ya da bir First Nations topluluğunda mı yaşıyorsunuz?</li><li>O zaman yerel Ontario Works ofisinizle iletişime geçin.</li><li>Bir görevli sizinle <strong>4 iş günü</strong> içinde iletişime geçmelidir.</li></ul>
+<h3 id="alberta-emergency-needs-allowance">Alberta: Emergency Needs Allowance</h3>
+<p>Beklemediğiniz bir acil durum içindir.</p>
+<ul><li>Buna neden olan şeyi kontrol edemezdiniz.</li><li><strong>Ciddi bir sağlık riski</strong> oluşturur.</li><li>Bir sonraki maaşınızı veya sosyal yardımınızı bekleyemezsiniz.</li></ul>
+<p><strong>Şu durumlarda başvurabilirsiniz:</strong></p>
+<ul><li>Income Support alıyorsunuz.</li><li>Ya da gelir elde eden bir Alberta sakinisiniz.</li><li>Ama bu acil durum için yeterli paranız yok.</li><li>Bu acil durum tek seferlik ve kısa vadelidir.</li><li>Ve Income Support kurallarını karşılıyorsunuz.</li></ul>
+<p>Income Support Contact Centre <strong>her gün 24 saat</strong> açıktır.</p>
+<p><strong>1-866-644-5135</strong> numarasını arayın.</p>
+<h3 id="british-columbia-crisis-supplement">British Columbia: crisis supplement</h3>
+<ul><li>Bu, gelir veya engellilik yardımı alıyorsanız geçerlidir.</li><li>Beklemediğiniz acil bir ihtiyacınız var.</li><li>Bu, sağlığınızı veya güvenliğinizi etkileyebilir.</li><li>Ya da ailenizin sağlığını veya güvenliğini.</li><li>O zaman crisis supplement (kriz ek ödemesi) alabilirsiniz.</li><li>Görevlinize sorun.</li></ul>
+<h3 id="di-er-eyaletler-ve-b-lgeler">Diğer eyaletler ve bölgeler</h3>
+<ul><li><strong>211</strong>'i arayın veya mesaj gönderin.</li><li>211 Canada'ya göre hizmet ücretsiz ve gizlidir.</li><li>Kanada'nın çoğu yerinde günün 24 saati açıktır.</li><li>150'den fazla dilde hizmet verir.</li></ul>
+<h2 id="avustralya">Avustralya</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<h3 id="crisis-payment">Crisis Payment</h3>
+<p>Services Australia'nın farklı Crisis Payment türleri vardır.</p>
+<p>Bunlar çok ciddi durumlar içindir.</p>
+<p>Bunlar arasında şunlar vardır:</p>
+<ul><li><strong>Aile içi ve ev içi şiddet.</strong></li><li>Şiddet sizi evinizden ayrılmaya zorladı.</li><li>Ya da şiddeti uygulayan kişi evden ayrıldı.</li><li>Ya da o kişi evden uzaklaştırıldı.</li><li><strong>Evinizden ayrılmak zorunda kalmak.</strong></li><li>Örneğin yangın, sel veya toplumsal şiddet nedeniyle.</li><li>Ve yakında geri dönmeniz makul değil.</li><li><strong>Avustralya'ya insani amaçla kabul edilen biri (humanitarian entrant) olarak ilk kez gelmek.</strong></li><li><strong>Cezaevinden veya psikiyatrik kapatılmadan (psychiatric confinement) çıkmak.</strong></li><li>Orada en az 14 gün kalmış olmanız gerekir.</li></ul>
+<p>Her türün kendi kuralları vardır.</p>
+<p><strong>Aile içi şiddet ve diğer aşırı koşullar ödemeleri</strong></p>
+<p>Bunlar için şunların hepsini yapmanız gerekir:</p>
+<ul><li>Bir <strong>gelir desteği ödemesine</strong> (income support payment) uygun olmak veya bunu alıyor olmak.</li><li>Örneğin JobSeeker Payment veya Parenting Payment.</li><li>Ya da ABSTUDY Living Allowance.</li><li><strong>Ciddi mali sıkıntı</strong> içinde olmak.</li><li>Olay olduğunda Avustralya'da bulunmak.</li><li>Ve başvurduğunuzda Avustralya'da bulunmak.</li></ul>
+<p><strong>Süre sınırı:</strong></p>
+<ul><li><strong>7 gün içinde</strong> Services Australia ile iletişime geçmeniz veya başvurmanız gerekir.</li><li>Örneğin eve dönemeyeceğinize karar verdikten sonraki 7 gün içinde.</li><li>Ya da aile içi şiddetten sonra yaşam düzeniniz değiştikten sonraki 7 gün içinde.</li><li>Sonra başvurunuzu 14 gün içinde göndermeniz gerekir.</li></ul>
+<p><strong>Ne kadar (diğer aşırı koşullar):</strong></p>
+<ul><li><strong>Gelir desteği ödemenizin bir haftalık tutarına</strong> eşittir.</li><li>Bu, en yüksek temel oran üzerinden hesaplanır.</li><li>Diğer ödenekler veya ek ödemeler sayılmaz.</li></ul>
+<p><strong>Kaç tane:</strong></p>
+<ul><li>12 ay içinde bu ödemelerden en fazla 4 tane alabilirsiniz.</li><li>Aile içi ve ev içi şiddet ile diğer aşırı koşullar ödemeleri birlikte sayılır.</li></ul>
+<p><strong>Örneğin şu durumlarda "other extreme circumstances" (diğer aşırı koşullar) ödemesini alamazsınız:</strong></p>
+<ul><li>Kira veya ipotek ödemediğiniz için tahliye edildiniz.</li><li>Ya da aynı olay için bir afet yardımı ödemesi aldınız.</li></ul>
+<h3 id="avans-deme-advance-payment">Avans ödeme (Advance payment)</h3>
+<p>Services Australia şunları söylüyor.</p>
+<ul><li>Centrelink ödemenizin bir kısmını erken alırsınız.</li><li>Hepsini bir kerede alırsınız.</li><li>Bunu geri ödersiniz.</li><li>Sonraki 13 ödemenizde biraz daha az alırsınız.</li></ul>
+<p><strong>Ne kadar (24 Aralık 2026 itibarıyla):</strong></p>
+<ul><li>Örneğin şu ödemeler için:</li><li>JobSeeker Payment</li><li>Parenting Payment</li><li>Youth Allowance</li><li>Avans <strong>$250 ile $500</strong> arasındadır.</li><li>Genellikle ödemeyi en az 3 aydır alıyor olmanız gerekir.</li></ul>
+<p><strong>Şu durumlarda avans alamazsınız:</strong></p>
+<ul><li>Bu ödemelerde son 12 ay içinde bir avans aldınız.</li><li>Bazı istisnalar vardır.</li><li>Ya da Avustralya Hükümeti'ne (Australian Government) borcunuz var.</li></ul>
+<p>Yalnızca geri ödeyebileceğiniz kadarını isteyin.</p>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>Centrelink çevrimiçi hesabınızdan.</li><li>Ya da Express Plus uygulamasından.</li><li>Ya da düzenli ödeme hattınızı arayarak.</li></ul>
+<h3 id="no-interest-loans-nils">No Interest Loans (NILs)</h3>
+<ul><li>Bunlar <strong>faiz, ücret veya masraf içermeyen</strong> kredilerdir.</li><li>Gerçekten ihtiyacınız olan şeyler içindir.</li><li>NILs nakit kredi değildir.</li><li>Para mağazaya veya işletmeye ödenir.</li></ul>
+<p><strong>Şunlar gibi şeyleri karşılayabilir:</strong></p>
+<ul><li>ev eşyaları</li><li>onarımlar</li><li>sağlık masrafları</li><li><strong>kira depozitosu</strong> (rental bond)</li></ul>
+<p><strong>Ne kadar:</strong></p>
+<ul><li>Çoğu şey için en fazla $2,000.</li><li>Kira depozitosu için en fazla $3,000.</li><li>24 ay boyunca geri ödersiniz.</li></ul>
+<p><strong>Örneğin şu durumlarda alabilirsiniz:</strong></p>
+<ul><li>Health Care Card veya Pension Card sahibiyseniz</li><li>ya da son 10 yıl içinde aile içi veya ev içi şiddet yaşadıysanız</li></ul>
+<p><strong>Şunları yapmanız gerekir:</strong></p>
+<ul><li>18 yaşında veya daha büyük olmak</li><li>geri ödeyebileceğinizi göstermek</li></ul>
+<p><strong>Yine de bir kredidir.</strong></p>
+<p>Yalnızca geri ödeyebileceğiniz kadar borç alın.</p>
+<p>nils.com.au.</p>
+<h3 id="hay-r-kurumlar-ndan-acil-yard-m">Hayır kurumlarından acil yardım</h3>
+<ul><li>Ask Izzy ücretsiz yerel yardımları listeler.</li><li>Buna acil para, gıda ve konut dahildir.</li><li>askizzy.org.au.</li></ul>
+<h2 id="hibe-doland-r-c-l-klar-na-ve-tefecilere-dikkat-edin">Hibe dolandırıcılıklarına ve tefecilere dikkat edin</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p><strong>Hibe dolandırıcılıkları</strong></p>
+<ul><li>ABD Federal Trade Commission şunları söylüyor:</li><li>Devlet, hibeler konusunda sizinle durup dururken iletişime geçmez.</li><li>Devlet hibeleri listesi için para ödemeyin.</li><li>Hiçbir peşin ücret ödemeyin.</li><li>Aynı tavsiye her yerde geçerlidir.</li><li>Bir belediyeden veya devletten gelen gerçek acil yardım sizden önce ödeme yapmanızı istemez.</li><li>Hibe teklif eden birine banka giriş bilgilerinizi, PIN'inizi veya tek kullanımlık kodlarınızı asla vermeyin.</li></ul>
+<p><strong>Tefeciler ve pahalı krediler</strong></p>
+<ul><li><strong>Yüksek maliyetli veya yasa dışı borç verenlere karşı dikkatli olun.</strong></li><li><strong>Tefeci</strong>, lisanssız bir borç verendir.</li><li>İngiltere'de (England) bir tefeciden borç aldınız mı?</li><li>Stop Loan Sharks ücretsiz ve gizli destek sunar.</li><li><strong>0300 555 2222</strong> numarasını arayın.</li><li>7/24 arayabilirsiniz.</li><li>Başka bir yerde misiniz?</li><li>Ücretsiz bir borç danışmanıyla konuşun. Aşağıya bakın.</li><li>Ya da biri sizi tehdit ederse polisi arayın.</li><li>Bazı krediler, borç aldığınızdan çok daha pahalıya mal olabilir:</li><li>maaş günü kredileri (payday loans)</li><li>kapıda verilen krediler (doorstep loans)</li><li>kirala-satın al kredileri (rent-to-own)</li><li>Önce yukarıdaki hibeleri ve faizsiz yardımları deneyin.</li><li>Bir borç verenin banka kartınızı, kimliğinizi veya sosyal yardım kartınızı elinde tutmasına asla izin vermeyin.</li><li>"İş ve Kredi Dolandırıcılıkları Nasıl Fark Edilir" rehberimize de bakın.</li></ul>
+<h2 id="bor-lar-n-z-da-varsa">Borçlarınız da varsa</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Ücretsiz ve gizli borç danışmanlığı, faturalar ve borçlu olduğunuz kişiler konusunda size yardımcı olabilir.</p>
+<ul><li><strong>Birleşik Krallık:</strong> StepChange (stepchange.org) ve Citizens Advice.</li><li><strong>İrlanda:</strong> MABS. <strong>0818 07 2000</strong> numarasını arayın.</li><li><strong>Avustralya:</strong> National Debt Helpline. <strong>1800 007 007</strong> numarasını arayın.</li><li>Hafta içi, 9:30am ile 4:30pm arası.</li><li><strong>ABD:</strong> NFCC (nfcc.org).</li><li>Kâr amacı gütmeyen kredi danışmanlığı sunar.</li><li><strong>Kanada:</strong> Credit Counselling Canada (creditcounsellingcanada.ca).</li></ul>
+<p>"Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır" rehberimize bakın.</p>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Belediyeme veya yerel sosyal yardım ofisine acil yardımı sordum.</li><li>☐ Bunun bir hibe mi yoksa geri ödeyeceğim bir şey mi olduğunu sordum.</li><li>☐ Varsa süre sınırı içinde başvurdum.</li><li>Avustralya: 7 gün içinde iletişime geçin.</li><li>☐ Avansı yalnızca geri ödeyebileceksem istedim.</li><li>☐ 211'i aradım (ABD ve Kanada).</li><li>Ya da Ask Izzy'yi kullandım (Avustralya).</li><li>☐ Bir "hibe" almak için hiçbir ücret ödemedim.</li><li>☐ Faturalarım birikiyorsa ücretsiz borç danışmanlığı istedim.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Hibe:</strong> aldığınız ve geri ödemediğiniz para.</li><li><strong>Avans:</strong> bir ödemenin erken aldığınız kısmı. Daha sonra geri ödersiniz.</li><li><strong>Faizsiz kredi:</strong> borç aldığınız ve geri ödediğiniz para. Yalnızca borç aldığınız kadarını geri ödersiniz.</li><li><strong>Savunmasız:</strong> zarar görme veya yardıma ihtiyaç duyma olasılığı daha yüksek olan.</li><li><strong>Beyaz eşya:</strong> buzdolabı veya çamaşır makinesi gibi büyük mutfak makineleri.</li><li><strong>Kesintiler:</strong> gelirinizden düşülen para.</li><li><strong>Yaptırım (sanction):</strong> bir kurala uyulmadığı için sosyal yardımınızda yapılan kesinti.</li><li><strong>Tahliye edilmek:</strong> evinizden çıkmaya zorlanmak.</li><li><strong>Ciddi mali sıkıntı:</strong> çok ciddi para sorunları.</li><li><strong>Kira depozitosu (rental bond):</strong> bir ev kiraladığınızda başta ödediğiniz para. Evden ayrıldığınızda geri alabilirsiniz.</li><li><strong>Psikiyatrik kapatılma:</strong> bir ruh sağlığı hastanesinde tutulmak.</li><li><strong>Tefeci:</strong> lisanssız bir borç veren.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Yerel belediyenizden geçim masraflarına yardım alın: <a href="https://www.gov.uk/cost-living-help-local-council" rel="noopener noreferrer">https://www.gov.uk/cost-living-help-local-council</a></li><li>mygov.scot, Scottish Welfare Fund: <a href="https://www.mygov.scot/scottish-welfare-fund" rel="noopener noreferrer">https://www.mygov.scot/scottish-welfare-fund</a></li><li>GOV.WALES, Discretionary Assistance Fund (DAF): <a href="https://www.gov.wales/discretionary-assistance-fund-daf" rel="noopener noreferrer">https://www.gov.wales/discretionary-assistance-fund-daf</a></li><li>nidirect, Discretionary Support: <a href="https://www.nidirect.gov.uk/articles/discretionary-support" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/discretionary-support</a></li><li>GOV.UK, Universal Credit avansı veya zor durum ödemesi için başvurun (tüm bölümler): <a href="https://www.gov.uk/universal-credit-advance-hardship-payment/print" rel="noopener noreferrer">https://www.gov.uk/universal-credit-advance-hardship-payment/print</a></li><li>Citizens Information (İrlanda), Additional Needs Payment: <a href="https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/</a></li><li>gov.ie, Additional Needs Payment: <a href="https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/</a></li><li>211 (ABD): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>USA.gov, Sosyal yardımlar veya TANF: <a href="https://www.usa.gov/welfare-benefits" rel="noopener noreferrer">https://www.usa.gov/welfare-benefits</a></li><li>USA.gov, Enerji faturalarına yardım alın: <a href="https://www.usa.gov/help-with-energy-bills" rel="noopener noreferrer">https://www.usa.gov/help-with-energy-bills</a></li><li>USA.gov, Bir afetten sonra maddi yardım: <a href="https://www.usa.gov/disaster-financial-help" rel="noopener noreferrer">https://www.usa.gov/disaster-financial-help</a></li><li>FTC (ABD), Devlet hibesi dolandırıcılıkları: <a href="https://consumer.ftc.gov/articles/government-grant-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/government-grant-scams</a></li><li>Ontario, Acil yardım için başvurun: <a href="https://www.ontario.ca/page/apply-emergency-assistance" rel="noopener noreferrer">https://www.ontario.ca/page/apply-emergency-assistance</a></li><li>Alberta, Acil maddi yardım: <a href="https://www.alberta.ca/emergency-financial-assistance" rel="noopener noreferrer">https://www.alberta.ca/emergency-financial-assistance</a></li><li>British Columbia, Gelir veya engellilik yardımı alan kişiler için ek ödemeler: <a href="https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Services Australia, Crisis Payment: <a href="https://www.servicesaustralia.gov.au/crisis-payment" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/crisis-payment</a></li><li>Services Australia, Diğer aşırı koşullar için Crisis Payment'ı kimler alabilir: <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances</a></li><li>Services Australia, Aşırı koşullarda aile içi ve ev içi şiddet için Crisis Payment'ı kimler alabilir: <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence</a></li><li>Services Australia, Diğer aşırı koşullar için ne kadar Crisis Payment alabilirsiniz: <a href="https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get</a></li><li>Services Australia, Avans ödeme (JobSeeker Payment görünümü): <a href="https://www.servicesaustralia.gov.au/advance-payment?context=51411" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/advance-payment?context=51411</a></li><li>No Interest Loans (NILs), Good Shepherd: <a href="https://nils.com.au/" rel="noopener noreferrer">https://nils.com.au/</a></li><li>Ask Izzy (Avustralya): <a href="https://askizzy.org.au/" rel="noopener noreferrer">https://askizzy.org.au/</a></li><li>Stop Loan Sharks (İngiltere [England]): <a href="https://www.stoploansharks.co.uk/" rel="noopener noreferrer">https://www.stoploansharks.co.uk/</a></li><li>StepChange Debt Charity (Birleşik Krallık): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (İrlanda): <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (Avustralya): <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (ABD): <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Kanada): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (İrlanda), Acil bir durumda ne yapmalı (112'yi veya 999'u arayın): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Acil Nakit Hibeleri ve Kriz Ödemeleri: Paranız Bittiğinde Nereye Başvurabilirsiniz</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Emergency Cash Grants and Crisis Payments: Where to Ask When Money Runs Out English version: free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-emergency-cash-grants-and-crisis-payments.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

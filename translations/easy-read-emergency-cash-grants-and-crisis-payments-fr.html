@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Subventions d&#x27;urgence et paiements de crise</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Subventions d&#x27;urgence et paiements de crise">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Subventions d&#x27;urgence et paiements de crise">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-subventions-d-urgence-et-paiements-de-crise">FALC : Subventions d'urgence et paiements de crise</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li><strong>Canada :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>C'est ouvert tous les jours de l'année.</li><li><strong>Australie :</strong> Lifeline. Appelez le <strong>13 11 14</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Ou envoyez un SMS au <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Quelqu'un chez vous vous fait du mal ?</strong></p>
+<ul><li>Vous pouvez avoir de l'aide pour partir en sécurité.</li><li>Lisez notre guide « Trouver de l'aide en sécurité si quelqu'un chez vous vous fait du mal ».</li></ul>
+<p><strong>Vous n'avez rien à manger ou nulle part où dormir ce soir ?</strong></p>
+<ul><li>Lisez notre guide « Trouver de la nourriture, un hébergement et un soutien d'urgence en cas de crise ».</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Parfois, l'argent manque avant votre prochain salaire ou votre prochain paiement de prestation.</p>
+<p>Par exemple :</p>
+<ul><li>Une cuisinière tombe en panne.</li><li>Un paiement est en retard.</li><li>Vous perdez votre emploi.</li><li>Vous devez quitter votre logement soudainement.</li></ul>
+<p>La plupart des pays ont une aide officielle urgente pour ces moments-là.</p>
+<p>Une partie de l'aide est une <strong>subvention</strong>.</p>
+<ul><li>Vous ne remboursez pas une subvention.</li></ul>
+<p>Une partie de l'aide est une <strong>avance</strong> ou un <strong>prêt sans intérêts</strong>.</p>
+<ul><li>Cela, vous le remboursez.</li><li>En général, c'est retiré de vos paiements futurs.</li></ul>
+<p>Ce guide parle des principales aides officielles :</p>
+<ul><li>au Royaume-Uni</li><li>en Irlande</li><li>aux États-Unis</li><li>au Canada</li><li>en Australie</li></ul>
+<p>Il explique aussi comment demander.</p>
+<p><strong>Bon à savoir :</strong></p>
+<ul><li>L'aide est généralement décidée au cas par cas.</li><li>Il y a souvent seulement une somme d'argent limitée.</li><li>Elle peut s'épuiser.</li><li>Personne ne peut vous promettre un paiement.</li><li>Mais cela vaut toujours la peine de demander.</li><li>Et cela vaut la peine de demander tôt.</li></ul>
+<p>Les règles et les montants changent.</p>
+<p><strong>Regardez toujours la page officielle de votre pays.</strong></p>
+<p>Faites-le avant de décider quoi que ce soit.</p>
+<h2 id="avant-de-demander-5-choses-qui-aident">Avant de demander : 5 choses qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Sachez si c'est une subvention, un prêt ou une avance.</strong></li><li>Vous n'avez pas à rembourser une subvention.</li><li>Vous devez rembourser une avance ou un prêt.</li><li>Souvent, une petite somme est retirée de vos prochains paiements.</li><li>Demandez ce qu'on vous propose.</li><li>☐ <strong>Dites clairement quelle est l'urgence.</strong></li><li>Et dites ce dont vous avez besoin.</li><li>Par exemple, « de la nourriture jusqu'à mon paiement de vendredi ».</li><li>Ou « une cuisinière de remplacement ».</li><li>☐ <strong>Préparez l'essentiel :</strong></li><li>une pièce d'identité, si vous en avez une</li><li>votre numéro de prestation ou de référence</li><li>vos coordonnées bancaires</li><li>l'argent et les factures que vous avez</li><li>☐ <strong>Demandez : « Est-ce que je peux avoir autre chose ? »</strong></li><li>Le personnel connaît souvent des aides qui ne sont pas annoncées.</li><li>☐ <strong>Méfiez-vous des arnaques.</strong></li><li>Une vraie aide de l'État ne vous demande pas de payer des frais d'abord.</li><li>Voir « Méfiez-vous des arnaques aux subventions et des usuriers (loan sharks) » plus bas.</li></ul>
+<h2 id="royaume-uni">Royaume-Uni</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="l-aide-de-votre-mairie">L'aide de votre mairie</h3>
+<p>C'est pour l'Angleterre, l'Écosse et le pays de Galles.</p>
+<p>Selon GOV.UK, votre mairie (council) peut peut-être vous aider pour les choses dont vous avez besoin.</p>
+<p>Par exemple :</p>
+<ul><li>les factures d'énergie et d'eau</li><li>la nourriture</li><li>les choses dont vous avez besoin à la maison</li><li>les frais de logement</li></ul>
+<h3 id="angleterre-crisis-and-resilience-fund">Angleterre : Crisis and Resilience Fund</h3>
+<p>C'est son nom à la date du 24 décembre 2026.</p>
+<p>Voici ce que dit GOV.UK :</p>
+<ul><li>C'est pour toute personne <strong>vulnérable</strong>.</li><li>Ou toute personne qui ne peut pas payer les choses dont elle a besoin.</li><li><strong>Vous n'avez pas besoin de toucher des prestations.</strong></li><li>Vous touchez des prestations ?</li><li>Un paiement de ce fonds ne les changera pas.</li></ul>
+<p>Chaque mairie gère son propre programme.</p>
+<p>Donc ces choses sont différentes dans chaque région :</p>
+<ul><li>les règles</li><li>comment faire la demande</li><li>à qui l'argent est versé</li></ul>
+<p>Certaines mairies distribuent l'argent par des associations locales.</p>
+<p>Certaines mairies laissent chaque foyer faire une seule demande par an.</p>
+<p>Consultez le site de votre mairie.</p>
+<h3 id="cosse-scottish-welfare-fund">Écosse : Scottish Welfare Fund</h3>
+<p>Voici ce que dit mygov.scot.</p>
+<ul><li>Vous devez avoir 16 ans ou plus.</li><li>Vous devez avoir de faibles revenus.</li><li>Ou toucher certaines prestations.</li><li>Faites la demande auprès de votre mairie.</li></ul>
+<p>Ce sont des <strong>subventions</strong>. Vous ne les remboursez pas.</p>
+<ul><li><strong>Crisis Grant</strong></li><li>Pour une urgence que vous n'avez pas prévue.</li><li>Par exemple, un incendie, une inondation ou la perte de votre emploi.</li><li><strong>Community Care Grant</strong></li><li>Pour vous aider à vivre de façon autonome.</li><li>Ou pour aider une personne dont vous vous occupez à vivre de façon autonome.</li></ul>
+<h3 id="pays-de-galles-discretionary-assistance-fund">Pays de Galles : Discretionary Assistance Fund</h3>
+<p>Selon GOV.WALES, il y a 2 <strong>subventions</strong>.</p>
+<p>Vous ne les remboursez pas.</p>
+<p><strong>Emergency Assistance Payment</strong></p>
+<p>C'est pour des frais dont vous avez vraiment besoin.</p>
+<p>Par exemple :</p>
+<ul><li>la nourriture</li><li>le gaz</li><li>l'électricité</li><li>le fioul de chauffage</li><li>un déplacement urgent</li></ul>
+<p>Vous pouvez peut-être l'avoir si l'une de ces choses est vraie :</p>
+<ul><li>Vous avez de très graves problèmes d'argent.</li><li>Vous avez perdu votre emploi.</li><li>Vous avez demandé des prestations.</li><li>Et vous attendez votre premier paiement.</li></ul>
+<p>Vous ne pouvez pas l'utiliser pour des factures qui durent et que vous ne pouvez pas payer.</p>
+<p><strong>Individual Assistance Payment</strong></p>
+<ul><li>Pour vous aider à vivre de façon autonome.</li><li>Ou pour aider une personne dont vous vous occupez à vivre de façon autonome.</li><li>Par exemple :</li><li>du <strong>gros électroménager</strong>, comme un réfrigérateur ou une machine à laver</li><li>des meubles, comme des lits</li></ul>
+<h3 id="irlande-du-nord-discretionary-support">Irlande du Nord : Discretionary Support</h3>
+<p>Voici ce que dit nidirect.</p>
+<p>Il est pour :</p>
+<ul><li>une situation très grave ou inhabituelle</li><li>ou une crise</li></ul>
+<p>Elle doit vous mettre en grand danger.</p>
+<ul><li>Ou mettre votre famille proche en grand danger.</li><li>Cela peut être un danger pour la santé, la sécurité ou le bien-être.</li></ul>
+<p>Il peut aider pour :</p>
+<ul><li>les frais de vie à court terme, comme la nourriture</li><li>les choses de base pour la maison, comme une cuisinière</li><li>certains autres frais</li></ul>
+<p>On peut vous proposer un <strong>prêt sans intérêts</strong> ou une <strong>subvention</strong>.</p>
+<p>Cela dépend de votre situation.</p>
+<p><strong>Qui peut l'avoir :</strong></p>
+<ul><li>Votre revenu annuel total après <strong>déductions</strong> ne doit pas dépasser <strong>£29,741.40</strong>.</li><li>Cela comprend les revenus de votre partenaire.</li><li>C'est la situation au 24 décembre 2026.</li><li>Vous devez avoir plus de 18 ans.</li><li>Ou au moins 16 ans si vous n'avez aucun soutien de vos parents.</li></ul>
+<p>Appelez le <strong>0800 587 2750</strong>.</p>
+<h3 id="universal-credit-avances-et-hardship-payments-paiements-pour">Universal Credit : avances et hardship payments (paiements pour difficultés)</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>C'est si vous touchez Universal Credit.</p>
+<p>Ou si vous en faites la demande.</p>
+<p>Selon GOV.UK, vous remboursez ces paiements.</p>
+<p>Ils sont retirés de vos paiements futurs de Universal Credit.</p>
+<p><strong>Avance sur votre premier paiement</strong></p>
+<ul><li>C'est pour vous aider à payer des factures ou d'autres frais.</li><li>C'est pendant que vous attendez votre premier paiement.</li><li>Le maximum que vous pouvez avoir est votre premier paiement estimé.</li><li>En général, vous la remboursez sur <strong>24 mois</strong>.</li><li>Selon GOV.UK, vous aurez généralement la réponse le jour même.</li><li>Vous ne pouvez pas payer les remboursements ?</li><li>Vous pouvez demander à les reporter de 3 mois.</li></ul>
+<p><strong>Vous n'avez pas à prendre la somme entière.</strong></p>
+<ul><li>Demandez seulement ce dont vous avez besoin.</li><li>La rembourser rend vos paiements futurs plus petits.</li></ul>
+<p><strong>Budgeting Advance</strong></p>
+<p>C'est pour un frais unique.</p>
+<p>Par exemple :</p>
+<ul><li>des meubles</li><li>une cuisinière ou une machine à laver</li><li>des vêtements ou des chaussures</li><li>des réparations dans le logement</li><li>des frais d'obsèques</li><li>une caution de location ou des frais de déménagement, si vous déménagez</li></ul>
+<p>Vous <strong>ne pouvez pas</strong> l'utiliser pour :</p>
+<ul><li>la nourriture</li><li>les factures de gaz ou d'électricité</li><li>le loyer</li><li>rembourser des dettes</li></ul>
+<p><strong>Combien (situation au 24 décembre 2026) :</strong></p>
+<ul><li>À partir de <strong>£100</strong>.</li><li>Jusqu'à <strong>£348</strong> pour une personne seule.</li><li>Jusqu'à <strong>£464</strong> pour un couple.</li><li>Jusqu'à <strong>£812</strong> si vous avez des enfants.</li></ul>
+<p><strong>Qui peut l'avoir :</strong></p>
+<p>En général, vous devez toucher l'une de ces prestations depuis <strong>6 mois ou plus</strong> :</p>
+<ul><li>Universal Credit</li><li>Employment and Support Allowance</li><li>Pension Credit</li></ul>
+<p>Ou vous avez besoin de l'argent pour commencer à travailler.</p>
+<p>Ou pour garder votre emploi.</p>
+<p><strong>Vous ne pouvez pas en avoir une si :</strong></p>
+<ul><li>Vous avez gagné plus de £2,600 au cours des 6 derniers mois.</li><li>C'est £3,600 pour un couple.</li><li>Ou vous n'avez pas fini de rembourser une Budgeting Advance que vous avez eue avant.</li></ul>
+<p><strong>Votre paiement a été réduit à cause d'une sanction ?</strong></p>
+<ul><li>Vous pouvez peut-être avoir un hardship payment (paiement pour difficultés).</li><li>GOV.UK l'appelle un hardship payment « recoverable » (remboursable).</li><li>Cela veut dire que vous le remboursez.</li><li>Il est retiré de vos paiements futurs de Universal Credit.</li><li>Lisez notre guide « Prestation arrêtée, réduite ou réclamée ? Sanctions, trop-perçus et recours : aide gratuite ».</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Utilisez votre journal Universal Credit.</li><li>Ou demandez à votre conseiller (work coach).</li><li>Ou appelez la ligne d'écoute de Universal Credit : <strong>0800 328 5644</strong>.</li><li>En gallois : 0800 328 1744.</li><li>Du lundi au vendredi, de 8am à 5pm.</li><li>Les horaires changent pendant Noël et le Nouvel An.</li><li>Vérifiez sur GOV.UK.</li></ul>
+<h2 id="irlande">Irlande</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<h3 id="additional-needs-payment-anp">Additional Needs Payment (ANP)</h3>
+<p>Voici ce que dit Citizens Information.</p>
+<ul><li>Il aide à payer un frais dont vous avez vraiment besoin.</li><li>C'est pour un frais que vous ne pouvez pas payer avec vos revenus de la semaine ou vos économies.</li><li>Il comprend des paiements qui avaient d'autres noms avant.</li><li>Les paiements Exceptional Needs.</li><li>Les paiements Urgent Needs.</li></ul>
+<p><strong>Qui peut l'avoir :</strong></p>
+<ul><li>Vous pouvez l'avoir si vous touchez une prestation sociale (social welfare payment).</li><li><strong>Ou</strong> si vous travaillez avec de faibles revenus.</li><li>Le nombre d'heures que vous travaillez ne compte pas.</li></ul>
+<p><strong>Ce qu'il peut aider à payer. Par exemple :</strong></p>
+<ul><li>des frais de combustible ou d'électricité plus élevés</li><li>des réparations dont vous avez vraiment besoin</li><li>le remplacement d'appareils ménagers et de meubles</li><li>des frais d'obsèques</li><li>des cautions pour des logements loués à des propriétaires privés</li><li><strong>de la nourriture, des vêtements et un abri après une urgence comme un incendie</strong></li></ul>
+<p>D'autres frais dont vous avez vraiment besoin peuvent aussi être couverts.</p>
+<p><strong>Combien :</strong></p>
+<ul><li>Il n'y a <strong>pas de montant fixe</strong>.</li><li>Un Community Welfare Officer (CWO) regarde ces choses :</li><li>vos revenus</li><li>vos économies</li><li>vos frais</li><li>ce dont vous avez besoin</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>En ligne sur MyWelfare.ie.</li><li>Il vous faut un MyGovID vérifié.</li><li>Ou par courrier.</li><li>Utilisez le formulaire SWA1.</li><li>Ou prenez rendez-vous avec votre CWO local.</li></ul>
+<p>On vous demandera des justificatifs de :</p>
+<ul><li>vos revenus</li><li>votre pièce d'identité</li><li>votre adresse</li><li>ce dont vous avez besoin</li></ul>
+<p><strong>Contact :</strong></p>
+<ul><li>National Phone Line for Community Welfare Services : <strong>0818 607080</strong>.</li></ul>
+<p><strong>De l'aide gratuite pour les formulaires :</strong></p>
+<ul><li>Citizens Information : <strong>0818 07 4000</strong>.</li><li>Du lundi au vendredi, de 9am à 8pm.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Il n'existe pas de subvention urgente nationale unique en argent pour les personnes.</p>
+<p>Les États, les comtés et les associations locales gèrent l'aide.</p>
+<p><strong>Appelez le 211</strong></p>
+<ul><li>Le 211 vous met en contact avec de l'aide locale.</li><li>Par exemple, pour le logement, les factures d'énergie et d'eau et la nourriture.</li><li>Les appels sont confidentiels.</li><li>211.org.</li></ul>
+<p><strong>TANF (Temporary Assistance for Needy Families)</strong></p>
+<p>Voici ce que dit USA.gov :</p>
+<ul><li>Le gouvernement fédéral le finance.</li><li>Chaque État le gère.</li><li>Il aide les familles à payer :</li><li>la nourriture</li><li>le logement</li><li>l'énergie de la maison</li><li>la garde d'enfants</li><li>Chaque État le gère d'une façon différente.</li><li>Chaque État lui donne un nom différent.</li><li>Trouvez votre bureau TANF local grâce à USA.gov.</li></ul>
+<p><strong>Factures d'énergie (LIHEAP)</strong></p>
+<p>Selon USA.gov, LIHEAP peut vous aider à :</p>
+<ul><li>payer les factures de chauffage ou de climatisation</li><li>ou avoir des <strong>services urgents en cas de crise énergétique</strong></li></ul>
+<p>Qui peut l'avoir dépend des revenus.</p>
+<p>Chaque État fixe les règles.</p>
+<p>Votre électricité a été coupée ?</p>
+<p>Ou elle risque d'être coupée ?</p>
+<ul><li>USA.gov explique comment trouver les règles de votre État.</li><li>Et qui contacter.</li></ul>
+<p><strong>Après une catastrophe</strong></p>
+<ul><li>USA.gov présente l'aide de FEMA et d'autres programmes.</li><li>C'est pour les catastrophes déclarées par le Président.</li><li>Lisez notre guide « Après un incendie, une inondation ou une tempête : aide immédiate gratuite ».</li></ul>
+<p><strong>Demandez près de chez vous</strong></p>
+<p>Ces services ont souvent de petits fonds d'urgence pour le loyer ou les factures d'énergie et d'eau :</p>
+<ul><li>les services sociaux du comté</li><li>les églises</li><li>les community action agencies (associations d'action locale)</li></ul>
+<h2 id="canada">Canada</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p>Les provinces et les territoires gèrent l'aide urgente.</p>
+<p>Voici quelques exemples.</p>
+<h3 id="ontario-aide-d-urgence-emergency-assistance">Ontario : aide d'urgence (emergency assistance)</h3>
+<p>C'est pour les personnes qui :</p>
+<ul><li>vivent en Ontario</li><li>sont dans une situation de crise ou d'urgence</li><li>par exemple, une <strong>expulsion</strong> de leur logement</li><li>ou quand elles quittent une relation violente</li><li>n'ont pas assez d'argent pour des choses comme la nourriture et le logement</li></ul>
+<p><strong>Combien (situation au 24 décembre 2026) :</strong></p>
+<ul><li>ontario.ca donne un exemple.</li><li>Une personne seule qui a besoin d'aide pour la nourriture et le logement peut recevoir <strong>environ $733 pour un mois</strong>.</li><li>C'est plus si vous avez des enfants.</li><li>Cela peut durer jusqu'à 48 jours.</li><li>Cela dépend de votre situation.</li></ul>
+<p><strong>Vous ne pouvez pas l'avoir si vous recevez déjà l'une de ces aides :</strong></p>
+<ul><li>Ontario Works</li><li>ODSP (Ontario Disability Support Program)</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Faites la demande en ligne si vous avez toutes ces choses :</li><li>un SIN (Social Insurance Number, numéro d'assurance sociale)</li><li>une adresse e-mail</li><li>un numéro de téléphone</li><li>Vous n'avez pas tout cela ?</li><li>Ou vous vivez dans une communauté des First Nations (Premières Nations) ?</li><li>Alors contactez votre bureau Ontario Works local.</li><li>Un agent devrait vous contacter dans les <strong>4 jours ouvrables</strong>.</li></ul>
+<h3 id="alberta-emergency-needs-allowance">Alberta : Emergency Needs Allowance</h3>
+<p>C'est pour une urgence que vous n'avez pas prévue.</p>
+<ul><li>Vous ne pouviez pas contrôler ce qui l'a causée.</li><li>C'est un <strong>risque grave pour la santé</strong>.</li><li>Vous ne pouvez pas attendre votre prochain salaire ou votre prochaine prestation.</li></ul>
+<p><strong>Vous pouvez faire la demande si :</strong></p>
+<ul><li>Vous recevez Income Support.</li><li>Ou vous habitez en Alberta et vous avez un revenu.</li><li>Mais vous n'avez pas assez d'argent pour cette urgence.</li><li>C'est une seule fois et à court terme.</li><li>Et vous respectez les règles de Income Support.</li></ul>
+<p>L'Income Support Contact Centre est ouvert <strong>24 heures sur 24, tous les jours</strong>.</p>
+<p>Appelez le <strong>1-866-644-5135</strong>.</p>
+<h3 id="colombie-britannique-crisis-supplement">Colombie-Britannique : crisis supplement</h3>
+<ul><li>C'est si vous recevez une aide au revenu ou une aide pour personnes handicapées.</li><li>Vous avez un besoin urgent que vous n'avez pas prévu.</li><li>Cela pourrait nuire à votre santé ou à votre sécurité.</li><li>Ou à la santé ou à la sécurité de votre famille.</li><li>Alors vous pouvez peut-être avoir un crisis supplement.</li><li>Demandez à votre agent.</li></ul>
+<h3 id="autres-provinces-et-territoires">Autres provinces et territoires</h3>
+<ul><li>Appelez le <strong>211</strong> ou envoyez-lui un SMS.</li><li>Selon 211 Canada, c'est gratuit et confidentiel.</li><li>Dans la plus grande partie du Canada, c'est ouvert 24 heures sur 24.</li><li>C'est disponible dans plus de 150 langues.</li></ul>
+<h2 id="australie">Australie</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<h3 id="crisis-payment">Crisis Payment</h3>
+<p>Services Australia a différents Crisis Payments.</p>
+<p>Ils sont pour des situations très graves.</p>
+<p>En voici quelques-uns :</p>
+<ul><li><strong>Violence familiale et conjugale.</strong></li><li>À cause d'elle, vous avez dû quitter votre logement.</li><li>Ou la personne violente a quitté le logement.</li><li>Ou elle a été éloignée du logement.</li><li><strong>Devoir quitter votre logement.</strong></li><li>Par exemple, à cause d'un incendie, d'une inondation ou de violences dans la communauté.</li><li>Et il n'est pas raisonnable d'y retourner bientôt.</li><li><strong>Arriver en Australie pour la première fois avec un statut humanitaire (humanitarian entrant).</strong></li><li><strong>Sortir de prison ou d'un internement psychiatrique.</strong></li><li>Vous devez y avoir passé au moins 14 jours.</li></ul>
+<p>Chaque type a ses propres règles.</p>
+<p><strong>Paiements pour violence familiale et pour autres circonstances extrêmes</strong></p>
+<p>Pour ces paiements, vous devez remplir toutes ces conditions :</p>
+<ul><li>Avoir droit à un <strong>income support payment</strong> (paiement de soutien du revenu), ou en recevoir un.</li><li>Par exemple, JobSeeker Payment ou Parenting Payment.</li><li>Ou ABSTUDY Living Allowance.</li><li>Être en <strong>grave difficulté financière</strong>.</li><li>Être en Australie quand cela s'est passé.</li><li>Et être en Australie quand vous faites la demande.</li></ul>
+<p><strong>Délai :</strong></p>
+<ul><li>Vous devez contacter Services Australia ou faire la demande <strong>dans les 7 jours</strong>.</li><li>Par exemple, 7 jours après avoir décidé que vous ne pouvez pas retourner chez vous.</li><li>Ou 7 jours après le changement de votre situation de logement à cause de violences familiales.</li><li>Ensuite, vous devez envoyer votre demande dans les 14 jours.</li></ul>
+<p><strong>Combien (autres circonstances extrêmes) :</strong></p>
+<ul><li>C'est la même somme qu'<strong>une semaine de votre income support payment</strong>.</li><li>C'est au taux de base le plus élevé.</li><li>Cela ne compte pas les autres allocations ou suppléments.</li></ul>
+<p><strong>Combien de fois :</strong></p>
+<ul><li>Vous pouvez avoir jusqu'à 4 de ces paiements en 12 mois.</li><li>Cela compte ensemble la violence familiale et conjugale et les autres circonstances extrêmes.</li></ul>
+<p><strong>Vous ne pouvez pas avoir le paiement « other extreme circumstances » (autres circonstances extrêmes) si, par exemple :</strong></p>
+<ul><li>Vous avez subi une expulsion parce que vous n'avez pas payé le loyer ou le crédit immobilier.</li><li>Ou vous avez reçu un paiement d'aide après une catastrophe pour le même événement.</li></ul>
+<h3 id="advance-payment-paiement-anticip">Advance payment (paiement anticipé)</h3>
+<p>Voici ce que dit Services Australia.</p>
+<ul><li>Vous recevez une partie de votre paiement Centrelink en avance.</li><li>Vous la recevez en une seule fois.</li><li>Vous la remboursez.</li><li>Vous recevez un peu moins sur vos 13 prochains paiements.</li></ul>
+<p><strong>Combien (situation au 24 décembre 2026) :</strong></p>
+<ul><li>Par exemple, pour ces paiements :</li><li>JobSeeker Payment</li><li>Parenting Payment</li><li>Youth Allowance</li><li>L'avance est de <strong>$250 à $500</strong>.</li><li>En général, vous devez recevoir le paiement depuis au moins 3 mois.</li></ul>
+<p><strong>Vous ne pouvez pas en avoir une si :</strong></p>
+<ul><li>Vous en avez eu une au cours des 12 derniers mois avec ces paiements.</li><li>Il y a quelques exceptions.</li><li>Ou vous avez une dette envers l'Australian Government (le gouvernement australien).</li></ul>
+<p>Demandez seulement ce que vous pouvez rembourser.</p>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li>Dans votre compte en ligne Centrelink.</li><li>Ou dans l'application Express Plus.</li><li>Ou appelez votre ligne de paiement habituelle.</li></ul>
+<h3 id="no-interest-loans-nils">No Interest Loans (NILs)</h3>
+<ul><li>Ce sont des prêts <strong>sans intérêts, sans frais ni charges</strong>.</li><li>Ils sont pour les choses dont vous avez vraiment besoin.</li><li>NILs n'est pas un prêt en argent liquide.</li><li>L'argent est versé au magasin ou à l'entreprise.</li></ul>
+<p><strong>Il peut payer des choses comme :</strong></p>
+<ul><li>des articles pour la maison</li><li>des réparations</li><li>des frais de santé</li><li>une <strong>caution de location (rental bond)</strong></li></ul>
+<p><strong>Combien :</strong></p>
+<ul><li>Jusqu'à $2,000 pour la plupart des choses.</li><li>Jusqu'à $3,000 pour une caution de location.</li><li>Vous le remboursez sur 24 mois.</li></ul>
+<p><strong>Vous pouvez peut-être en avoir un si, par exemple :</strong></p>
+<ul><li>vous avez une Health Care Card ou une Pension Card</li><li>ou vous avez vécu de la violence familiale ou conjugale au cours des 10 dernières années</li></ul>
+<p><strong>Vous devez :</strong></p>
+<ul><li>avoir 18 ans ou plus</li><li>montrer que vous pouvez le rembourser</li></ul>
+<p><strong>Cela reste un prêt.</strong></p>
+<p>N'empruntez que ce que vous pouvez rembourser.</p>
+<p>nils.com.au.</p>
+<h3 id="aide-urgente-des-associations">Aide urgente des associations</h3>
+<ul><li>Ask Izzy présente de l'aide locale gratuite.</li><li>Cela comprend de l'argent, de la nourriture et un logement en urgence.</li><li>askizzy.org.au.</li></ul>
+<h2 id="m-fiez-vous-des-arnaques-aux-subventions-et-des-usuriers-loa">Méfiez-vous des arnaques aux subventions et des usuriers (loan sharks)</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p><strong>Arnaques aux subventions</strong></p>
+<ul><li>La Federal Trade Commission des États-Unis dit ceci :</li><li>L'État ne vous contactera pas sans prévenir au sujet de subventions.</li><li>Ne payez pas pour une liste de subventions de l'État.</li><li>Ne payez aucuns frais à l'avance.</li><li>Le même conseil vaut partout.</li><li>Une vraie aide urgente d'une mairie ou de l'État ne vous demande pas de payer d'abord.</li><li>Ne donnez jamais vos identifiants bancaires, votre code PIN ou vos codes à usage unique à une personne qui propose une subvention.</li></ul>
+<p><strong>Usuriers et prêts chers</strong></p>
+<ul><li><strong>Faites attention aux prêteurs très chers ou illégaux.</strong></li><li>Un <strong>usurier (loan shark)</strong> est un prêteur sans licence.</li><li>En Angleterre, vous avez emprunté à un usurier ?</li><li>Stop Loan Sharks offre un soutien gratuit et confidentiel.</li><li>Appelez le <strong>0300 555 2222</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Vous êtes ailleurs ?</li><li>Parlez à un conseiller en dettes gratuit. Voir plus bas.</li><li>Ou appelez la police si quelqu'un vous menace.</li><li>Certains prêts peuvent coûter bien plus que ce que vous empruntez :</li><li>les prêts sur salaire (payday loans)</li><li>les prêts à domicile (doorstep loans)</li><li>les locations avec option d'achat (rent-to-own)</li><li>Essayez d'abord les subventions et les aides sans intérêts plus haut.</li><li>Ne laissez jamais un prêteur garder votre carte bancaire, votre pièce d'identité ou votre carte de prestations.</li><li>Lisez aussi notre guide « Repérer les arnaques à l'emploi et au crédit ».</li></ul>
+<h2 id="si-vous-avez-aussi-des-dettes">Si vous avez aussi des dettes</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Des conseils gratuits et confidentiels sur les dettes peuvent vous aider avec vos factures et les personnes à qui vous devez de l'argent.</p>
+<ul><li><strong>Royaume-Uni :</strong> StepChange (stepchange.org) et Citizens Advice.</li><li><strong>Irlande :</strong> MABS. Appelez le <strong>0818 07 2000</strong>.</li><li><strong>Australie :</strong> National Debt Helpline. Appelez le <strong>1800 007 007</strong>.</li><li>En semaine, de 9:30am à 4:30pm.</li><li><strong>États-Unis :</strong> NFCC (nfcc.org).</li><li>Il propose des conseils en crédit à but non lucratif.</li><li><strong>Canada :</strong> Credit Counselling Canada (creditcounsellingcanada.ca).</li></ul>
+<p>Lisez notre guide « Comment parler à vos créanciers et mettre en place un plan de paiement ».</p>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai interrogé ma mairie ou mon bureau d'aide sociale local sur l'aide urgente.</li><li>☐ J'ai demandé si c'est une subvention ou quelque chose que je rembourse.</li><li>☐ J'ai fait la demande dans le délai, s'il y en a un.</li><li>Australie : contact dans les 7 jours.</li><li>☐ J'ai demandé une avance seulement si je peux la rembourser.</li><li>☐ J'ai appelé le 211 (États-Unis et Canada).</li><li>Ou j'ai utilisé Ask Izzy (Australie).</li><li>☐ Je n'ai payé aucuns frais pour avoir une « subvention ».</li><li>☐ J'ai demandé des conseils gratuits sur les dettes si mes factures s'accumulent.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Subvention :</strong> de l'argent que vous recevez et que vous ne remboursez pas.</li><li><strong>Avance :</strong> une partie d'un paiement que vous recevez plus tôt. Vous la remboursez plus tard.</li><li><strong>Prêt sans intérêts :</strong> de l'argent que vous empruntez et que vous remboursez. Vous remboursez seulement ce que vous avez emprunté.</li><li><strong>Vulnérable :</strong> qui risque plus de subir du mal ou d'avoir besoin d'aide.</li><li><strong>Gros électroménager :</strong> de grandes machines de cuisine, comme un réfrigérateur ou une machine à laver.</li><li><strong>Déductions :</strong> de l'argent retiré de vos revenus.</li><li><strong>Sanction :</strong> une réduction de votre prestation parce qu'une règle n'a pas été respectée.</li><li><strong>Expulsion :</strong> quand on vous oblige à quitter votre logement.</li><li><strong>Grave difficulté financière :</strong> de très graves problèmes d'argent.</li><li><strong>Caution de location (rental bond) :</strong> de l'argent que vous payez au début quand vous louez un logement. Vous pouvez la récupérer quand vous partez.</li><li><strong>Internement psychiatrique :</strong> être gardé dans un hôpital psychiatrique.</li><li><strong>Usurier (loan shark) :</strong> un prêteur sans licence.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Obtenir de l'aide pour le coût de la vie auprès de votre mairie : <a href="https://www.gov.uk/cost-living-help-local-council" rel="noopener noreferrer">https://www.gov.uk/cost-living-help-local-council</a></li><li>mygov.scot, Scottish Welfare Fund : <a href="https://www.mygov.scot/scottish-welfare-fund" rel="noopener noreferrer">https://www.mygov.scot/scottish-welfare-fund</a></li><li>GOV.WALES, Discretionary Assistance Fund (DAF) : <a href="https://www.gov.wales/discretionary-assistance-fund-daf" rel="noopener noreferrer">https://www.gov.wales/discretionary-assistance-fund-daf</a></li><li>nidirect, Discretionary Support : <a href="https://www.nidirect.gov.uk/articles/discretionary-support" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/discretionary-support</a></li><li>GOV.UK, Demander une avance ou un hardship payment de Universal Credit (toutes les parties) : <a href="https://www.gov.uk/universal-credit-advance-hardship-payment/print" rel="noopener noreferrer">https://www.gov.uk/universal-credit-advance-hardship-payment/print</a></li><li>Citizens Information (Irlande), Additional Needs Payment : <a href="https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/</a></li><li>gov.ie, Additional Needs Payment : <a href="https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/</a></li><li>211 (États-Unis) : <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>USA.gov, Aides sociales ou TANF : <a href="https://www.usa.gov/welfare-benefits" rel="noopener noreferrer">https://www.usa.gov/welfare-benefits</a></li><li>USA.gov, Obtenir de l'aide pour les factures d'énergie : <a href="https://www.usa.gov/help-with-energy-bills" rel="noopener noreferrer">https://www.usa.gov/help-with-energy-bills</a></li><li>USA.gov, Aide financière après une catastrophe : <a href="https://www.usa.gov/disaster-financial-help" rel="noopener noreferrer">https://www.usa.gov/disaster-financial-help</a></li><li>FTC (États-Unis), Arnaques aux subventions de l'État : <a href="https://consumer.ftc.gov/articles/government-grant-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/government-grant-scams</a></li><li>Ontario, Demander une aide d'urgence : <a href="https://www.ontario.ca/page/apply-emergency-assistance" rel="noopener noreferrer">https://www.ontario.ca/page/apply-emergency-assistance</a></li><li>Alberta, Aide financière d'urgence : <a href="https://www.alberta.ca/emergency-financial-assistance" rel="noopener noreferrer">https://www.alberta.ca/emergency-financial-assistance</a></li><li>British Columbia, Suppléments pour les personnes qui reçoivent une aide au revenu ou une aide pour personnes handicapées : <a href="https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements</a></li><li>211 Canada : <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Services Australia, Crisis Payment : <a href="https://www.servicesaustralia.gov.au/crisis-payment" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/crisis-payment</a></li><li>Services Australia, Qui peut avoir le Crisis Payment pour autres circonstances extrêmes : <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances</a></li><li>Services Australia, Qui peut avoir le Crisis Payment pour circonstances extrêmes de violence familiale et conjugale : <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence</a></li><li>Services Australia, Combien vous pouvez avoir de Crisis Payment pour autres circonstances extrêmes : <a href="https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get</a></li><li>Services Australia, Advance payment (page JobSeeker Payment) : <a href="https://www.servicesaustralia.gov.au/advance-payment?context=51411" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/advance-payment?context=51411</a></li><li>No Interest Loans (NILs), Good Shepherd : <a href="https://nils.com.au/" rel="noopener noreferrer">https://nils.com.au/</a></li><li>Ask Izzy (Australie) : <a href="https://askizzy.org.au/" rel="noopener noreferrer">https://askizzy.org.au/</a></li><li>Stop Loan Sharks (Angleterre) : <a href="https://www.stoploansharks.co.uk/" rel="noopener noreferrer">https://www.stoploansharks.co.uk/</a></li><li>StepChange Debt Charity (Royaume-Uni) : <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (Irlande) : <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (Australie) : <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (États-Unis) : <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada : <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canada) : <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia : <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlande), Que faire en cas d'urgence (appelez le 112 ou le 999) : <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Subventions d'urgence et paiements de crise : où demander de l'aide quand l'argent manque</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Emergency Cash Grants and Crisis Payments: Where to Ask When Money Runs Out English version: free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-emergency-cash-grants-and-crisis-payments.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

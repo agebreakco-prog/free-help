@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট | Free Money Help</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-emergency-cash-grants-and-crisis-payments-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<h1 id="">সহজ ভাষা: জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাজ্য, আয়ারল্যান্ড, যুক্তরাষ্ট্র, কানাডা ও অস্ট্রেলিয়ার সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">আপনার কি এখনই সাহায্য দরকার?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>আপনি কি বিপদে আছেন?</strong></p>
+<p><strong>অথবা কেউ কি আহত হয়েছেন?</strong></p>
+<p><strong>আপনার জরুরি নম্বরে কল করুন:</strong></p>
+<ul><li><strong>যুক্তরাজ্য:</strong> 999</li><li><strong>আয়ারল্যান্ড:</strong> 112 অথবা 999</li><li><strong>যুক্তরাষ্ট্র ও কানাডা:</strong> 911</li><li><strong>অস্ট্রেলিয়া:</strong> 000</li></ul>
+<p><strong>আপনার কি সব আশা শেষ বলে মনে হচ্ছে?</strong></p>
+<p><strong>আপনার কি নিজের জীবন শেষ করার চিন্তা আসছে?</strong></p>
+<p>আপনি বিনামূল্যে কারও সঙ্গে কথা বলতে পারেন:</p>
+<ul><li><strong>যুক্তরাজ্য ও আয়ারল্যান্ড:</strong> Samaritans। <strong>116 123</strong> নম্বরে কল করুন।</li><li>এটি বিনামূল্যে।</li><li>আপনি দিনে বা রাতে কল করতে পারেন।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন।</li><li><strong>কানাডা:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন।</li><li>এটি দিনে 24 ঘণ্টা খোলা।</li><li>এটি বছরের প্রতিদিন খোলা।</li><li><strong>অস্ট্রেলিয়া:</strong> Lifeline। <strong>13 11 14</strong> নম্বরে কল করুন।</li><li>আপনি 24/7 কল করতে পারেন।</li><li>অথবা <strong>0477 13 11 14</strong> নম্বরে টেক্সট করুন।</li></ul>
+<p><strong>বাড়িতে কেউ কি আপনাকে আঘাত করছে?</strong></p>
+<ul><li>আপনি নিরাপদে চলে যাওয়ার জন্য সাহায্য পেতে পারেন।</li><li>আমাদের গাইড "বাড়িতে কেউ আপনাকে আঘাত করলে নিরাপদে সাহায্য খোঁজা" দেখুন।</li></ul>
+<p><strong>আজ রাতে কি আপনার কোনো খাবার বা ঘুমানোর জায়গা নেই?</strong></p>
+<ul><li>আমাদের গাইড "জরুরি খাবার, আশ্রয় এবং সংকটে সহায়তা খুঁজে পাওয়া" দেখুন।</li></ul>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>কখনো কখনো পরের বেতন বা ভাতার পেমেন্টের আগেই টাকা শেষ হয়ে যায়।</p>
+<p>যেমন:</p>
+<ul><li>একটি রান্নার চুলা (কুকার) নষ্ট হয়ে যায়।</li><li>একটি পেমেন্ট দেরিতে আসে।</li><li>আপনার চাকরি চলে যায়।</li><li>আপনাকে হঠাৎ বাড়ি ছেড়ে যেতে হয়।</li></ul>
+<p>এমন সময়ের জন্য বেশিরভাগ দেশে সরকারি জরুরি সাহায্য আছে।</p>
+<p>কিছু সাহায্য হলো <strong>অনুদান</strong>।</p>
+<ul><li>অনুদান আপনাকে ফেরত দিতে হয় না।</li></ul>
+<p>কিছু সাহায্য হলো <strong>অগ্রিম</strong> বা <strong>সুদমুক্ত ঋণ</strong>।</p>
+<ul><li>এটি আপনাকে ফেরত দিতে হয়।</li><li>সাধারণত এটি আপনার ভবিষ্যতের পেমেন্ট থেকে কেটে নেওয়া হয়।</li></ul>
+<p>এই গাইড এসব জায়গার প্রধান সরকারি সাহায্য নিয়ে:</p>
+<ul><li>যুক্তরাজ্য</li><li>আয়ারল্যান্ড</li><li>যুক্তরাষ্ট্র</li><li>কানাডা</li><li>অস্ট্রেলিয়া</li></ul>
+<p>কীভাবে চাইতে হয়, তা-ও এতে বলা আছে।</p>
+<p><strong>জেনে রাখা ভালো:</strong></p>
+<ul><li>সাহায্য সাধারণত প্রতিটি মানুষের জন্য আলাদা করে ঠিক করা হয়।</li><li>প্রায়ই টাকার পরিমাণ সীমিত থাকে।</li><li>টাকা শেষ হয়ে যেতে পারে।</li><li>কেউ আপনাকে পেমেন্টের প্রতিশ্রুতি দিতে পারে না।</li><li>কিন্তু চেয়ে দেখা সবসময় ভালো।</li><li>এবং তাড়াতাড়ি চাওয়া ভালো।</li></ul>
+<p>নিয়ম ও টাকার পরিমাণ বদলায়।</p>
+<p><strong>সবসময় আপনার দেশের সরকারি পেজ দেখুন।</strong></p>
+<p>কোনো কিছু ঠিক করার আগে এটি করুন।</p>
+<h2 id="5">চাওয়ার আগে: 5টি জিনিস যা সাহায্য করে</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>এটি অনুদান, ঋণ নাকি অগ্রিম, তা জেনে নিন।</strong></li><li>অনুদান আপনাকে ফেরত দিতে হয় না।</li><li>অগ্রিম বা ঋণ আপনাকে ফেরত দিতেই হয়।</li><li>প্রায়ই আপনার পরের পেমেন্টগুলো থেকে একটু করে কেটে নেওয়া হয়।</li><li>আপনাকে কোনটি দেওয়া হচ্ছে, তা জিজ্ঞেস করুন।</li><li>☐ <strong>জরুরি অবস্থাটি কী, তা পরিষ্কার করে বলুন।</strong></li><li>এবং আপনার কী দরকার, তা বলুন।</li><li>যেমন, "food until my payment on Friday" (শুক্রবারে আমার পেমেন্ট আসা পর্যন্ত খাবার)।</li><li>অথবা "a replacement cooker" (একটি নতুন কুকার, পুরোনোটির বদলে)।</li><li>☐ <strong>মূল জিনিসগুলো তৈরি রাখুন:</strong></li><li>পরিচয়পত্র, যদি আপনার থাকে</li><li>আপনার ভাতা বা রেফারেন্স নম্বর</li><li>আপনার ব্যাংকের তথ্য</li><li>আপনার কী টাকা ও কী বিল আছে</li><li>☐ <strong>জিজ্ঞেস করুন, "Is there anything else I can get?" (আমি আর কিছু পেতে পারি কি?)</strong></li><li>কর্মীরা প্রায়ই এমন সাহায্যের কথা জানেন, যার বিজ্ঞাপন দেওয়া হয় না।</li><li>☐ <strong>প্রতারণা থেকে সাবধান থাকুন।</strong></li><li>আসল সরকারি সাহায্য আগে কোনো ফি দিতে বলে না।</li><li>নিচে "অনুদান প্রতারণা ও লোন শার্ক থেকে সাবধান থাকুন" দেখুন।</li></ul>
+<h2 id="">যুক্তরাজ্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="">আপনার কাউন্সিল থেকে সাহায্য</h3>
+<p>এটি ইংল্যান্ড, স্কটল্যান্ড ও ওয়েলসের জন্য।</p>
+<p>GOV.UK বলে, আপনার স্থানীয় কাউন্সিল হয়তো দরকারি জিনিসে সাহায্য করতে পারে।</p>
+<p>যেমন:</p>
+<ul><li>এনার্জি ও পানির বিল</li><li>খাবার</li><li>বাড়ির দরকারি জিনিস</li><li>বাসস্থানের খরচ</li></ul>
+<h3 id="crisis-and-resilience-fund">ইংল্যান্ড: Crisis and Resilience Fund</h3>
+<p>24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী এটিই এর নাম।</p>
+<p>GOV.UK এটি বলে:</p>
+<ul><li>এটি যেকোনো <strong>ঝুঁকিপূর্ণ (vulnerable)</strong> মানুষের জন্য।</li><li>অথবা যে কেউ দরকারি জিনিসের টাকা দিতে পারছেন না, তার জন্য।</li><li><strong>এর জন্য আপনার ভাতা পাওয়ার দরকার নেই।</strong></li><li>আপনি কি ভাতা পান?</li><li>এই তহবিলের পেমেন্টে আপনার ভাতা বদলাবে না।</li></ul>
+<p>প্রতিটি কাউন্সিল নিজের প্রকল্প চালায়।</p>
+<p>তাই প্রতিটি এলাকায় এগুলো আলাদা:</p>
+<ul><li>নিয়ম</li><li>কীভাবে আবেদন করবেন</li><li>টাকা কার কাছে যায়</li></ul>
+<p>কিছু কাউন্সিল স্থানীয় দাতব্য সংস্থার মাধ্যমে টাকা দেয়।</p>
+<p>কিছু কাউন্সিল প্রতিটি পরিবারকে বছরে শুধু একবার আবেদন করতে দেয়।</p>
+<p>আপনার কাউন্সিলের ওয়েবসাইট দেখুন।</p>
+<h3 id="scottish-welfare-fund">স্কটল্যান্ড: Scottish Welfare Fund</h3>
+<p>mygov.scot এটি বলে।</p>
+<ul><li>আপনার বয়স অবশ্যই 16 বা তার বেশি হতে হবে।</li><li>আপনার আয় অবশ্যই কম হতে হবে।</li><li>অথবা আপনাকে নির্দিষ্ট কিছু ভাতা পেতে হবে।</li><li>আপনার স্থানীয় কাউন্সিলের মাধ্যমে আবেদন করুন।</li></ul>
+<p>এগুলো <strong>অনুদান</strong>। এগুলো আপনাকে ফেরত দিতে হয় না।</p>
+<ul><li><strong>Crisis Grant</strong></li><li>এমন জরুরি অবস্থার জন্য, যা আপনি আশা করেননি।</li><li>যেমন, আগুন, বন্যা বা চাকরি চলে যাওয়া।</li><li><strong>Community Care Grant</strong></li><li>আপনাকে নিজে আলাদা থাকতে সাহায্য করার জন্য।</li><li>অথবা আপনি যার দেখাশোনা করেন, তাকে নিজে আলাদা থাকতে সাহায্য করার জন্য।</li></ul>
+<h3 id="discretionary-assistance-fund">ওয়েলস: Discretionary Assistance Fund</h3>
+<p>GOV.WALES বলে, এখানে 2টি <strong>অনুদান</strong> আছে।</p>
+<p>এগুলো আপনাকে ফেরত দিতে হয় না।</p>
+<p><strong>Emergency Assistance Payment</strong></p>
+<p>এটি আপনার সত্যিই দরকারি খরচের জন্য।</p>
+<p>যেমন:</p>
+<ul><li>খাবার</li><li>গ্যাস</li><li>বিদ্যুৎ</li><li>গরম করার তেল (heating oil)</li><li>জরুরি যাতায়াত</li></ul>
+<p>এগুলোর যেকোনো একটি সত্য হলে আপনি হয়তো এটি পেতে পারেন:</p>
+<ul><li>আপনার টাকার খুব গুরুতর সমস্যা আছে।</li><li>আপনার চাকরি চলে গেছে।</li><li>আপনি ভাতার জন্য আবেদন করেছেন।</li><li>এবং আপনি প্রথম পেমেন্টের অপেক্ষায় আছেন।</li></ul>
+<p>যে বিল চলতেই থাকে এবং আপনি দিতে পারছেন না, তার জন্য এটি ব্যবহার করা যায় না।</p>
+<p><strong>Individual Assistance Payment</strong></p>
+<ul><li>আপনাকে নিজে আলাদা থাকতে সাহায্য করার জন্য।</li><li>অথবা আপনি যার দেখাশোনা করেন, তাকে নিজে আলাদা থাকতে সাহায্য করার জন্য।</li><li>যেমন:</li><li><strong>বড় গৃহস্থালি যন্ত্র (white goods)</strong>, যেমন ফ্রিজ বা ওয়াশিং মেশিন</li><li>আসবাবপত্র, যেমন খাট</li></ul>
+<h3 id="discretionary-support">উত্তর আয়ারল্যান্ড: Discretionary Support</h3>
+<p>nidirect এটি বলে।</p>
+<p>এটি এসব অবস্থার জন্য:</p>
+<ul><li>খুব গুরুতর বা অস্বাভাবিক কোনো অবস্থা</li><li>অথবা কোনো সংকট</li></ul>
+<p>এতে অবশ্যই আপনার বড় ঝুঁকি থাকতে হবে।</p>
+<ul><li>অথবা আপনার কাছের পরিবারের।</li><li>এটি স্বাস্থ্য, নিরাপত্তা বা ভালো থাকার ঝুঁকি হতে পারে।</li></ul>
+<p>এটি যেসব বিষয়ে সাহায্য করতে পারে:</p>
+<ul><li>অল্প সময়ের জীবনযাপনের খরচ, যেমন খাবার</li><li>বাড়ির মৌলিক জিনিস, যেমন কুকার</li><li>অন্য কিছু খরচ</li></ul>
+<p>আপনাকে হয়তো একটি <strong>সুদমুক্ত ঋণ</strong> বা একটি <strong>অনুদান</strong> দেওয়া হতে পারে।</p>
+<p>এটি আপনার অবস্থার ওপর নির্ভর করে।</p>
+<p><strong>কে এটি পেতে পারে:</strong></p>
+<ul><li><strong>কাটছাঁটের (deductions)</strong> পরে আপনার মোট বার্ষিক আয় অবশ্যই <strong>£29,741.40</strong>-এর বেশি হওয়া চলবে না।</li><li>এর মধ্যে আপনার সঙ্গীর আয়ও ধরা হয়।</li><li>এটি 24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li><li>আপনার বয়স অবশ্যই 18-এর বেশি হতে হবে।</li><li>অথবা বাবা-মায়ের কাছ থেকে কোনো সহায়তা না পেলে কমপক্ষে 16।</li></ul>
+<p><strong>0800 587 2750</strong> নম্বরে কল করুন।</p>
+<h3 id="universal-credit-hardship-payment">Universal Credit: অগ্রিম ও কষ্টকালীন পেমেন্ট (hardship payment)</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>এটি আপনার জন্য, যদি আপনি Universal Credit পান।</p>
+<p>অথবা যদি আপনি এর জন্য দাবি (আবেদন) করে থাকেন।</p>
+<p>GOV.UK বলে, এগুলো আপনাকে ফেরত দিতে হয়।</p>
+<p>এগুলো আপনার ভবিষ্যতের Universal Credit পেমেন্ট থেকে কেটে নেওয়া হয়।</p>
+<p><strong>আপনার প্রথম পেমেন্টের অগ্রিম</strong></p>
+<ul><li>এটি বিল বা অন্য খরচে সাহায্যের জন্য।</li><li>এটি আপনার প্রথম পেমেন্টের অপেক্ষার সময়ে।</li><li>আপনি সর্বোচ্চ আপনার আনুমানিক প্রথম পেমেন্টের সমান টাকা পেতে পারেন।</li><li>সাধারণত আপনি এটি <strong>24 মাস</strong> ধরে ফেরত দেন।</li><li>GOV.UK বলে, সাধারণত আপনি একই দিনে জানতে পারবেন।</li><li>আপনি কি কিস্তিগুলো দিতে পারছেন না?</li><li>আপনি এগুলো 3 মাস পিছিয়ে দিতে বলতে পারেন।</li></ul>
+<p><strong>আপনাকে পুরো টাকা নিতে হবে, এমন নয়।</strong></p>
+<ul><li>শুধু যতটুকু দরকার, ততটুকুই চান।</li><li>এটি ফেরত দিলে আপনার ভবিষ্যতের পেমেন্টগুলো ছোট হয়ে যায়।</li></ul>
+<p><strong>Budgeting Advance</strong></p>
+<p>এটি একবারের কোনো খরচের জন্য।</p>
+<p>যেমন:</p>
+<ul><li>আসবাবপত্র</li><li>একটি কুকার বা ওয়াশিং মেশিন</li><li>পোশাক বা জুতা</li><li>বাড়ি মেরামত</li><li>অন্ত্যেষ্টিক্রিয়ার খরচ</li><li>বাড়ি বদলালে ভাড়ার জামানত (deposit) বা বাড়ি বদলের খরচ</li></ul>
+<p>এটি আপনি এসবের জন্য ব্যবহার <strong>করতে পারবেন না</strong>:</p>
+<ul><li>খাবার</li><li>গ্যাস বা বিদ্যুতের বিল</li><li>ভাড়া</li><li>ঋণ শোধ করা</li></ul>
+<p><strong>কত টাকা (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li><strong>£100</strong> থেকে।</li><li>আপনি একা হলে সর্বোচ্চ <strong>£348</strong>।</li><li>দম্পতির জন্য সর্বোচ্চ <strong>£464</strong>।</li><li>আপনার সন্তান থাকলে সর্বোচ্চ <strong>£812</strong>।</li></ul>
+<p><strong>কে এটি পেতে পারে:</strong></p>
+<p>সাধারণত আপনাকে <strong>6 মাস বা তার বেশি</strong> সময় ধরে এগুলোর কোনো একটি পেতে হয়:</p>
+<ul><li>Universal Credit</li><li>Employment and Support Allowance</li><li>Pension Credit</li></ul>
+<p>অথবা কাজ শুরু করার জন্য আপনার টাকার দরকার।</p>
+<p>অথবা কাজে টিকে থাকার জন্য।</p>
+<p><strong>আপনি এটি পেতে পারবেন না, যদি:</strong></p>
+<ul><li>গত 6 মাসে আপনি £2,600-এর বেশি আয় করেছেন।</li><li>দম্পতির জন্য এটি £3,600।</li><li>অথবা আগে নেওয়া কোনো Budgeting Advance আপনি এখনো শোধ করেননি।</li></ul>
+<p><strong>স্যাংশনের (sanction) কারণে কি আপনার পেমেন্ট কমানো হয়েছে?</strong></p>
+<ul><li>আপনি হয়তো একটি কষ্টকালীন পেমেন্ট (hardship payment) পেতে পারেন।</li><li>GOV.UK একে "recoverable" (ফেরতযোগ্য) কষ্টকালীন পেমেন্ট বলে।</li><li>এর মানে আপনাকে এটি ফেরত দিতে হয়।</li><li>এটি আপনার ভবিষ্যতের Universal Credit পেমেন্ট থেকে কেটে নেওয়া হয়।</li><li>আমাদের গাইড "ভাতা বন্ধ, কমানো বা ফেরত চাওয়া হয়েছে? স্যাংশন, অতিরিক্ত অর্থপ্রদান ও আপিল: বিনামূল্যে সাহায্য" দেখুন।</li></ul>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>আপনার Universal Credit journal ব্যবহার করুন।</li><li>অথবা আপনার work coach-কে জিজ্ঞেস করুন।</li><li>অথবা Universal Credit হেল্পলাইনে কল করুন: <strong>0800 328 5644</strong>।</li><li>ওয়েলশ ভাষায়: 0800 328 1744।</li><li>সোমবার থেকে শুক্রবার, সকাল 8টা থেকে বিকেল 5টা।</li><li>বড়দিন ও নববর্ষের সময় খোলার সময় বদলায়।</li><li>GOV.UK দেখুন।</li></ul>
+<h2 id="">আয়ারল্যান্ড</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<h3 id="additional-needs-payment-anp">Additional Needs Payment (ANP)</h3>
+<p>Citizens Information এটি বলে।</p>
+<ul><li>এটি আপনার সত্যিই দরকারি কোনো খরচে সাহায্য করে।</li><li>এটি এমন খরচের জন্য, যা আপনি আপনার সাপ্তাহিক আয় বা সঞ্চয় থেকে দিতে পারেন না।</li><li>এর মধ্যে এমন পেমেন্টও আছে, যেগুলোর আগে অন্য নাম ছিল।</li><li>Exceptional Needs পেমেন্ট।</li><li>Urgent Needs পেমেন্ট।</li></ul>
+<p><strong>কে এটি পেতে পারে:</strong></p>
+<ul><li>আপনি কোনো social welfare payment (সমাজকল্যাণ ভাতা) পেলে হয়তো এটি পেতে পারেন।</li><li><strong>অথবা</strong> আপনি কম আয়ে কাজ করলে।</li><li>আপনি কত ঘণ্টা কাজ করেন, তাতে কিছু যায় আসে না।</li></ul>
+<p><strong>এটি যেসব বিষয়ে সাহায্য করতে পারে। যেমন:</strong></p>
+<ul><li>জ্বালানি বা বিদ্যুতের বাড়তি খরচ</li><li>সত্যিই দরকারি মেরামত</li><li>গৃহস্থালি যন্ত্রপাতি ও আসবাবপত্র বদলানো</li><li>অন্ত্যেষ্টিক্রিয়ার খরচ</li><li>বেসরকারি ভাড়া বাড়ির জামানত (deposit)</li><li><strong>আগুনের মতো কোনো জরুরি ঘটনার পরে খাবার, পোশাক ও আশ্রয়</strong></li></ul>
+<p>অন্যান্য সত্যিই দরকারি খরচও দেওয়া হতে পারে।</p>
+<p><strong>কত টাকা:</strong></p>
+<ul><li>কোনো <strong>নির্দিষ্ট পরিমাণ নেই</strong>।</li><li>একজন Community Welfare Officer (CWO) এগুলো দেখেন:</li><li>আপনার আয়</li><li>আপনার সঞ্চয়</li><li>আপনার খরচ</li><li>আপনার কী দরকার</li></ul>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>MyWelfare.ie-তে অনলাইনে।</li><li>আপনার একটি যাচাই করা (verified) MyGovID লাগবে।</li><li>অথবা ডাকে।</li><li>form SWA1 ব্যবহার করুন।</li><li>অথবা আপনার স্থানীয় CWO-র সঙ্গে দেখা করার সময় (অ্যাপয়েন্টমেন্ট) নিন।</li></ul>
+<p>আপনার কাছে এসবের প্রমাণ চাওয়া হবে:</p>
+<ul><li>আপনার আয়</li><li>আপনার পরিচয়পত্র</li><li>আপনার ঠিকানা</li><li>আপনার কী দরকার</li></ul>
+<p><strong>যোগাযোগ:</strong></p>
+<ul><li>National Phone Line for Community Welfare Services: <strong>0818 607080</strong>।</li></ul>
+<p><strong>ফর্মে বিনামূল্যে সাহায্য:</strong></p>
+<ul><li>Citizens Information: <strong>0818 07 4000</strong>।</li><li>সোমবার থেকে শুক্রবার, সকাল 9টা থেকে রাত 8টা।</li></ul>
+<h2 id="">যুক্তরাষ্ট্র</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>মানুষের জন্য কোনো একক জাতীয় জরুরি নগদ অনুদান নেই।</p>
+<p>রাজ্য, কাউন্টি ও স্থানীয় দাতব্য সংস্থাগুলো এই সাহায্য চালায়।</p>
+<p><strong>211-এ কল করুন</strong></p>
+<ul><li>211 আপনাকে স্থানীয় সাহায্যের সঙ্গে যুক্ত করে।</li><li>যেমন, বাসস্থান, ইউটিলিটি বিল ও খাবার।</li><li>কলগুলো গোপনীয়।</li><li>211.org।</li></ul>
+<p><strong>TANF (Temporary Assistance for Needy Families)</strong></p>
+<p>USA.gov এটি বলে:</p>
+<ul><li>ফেডারেল সরকার এর টাকা দেয়।</li><li>প্রতিটি রাজ্য এটি চালায়।</li><li>এটি পরিবারগুলোকে এসবের খরচ দিতে সাহায্য করে:</li><li>খাবার</li><li>বাসস্থান</li><li>বাড়ির এনার্জি</li><li>শিশুযত্ন</li><li>প্রতিটি রাজ্য এটি আলাদাভাবে চালায়।</li><li>প্রতিটি রাজ্য এটিকে আলাদা নাম দেয়।</li><li>USA.gov-এর মাধ্যমে আপনার স্থানীয় TANF অফিস খুঁজে নিন।</li></ul>
+<p><strong>এনার্জি বিল (LIHEAP)</strong></p>
+<p>USA.gov বলে, LIHEAP আপনাকে সাহায্য করতে পারে:</p>
+<ul><li>ঘর গরম বা ঠান্ডা করার বিল দিতে</li><li>অথবা <strong>এনার্জি সংকটে জরুরি সেবা</strong> পেতে</li></ul>
+<p>কে এটি পেতে পারে, তা আয়ের ওপর নির্ভর করে।</p>
+<p>প্রতিটি রাজ্য নিয়ম ঠিক করে।</p>
+<p>আপনার বিদ্যুৎ কি কেটে দেওয়া হয়েছে?</p>
+<p>অথবা কি কেটে দেওয়া হতে পারে?</p>
+<ul><li>USA.gov বলে দেয়, আপনার রাজ্যের নিয়ম কীভাবে খুঁজে পাবেন।</li><li>এবং কার সঙ্গে যোগাযোগ করবেন।</li></ul>
+<p><strong>কোনো দুর্যোগের পরে</strong></p>
+<ul><li>USA.gov FEMA-র সাহায্য ও অন্যান্য প্রোগ্রামের তালিকা দেয়।</li><li>এটি সেইসব দুর্যোগের জন্য, যা প্রেসিডেন্ট ঘোষণা করেছেন।</li><li>আমাদের গাইড "বাড়িতে আগুন, বন্যা বা ঝড়ের পরে: বিনামূল্যে জরুরি সাহায্য" দেখুন।</li></ul>
+<p><strong>স্থানীয়ভাবে জিজ্ঞেস করুন</strong></p>
+<p>এদের কাছে প্রায়ই ভাড়া বা ইউটিলিটি বিলের জন্য ছোট জরুরি তহবিল থাকে:</p>
+<ul><li>county social services (কাউন্টির সমাজসেবা)</li><li>গির্জা</li><li>community action agencies (কমিউনিটি সংস্থা)</li></ul>
+<h2 id="">কানাডা</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p>প্রদেশ ও টেরিটরিগুলো জরুরি সাহায্য চালায়।</p>
+<p>এখানে কিছু উদাহরণ দেওয়া হলো।</p>
+<h3 id="emergency-assistance">অন্টারিও: emergency assistance (জরুরি সহায়তা)</h3>
+<p>এটি সেইসব মানুষের জন্য, যারা:</p>
+<ul><li>অন্টারিওতে থাকেন</li><li>কোনো সংকট বা জরুরি অবস্থায় আছেন</li><li>যেমন, <strong>উচ্ছেদ (evicted)</strong> হওয়া</li><li>অথবা নির্যাতনমূলক সম্পর্ক ছেড়ে যাওয়া</li><li>খাবার ও বাসস্থানের মতো জিনিসের জন্য যথেষ্ট টাকা নেই</li></ul>
+<p><strong>কত টাকা (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li>ontario.ca একটি উদাহরণ দেয়।</li><li>খাবার ও আশ্রয়ের জন্য সাহায্য দরকার এমন একজন একা মানুষ হয়তো <strong>এক মাসের জন্য প্রায় $733</strong> পেতে পারেন।</li><li>আপনার সন্তান থাকলে এটি বেশি।</li><li>এটি সর্বোচ্চ 48 দিনের জন্য হতে পারে।</li><li>এটি আপনার অবস্থার ওপর নির্ভর করে।</li></ul>
+<p><strong>আপনি আগে থেকেই এগুলোর কোনো একটি পেলে এটি পেতে পারবেন না:</strong></p>
+<ul><li>Ontario Works</li><li>ODSP (Ontario Disability Support Program)</li></ul>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>আপনার কাছে এগুলোর সবগুলো থাকলে অনলাইনে আবেদন করুন:</li><li>একটি SIN (Social Insurance Number)</li><li>একটি ইমেইল ঠিকানা</li><li>একটি ফোন নম্বর</li><li>আপনার কাছে কি এগুলো নেই?</li><li>অথবা আপনি কি কোনো First Nations কমিউনিটিতে থাকেন?</li><li>তাহলে আপনার স্থানীয় Ontario Works অফিসে যোগাযোগ করুন।</li><li>একজন কর্মীর <strong>4 কর্মদিবসের</strong> মধ্যে আপনার সঙ্গে যোগাযোগ করা উচিত।</li></ul>
+<h3 id="emergency-needs-allowance">আলবার্টা: Emergency Needs Allowance</h3>
+<p>এটি এমন জরুরি অবস্থার জন্য, যা আপনি আশা করেননি।</p>
+<ul><li>যে কারণে এটি হয়েছে, তা আপনার নিয়ন্ত্রণে ছিল না।</li><li>এটি একটি <strong>গুরুতর স্বাস্থ্য ঝুঁকি</strong>।</li><li>আপনি আপনার পরের বেতন বা ভাতা পর্যন্ত অপেক্ষা করতে পারবেন না।</li></ul>
+<p><strong>আপনি আবেদন করতে পারেন, যদি:</strong></p>
+<ul><li>আপনি Income Support পান।</li><li>অথবা আপনি আলবার্টার একজন বাসিন্দা, যিনি আয় করেন।</li><li>কিন্তু এই জরুরি অবস্থার জন্য আপনার যথেষ্ট টাকা নেই।</li><li>এটি একবারের এবং অল্প সময়ের।</li><li>এবং আপনি Income Support-এর নিয়ম পূরণ করেন।</li></ul>
+<p>Income Support Contact Centre <strong>প্রতিদিন 24 ঘণ্টা</strong> খোলা থাকে।</p>
+<p><strong>1-866-644-5135</strong> নম্বরে কল করুন।</p>
+<h3 id="crisis-supplement">ব্রিটিশ কলাম্বিয়া: crisis supplement</h3>
+<ul><li>এটি আপনার জন্য, যদি আপনি income assistance বা disability assistance পান।</li><li>আপনার এমন একটি জরুরি প্রয়োজন হয়েছে, যা আপনি আশা করেননি।</li><li>এটি আপনার স্বাস্থ্য বা নিরাপত্তার ক্ষতি করতে পারে।</li><li>অথবা আপনার পরিবারের স্বাস্থ্য বা নিরাপত্তার।</li><li>তাহলে আপনি হয়তো একটি crisis supplement পেতে পারেন।</li><li>আপনার কর্মীকে (worker) জিজ্ঞেস করুন।</li></ul>
+<h3 id="">অন্যান্য প্রদেশ ও টেরিটরি</h3>
+<ul><li><strong>211</strong>-এ কল বা মেসেজ করুন।</li><li>211 Canada বলে, এটি বিনামূল্যে ও গোপনীয়।</li><li>কানাডার বেশিরভাগ জায়গায় এটি দিনে 24 ঘণ্টা খোলা।</li><li>এটি 150টির বেশি ভাষায় পাওয়া যায়।</li></ul>
+<h2 id="">অস্ট্রেলিয়া</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<h3 id="crisis-payment">Crisis Payment</h3>
+<p>Services Australia-র বিভিন্ন ধরনের Crisis Payment আছে।</p>
+<p>এগুলো খুব গুরুতর অবস্থার জন্য।</p>
+<p>এর মধ্যে আছে:</p>
+<ul><li><strong>পারিবারিক ও গৃহস্থালি সহিংসতা।</strong></li><li>এর কারণে আপনাকে বাড়ি ছাড়তে হয়েছে।</li><li>অথবা যে এটি করেছে, সে বাড়ি ছেড়ে চলে গেছে।</li><li>অথবা তাকে বাড়ি থেকে সরিয়ে দেওয়া হয়েছে।</li><li><strong>বাড়ি ছাড়তে বাধ্য হওয়া।</strong></li><li>যেমন, আগুন, বন্যা বা এলাকায় সহিংসতার কারণে।</li><li>এবং শিগগির ফিরে যাওয়া যুক্তিসঙ্গত নয়।</li><li><strong>মানবিক কারণে প্রবেশকারী (humanitarian entrant) হিসেবে প্রথমবার অস্ট্রেলিয়ায় আসা।</strong></li><li><strong>কারাগার বা মানসিক হাসপাতালে আটক থাকা (psychiatric confinement) থেকে ছাড়া পাওয়া।</strong></li><li>আপনাকে অবশ্যই কমপক্ষে 14 দিন সেখানে থাকতে হয়েছে।</li></ul>
+<p>প্রতিটি ধরনের নিজস্ব নিয়ম আছে।</p>
+<p><strong>পারিবারিক সহিংসতা ও অন্যান্য চরম পরিস্থিতির (other extreme circumstances) পেমেন্ট</strong></p>
+<p>এগুলোর জন্য আপনাকে অবশ্যই এর সবগুলো পূরণ করতে হবে:</p>
+<ul><li>একটি <strong>income support payment</strong> পাওয়ার যোগ্য হতে হবে, বা পেতে হবে।</li><li>যেমন, JobSeeker Payment বা Parenting Payment।</li><li>অথবা ABSTUDY Living Allowance।</li><li><strong>গুরুতর আর্থিক কষ্টে (severe financial hardship)</strong> থাকতে হবে।</li><li>ঘটনাটি ঘটার সময় অস্ট্রেলিয়ায় থাকতে হবে।</li><li>এবং দাবি করার সময় অস্ট্রেলিয়ায় থাকতে হবে।</li></ul>
+<p><strong>সময়সীমা:</strong></p>
+<ul><li>আপনাকে অবশ্যই <strong>7 দিনের মধ্যে</strong> Services Australia-র সঙ্গে যোগাযোগ করতে হবে বা দাবি করতে হবে।</li><li>যেমন, আপনি বাড়ি ফিরতে পারবেন না বলে ঠিক করার 7 দিনের মধ্যে।</li><li>অথবা পারিবারিক সহিংসতার পরে আপনার থাকার অবস্থা বদলানোর 7 দিনের মধ্যে।</li><li>তারপর আপনাকে অবশ্যই 14 দিনের মধ্যে আপনার দাবি জমা দিতে হবে।</li></ul>
+<p><strong>কত টাকা (other extreme circumstances):</strong></p>
+<ul><li>এটি আপনার <strong>income support payment-এর এক সপ্তাহের</strong> সমান।</li><li>এটি সর্বোচ্চ মূল হারে (highest basic rate)।</li><li>এতে অন্য কোনো ভাতা বা সাপ্লিমেন্ট ধরা হয় না।</li></ul>
+<p><strong>কতবার:</strong></p>
+<ul><li>12 মাসে আপনি এই পেমেন্ট সর্বোচ্চ 4টি পেতে পারেন।</li><li>এতে পারিবারিক ও গৃহস্থালি সহিংসতা এবং অন্যান্য চরম পরিস্থিতি একসঙ্গে গোনা হয়।</li></ul>
+<p><strong>আপনি "other extreme circumstances" (অন্যান্য চরম পরিস্থিতি) পেমেন্ট পেতে পারবেন না, যদি, যেমন:</strong></p>
+<ul><li>ভাড়া বা বন্ধকের (mortgage) কিস্তি না দেওয়ায় আপনাকে উচ্ছেদ করা হয়েছে।</li><li>অথবা একই ঘটনার জন্য আপনি দুর্যোগ ত্রাণের পেমেন্ট পেয়েছেন।</li></ul>
+<h3 id="advance-payment">অগ্রিম পেমেন্ট (Advance payment)</h3>
+<p>Services Australia এটি বলে।</p>
+<ul><li>আপনি আপনার Centrelink পেমেন্টের একটি অংশ আগেভাগে পান।</li><li>আপনি এটি একসঙ্গে পুরোটা পান।</li><li>আপনি এটি ফেরত দেন।</li><li>আপনার পরের 13টি পেমেন্টে আপনি একটু কম পান।</li></ul>
+<p><strong>কত টাকা (24 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী):</strong></p>
+<ul><li>যেমন, এই পেমেন্টগুলোর জন্য:</li><li>JobSeeker Payment</li><li>Parenting Payment</li><li>Youth Allowance</li><li>অগ্রিম হলো <strong>$250 থেকে $500</strong>।</li><li>সাধারণত আপনাকে কমপক্ষে 3 মাস ধরে পেমেন্টটি পেতে হয়।</li></ul>
+<p><strong>আপনি এটি পেতে পারবেন না, যদি:</strong></p>
+<ul><li>এই পেমেন্টগুলোতে গত 12 মাসে আপনি একটি অগ্রিম নিয়েছেন।</li><li>কিছু ব্যতিক্রম আছে।</li><li>অথবা Australian Government-এর কাছে আপনার দেনা আছে।</li></ul>
+<p>শুধু ততটুকুই চান, যতটুকু আপনি ফেরত দিতে পারবেন।</p>
+<p><strong>কীভাবে আবেদন করবেন:</strong></p>
+<ul><li>আপনার Centrelink অনলাইন অ্যাকাউন্টে।</li><li>অথবা Express Plus অ্যাপে।</li><li>অথবা আপনার সাধারণ পেমেন্ট লাইনে কল করুন।</li></ul>
+<h3 id="no-interest-loans-nils">No Interest Loans (NILs)</h3>
+<ul><li>এগুলো এমন ঋণ, যাতে <strong>কোনো সুদ, ফি বা চার্জ নেই</strong>।</li><li>এগুলো আপনার সত্যিই দরকারি জিনিসের জন্য।</li><li>NILs নগদ টাকার ঋণ নয়।</li><li>টাকা দোকান বা ব্যবসাকে দেওয়া হয়।</li></ul>
+<p><strong>এটি এমন জিনিসের খরচ দিতে পারে:</strong></p>
+<ul><li>গৃহস্থালি জিনিস</li><li>মেরামত</li><li>স্বাস্থ্যের খরচ</li><li>একটি <strong>ভাড়ার বন্ড (rental bond)</strong></li></ul>
+<p><strong>কত টাকা:</strong></p>
+<ul><li>বেশিরভাগ জিনিসের জন্য সর্বোচ্চ $2,000।</li><li>ভাড়ার বন্ডের জন্য সর্বোচ্চ $3,000।</li><li>আপনি 24 মাস ধরে এটি ফেরত দেন।</li></ul>
+<p><strong>আপনি হয়তো একটি পেতে পারেন যদি, যেমন:</strong></p>
+<ul><li>আপনার একটি Health Care Card বা Pension Card থাকে</li><li>অথবা গত 10 বছরে আপনি পারিবারিক বা গৃহস্থালি সহিংসতার শিকার হয়েছেন</li></ul>
+<p><strong>আপনাকে অবশ্যই:</strong></p>
+<ul><li>18 বছর বা তার বেশি বয়সী হতে হবে</li><li>দেখাতে হবে যে আপনি এটি ফেরত দিতে পারবেন</li></ul>
+<p><strong>এটি তবুও একটি ঋণ।</strong></p>
+<p>শুধু ততটুকুই ধার নিন, যতটুকু আপনি ফেরত দিতে পারবেন।</p>
+<p>nils.com.au।</p>
+<h3 id="">দাতব্য সংস্থা থেকে জরুরি সাহায্য</h3>
+<ul><li>Ask Izzy বিনামূল্যের স্থানীয় সাহায্যের তালিকা দেয়।</li><li>এর মধ্যে জরুরি টাকা, খাবার ও বাসস্থান আছে।</li><li>askizzy.org.au।</li></ul>
+<h2 id="">অনুদান প্রতারণা ও লোন শার্ক থেকে সাবধান থাকুন</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p><strong>অনুদান প্রতারণা</strong></p>
+<ul><li>US Federal Trade Commission এটি বলে:</li><li>সরকার হঠাৎ করে অনুদান নিয়ে আপনার সঙ্গে যোগাযোগ করবে না।</li><li>সরকারি অনুদানের তালিকার জন্য টাকা দেবেন না।</li><li>আগেভাগে কোনো ফি দেবেন না।</li><li>একই পরামর্শ সব জায়গায় খাটে।</li><li>কাউন্সিল বা সরকারের আসল জরুরি সাহায্য আগে টাকা দিতে বলে না।</li><li>যে আপনাকে অনুদান দিতে চায়, তাকে কখনো আপনার ব্যাংক লগইন, PIN বা এককালীন কোড (one-time code) দেবেন না।</li></ul>
+<p><strong>লোন শার্ক ও দামি ঋণ</strong></p>
+<ul><li><strong>উচ্চ খরচের ঋণদাতা বা বেআইনি ঋণদাতা থেকে সাবধান থাকুন।</strong></li><li><strong>লোন শার্ক</strong> হলো লাইসেন্স ছাড়া ঋণদাতা।</li><li>ইংল্যান্ডে কি আপনি কোনো লোন শার্কের কাছ থেকে ধার নিয়েছেন?</li><li>Stop Loan Sharks বিনামূল্যে ও গোপনীয় সহায়তা দেয়।</li><li><strong>0300 555 2222</strong> নম্বরে কল করুন।</li><li>আপনি 24/7 কল করতে পারেন।</li><li>অন্য কোথাও থাকেন?</li><li>বিনামূল্যের একজন ঋণ পরামর্শদাতার সঙ্গে কথা বলুন। নিচে দেখুন।</li><li>অথবা কেউ আপনাকে হুমকি দিলে পুলিশকে কল করুন।</li><li>কিছু ঋণে আপনি যত ধার নেন, তার চেয়ে অনেক বেশি খরচ হতে পারে:</li><li>payday loan (পরের বেতন পর্যন্ত ঋণ)</li><li>doorstep loan (বাড়িতে এসে দেওয়া ঋণ)</li><li>rent-to-own loan (ভাড়ায় নিয়ে কিস্তিতে কেনার ঋণ)</li><li>আগে ওপরের অনুদান ও সুদমুক্ত সাহায্যগুলো চেষ্টা করুন।</li><li>কোনো ঋণদাতাকে কখনো আপনার ব্যাংক কার্ড, পরিচয়পত্র বা ভাতার কার্ড রেখে দিতে দেবেন না।</li><li>আমাদের গাইড "চাকরির প্রতারণা ও ঋণের প্রতারণা কীভাবে চিনবেন"-ও দেখুন।</li></ul>
+<h2 id="">আপনার যদি দেনাও থাকে</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>বিনামূল্যের, গোপনীয় ঋণ-পরামর্শ আপনাকে বিল ও পাওনাদারদের নিয়ে সাহায্য করতে পারে।</p>
+<ul><li><strong>যুক্তরাজ্য:</strong> StepChange (stepchange.org) ও Citizens Advice।</li><li><strong>আয়ারল্যান্ড:</strong> MABS। <strong>0818 07 2000</strong> নম্বরে কল করুন।</li><li><strong>অস্ট্রেলিয়া:</strong> National Debt Helpline। <strong>1800 007 007</strong> নম্বরে কল করুন।</li><li>সোম থেকে শুক্রবার, সকাল 9:30টা থেকে বিকেল 4:30টা।</li><li><strong>যুক্তরাষ্ট্র:</strong> NFCC (nfcc.org)।</li><li>এটি অলাভজনক ঋণ-পরামর্শ (credit counselling) দেয়।</li><li><strong>কানাডা:</strong> Credit Counselling Canada (creditcounsellingcanada.ca)।</li></ul>
+<p>আমাদের গাইড "পাওনাদারদের সঙ্গে কীভাবে কথা বলবেন এবং কিস্তিতে পরিশোধের পরিকল্পনা করবেন" দেখুন।</p>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ জরুরি সাহায্য নিয়ে আমি আমার কাউন্সিল বা স্থানীয় সমাজকল্যাণ অফিসকে জিজ্ঞেস করেছি।</li><li>☐ এটি অনুদান নাকি ফেরত দেওয়ার মতো কিছু, তা আমি জিজ্ঞেস করেছি।</li><li>☐ যেকোনো সময়সীমার মধ্যে আমি আবেদন করেছি।</li><li>অস্ট্রেলিয়া: 7 দিনের মধ্যে যোগাযোগ।</li><li>☐ আমি শুধু তখনই অগ্রিম চেয়েছি, যখন আমি তা ফেরত দিতে পারব।</li><li>☐ আমি 211-এ কল করেছি (যুক্তরাষ্ট্র ও কানাডা)।</li><li>অথবা আমি Ask Izzy ব্যবহার করেছি (অস্ট্রেলিয়া)।</li><li>☐ "grant" (অনুদান) পাওয়ার জন্য আমি কোনো ফি দিইনি।</li><li>☐ আমার বিল জমে গেলে আমি বিনামূল্যের ঋণ-পরামর্শ চেয়েছি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>অনুদান:</strong> যে টাকা আপনি পান এবং ফেরত দেন না।</li><li><strong>অগ্রিম:</strong> কোনো পেমেন্টের অংশ, যা আপনি আগেভাগে পান। পরে আপনি এটি ফেরত দেন।</li><li><strong>সুদমুক্ত ঋণ:</strong> যে টাকা আপনি ধার নেন এবং ফেরত দেন। আপনি শুধু যতটুকু ধার নিয়েছেন, ততটুকুই ফেরত দেন।</li><li><strong>ঝুঁকিপূর্ণ (vulnerable):</strong> ক্ষতির শিকার হওয়ার বা সাহায্যের দরকার হওয়ার সম্ভাবনা বেশি।</li><li><strong>বড় গৃহস্থালি যন্ত্র (white goods):</strong> রান্নাঘরের বড় যন্ত্র, যেমন ফ্রিজ বা ওয়াশিং মেশিন।</li><li><strong>কাটছাঁট (deductions):</strong> আপনার আয় থেকে কেটে নেওয়া টাকা।</li><li><strong>স্যাংশন (sanction):</strong> কোনো নিয়ম না মানার কারণে আপনার ভাতা কমিয়ে দেওয়া।</li><li><strong>উচ্ছেদ (evicted):</strong> বাড়ি ছাড়তে বাধ্য করা।</li><li><strong>গুরুতর আর্থিক কষ্ট (severe financial hardship):</strong> টাকার খুব গুরুতর সমস্যা।</li><li><strong>ভাড়ার বন্ড (rental bond):</strong> বাড়ি ভাড়া নেওয়ার শুরুতে যে টাকা আপনি দেন। বাড়ি ছাড়ার সময় হয়তো আপনি এটি ফেরত পেতে পারেন।</li><li><strong>Psychiatric confinement (মানসিক হাসপাতালে আটক):</strong> মানসিক স্বাস্থ্যের হাসপাতালে রেখে দেওয়া।</li><li><strong>লোন শার্ক:</strong> লাইসেন্স ছাড়া ঋণদাতা।</li></ul>
+<h2 id="">লিংক</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, আপনার স্থানীয় কাউন্সিল থেকে জীবনযাত্রার খরচে সাহায্য নিন: <a href="https://www.gov.uk/cost-living-help-local-council" rel="noopener noreferrer">https://www.gov.uk/cost-living-help-local-council</a></li><li>mygov.scot, Scottish Welfare Fund: <a href="https://www.mygov.scot/scottish-welfare-fund" rel="noopener noreferrer">https://www.mygov.scot/scottish-welfare-fund</a></li><li>GOV.WALES, Discretionary Assistance Fund (DAF): <a href="https://www.gov.wales/discretionary-assistance-fund-daf" rel="noopener noreferrer">https://www.gov.wales/discretionary-assistance-fund-daf</a></li><li>nidirect, Discretionary Support: <a href="https://www.nidirect.gov.uk/articles/discretionary-support" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/discretionary-support</a></li><li>GOV.UK, Universal Credit অগ্রিম বা কষ্টকালীন পেমেন্টের জন্য আবেদন (সব অংশ): <a href="https://www.gov.uk/universal-credit-advance-hardship-payment/print" rel="noopener noreferrer">https://www.gov.uk/universal-credit-advance-hardship-payment/print</a></li><li>Citizens Information (আয়ারল্যান্ড), Additional Needs Payment: <a href="https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/additional-needs-payment/</a></li><li>gov.ie, Additional Needs Payment: <a href="https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/</a></li><li>211 (যুক্তরাষ্ট্র): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>USA.gov, সমাজকল্যাণ ভাতা বা TANF: <a href="https://www.usa.gov/welfare-benefits" rel="noopener noreferrer">https://www.usa.gov/welfare-benefits</a></li><li>USA.gov, এনার্জি বিলে সাহায্য নিন: <a href="https://www.usa.gov/help-with-energy-bills" rel="noopener noreferrer">https://www.usa.gov/help-with-energy-bills</a></li><li>USA.gov, দুর্যোগের পরে আর্থিক সহায়তা: <a href="https://www.usa.gov/disaster-financial-help" rel="noopener noreferrer">https://www.usa.gov/disaster-financial-help</a></li><li>FTC (যুক্তরাষ্ট্র), সরকারি অনুদানের প্রতারণা: <a href="https://consumer.ftc.gov/articles/government-grant-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/government-grant-scams</a></li><li>Ontario, emergency assistance (জরুরি সহায়তা)-এর জন্য আবেদন: <a href="https://www.ontario.ca/page/apply-emergency-assistance" rel="noopener noreferrer">https://www.ontario.ca/page/apply-emergency-assistance</a></li><li>Alberta, জরুরি আর্থিক সহায়তা: <a href="https://www.alberta.ca/emergency-financial-assistance" rel="noopener noreferrer">https://www.alberta.ca/emergency-financial-assistance</a></li><li>British Columbia, income assistance বা disability assistance পাওয়া মানুষের জন্য সাপ্লিমেন্ট: <a href="https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/family-social-supports/income-assistance/on-assistance/supplements</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Services Australia, Crisis Payment: <a href="https://www.servicesaustralia.gov.au/crisis-payment" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/crisis-payment</a></li><li>Services Australia, অন্যান্য চরম পরিস্থিতির জন্য Crisis Payment কে পেতে পারে: <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-other-extreme-circumstances</a></li><li>Services Australia, পারিবারিক ও গৃহস্থালি সহিংসতার চরম পরিস্থিতির জন্য Crisis Payment কে পেতে পারে: <a href="https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/who-can-get-crisis-payment-for-extreme-circumstances-family-and-domestic-violence</a></li><li>Services Australia, অন্যান্য চরম পরিস্থিতির জন্য কত Crisis Payment পেতে পারেন: <a href="https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/how-much-crisis-payment-for-other-extreme-circumstances-you-can-get</a></li><li>Services Australia, অগ্রিম পেমেন্ট (JobSeeker Payment অংশ): <a href="https://www.servicesaustralia.gov.au/advance-payment?context=51411" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/advance-payment?context=51411</a></li><li>No Interest Loans (NILs), Good Shepherd: <a href="https://nils.com.au/" rel="noopener noreferrer">https://nils.com.au/</a></li><li>Ask Izzy (অস্ট্রেলিয়া): <a href="https://askizzy.org.au/" rel="noopener noreferrer">https://askizzy.org.au/</a></li><li>Stop Loan Sharks (ইংল্যান্ড): <a href="https://www.stoploansharks.co.uk/" rel="noopener noreferrer">https://www.stoploansharks.co.uk/</a></li><li>StepChange Debt Charity (যুক্তরাজ্য): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>MABS (আয়ারল্যান্ড): <a href="https://www.mabs.ie/en/" rel="noopener noreferrer">https://www.mabs.ie/en/</a></li><li>National Debt Helpline (অস্ট্রেলিয়া): <a href="https://ndh.org.au/" rel="noopener noreferrer">https://ndh.org.au/</a></li><li>NFCC (যুক্তরাষ্ট্র): <a href="https://www.nfcc.org/" rel="noopener noreferrer">https://www.nfcc.org/</a></li><li>Credit Counselling Canada: <a href="https://creditcounsellingcanada.ca/" rel="noopener noreferrer">https://creditcounsellingcanada.ca/</a></li><li>Samaritans (যুক্তরাজ্য ও আয়ারল্যান্ড): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (যুক্তরাষ্ট্র): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (কানাডা): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (আয়ারল্যান্ড), জরুরি অবস্থায় কী করবেন (112 অথবা 999-এ কল করুন): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>অবাধে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট: টাকা ফুরিয়ে গেলে কোথায় চাইবেন</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Emergency Cash Grants and Crisis Payments: Where to Ask When Money Runs Out English version: free-help/guides/easy-read-emergency-cash-grants-and-crisis-payments.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-emergency-cash-grants-and-crisis-payments.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
