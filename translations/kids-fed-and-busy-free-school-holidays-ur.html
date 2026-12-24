@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -136,7 +140,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="5">5. دوسرے والدین کے ساتھ بوجھ بانٹیں</h2>
 <ul><li>☐ باری باری ایک صبح کے لیے ایک دوسرے کے بچوں کو سنبھالیں۔</li><li>☐ پارک کا گروپ ٹرپ بنائیں اور اسنیکس بانٹیں۔</li><li>☐ نئے خریدنے کے بجائے کھلونے، کتابیں اور گیمز آپس میں بدلیں۔</li><li>☐ مفت تقریبات کی خبر کے لیے والدین کے کسی مقامی آن لائن گروپ میں شامل ہوں۔</li></ul>
 <h2 id="6">6. چھٹیوں کے ایک ہفتے کا آسان منصوبہ</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">دن</th><th scope="col">صبح</th><th scope="col">دوپہر</th></tr></thead><tbody><tr><td>پیر</td><td>لائبریری جانا</td><td>گھر پر خیمہ بنانا</td></tr><tr><td>منگل</td><td>چھٹیوں کا کلب یا مفت کھانے کی اسکیم</td><td>پارک میں پکنک</td></tr><tr><td>بدھ</td><td>مل کر بیکنگ</td><td>Scratch یا ڈرائنگ</td></tr><tr><td>جمعرات</td><td>ڈھونڈو فہرست کے ساتھ قدرت میں سیر</td><td>خاندانی کوئز</td></tr><tr><td>جمعہ</td><td>مفت عجائب گھر</td><td>گھر پر فلم</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="6. چھٹیوں کے ایک ہفتے کا آسان منصوبہ"><table><thead><tr><th scope="col">دن</th><th scope="col">صبح</th><th scope="col">دوپہر</th></tr></thead><tbody><tr><td>پیر</td><td>لائبریری جانا</td><td>گھر پر خیمہ بنانا</td></tr><tr><td>منگل</td><td>چھٹیوں کا کلب یا مفت کھانے کی اسکیم</td><td>پارک میں پکنک</td></tr><tr><td>بدھ</td><td>مل کر بیکنگ</td><td>Scratch یا ڈرائنگ</td></tr><tr><td>جمعرات</td><td>ڈھونڈو فہرست کے ساتھ قدرت میں سیر</td><td>خاندانی کوئز</td></tr><tr><td>جمعہ</td><td>مفت عجائب گھر</td><td>گھر پر فلم</td></tr></tbody></table></div>
 <p>اسے اپنے بچوں کی عمر اور مقامی آپشنز کے مطابق بدل لیں۔</p>
 <h2 id="7">7. اپنا بھی خیال رکھیں</h2>
 <p>چھٹیاں تھکا دینے والی ہو سکتی ہیں، خاص طور پر تنگ بجٹ میں۔ اگر ہر دن دلچسپ نہ ہو تو کوئی بات نہیں۔ بچے اکثر سادہ چیزیں ہی سب سے زیادہ یاد رکھتے ہیں۔</p>

@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="">黄金法则</h2>
 <ul><li><strong>尽快申请。</strong> 在许多制度中，补助从您提出申请的那天开始计算，而不是从您失业的那天开始。</li><li><strong>即使不确定是否符合条件，也要申请。</strong> 让主管机构来决定。</li><li><strong>只使用政府官方网站。</strong> 申请是免费的。任何人都不应该向您收取申领费用。</li><li><strong>如实填写。</strong> 错误的回答，即使是无意的，也可能导致以后要退还款项。</li></ul>
 <h2 id="1">第 1 步：找到正确的官方网站</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">您住在哪里</th><th scope="col">从哪里开始</th></tr></thead><tbody><tr><td>美国</td><td>每个州自行管理失业保险。使用 CareerOneStop 查询工具或 USA.gov 找到您所在州的网站。</td></tr><tr><td>英国</td><td>GOV.UK：先查看可领取的福利，再申请 Universal Credit（统一福利金）或 New Style Jobseeker's Allowance（新式求职者津贴）。</td></tr><tr><td>爱尔兰</td><td>Citizens Information 介绍 Jobseeker's Benefit 和 Jobseeker's Allowance（求职者福利和求职者津贴）。</td></tr><tr><td>欧盟国家</td><td>Your Europe 门户网站介绍失业救济，并提供通往各国的链接。</td></tr><tr><td>其他地方</td><td>搜索"[您的国家] 失业救济 官方"。认准政府网址。</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="第 1 步：找到正确的官方网站"><table><thead><tr><th scope="col">您住在哪里</th><th scope="col">从哪里开始</th></tr></thead><tbody><tr><td>美国</td><td>每个州自行管理失业保险。使用 CareerOneStop 查询工具或 USA.gov 找到您所在州的网站。</td></tr><tr><td>英国</td><td>GOV.UK：先查看可领取的福利，再申请 Universal Credit（统一福利金）或 New Style Jobseeker's Allowance（新式求职者津贴）。</td></tr><tr><td>爱尔兰</td><td>Citizens Information 介绍 Jobseeker's Benefit 和 Jobseeker's Allowance（求职者福利和求职者津贴）。</td></tr><tr><td>欧盟国家</td><td>Your Europe 门户网站介绍失业救济，并提供通往各国的链接。</td></tr><tr><td>其他地方</td><td>搜索"[您的国家] 失业救济 官方"。认准政府网址。</td></tr></tbody></table></div>
 <p>注意：本指南中提到的美国、英国、爱尔兰、欧盟等的机构和网站只是示例。请查找您所在国家或地区的官方对应机构（失业保险、社会保障或劳动部门的官方网站）。</p>
 <p><strong>提示：</strong> 在英国，免费的 GOV.UK 福利查询工具可以显示您可能领取的福利。在美国，Benefits.gov（现已并入 USA.gov）也能帮您找到其他项目。</p>
 <h2 id="2">第 2 步：准备文件</h2>

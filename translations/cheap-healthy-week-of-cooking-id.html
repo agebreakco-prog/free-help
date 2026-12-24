@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -126,7 +130,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p><strong>Freezer</strong></p>
 <ul><li>Sayuran campur, 1 kg</li><li>Bayam atau kacang polong, 1 bungkus</li></ul>
 <h2 id="rencana-seminggu">Rencana seminggu</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Hari</th><th scope="col">Sarapan</th><th scope="col">Makan siang</th><th scope="col">Makan malam</th></tr></thead><tbody><tr><td>Sen</td><td>Bubur oat + pisang</td><td>Telur di atas roti panggang + apel</td><td>Sup lentil merah</td></tr><tr><td>Sel</td><td>Bubur oat + apel</td><td>Sup lentil (sisa)</td><td>Chili kacang dengan nasi</td></tr><tr><td>Rab</td><td>Yoghurt + oat + pisang</td><td>Chili (sisa)</td><td>Pasta saus tomat dan lentil</td></tr><tr><td>Kam</td><td>Bubur oat + pisang</td><td>Pasta (sisa)</td><td>Nasi goreng telur dan sayur</td></tr><tr><td>Jum</td><td>Roti panggang selai kacang + pisang</td><td>Nasi goreng (sisa)</td><td>Tumis kentang, kol, dan telur</td></tr><tr><td>Sab</td><td>Bubur oat + apel</td><td>Tumis (sisa) atau sup dari freezer</td><td>Kari kacang arab dan sayur dengan nasi</td></tr><tr><td>Min</td><td>Yoghurt + oat + apel</td><td>Kari (sisa)</td><td>Sup "habiskan sisa" atau telur dadar</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Rencana seminggu"><table><thead><tr><th scope="col">Hari</th><th scope="col">Sarapan</th><th scope="col">Makan siang</th><th scope="col">Makan malam</th></tr></thead><tbody><tr><td>Sen</td><td>Bubur oat + pisang</td><td>Telur di atas roti panggang + apel</td><td>Sup lentil merah</td></tr><tr><td>Sel</td><td>Bubur oat + apel</td><td>Sup lentil (sisa)</td><td>Chili kacang dengan nasi</td></tr><tr><td>Rab</td><td>Yoghurt + oat + pisang</td><td>Chili (sisa)</td><td>Pasta saus tomat dan lentil</td></tr><tr><td>Kam</td><td>Bubur oat + pisang</td><td>Pasta (sisa)</td><td>Nasi goreng telur dan sayur</td></tr><tr><td>Jum</td><td>Roti panggang selai kacang + pisang</td><td>Nasi goreng (sisa)</td><td>Tumis kentang, kol, dan telur</td></tr><tr><td>Sab</td><td>Bubur oat + apel</td><td>Tumis (sisa) atau sup dari freezer</td><td>Kari kacang arab dan sayur dengan nasi</td></tr><tr><td>Min</td><td>Yoghurt + oat + apel</td><td>Kari (sisa)</td><td>Sup "habiskan sisa" atau telur dadar</td></tr></tbody></table></div>
 <p>Camilan: buah, potongan wortel, roti panggang, yoghurt.</p>
 <h2 id="enam-resep-mudah">Enam resep mudah</h2>
 <h3 id="1-sup-lentil-merah-4-porsi">1. Sup lentil merah (4 porsi)</h3>
