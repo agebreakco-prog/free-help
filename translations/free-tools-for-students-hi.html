@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>छात्रों के लिए मुफ़्त टूल: योजना, पाठ्यपुस्तकें, पुस्तकालय और पढ़ाई के ऐप</title>
+<meta name="description" content="छात्र होना महँगा है। अकेले पाठ्यपुस्तकें ही काफ़ी महँगी पड़ सकती हैं। अच्छी ख़बर यह है कि पढ़ाई के कई बेहतरीन टूल पूरी तरह मुफ़्त और क़ानूनी हैं। यह गाइड समय…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">छात्रों के लिए मुफ़्त टूल: योजना, पाठ्यपुस्तकें, पुस्तकालय और पढ़ाई के ऐप</h1>
+<p>छात्र होना महँगा है। अकेले पाठ्यपुस्तकें ही काफ़ी महँगी पड़ सकती हैं। अच्छी ख़बर यह है कि पढ़ाई के कई बेहतरीन टूल पूरी तरह मुफ़्त और क़ानूनी हैं। यह गाइड समय की योजना बनाने, पाठ्यपुस्तकें पाने, किताबें उधार लेने, पढ़ाई करने और लिखने के लिए भरोसेमंद मुफ़्त विकल्पों की सूची देती है।</p>
+<h2 id="1">1. अपने समय की योजना बनाएँ (मुफ़्त)</h2>
+<p>एक आसान योजना उस परफ़ेक्ट योजना से बेहतर है जिसे आप कभी इस्तेमाल ही न करें।</p>
+<p><strong>टूल</strong></p>
+<ul><li><strong>Google Calendar</strong> (Google खाते के साथ मुफ़्त), या आपके फ़ोन में पहले से मौजूद कैलेंडर।</li><li>काग़ज़ की डायरी या मुफ़्त प्रिंट होने वाला साप्ताहिक प्लानर।</li><li>टू-डू सूची वाला कोई नोट्स ऐप।</li></ul>
+<p><strong>अपने हफ़्ते की योजना कैसे बनाएँ</strong></p>
+<ul><li>☐ हर डेडलाइन और परीक्षा की तारीख़ पता चलते ही अपने कैलेंडर में लिख लें।</li><li>☐ हर डेडलाइन से एक हफ़्ता और दो दिन पहले रिमाइंडर लगाएँ।</li><li>☐ पढ़ाई के लिए तय समय रखें, जैसे कोई अपॉइंटमेंट हो। उदाहरण: सोम/बुध/शुक्र 18:00-19:30।</li><li>☐ बड़े कामों को छोटे क़दमों में बाँटें। "निबंध" बन जाता है "5 स्रोत ढूँढना", "रूपरेखा लिखना", "भूमिका लिखना"।</li><li>☐ हर शाम अगले दिन के 3 सबसे ज़रूरी काम चुनें।</li><li>☐ ख़ाली समय भी रखें। आराम से पढ़ाई बेहतर होती है।</li></ul>
+<p><strong>पोमोडोरो तरीक़ा:</strong> 25 मिनट पढ़ें, फिर 5 मिनट का ब्रेक लें। चार राउंड के बाद लंबा ब्रेक लें। फ़ोन का कोई भी टाइमर काम करेगा।</p>
+<h2 id="2">2. मुफ़्त पाठ्यपुस्तकें (क़ानूनी)</h2>
+<p>कोई पाठ्यपुस्तक ख़रीदने से पहले ये देखें:</p>
+<ul><li><strong>OpenStax</strong> (openstax.org): Rice University की मुफ़्त, विशेषज्ञों द्वारा समीक्षित, खुले लाइसेंस वाली पाठ्यपुस्तकें; यह एक गैर-लाभकारी पहल है। विषयों में गणित, विज्ञान, सामाजिक विज्ञान, बिज़नेस और बहुत कुछ शामिल हैं। ऑनलाइन पढ़ें या मुफ़्त PDF डाउनलोड करें। कम क़ीमत वाली छपी प्रतियाँ भी मिलती हैं।</li><li><strong>Open Textbook Library</strong> (University of Minnesota / Open Education Network): 1,900 से ज़्यादा खुली पाठ्यपुस्तकें जिन्हें आप मुफ़्त में डाउनलोड, इस्तेमाल और साझा कर सकते हैं।</li><li><strong>Project Gutenberg</strong>: लगभग 80,000 मुफ़्त ई-बुक्स, ज़्यादातर पुरानी क्लासिक किताबें जिनका कॉपीराइट ख़त्म हो चुका है। साहित्य के कोर्स के लिए बढ़िया।</li><li><strong>Open Library</strong> (गैर-लाभकारी संस्था Internet Archive द्वारा संचालित): लाखों डिजिटल किताबें ऑनलाइन मुफ़्त में उधार लें।</li></ul>
+<p><strong>सुझाव</strong></p>
+<ul><li>अपने शिक्षक से पूछें कि क्या पुराना संस्करण या खुली पाठ्यपुस्तक चल जाएगी। अक्सर चल जाती है।</li><li>ख़रीदने से पहले अपने स्कूल या विश्वविद्यालय का पुस्तकालय देखें। कई पुस्तकालयों में कोर्स की किताबें रहती हैं।</li><li>पायरेसी वाली साइटों से बचें। उनमें मैलवेयर हो सकता है और वे क़ानून तोड़ती हैं।</li></ul>
+<h2 id="3">3. आपका लाइब्रेरी कार्ड एक सुपरपावर है</h2>
+<p>सार्वजनिक पुस्तकालय का मुफ़्त कार्ड हज़ारों ई-बुक्स और ऑडियोबुक्स तक पहुँच दिला सकता है।</p>
+<ul><li><strong>Libby</strong> (OverDrive का): अपने सार्वजनिक पुस्तकालय से ई-बुक्स और ऑडियोबुक्स उधार लें। ऐप मुफ़्त है, न सब्सक्रिप्शन, न देरी का जुर्माना। बस लाइब्रेरी कार्ड चाहिए। कुछ पुस्तकालय ऐप के अंदर ही कार्ड बनाने देते हैं।</li><li><strong>Hoopla</strong>: अगर आपका पुस्तकालय यह सेवा देता है, तो अपने लाइब्रेरी कार्ड से ई-बुक्स, ऑडियोबुक्स, कॉमिक्स, फ़िल्में और संगीत मुफ़्त में स्ट्रीम या डाउनलोड करें।</li><li><strong>WorldCat</strong> (search.worldcat.org): पुस्तकालयों के कैटलॉग खोजें और पता करें कि आपके पास के किन पुस्तकालयों में कोई किताब है।</li></ul>
+<p>पुस्तकालय अक्सर मुफ़्त Wi-Fi, कंप्यूटर, प्रिंटिंग (कभी-कभी कम क़ीमत पर), शांत पढ़ाई की जगह और लाइब्रेरियन की मदद भी देते हैं। लाइब्रेरियन स्रोत ढूँढने में माहिर होते हैं। उनसे पूछें।</p>
+<p>ध्यान दें: हर पुस्तकालय Libby या Hoopla नहीं देता। अपने पुस्तकालय से पूछें या अपने देश में पुस्तकालयों की आधिकारिक डिजिटल उधार सेवा खोजें।</p>
+<h2 id="4">4. पढ़ाई और रिवीज़न के टूल</h2>
+<ul><li><strong>Anki</strong>: एक फ़्लैशकार्ड ऐप जो स्पेस्ड रिपिटिशन (अंतराल पर दोहराव) का इस्तेमाल करता है और कठिन कार्ड ज़्यादा बार दिखाता है। कंप्यूटर वर्ज़न और Android के लिए AnkiDroid मुफ़्त हैं, और AnkiWeb से सिंक करना मुफ़्त है। (iPhone का आधिकारिक ऐप, AnkiMobile, पैसे वाला है।)</li><li><strong>Khan Academy</strong>: मुफ़्त अभ्यास प्रश्न और व्याख्याएँ, ख़ासकर गणित और विज्ञान के लिए।</li><li><strong>Desmos</strong>: एक मुफ़्त ऑनलाइन ग्राफ़िंग कैलकुलेटर।</li><li><strong>Wolfram|Alpha</strong>: गणित और विज्ञान के सवालों के जवाब देता है और नतीजे दिखाता है (स्टेप-बाय-स्टेप हल के लिए पेड प्लान चाहिए)।</li></ul>
+<p><strong>रिवीज़न के तरीक़े जो काम करते हैं</strong></p>
+<ul><li>☐ दोबारा पढ़ने के बजाय ख़ुद को परखें। किताब बंद करें और जो याद है वह लिखें।</li><li>☐ परीक्षा से पहली रात रटने के बजाय पढ़ाई को कई दिनों में बाँटें।</li><li>☐ विषय को ज़ोर से ऐसे समझाएँ जैसे किसी दोस्त को पढ़ा रहे हों।</li><li>☐ समय बाँधकर पिछले साल के प्रश्नपत्र हल करें।</li></ul>
+<h2 id="5">5. लिखने और रिसर्च के टूल</h2>
+<ul><li><strong>Google Docs</strong> या <strong>Microsoft 365 for the web</strong>: मुफ़्त खाते के साथ मुफ़्त ऑनलाइन वर्ड प्रोसेसिंग।</li><li><strong>LibreOffice</strong>: कंप्यूटर पर इंस्टॉल करने वाला मुफ़्त ऑफ़िस सूट। बिना इंटरनेट के चलता है।</li><li><strong>Zotero</strong>: अपने स्रोत इकट्ठा करने, व्यवस्थित करने और उनका हवाला देने का मुफ़्त टूल। यह APA और Harvard जैसी शैलियों में संदर्भ सूची बनाता है। Windows, Mac, Linux, iOS और Android के लिए उपलब्ध।</li><li><strong>Google Scholar</strong>: शोध-पत्र और किताबें खोजें।</li><li><strong>Overleaf</strong>: LaTeX के लिए मुफ़्त ऑनलाइन एडिटर, गणित और विज्ञान लेखन में लोकप्रिय।</li></ul>
+<p><strong>AI टूल के बारे में:</strong> कई स्कूलों में AI के इस्तेमाल के नियम होते हैं। किसी भी असाइनमेंट में AI इस्तेमाल करने से पहले अपने कोर्स के नियम देखें। किसी विषय को समझने के लिए इसका इस्तेमाल अक्सर ठीक माना जाता है; AI से लिखा काम अपना बताकर जमा करना आमतौर पर मना होता है।</p>
+<h2 id="6">6. छात्रों के लिए पैसे बचाने की चेकलिस्ट</h2>
+<ul><li>☐ ख़रीदने से पहले खुली पाठ्यपुस्तक खोजें</li><li>☐ सार्वजनिक पुस्तकालय का कार्ड बनवाएँ और Libby इंस्टॉल करें</li><li>☐ अपने स्कूल से मुफ़्त सॉफ़्टवेयर के बारे में पूछें (कई स्कूल छात्रों को मुफ़्त Microsoft 365 या दूसरे टूल देते हैं)</li><li>☐ परिवहन और फ़ोन प्लान पर छात्र छूट देखें</li><li>☐ पुरानी किताबें ख़रीदें, और कोर्स ख़त्म होने पर अपनी किताबें बेच दें</li><li>☐ अपने काम का बैकअप रखें (क्लाउड स्टोरेज या USB स्टिक पर) ताकि कोई निबंध कभी न खोए</li></ul>
+<h2 id="">स्रोत</h2>
+<ul><li>OpenStax: <a href="https://openstax.org/" rel="noopener noreferrer">https://openstax.org/</a></li><li>OpenStax विषय: <a href="https://openstax.org/subjects" rel="noopener noreferrer">https://openstax.org/subjects</a></li><li>Open Textbook Library: <a href="https://open.umn.edu/opentextbooks" rel="noopener noreferrer">https://open.umn.edu/opentextbooks</a></li><li>Project Gutenberg: <a href="https://www.gutenberg.org/" rel="noopener noreferrer">https://www.gutenberg.org/</a></li><li>Open Library: <a href="https://openlibrary.org/" rel="noopener noreferrer">https://openlibrary.org/</a></li><li>Libby (OverDrive): <a href="https://www.overdrive.com/apps/libby" rel="noopener noreferrer">https://www.overdrive.com/apps/libby</a></li><li>Libby वेब ऐप: <a href="https://libbyapp.com/" rel="noopener noreferrer">https://libbyapp.com/</a></li><li>Hoopla: <a href="https://www.hoopladigital.com/" rel="noopener noreferrer">https://www.hoopladigital.com/</a></li><li>WorldCat: <a href="https://search.worldcat.org/" rel="noopener noreferrer">https://search.worldcat.org/</a></li><li>Anki: <a href="https://apps.ankiweb.net/" rel="noopener noreferrer">https://apps.ankiweb.net/</a></li><li>Khan Academy: <a href="https://www.khanacademy.org/" rel="noopener noreferrer">https://www.khanacademy.org/</a></li><li>Desmos कैलकुलेटर: <a href="https://www.desmos.com/calculator" rel="noopener noreferrer">https://www.desmos.com/calculator</a></li><li>Wolfram|Alpha: <a href="https://www.wolframalpha.com/" rel="noopener noreferrer">https://www.wolframalpha.com/</a></li><li>Google Calendar: <a href="https://calendar.google.com/" rel="noopener noreferrer">https://calendar.google.com/</a></li><li>Google Docs: <a href="https://www.google.com/docs/about/" rel="noopener noreferrer">https://www.google.com/docs/about/</a></li><li>Microsoft 365 for the web: <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>Zotero: <a href="https://www.zotero.org/" rel="noopener noreferrer">https://www.zotero.org/</a></li><li>Google Scholar: <a href="https://scholar.google.com/" rel="noopener noreferrer">https://scholar.google.com/</a></li><li>Overleaf: <a href="https://www.overleaf.com/" rel="noopener noreferrer">https://www.overleaf.com/</a></li></ul>
+<hr>
+<p>मुफ़्त में साझा करें (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं।</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-tools-for-students.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-tools-for-students.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
