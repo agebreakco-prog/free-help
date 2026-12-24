@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -122,7 +126,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h3 id="who-doing-what-matters-in-times-of-stress">دليل WHO «Doing What Matters in Times of Stress» (ما يهم في أوقات التوتر)</h3>
 <ul><li>دليل مصوّر للتعامل مع التوتر مع تمارين صوتية.</li><li>متوفر بلغات كثيرة. ومجاني للتنزيل.</li><li>بضع دقائق يوميًا تكفي لممارسة المهارات.</li></ul>
 <h2 id="">دورات مجانية للعلاج المعرفي السلوكي عبر الإنترنت</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">الأداة</th><th scope="col">ما هي</th><th scope="col">التكلفة</th></tr></thead><tbody><tr><td>THIS WAY UP (أستراليا، تعمل في كل العالم)</td><td>دورات CBT عبر الإنترنت من مستشفى St Vincent's وجامعة UNSW Sydney. لا تحتاج إلى إحالة.</td><td>بعض الدورات مجانية. وغيرها مجاني إذا وصفها لك عامل صحي.</td></tr><tr><td>Living Life to the Full</td><td>دورة مبنية على CBT للتوتر والقلق وانخفاض المزاج. تستخدمها NHS 24 في اسكتلندا.</td><td>دورة تمهيدية مجانية. بعض الإضافات مدفوعة.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="دورات مجانية للعلاج المعرفي السلوكي عبر الإنترنت"><table><thead><tr><th scope="col">الأداة</th><th scope="col">ما هي</th><th scope="col">التكلفة</th></tr></thead><tbody><tr><td>THIS WAY UP (أستراليا، تعمل في كل العالم)</td><td>دورات CBT عبر الإنترنت من مستشفى St Vincent's وجامعة UNSW Sydney. لا تحتاج إلى إحالة.</td><td>بعض الدورات مجانية. وغيرها مجاني إذا وصفها لك عامل صحي.</td></tr><tr><td>Living Life to the Full</td><td>دورة مبنية على CBT للتوتر والقلق وانخفاض المزاج. تستخدمها NHS 24 في اسكتلندا.</td><td>دورة تمهيدية مجانية. بعض الإضافات مدفوعة.</td></tr></tbody></table></div>
 <h2 id="">تطبيقات مجانية</h2>
 <ul><li><strong>PTSD Coach</strong> (وزارة شؤون المحاربين القدامى الأمريكية): تطبيق مجاني لأي شخص مرّ بصدمة، بما في ذلك أفراد الأسرة. فيه أدوات للتعامل مع الغضب والنوم والقلق واسترجاع الذكريات المؤلمة. وتوجد أيضًا نسخة على الويب لمن لا يملك هاتفًا ذكيًا.</li></ul>
 <p><strong>تختار تطبيقات أخرى؟</strong> ابحث عن هذه العلامات:</p>

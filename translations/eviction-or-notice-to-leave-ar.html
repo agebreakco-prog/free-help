@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="24">أول 24 ساعة: قائمة مراجعة</h2>
 <ul><li>☐ <strong>لا تفزع، ولا تغادر البيت الآن.</strong> المغادرة المبكرة قد تجعل الحصول على المساعدة لاحقًا أصعب.</li><li>☐ <strong>اقرأ الإشعار بعناية.</strong> ابحث عن: تاريخ تسليمه، والتاريخ الذي يجب أن تغادر فيه، والسبب.</li><li>☐ <strong>اكتب الموعد النهائي</strong> وضعه في مكان تراه.</li><li>☐ <strong>التقط صورًا</strong> للإشعار والظرف وأي رسائل أخرى.</li><li>☐ <strong>تحقّق ممن أرسله.</strong> هل هو من المالك، أم من وكيل، أم من محكمة؟ ورقة المحكمة أكثر استعجالًا.</li><li>☐ <strong>تواصل مع جهة مجانية للاستشارات السكنية أو المساعدة القانونية.</strong> افعل ذلك اليوم، لا الأسبوع القادم.</li><li>☐ <strong>استمر في دفع الإيجار إن استطعت.</strong> التأخر في الدفع قد يعطي المالك سببًا جديدًا لإخلائك.</li></ul>
 <h2 id="">افهم نوع الورقة التي لديك</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">الورقة</th><th scope="col">ماذا تعني عادةً</th><th scope="col">مدى الاستعجال</th></tr></thead><tbody><tr><td>رسالة أو إشعار من المالك</td><td>المالك يريد خروجك. هذه هي الخطوة الأولى.</td><td>احصل على استشارة هذا الأسبوع</td></tr><tr><td>أوراق محكمة أو استدعاء</td><td>طلب المالك من المحكمة إصدار أمر</td><td>احصل على استشارة اليوم. لا تفوّت الموعد</td></tr><tr><td>أمر أو حكم من المحكمة</td><td>قرّر القاضي</td><td>احصل على استشارة اليوم. قد يظل بإمكانك طلب وقت إضافي</td></tr><tr><td>إشعار من مأمور التنفيذ أو الشريف</td><td>سيأتي موظفون في تاريخ محدد</td><td>عاجل. اتصل بجهة الاستشارة وبمجلسك المحلي الآن</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="افهم نوع الورقة التي لديك"><table><thead><tr><th scope="col">الورقة</th><th scope="col">ماذا تعني عادةً</th><th scope="col">مدى الاستعجال</th></tr></thead><tbody><tr><td>رسالة أو إشعار من المالك</td><td>المالك يريد خروجك. هذه هي الخطوة الأولى.</td><td>احصل على استشارة هذا الأسبوع</td></tr><tr><td>أوراق محكمة أو استدعاء</td><td>طلب المالك من المحكمة إصدار أمر</td><td>احصل على استشارة اليوم. لا تفوّت الموعد</td></tr><tr><td>أمر أو حكم من المحكمة</td><td>قرّر القاضي</td><td>احصل على استشارة اليوم. قد يظل بإمكانك طلب وقت إضافي</td></tr><tr><td>إشعار من مأمور التنفيذ أو الشريف</td><td>سيأتي موظفون في تاريخ محدد</td><td>عاجل. اتصل بجهة الاستشارة وبمجلسك المحلي الآن</td></tr></tbody></table></div>
 <p>في بلدان كثيرة، لا يستطيع إجبارك على المغادرة إلا المحكمة. والمالك الذي يُخرجك بدون أمر من المحكمة قد يكون مخالفًا للقانون.</p>
 <h2 id="">أسئلة تطرحها على المستشار</h2>
 <ul><li>هل هذا الإشعار صالح؟ هل سُلّم بالطريقة الصحيحة ومع مهلة كافية؟</li><li>هل يحتاج المالك إلى سبب؟ وهل السبب صحيح؟</li><li>هل أستطيع إيقاف هذا أو تأجيله؟ مثلًا بدفع المتأخرات أو بخطة سداد؟</li><li>هل المالك هو المخطئ؟ مثلًا في ما يخص الإصلاحات أو مبلغ التأمين؟</li><li>إذا كان عليّ أن أغادر، هل سيساعدني المجلس المحلي في إيجاد مكان؟</li></ul>
