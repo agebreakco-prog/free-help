@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectura Fácil: Ayuda gratuita para veteranos y sus familias</title>
+<meta name="description" content="Busque el servicio oficial de su país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Lectura Fácil: Ayuda gratuita para veteranos y sus familias">
+<meta property="og:description" content="Busque el servicio oficial de su país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lectura Fácil: Ayuda gratuita para veteranos y sus familias">
+<meta name="twitter:description" content="Busque el servicio oficial de su país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-veterans-and-families-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-veterans-and-families-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-veterans-and-families-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="lectura-f-cil-ayuda-gratuita-para-veteranos-y-sus-familias">Lectura Fácil: Ayuda gratuita para veteranos y sus familias</h1>
+<p><strong>Nota:</strong> los servicios del Reino Unido, Irlanda, EE. UU., Canadá y Australia en esta guía son ejemplos.</p>
+<p>Busque el servicio oficial de su país.</p>
+<h2 id="necesita-ayuda-ahora-mismo">¿Necesita ayuda ahora mismo?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>¿Está en peligro?</strong></p>
+<p><strong>¿O hay alguien herido?</strong></p>
+<p><strong>Llame a su número de emergencias:</strong></p>
+<ul><li><strong>Reino Unido:</strong> 999</li><li><strong>Irlanda:</strong> 112 o 999</li><li><strong>EE. UU. y Canadá:</strong> 911</li><li><strong>Australia:</strong> 000</li></ul>
+<p><strong>¿Siente que no hay esperanza?</strong></p>
+<p><strong>¿Tiene pensamientos de quitarse la vida?</strong></p>
+<p>Puede hablar con alguien gratis:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans. Llame al <strong>116 123</strong>.</li><li>Es gratis.</li><li>Puede llamar de día o de noche.</li><li><strong>EE. UU.:</strong> Veterans Crisis Line (línea de crisis para veteranos).</li><li><strong>Marque el 988 y después pulse 1.</strong></li><li>O envíe un mensaje de texto al <strong>838255</strong>.</li><li>Está abierta 24/7.</li><li>No tiene que estar inscrito en las prestaciones de VA.</li><li>Ni en la atención médica de VA.</li><li>Las personas que apoyan a un veterano también pueden usarla.</li><li>Cualquier persona también puede llamar o enviar un mensaje de texto al <strong>988</strong>.</li><li><strong>Canadá:</strong> llame o envíe un mensaje de texto al <strong>988</strong>.</li><li>Está abierto las 24 horas del día.</li><li>Está abierto todos los días del año.</li><li>Los veteranos y sus familias también pueden llamar al VAC Assistance Service.</li><li>También pueden llamar los antiguos miembros de la <strong>RCMP</strong> y sus familias.</li><li>Llame al <strong>1-800-268-7708</strong>.</li><li>Está abierto 24/7.</li><li>Sus consejeros están formados para ayudar en una crisis.</li><li>Están formados para ayudar a personas que podrían quitarse la vida.</li><li><strong>Australia:</strong></li><li>Open Arms: <strong>1800 011 046</strong>.</li><li>Da orientación psicológica gratuita a veteranos y familias.</li><li>Está abierto las 24 horas.</li><li>Safe Zone Support: <strong>1800 142 072</strong>.</li><li>Es gratis.</li><li>No tiene que decir quién es.</li><li>Está abierto 24/7.</li><li>Lifeline: llame al <strong>13 11 14</strong>.</li><li>O envíe un mensaje de texto al <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Veteranos y familias del Reino Unido que quieren hablar ahora:</strong></p>
+<ul><li>El NHS incluye la línea de ayuda de Combat Stress.</li><li>Llame al <strong>0800 138 1619</strong>.</li><li>Está abierta las 24 horas del día, los 365 días del año.</li><li>Es para veteranos, familiares y <strong>cuidadores</strong>.</li></ul>
+<h2 id="para-qu-sirve-esta-gu-a">Para qué sirve esta guía</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>¿Sirvió usted en las <strong>fuerzas armadas</strong>?</p>
+<p>Esta guía es para usted.</p>
+<p>¿Su pareja, su padre o su madre, o la persona que usted cuida es veterano?</p>
+<p>Esta guía también es para usted.</p>
+<p>Hay ayuda gratuita con:</p>
+<ul><li>el dinero</li><li>la vivienda</li><li>la salud mental</li><li>las <strong>solicitudes</strong></li></ul>
+<p>Normalmente no necesita estar en <strong>crisis</strong> para pedirla.</p>
+<p>Muchos servicios también ayudan a los familiares.</p>
+<p>Esta guía trata sobre:</p>
+<ul><li>el Reino Unido</li><li>Irlanda</li><li>EE. UU.</li><li>Canadá</li><li>Australia</li></ul>
+<p>Los servicios cambian.</p>
+<p>Así que consulte las páginas oficiales del lugar donde vive.</p>
+<h2 id="reino-unido-por-d-nde-empezar">Reino Unido: por dónde empezar</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="valour">VALOUR</h3>
+<ul><li>VALOUR es un nuevo servicio para todo el Reino Unido.</li><li>Ayuda a los veteranos y a sus familias a encontrar apoyo.</li><li>Dice que no necesita estar en crisis.</li><li>Dice que "no hay barreras para empezar".</li><li>Ofrece:</li><li>ayuda en línea</li><li>ayuda en persona en centros que VALOUR ha reconocido</li><li>Hay más lugares previstos para principios de 2027.</li><li>ayuda por teléfono, por correo electrónico o con una <strong>derivación</strong> en línea</li><li>La antigua dirección web de Veterans' Gateway ahora le lleva a la página de apoyo a veteranos de GOV.UK.</li></ul>
+<h3 id="veterans-services-mod">Veterans Services (MOD)</h3>
+<ul><li>Llame al <strong>0808 1914 218</strong>.</li><li>Después elija la <strong>opción 6</strong>.</li><li>En Irlanda del Norte, llame al <strong>07387 050564</strong>.</li><li>Desde otro país, llame al <strong>+44 1253 866 043</strong>.</li><li>Después elija la opción 6.</li><li>Está abierto de lunes a viernes, de 8am a 4pm.</li><li>Está cerrado los días festivos.</li><li>También puede hacer una derivación en línea en GOV.UK.</li></ul>
+<p>Veterans Services trabaja para el <strong>MOD</strong>.</p>
+<p>Da información, consejos y apoyo de <strong>bienestar</strong>.</p>
+<p>Puede ayudar con:</p>
+<ul><li>solicitar una War Pension (pensión de guerra)</li><li>solicitar el Armed Forces Compensation Scheme (<strong>AFCS</strong>)</li><li>entender lo que puede recibir de su Armed Forces Pension Scheme (plan de pensiones de las fuerzas armadas)</li><li>consejos sobre las <strong>prestaciones</strong> del Estado y ayuda para solicitarlas</li><li>apoyo con la vivienda, el dinero, las deudas y las prestaciones</li></ul>
+<p>Ayuda a:</p>
+<ul><li>veteranos de las fuerzas regulares</li><li>veteranos de la <strong>reserva</strong></li><li>personas que dejan las fuerzas armadas</li><li>familiares directos</li><li>Esto incluye a las familias <strong>en duelo</strong>.</li></ul>
+<p>Tenga a mano estos números:</p>
+<ul><li>su número de servicio</li><li>su National Insurance number (número de la Seguridad Social británica)</li></ul>
+<h2 id="reino-unido-salud-mental">Reino Unido: salud mental</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<h3 id="inglaterra-op-courage">Inglaterra: Op COURAGE</h3>
+<p>Op COURAGE es un servicio especial de salud mental del NHS.</p>
+<p>Es para:</p>
+<ul><li>personas que dejan las fuerzas armadas</li><li><strong>reservistas</strong></li><li>veteranos</li><li>sus familias</li></ul>
+<p>Puede ayudar con:</p>
+<ul><li>problemas de salud mental y <strong>trauma</strong></li><li>problemas con el alcohol o las drogas</li><li>el paso a la vida fuera de las fuerzas armadas</li></ul>
+<p>Para usarlo, necesita:</p>
+<ul><li>vivir en Inglaterra</li><li>haber servido al menos 1 día completo</li><li>estar registrado con un <strong>GP</strong> en Inglaterra</li><li>O estar dispuesto a registrarse.</li></ul>
+<p>No hay límite de tiempo.</p>
+<p>Así que puede pedir ayuda aunque haya dejado el servicio hace muchos años.</p>
+<p>Usted, un familiar o un amigo pueden contactar con su equipo local:</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Inglaterra: Op COURAGE"><table><thead><tr><th scope="col">Región</th><th scope="col">Teléfono</th></tr></thead><tbody><tr><td>Norte de Inglaterra</td><td>0300 373 3332</td></tr><tr><td>Midlands</td><td>0300 323 0137</td></tr><tr><td>Este de Inglaterra</td><td>0300 034 9991</td></tr><tr><td>Londres</td><td>020 3317 6818</td></tr><tr><td>Sudeste de Inglaterra</td><td>0300 365 2000 (opción 4)</td></tr><tr><td>Sudoeste de Inglaterra</td><td>0300 034 9986</td></tr></tbody></table></div>
+<h3 id="gales-veterans-nhs-wales">Gales: Veterans' NHS Wales</h3>
+<ul><li>Es un servicio especial de salud mental para veteranos en Gales.</li><li>Es para problemas de salud mental.</li><li>Los problemas están relacionados con su tiempo en las fuerzas armadas.</li><li>Puede derivarse usted mismo en línea.</li><li>O un GP o una organización benéfica de veteranos puede derivarle.</li><li>No puede aceptar derivaciones urgentes.</li><li>¿Está en peligro ahora mismo?</li><li>Llame al 999.</li></ul>
+<h3 id="escocia-e-irlanda-del-norte">Escocia e Irlanda del Norte</h3>
+<ul><li>Pregunte a su GP por los servicios de salud mental para veteranos cerca de usted.</li><li>O contacte con Veterans Services o con VALOUR.</li></ul>
+<h2 id="reino-unido-sin-hogar-o-a-punto-de-perder-su-casa">Reino Unido: sin hogar o a punto de perder su casa</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<h3 id="contacte-con-su-ayuntamiento">Contacte con su ayuntamiento</h3>
+<ul><li>GOV.UK dice que su ayuntamiento debe ayudarle en estos casos:</li><li>Usted está sin hogar según la ley.</li><li>O se quedará sin hogar en las próximas 8 semanas.</li><li>No tiene que decir que es veterano.</li><li>Pero si lo dice, puede recibir apoyo extra.</li><li>En Irlanda del Norte, contacte con el Northern Ireland Housing Executive.</li><li>Llame al <strong>03448 920 900</strong>.</li></ul>
+<h3 id="op-fortitude">Op FORTITUDE</h3>
+<ul><li>Llame gratis al <strong>0800 952 0774</strong>.</li><li>Puede dar consejos a cualquier veterano que esté en riesgo de quedarse sin hogar.</li><li>Ayuda a las personas a encontrar un buen lugar para vivir.</li><li>O a mantener la casa que tienen ahora.</li><li>GOV.UK dice esto:</li><li>Solo da viviendas para 1 persona.</li><li>Estudia el caso de cada persona por separado.</li><li>Es para las personas con más riesgo.</li><li>Puede derivarse usted mismo.</li><li>O alguien puede derivarle si usted dice que sí.</li></ul>
+<h3 id="otros-n-meros-que-indica-gov-uk">Otros números que indica GOV.UK</h3>
+<ul><li>Shelter: <strong>0808 800 4444</strong></li><li>Crisis: <strong>0300 636 1967</strong></li><li>SSAFA: <strong>0800 260 6767</strong></li><li>Scottish Veterans Residences: <strong>0131 556 0091</strong></li><li>Veterans' Housing Scotland: <strong>0131 557 1188</strong></li></ul>
+<h2 id="irlanda">Irlanda</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="one">ONE</h3>
+<ul><li>ONE es una organización benéfica para veteranos de las Fuerzas de Defensa de Irlanda.</li><li>Su nombre completo es Óglaigh Náisiúnta na hÉireann.</li><li>En inglés, es la Organisation of National Ex-Service Personnel.</li><li>Sus servicios están abiertos a todos los veteranos de las Fuerzas de Defensa.</li><li>Ofrece:</li><li>apoyo gratuito para veteranos</li><li>orientación psicológica gratuita y <strong>confidencial</strong></li><li>La dan los Veteran Support Officers (responsables de apoyo a veteranos).</li><li>Trabajan con el <strong>HSE</strong>.</li><li>viviendas para veteranos que de otro modo estarían sin hogar</li><li>Están en Dublín, Letterkenny, Athlone y Cobh.</li><li>A veces también ayuda a veteranos sin hogar de otros países.</li><li>Son veteranos que viven en Irlanda.</li><li>Veteran Support Centres (centros de apoyo a veteranos) por todo el país</li><li>Dan información y consejos.</li><li>Dan "alguien que escuche y un lugar para reunirse con antiguos compañeros".</li><li>Contacte con la oficina central:</li><li>Llame al <strong>01 485 0666</strong>.</li><li>O envíe un correo electrónico a info@oneconnect.ie.</li><li>Pida hablar con el Veteran Support Officer de su zona.</li></ul>
+<h3 id="otros-grupos">Otros grupos</h3>
+<ul><li><strong>IUNVA</strong> (Irish United Nations Veterans Association).</li><li>Está abierta a personas que han hecho una misión de la ONU.</li><li>También está abierta a algunas otras personas.</li><li>Consulte su sitio web.</li><li>La página de veteranos de las Fuerzas de Defensa también incluye ARCO.</li><li>ARCO es para oficiales retirados.</li></ul>
+<h3 id="crisis">Crisis</h3>
+<ul><li>Samaritans: <strong>116 123</strong>.</li><li>Es gratis.</li><li>Puede llamar de día o de noche.</li><li>En una emergencia, llame al <strong>112 o 999</strong>.</li></ul>
+<h2 id="ee-uu">EE. UU.</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<h3 id="ayuda-gratuita-de-va">Ayuda gratuita de VA</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Ayuda gratuita de VA"><table><thead><tr><th scope="col">Línea</th><th scope="col">Número</th><th scope="col">Cuándo</th></tr></thead><tbody><tr><td>Veterans Crisis Line</td><td><strong>988, y después pulse 1</strong>, o mensaje de texto al <strong>838255</strong></td><td>24/7</td></tr><tr><td>Línea principal MyVA411 (veteranos, familias, cuidadores y supervivientes)</td><td><strong>800-698-2411</strong></td><td>24/7</td></tr><tr><td>National Call Center for Homeless Veterans (para veteranos sin hogar)</td><td><strong>877-424-3838</strong></td><td>24/7, gratis y confidencial</td></tr><tr><td>Centro de llamadas de los Vet Centers</td><td><strong>877-927-8387</strong></td><td>24/7</td></tr><tr><td>Línea de prestaciones de VA</td><td><strong>800-827-1000</strong></td><td>De lunes a viernes, de 8am a 9pm ET</td></tr><tr><td>Línea de prestaciones de salud de VA</td><td><strong>877-222-8387</strong></td><td>De lunes a viernes, de 8am a 8pm ET</td></tr><tr><td>Línea de apoyo para cuidadores</td><td><strong>855-260-3274</strong></td><td>De lunes a viernes, de 8am a 8pm ET</td></tr></tbody></table></div>
+<p>Para <strong>TTY</strong>, marque el <strong>711</strong>.</p>
+<h3 id="vet-centers">Vet Centers</h3>
+<ul><li>Los Vet Centers son centros de orientación psicológica en la comunidad.</li><li>Son para los veteranos que pueden recibir esta ayuda.</li><li>También son para los miembros en servicio.</li><li>Esto incluye la National Guard y la Reserve.</li><li>También son para sus familias.</li><li>VA dice que el apoyo es confidencial.</li><li>VA dice que no cuesta nada.</li></ul>
+<h3 id="sin-hogar-o-en-riesgo">Sin hogar o en riesgo</h3>
+<ul><li>Llame a la línea para veteranos sin hogar.</li><li>Le pone en contacto con el VA más cercano para recibir ayuda.</li><li>También hay un chat en directo.</li><li>Está en la página de programas para personas sin hogar de VA.</li></ul>
+<h2 id="ee-uu-ayuda-con-una-solicitud">EE. UU.: ayuda con una solicitud</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Algunas personas que ayudan son gratuitas.</strong></li><li>Son representantes <strong>acreditados</strong> de Veterans Service Organizations (<strong>VSO</strong>).</li><li>VA dice que su ayuda con sus solicitudes de prestaciones es "siempre gratuita".</li><li>Los <strong>abogados</strong> y agentes de solicitudes acreditados pueden cobrar honorarios.</li><li><strong>Nunca pague por presentar su primera solicitud.</strong></li><li>VA dice: "No pague a NADIE para que le ayude a presentar una solicitud inicial de prestaciones".</li><li>¿Alguien le pide dinero por adelantado?</li><li>¿Para ayudarle con su deuda con VA o con sus solicitudes?</li><li>VA dice que esto es una <strong>estafa</strong>.</li><li>Cómo encontrar un representante de una VSO gratuito:</li><li>Use la búsqueda de representantes acreditados de VA en VA.gov.</li><li>Después indique su nombre en el VA Form 21-22.</li><li><strong>Denuncie una estafa:</strong></li><li>Llame a VA al <strong>1-800-827-1000</strong>.</li><li>O denúnciela en VSAFE.gov.</li><li>O llame al <strong>833-38V-SAFE</strong>.</li></ul>
+<h2 id="canad">Canadá</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="veterans-affairs-canada-vac">Veterans Affairs Canada (VAC)</h3>
+<ul><li>Llame al <strong>1-866-522-2122</strong>.</li><li>De lunes a viernes, de 8:30am a 4:30pm, hora local.</li><li>TTY: <strong>1-833-921-0071</strong>.</li><li>También puede usar My VAC Account en línea.</li><li>Puede recibir ayuda en persona en las oficinas de zona.</li><li>Necesita pedir una cita.</li></ul>
+<h3 id="vac-assistance-service">VAC Assistance Service</h3>
+<ul><li>Llame al <strong>1-800-268-7708</strong>.</li><li>Está abierto las 24 horas del día, los 365 días del año.</li><li>TTY: <strong>1-800-567-5803</strong>.</li><li>Es gratuito y confidencial.</li><li>Es para:</li><li>veteranos de las Fuerzas Armadas Canadienses</li><li>antiguos miembros de la RCMP</li><li>sus familias y sus <strong>cuidadores</strong></li><li>Los hijos están cubiertos hasta los 21 años.</li><li>O hasta los 25 años si estudian a tiempo completo.</li><li>No necesita recibir otros servicios de VAC.</li><li>No necesita solicitarlo.</li><li>Recibe de 1 a 20 horas de apoyo por cada problema.</li><li>El apoyo es de un profesional de la salud mental.</li><li>Cuántas horas recibe depende de lo que necesite.</li></ul>
+<h3 id="veterans-emergency-fund">Veterans Emergency Fund</h3>
+<ul><li>Es una <strong>subvención</strong>, no un préstamo.</li><li>Así que no tiene que devolverla.</li><li>Puede ayudar con cosas que necesita con urgencia, como:</li><li>comida</li><li>ropa</li><li>un lugar para vivir</li><li>gastos médicos o dentales que el seguro no paga</li><li>artículos de cuidado personal</li><li>Da hasta <strong>$2,500</strong> por cada hogar de veterano.</li><li>Esto es por cada <strong>año fiscal</strong>.</li><li>Aquí, un año fiscal va del 1 de abril al 31 de marzo.</li><li>Puede ser más en casos especiales.</li><li>Por ejemplo, cuando se declara una emergencia.</li><li>Es para:</li><li>veteranos</li><li>su cónyuge o su <strong>pareja de hecho</strong> actual</li><li>cónyuges o parejas supervivientes de un veterano que murió</li><li><strong>huérfanos</strong> de un veterano que murió</li><li>huérfanos de un miembro de las Fuerzas Armadas Canadienses (<strong>CAF</strong>) que murió</li><li>Tienen que haber vivido en Canadá al menos 183 días.</li><li>Esto es en el año fiscal anterior.</li><li>Para solicitarlo, use el formulario VAC1571.</li><li>Envíelo a través de My VAC Account.</li><li>Esta es la forma más rápida.</li><li>O envíelo por correo postal.</li><li>VAC dice esto:</li><li>Decide en un plazo de 2 días hábiles.</li><li>Son 2 días hábiles desde que recibe su solicitud completa.</li><li>Para obtener ayuda, llame al <strong>1-866-522-2122</strong>.</li></ul>
+<h2 id="australia">Australia</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<h3 id="open-arms-veterans-and-families-counselling">Open Arms (Veterans and Families Counselling)</h3>
+<ul><li>Llame al <strong>1800 011 046</strong>.</li><li>Da orientación psicológica y apoyo gratuitos.</li><li>Está abierto las 24 horas.</li><li>El <strong>DVA</strong> dice que está abierto a estas personas:</li><li>cualquier persona que sirvió a tiempo completo en la Australian Defence Force (<strong>ADF</strong>)</li><li>durante al menos 1 día sin interrupción</li><li>sus familiares cercanos</li><li>¿No está seguro de si puede usarlo?</li><li>Llame y pregunte.</li></ul>
+<h3 id="safe-zone-support">Safe Zone Support</h3>
+<ul><li>Llame al <strong>1800 142 072</strong>.</li><li>Es una línea gratuita de orientación psicológica.</li><li>No tiene que decir quién es.</li><li>Está abierta 24/7.</li><li>Es para:</li><li>personas que sirven ahora en la ADF</li><li>personas que sirvieron antes en la ADF</li><li>veteranos</li><li>sus familias</li><li>Open Arms la gestiona.</li><li>Pero es un servicio diferente.</li></ul>
+<h3 id="dva-department-of-veterans-affairs">DVA (Department of Veterans' Affairs)</h3>
+<ul><li>Llame al <strong>1800 VETERAN</strong>.</li><li>Es lo mismo que el <strong>1800 838 372</strong>.</li><li>Es para preguntas generales y preguntas sobre solicitudes.</li><li><strong>Durante las fiestas, algunos servicios del DVA están cerrados.</strong></li><li>Del 25 de diciembre de 2026 al 1 de enero de 2027.</li><li>El DVA dice que estos están cerrados:</li><li>su línea telefónica general</li><li>su correo electrónico</li><li>sus oficinas</li><li>los centros de orientación psicológica de Open Arms</li><li>La línea telefónica 24/7 de Open Arms (1800 011 046) sigue abierta.</li><li>Safe Zone Support (1800 142 072) es una línea 24/7.</li><li>Consulte la página de contacto del DVA para ver el horario actual.</li><li>¿Necesita un <strong>intérprete</strong> gratuito?</li><li>Llame a TIS National al <strong>131 450</strong>.</li></ul>
+<h3 id="defensores-gratuitos-para-las-solicitudes">Defensores gratuitos para las solicitudes</h3>
+<ul><li>El DVA dice que puede recibir ayuda gratuita de <strong>defensores</strong> acreditados.</li><li>Están en organizaciones de antiguos militares (<strong>ESO</strong>).</li><li>O del Claims Lodgement Assistant program del DVA.</li><li>Los defensores de las ESO pueden ayudarle a:</li><li>preparar sus solicitudes y presentarlas</li><li>pedir una revisión o presentar un <strong>recurso</strong></li><li>recibir los pagos y servicios del DVA</li><li>Algunas ESO pueden pedir una pequeña cantidad.</li><li>Es para gastos de oficina.</li><li><strong>El DVA advierte sobre algunos defensores de pago.</strong></li><li>Se quedan con una parte de su <strong>indemnización</strong>.</li><li>Por ejemplo, el 10%.</li><li>Puede encontrar una ESO con defensores formados cerca de usted.</li><li>Busque en el Advocacy Register.</li></ul>
+<h2 id="para-los-familiares">Para los familiares</h2>
+<p><img class="er-icon" src="../easy-read-icons/family.svg" alt="" width="48" height="48"></p>
+<p>Muchos servicios de esta guía también son para las familias:</p>
+<ul><li><strong>Reino Unido:</strong> VALOUR y Veterans Services</li><li><strong>Inglaterra:</strong> Op COURAGE</li><li><strong>EE. UU.:</strong></li><li>la Veterans Crisis Line</li><li>los Vet Centers</li><li>la línea de apoyo para cuidadores</li><li><strong>Canadá:</strong> el VAC Assistance Service</li><li><strong>Australia:</strong> Open Arms y Safe Zone Support</li></ul>
+<p><strong>¿Ha muerto un veterano de su familia?</strong></p>
+<ul><li>En el Reino Unido, Veterans Services ayuda a los familiares en duelo.</li><li>En Canadá, el Veterans Emergency Fund puede ayudar.</li><li>Los cónyuges y las parejas supervivientes de un veterano que murió pueden solicitarlo.</li></ul>
+<p><strong>¿Le preocupa un veterano ahora mismo?</strong></p>
+<ul><li>En EE. UU., usted mismo puede llamar a la Veterans Crisis Line.</li><li>Marque el 988 y después pulse 1.</li><li>Puede llamar como persona que apoya a un veterano.</li><li>En otros lugares, llame a las líneas de crisis del principio.</li><li>¿Hay alguien en peligro?</li><li>Llame a su número de emergencias.</li></ul>
+<p><strong>¿Alguien en casa le hace daño?</strong></p>
+<ul><li>Vea nuestra guía "Cómo buscar ayuda de forma segura si alguien en casa le hace daño".</li></ul>
+<h2 id="lista-de-comprobaci-n">Lista de comprobación</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Guardé el número de una línea de crisis en mi teléfono.</li><li>Y le dije a mi familia dónde está.</li><li>☐ Encontré mi número de servicio.</li><li>En el Reino Unido, también encontré mi National Insurance number.</li><li>☐ Contacté con el servicio principal para veteranos del lugar donde vivo.</li><li>VALOUR o Veterans Services, ONE, VA, VAC o DVA.</li><li>☐ Pregunté por el apoyo de salud mental para mí y para mi familia.</li><li>☐ ¿Está mi casa en riesgo?</li><li>Llamé al ayuntamiento o a la línea de vivienda.</li><li>Lo hice antes de perder mi casa.</li><li>☐ Para una solicitud:</li><li>Encontré un representante acreditado o un defensor gratuito.</li><li>No pagué a nadie por adelantado.</li></ul>
+<h2 id="palabras-dif-ciles">Palabras difíciles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Fuerzas armadas:</strong> el ejército de tierra, la marina y la fuerza aérea.</li><li><strong>Cuidador:</strong> una persona que cuida de alguien.</li><li><strong>Solicitud:</strong> pedir dinero o ayuda a los que tiene derecho.</li><li><strong>Crisis:</strong> un momento muy difícil en el que necesita ayuda rápido.</li><li><strong>RCMP:</strong> la Real Policía Montada de Canadá.</li><li><strong>Derivación, derivar:</strong> pedir a un servicio que ayude a alguien.</li><li><strong>MOD:</strong> el Ministerio de Defensa del Reino Unido.</li><li><strong>Bienestar:</strong> ayuda con su bienestar y su vida diaria.</li><li><strong>AFCS:</strong> el Armed Forces Compensation Scheme (plan de indemnizaciones de las fuerzas armadas).</li><li><strong>Prestaciones:</strong> dinero del gobierno para ayudarle a vivir.</li><li><strong>Reserva, reservista:</strong> una persona que sirve en las fuerzas armadas a tiempo parcial.</li><li><strong>En duelo:</strong> cuando alguien cercano a usted ha muerto.</li><li><strong>Trauma:</strong> un dolor profundo después de que pasó algo muy malo.</li><li><strong>GP:</strong> un médico de cabecera.</li><li><strong>Confidencial:</strong> privado. Mantienen en privado lo que usted les cuenta.</li><li><strong>HSE:</strong> el servicio de salud de Irlanda.</li><li><strong>TTY:</strong> un teléfono de texto. Usted escribe en lugar de hablar.</li><li><strong>Acreditado:</strong> con permiso oficial para hacer este trabajo.</li><li><strong>VSO:</strong> Veterans Service Organization, un grupo que ayuda a los veteranos.</li><li><strong>Abogado:</strong> una persona experta en leyes.</li><li><strong>Estafa:</strong> un engaño para quitarle su dinero.</li><li><strong>Subvención:</strong> dinero que no tiene que devolver.</li><li><strong>Año fiscal:</strong> un periodo de 12 meses que se usa para el dinero.</li><li><strong>Pareja de hecho:</strong> una pareja con la que vive. No están casados.</li><li><strong>Huérfano:</strong> un niño o una niña cuyo padre o madre ha muerto.</li><li><strong>CAF:</strong> las Fuerzas Armadas Canadienses.</li><li><strong>DVA:</strong> el Department of Veterans' Affairs (departamento de asuntos de veteranos) de Australia.</li><li><strong>ADF:</strong> la Australian Defence Force (fuerza de defensa australiana).</li><li><strong>Intérprete:</strong> una persona que le ayuda a hablar en su idioma.</li><li><strong>Defensor:</strong> una persona que le ayuda a pedir lo que necesita.</li><li><strong>ESO:</strong> organización de antiguos militares, un grupo para personas que sirvieron.</li><li><strong>Recurso:</strong> pedir que se vuelva a estudiar una decisión.</li><li><strong>Indemnización:</strong> dinero que le pagan a usted por una lesión o una pérdida.</li></ul>
+<h2 id="enlaces">Enlaces</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Encontrar apoyo para veteranos y sus familias: <a href="https://www.gov.uk/government/collections/find-support-for-veterans-and-their-families" rel="noopener noreferrer">https://www.gov.uk/government/collections/find-support-for-veterans-and-their-families</a></li><li>VALOUR: <a href="https://valour.campaign.gov.uk/" rel="noopener noreferrer">https://valour.campaign.gov.uk/</a></li><li>VALOUR, Póngase en contacto: <a href="https://valour.campaign.gov.uk/support-for-veterans/get-in-touch-contact-valour/" rel="noopener noreferrer">https://valour.campaign.gov.uk/support-for-veterans/get-in-touch-contact-valour/</a></li><li>GOV.UK, Obtener ayuda de Veterans Services: <a href="https://www.gov.uk/guidance/veterans-welfare-service" rel="noopener noreferrer">https://www.gov.uk/guidance/veterans-welfare-service</a></li><li>GOV.UK, Veterans UK: <a href="https://www.gov.uk/government/organisations/veterans-uk" rel="noopener noreferrer">https://www.gov.uk/government/organisations/veterans-uk</a></li><li>GOV.UK, Apoyo familiar para veteranos: <a href="https://www.gov.uk/guidance/family-support-for-veterans" rel="noopener noreferrer">https://www.gov.uk/guidance/family-support-for-veterans</a></li><li>NHS, Apoyo de salud mental para veteranos, personas que dejan el servicio y reservistas (Op COURAGE): <a href="https://www.nhs.uk/nhs-services/armed-forces-community/mental-health/veterans-reservists/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/armed-forces-community/mental-health/veterans-reservists/</a></li><li>GOV.UK, Veterans' NHS Wales: <a href="https://www.gov.uk/veteran-support-organisations/veterans-nhs-wales" rel="noopener noreferrer">https://www.gov.uk/veteran-support-organisations/veterans-nhs-wales</a></li><li>GOV.UK, Soy veterano y estoy sin hogar o en riesgo de quedarme sin hogar: <a href="https://www.gov.uk/guidance/i-am-a-veteran-i-am-homeless-or-i-am-at-risk-of-becoming-homeless" rel="noopener noreferrer">https://www.gov.uk/guidance/i-am-a-veteran-i-am-homeless-or-i-am-at-risk-of-becoming-homeless</a></li><li>ONE (Organisation of National Ex-Service Personnel): <a href="https://one-veterans.org/" rel="noopener noreferrer">https://one-veterans.org/</a></li><li>ONE, Servicios: <a href="https://one-veterans.org/services/" rel="noopener noreferrer">https://one-veterans.org/services/</a></li><li>Defence Forces Ireland, Veteranos: <a href="https://military.ie/en/public-information/defence-forces-families/veterans/" rel="noopener noreferrer">https://military.ie/en/public-information/defence-forces-families/veterans/</a></li><li>Veterans Crisis Line (EE. UU.): <a href="https://www.veteranscrisisline.net/" rel="noopener noreferrer">https://www.veteranscrisisline.net/</a></li><li>VA, Números de teléfono útiles de VA: <a href="https://www.va.gov/resources/helpful-va-phone-numbers/" rel="noopener noreferrer">https://www.va.gov/resources/helpful-va-phone-numbers/</a></li><li>VA, Programas para personas sin hogar: <a href="https://department.va.gov/homeless" rel="noopener noreferrer">https://department.va.gov/homeless</a></li><li>VA, Vet Centers: <a href="https://www.vetcenter.va.gov/" rel="noopener noreferrer">https://www.vetcenter.va.gov/</a></li><li>VA, Obtener ayuda para presentar su solicitud: <a href="https://www.va.gov/disability/get-help-filing-claim/" rel="noopener noreferrer">https://www.va.gov/disability/get-help-filing-claim/</a></li><li>VA, Prevención del fraude: <a href="https://benefits.va.gov/BENEFITS/fraud-prevention.asp" rel="noopener noreferrer">https://benefits.va.gov/BENEFITS/fraud-prevention.asp</a></li><li>Veterans Affairs Canada, Contacto: <a href="https://www.veterans.gc.ca/en/contact" rel="noopener noreferrer">https://www.veterans.gc.ca/en/contact</a></li><li>Veterans Affairs Canada, Hablar con un profesional de la salud mental (VAC Assistance Service): <a href="https://www.veterans.gc.ca/en/contact-us/talk-mental-health-professional" rel="noopener noreferrer">https://www.veterans.gc.ca/en/contact-us/talk-mental-health-professional</a></li><li>Veterans Affairs Canada, Preguntas frecuentes sobre el Veterans Emergency Fund: <a href="https://www.veterans.gc.ca/en/financial-programs-and-services/emergency-funds/veterans-emergency-fund/veterans-emergency-fund-faqs" rel="noopener noreferrer">https://www.veterans.gc.ca/en/financial-programs-and-services/emergency-funds/veterans-emergency-fund/veterans-emergency-fund-faqs</a></li><li>Open Arms, Requisitos: <a href="https://www.openarms.gov.au/get-support/counselling/eligibility" rel="noopener noreferrer">https://www.openarms.gov.au/get-support/counselling/eligibility</a></li><li>Open Arms, Safe Zone Support: <a href="https://www.openarms.gov.au/safe-zone" rel="noopener noreferrer">https://www.openarms.gov.au/safe-zone</a></li><li>DVA, Servicios de apoyo de salud mental: <a href="https://www.dva.gov.au/health-and-treatment/injury-or-health-treatments/mental-health-care/mental-health-support-services" rel="noopener noreferrer">https://www.dva.gov.au/health-and-treatment/injury-or-health-treatments/mental-health-care/mental-health-support-services</a></li><li>DVA, Contacto: <a href="https://www.dva.gov.au/contact" rel="noopener noreferrer">https://www.dva.gov.au/contact</a></li><li>DVA, Servicios del DVA durante las fiestas: <a href="https://www.dva.gov.au/newsroom/vetaffairs-vol-42-no3-december-2026/dva-services-during-the-holiday-season" rel="noopener noreferrer">https://www.dva.gov.au/newsroom/vetaffairs-vol-42-no3-december-2026/dva-services-during-the-holiday-season</a></li><li>DVA, 1800 VETERAN: su principal punto de contacto para consultas sobre solicitudes: <a href="https://www.dva.gov.au/newsroom/vetaffairs-vol-42-no3-december-2026/1800-veteran-your-main-point-of-contact-for-claim-related-enquiries" rel="noopener noreferrer">https://www.dva.gov.au/newsroom/vetaffairs-vol-42-no3-december-2026/1800-veteran-your-main-point-of-contact-for-claim-related-enquiries</a></li><li>DVA, Qué tener en cuenta si busca ayuda (defensa): <a href="https://www.dva.gov.au/what-we-help-with/advocacy-representation-advice/what-to-consider-if-youre-looking-for-help" rel="noopener noreferrer">https://www.dva.gov.au/what-we-help-with/advocacy-representation-advice/what-to-consider-if-youre-looking-for-help</a></li><li>DVA, Los defensores de pago podrían costarle miles: <a href="https://www.dva.gov.au/about-us/provider-integrity/paid-advocates-could-cost-you-thousands" rel="noopener noreferrer">https://www.dva.gov.au/about-us/provider-integrity/paid-advocates-could-cost-you-thousands</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EE. UU.): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canadá): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Dice: ¿está en riesgo su seguridad? Llame al 9-1-1.</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>Dice: ¿hay una vida en peligro? Llame al 000.</li><li>GOV.UK, Contactar con la policía (999): <a href="https://www.gov.uk/contact-police" rel="noopener noreferrer">https://www.gov.uk/contact-police</a></li><li>Crime Victims Helpline (Irlanda; marque el 999 o el 112 en una emergencia): <a href="https://www.crimevictimshelpline.ie/" rel="noopener noreferrer">https://www.crimevictimshelpline.ie/</a></li></ul>
+<h2 id="de-d-nde-viene-esta-informaci-n">De dónde viene esta información</h2>
+<p>Esta guía en Lectura Fácil usa solo datos de la guía completa.</p>
+<p>Sigue las reglas de Lectura Fácil de <strong>Inclusion Europe</strong>.</p>
+<p>Sus reglas se llaman "Information for all" (Información para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional. Esta es una versión en Lectura Fácil de: Ayuda gratuita para veteranos y sus familias</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help for Veterans and Their Families English version: free-help/guides/easy-read-veterans-and-families-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-veterans-and-families-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leitura Fácil: Depois de um incêndio, enchente ou tempestade em casa</title>
+<meta name="description" content="Procure o serviço oficial do seu país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-pt-br.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Leitura Fácil: Depois de um incêndio, enchente ou tempestade em casa">
+<meta property="og:description" content="Procure o serviço oficial do seu país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-pt-br.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Leitura Fácil: Depois de um incêndio, enchente ou tempestade em casa">
+<meta name="twitter:description" content="Procure o serviço oficial do seu país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-fire-flood-storm-free-help.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-after-fire-flood-storm-free-help-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-after-fire-flood-storm-free-help.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pt-BR/index.html">Todas as páginas em português</a></p>
+<h1 id="leitura-f-cil-depois-de-um-inc-ndio-enchente-ou-tempestade-e">Leitura Fácil: Depois de um incêndio, enchente ou tempestade em casa</h1>
+<p><strong>Observação:</strong> os serviços do Reino Unido, Irlanda, EUA, Canadá e Austrália neste guia são exemplos.</p>
+<p>Procure o serviço oficial do seu país.</p>
+<h2 id="voc-precisa-de-ajuda-agora">Você precisa de ajuda agora?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Você está em perigo?</strong></p>
+<p><strong>Alguém está ferido?</strong></p>
+<p><strong>Ou ainda há fogo?</strong></p>
+<ul><li>Saia.</li><li>Fique do lado de fora.</li><li>Ligue para o seu número de emergência:</li><li><strong>Reino Unido:</strong> 999</li><li><strong>Irlanda:</strong> 112 ou 999</li><li><strong>EUA e Canadá:</strong> 911</li><li><strong>Austrália:</strong> 000</li></ul>
+<p><strong>Você se sente sem esperança?</strong></p>
+<p><strong>Você tem pensamentos de tirar a própria vida?</strong></p>
+<p>Você pode conversar com alguém de graça:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans. Ligue para <strong>116 123</strong>.</li><li>É grátis.</li><li>Você pode ligar de dia ou de noite.</li><li><strong>EUA:</strong> ligue ou mande mensagem de texto para <strong>988</strong>.</li><li><strong>Canadá:</strong> ligue ou mande mensagem de texto para <strong>988</strong>.</li><li>Funciona 24 horas por dia.</li><li>Funciona todos os dias do ano.</li><li><strong>Austrália:</strong> Lifeline. Ligue para <strong>13 11 14</strong>.</li><li>Você pode ligar 24/7 (24 horas por dia, 7 dias por semana).</li><li>Ou mande mensagem de texto para <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>Você não tem onde dormir esta noite?</strong></p>
+<ul><li>Veja "Um lugar para ficar" abaixo.</li></ul>
+<h2 id="para-que-serve-este-guia">Para que serve este guia</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Você perdeu a sua casa, ou parte dela?</p>
+<p>Por causa de um incêndio, uma enchente ou uma tempestade?</p>
+<p>Isso é um choque.</p>
+<p>É normal se sentir anestesiado ou abalado.</p>
+<p>É normal se tudo parecer demais.</p>
+<p>Você não precisa resolver tudo hoje.</p>
+<p>Este guia fala sobre:</p>
+<ul><li>como ficar em segurança</li><li>como encontrar um lugar para ficar</li><li><strong>seguro</strong></li><li>pagamentos urgentes e <strong>auxílios financeiros</strong></li><li>como substituir documentos perdidos</li></ul>
+<p>Ele dá exemplos de:</p>
+<ul><li>Reino Unido</li><li>Irlanda</li><li>EUA</li><li>Canadá</li><li>Austrália</li></ul>
+<p>A ajuda depende do lugar onde você mora.</p>
+<p>Ela também depende do tipo de desastre.</p>
+<p>Então confira as páginas oficiais da sua região.</p>
+<h2 id="primeiro-a-sua-seguran-a">Primeiro, a sua segurança</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<h3 id="n-o-entre-de-novo-cedo-demais">Não entre de novo cedo demais</h3>
+<ul><li><strong>Não entre de novo até que alguém diga que é seguro.</strong></li><li>Depois de um incêndio, confirme com os bombeiros.</li><li>(Ready.gov, Essex Fire and Rescue)</li><li>Depois de uma enchente, espere antes de voltar para casa.</li><li>Espere até os serviços de emergência ou as autoridades dizerem que é seguro.</li><li>(GOV.UK, Ready.gov)</li></ul>
+<h3 id="g-s-eletricidade-e-gua">Gás, eletricidade e água</h3>
+<ul><li><strong>Não religue você mesmo o gás, a eletricidade ou a água.</strong></li><li>Peça à <strong>empresa fornecedora</strong> (de gás, energia ou água) ou a um técnico qualificado para verificar antes.</li><li>(GOV.UK, Essex Fire and Rescue)</li></ul>
+<h3 id="gua-da-enchente">Água da enchente</h3>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p><strong>Não ande, não nade e não dirija pela água da enchente.</strong></p>
+<p>O Ready.gov diz:</p>
+<ul><li>Apenas seis polegadas de água em movimento podem derrubar você.</li><li>Um pé de água em movimento pode arrastar o seu carro ou a sua van.</li><li>A água da enchente pode estar <strong>contaminada</strong>.</li><li>A água da enchente pode esconder <strong>destroços</strong> perigosos.</li><li>Fios elétricos caídos podem eletrificar a água.</li></ul>
+<p>O GOV.UK diz:</p>
+<ul><li>A água da enchente pode ter <strong>esgoto</strong>.</li><li>A água da enchente pode esconder tampas de ralo e tampas de bueiro quebradas.</li></ul>
+<h3 id="fios-el-tricos-e-eletricidade">Fios elétricos e eletricidade</h3>
+<ul><li><strong>Fique longe de fios elétricos caídos.</strong></li><li><strong>Nunca chegue perto deles.</strong></li><li>(Texas Department of Insurance)</li><li>Ligue para o seu número de emergência ou para a sua companhia de energia.</li><li><strong>Não toque em aparelhos elétricos se eles estiverem molhados.</strong></li><li><strong>Não toque em aparelhos elétricos se você estiver em pé na água.</strong></li><li>(Ready.gov)</li></ul>
+<h3 id="voc-sente-cheiro-de-g-s">Você sente cheiro de gás?</h3>
+<ul><li><strong>Não ligue nem desligue aparelhos elétricos.</strong></li><li>Abra portas e janelas.</li><li>Saia.</li><li><strong>Na Grã-Bretanha (Great Britain: Inglaterra, Escócia e País de Gales):</strong> ligue para a National Gas Helpline no <strong>0800 111 999</strong>.</li><li>É grátis e funciona 24/7 (NHS).</li><li><strong>Na Irlanda do Norte:</strong> ligue para o Gas Emergency Service no <strong>0800 002 001</strong> (nidirect).</li><li><strong>Em outros lugares:</strong></li><li>Vá para fora.</li><li>Depois ligue para a linha de emergência da sua companhia de gás ou para o seu número de emergência.</li></ul>
+<h3 id="mon-xido-de-carbono-co">Monóxido de carbono (CO)</h3>
+<p>O <strong>monóxido de carbono</strong> é um gás.</p>
+<p>Ele pode envenenar você.</p>
+<ul><li><strong>Nunca use um gerador dentro de casa.</strong></li><li><strong>Nunca use um gerador em uma garagem.</strong></li><li><strong>Nunca use um gerador perto de janelas e portas.</strong></li><li>O Ready.gov diz isto:</li><li>Use <strong>geradores</strong> e combustível ao ar livre.</li><li>Mantenha os geradores a pelo menos 20 pés (cerca de 6 metros) de distância de:</li><li>janelas</li><li>portas</li><li>garagens anexas à casa</li></ul>
+<p>O NHS diz que o CO pode fazer você sentir:</p>
+<ul><li>dor de cabeça</li><li>tontura</li><li>fraqueza</li><li>cansaço</li><li>confusão</li><li>falta de ar</li></ul>
+<p><strong>Você acha que está com intoxicação por CO?</strong> (NHS)</p>
+<ul><li>Pare de usar o aparelho se você puder.</li><li>Saia para o ar livre.</li><li>Procure orientação médica.</li><li>Ligue para 999 (ou para o seu número de emergência) se alguém:</li><li>tiver dificuldade para respirar</li><li>ou de repente ficar confuso</li></ul>
+<h3 id="telhados-e-pr-dios-danificados">Telhados e prédios danificados</h3>
+<ul><li><strong>Não suba em um telhado danificado.</strong></li><li><strong>Não entre você mesmo em um prédio danificado.</strong></li><li>Peça a um profissional, ao <strong>dono do imóvel</strong> ou aos bombeiros.</li></ul>
+<h3 id="comida-gua-e-rem-dios">Comida, água e remédios</h3>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Não coma alimentos que tiveram contato com a água da enchente</strong> (GOV.UK).</li><li>A energia ficou desligada por mais de 4 horas?</li><li>Jogue fora a comida da geladeira (GOV.UK).</li><li>A energia ficou desligada por mais de 24 horas?</li><li>Jogue fora a comida do freezer (GOV.UK).</li><li>Jogue fora remédios, comida ou bebida que o calor, a fumaça ou a água da enchente atingiram.</li><li>(Essex Fire and Rescue)</li><li>Pergunte a um farmacêutico ou a um médico como repor os remédios de que você precisa.</li><li><strong>A água da torneira mudou de cor, de gosto ou de cheiro?</strong></li><li>Não use essa água.</li><li>Entre em contato com a sua companhia de água (GOV.UK).</li></ul>
+<h3 id="tranque-se-puder">Tranque se puder</h3>
+<p><img class="er-icon" src="../easy-read-icons/lock.svg" alt="" width="48" height="48"></p>
+<ul><li>Depois que os bombeiros vão embora, o imóvel é responsabilidade sua.</li><li>Feche e tranque janelas e portas, se for seguro.</li><li>Isso ajuda a evitar furtos.</li><li>(Essex Fire and Rescue)</li></ul>
+<h2 id="um-lugar-para-ficar">Um lugar para ficar</h2>
+<p><img class="er-icon" src="../easy-read-icons/bed.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Primeiro, o seguro.</strong></li><li>Você tem seguro residencial ou seguro de conteúdo?</li><li>Pergunte à sua <strong>seguradora</strong>: ela paga um hotel ou outro lugar para ficar?</li><li>Enquanto você não pode morar em casa.</li><li>A associação dos órgãos reguladores de seguros dos EUA (NAIC) diz isto:</li><li>A sua seguradora pode pagar um lugar para ficar por pouco tempo.</li><li>Ou um depósito para guardar as suas coisas.</li><li>Guarde todos os <strong>recibos</strong>.</li><li><strong>Você mora de aluguel?</strong></li><li>Avise o dono do imóvel o quanto antes.</li><li>Na Inglaterra, o GOV.UK diz isto:</li><li>A sua casa foi danificada por uma enchente?</li><li>Então o dono do imóvel é responsável pelos reparos.</li><li><strong>Reino Unido:</strong></li><li>Na Inglaterra, o GOV.UK diz isto:</li><li>Você precisa de moradia urgente por causa de uma enchente?</li><li>Entre em contato com a sua prefeitura.</li><li>O Essex Fire and Rescue diz isto:</li><li>Depois de um incêndio, o setor de moradia da sua prefeitura talvez possa ajudar.</li><li>Ele talvez possa oferecer uma acomodação urgente.</li><li>Na Inglaterra, o GOV.UK diz isto:</li><li>Você ficou sem moradia depois de uma enchente, incêndio ou outro desastre?</li><li>Isso pode dar a você <strong>"necessidade prioritária"</strong> (priority need) para a ajuda da prefeitura.</li><li>A linha de apoio da British Red Cross também dá ajuda.</li><li>Ela dá apoio emocional e prático.</li><li>Depois de um incêndio, enchente ou outra emergência.</li><li>Veja "Apoio emocional" abaixo.</li><li><strong>Irlanda:</strong></li><li>Entre em contato com a sua prefeitura.</li><li>Veja "Emergency Response Payment" abaixo.</li><li><strong>EUA:</strong></li><li>Você precisa de um lugar para ficar por pouco tempo, de comida ou de remédios?</li><li>Entre em contato com o serviço local de ajuda em desastres, como a Cruz Vermelha (Ready.gov).</li><li>American Red Cross: <strong>1-800-RED CROSS</strong>.</li><li>É o mesmo número que <strong>1-800-733-2767</strong>.</li><li><strong>Canadá:</strong></li><li>Depois de um incêndio em casa ou outro desastre, a Cruz Vermelha Canadense pode oferecer:</li><li>um lugar para ficar</li><li>comida</li><li>roupas</li><li>Isso muitas vezes é por até 72 horas.</li><li>Entre em contato com a unidade local da Cruz Vermelha.</li><li><strong>Austrália:</strong></li><li>Entre em contato com a sua prefeitura.</li><li>E com o serviço de emergência do seu estado ou território.</li><li>Veja "Austrália" abaixo.</li></ul>
+<p>Também existe o nosso guia para quando você não tem onde dormir esta noite.</p>
+<h2 id="seguro">Seguro</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Ligue para a sua seguradora assim que puder.</strong></li><li>O GOV.UK diz que a sua seguradora vai dizer o que fazer em seguida.</li><li>A NAIC diz que você pode ter um prazo limitado para comunicar uma perda.</li><li>☐ <strong>Tire fotos ou faça vídeos de todos os danos.</strong></li><li>Faça isso antes de limpar.</li><li>Mostre também a marca até onde a água da enchente chegou.</li><li>(GOV.UK, NAIC)</li><li>Faça uma lista do que foi danificado ou perdido.</li><li>☐ <strong>Pergunte antes de jogar coisas fora.</strong></li><li>O GOV.UK diz isto:</li><li>Pergunte à sua seguradora o que você pode tirar do lugar e jogar fora.</li><li>A NAIC diz para guardar as coisas danificadas, se você puder.</li><li>Assim a seguradora pode olhar essas coisas.</li><li>☐ <strong>Reparos rápidos por enquanto.</strong></li><li>A NAIC diz para fazer reparos rápidos para evitar mais danos.</li><li>Por exemplo, cobrir um buraco no telhado.</li><li>Ou tapar com tábuas uma janela quebrada.</li><li>Só faça isso se for seguro.</li><li>Chame um profissional para qualquer coisa no alto.</li><li>Chame um profissional para qualquer coisa que sustenta o prédio.</li><li>Guarde os recibos de todos os serviços (Essex Fire and Rescue).</li><li>☐ <strong>Anote tudo.</strong></li><li>Com quem você falou.</li><li>Quando.</li><li>O que a pessoa disse.</li><li>☐ <strong>Você não tem seguro?</strong></li><li>Muitos dos auxílios e pagamentos abaixo são para pessoas que não têm seguro.</li><li>Ou para perdas que o seguro não cobre.</li></ul>
+<p><strong>A sua seguradora diz não, ou paga pouco demais?</strong></p>
+<ul><li><strong>Reino Unido:</strong></li><li>Reclame primeiro com a sua seguradora.</li><li>Para a maioria das reclamações, a empresa tem até 8 semanas.</li><li>Até 8 semanas para responder.</li><li>Você continua insatisfeito?</li><li>O Financial <strong>Ombudsman</strong> Service é gratuito.</li><li><strong>EUA:</strong></li><li>A sua seguradora não responde em um prazo razoável?</li><li>Entre em contato com o departamento de seguros do seu estado (NAIC).</li><li><strong>Austrália:</strong></li><li>A Australian Financial Complaints Authority (AFCA) é gratuita.</li><li>Fale primeiro com a sua seguradora.</li><li>AFCA: <strong>1800 931 678</strong> (ligação gratuita).</li></ul>
+<h3 id="cuidado-com-golpes">Cuidado com golpes</h3>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<p>Nos EUA, a FEMA diz:</p>
+<ul><li>A FEMA nunca cobra taxa para pedir ajuda.</li><li>A FEMA nunca cobra taxa por uma inspeção.</li><li>Os inspetores da FEMA não vão pedir os seus dados bancários.</li><li>Os funcionários da FEMA pedem números de conta bancária quando você faz o pedido.</li><li>Nenhum funcionário do governo para desastres vai ligar para você pedindo os dados das suas contas.</li><li>Isso quer dizer as suas contas no banco ou outras contas de dinheiro.</li></ul>
+<p>Você não tem certeza de que quem ligou ou o inspetor é da FEMA?</p>
+<ul><li>Ligue para a FEMA Helpline no <strong>1-800-621-3362</strong> para confirmar.</li></ul>
+<p>A NAIC alerta:</p>
+<ul><li><strong>Fraudes</strong> em reparos de casas são comuns depois de um desastre natural.</li><li>Não deixe nenhum construtor ou trabalhador de reparos pressionar você ou apressar você.</li><li>Não deixe que eles apressem você a assinar um <strong>contrato</strong>.</li></ul>
+<h2 id="pagamentos-urgentes-e-aux-lios-financeiros">Pagamentos urgentes e auxílios financeiros</h2>
+<h3 id="reino-unido">Reino Unido</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>A sua prefeitura.</strong></li><li>Depois de uma enchente, você talvez consiga ajuda com dinheiro da sua prefeitura.</li><li>(GOV.UK)</li><li>A prefeitura também pode informar você sobre auxílios financeiros ou instituições de caridade.</li><li>Eles podem ajudar com os reparos.</li><li><strong>Floodline.</strong></li><li>Para informações sobre enchentes.</li><li>Ligue para <strong>0345 988 1188</strong>.</li><li>Telefone de texto: <strong>0345 602 6340</strong>.</li><li>Temos um guia sobre comida, abrigo e apoio urgentes em situações de crise.</li></ul>
+<h3 id="irlanda">Irlanda</h3>
+<ul><li><strong>Emergency Response Payment.</strong></li><li>Antes ele se chamava Humanitarian Assistance Scheme.</li><li>É uma ajuda com dinheiro por pouco tempo.</li><li>É para pessoas cujas casas foram danificadas.</li><li>Por enchentes ou outro tempo ruim.</li><li>O Community Welfare Service administra esse pagamento.</li><li>Ele faz parte do Department of Social Protection.</li><li>Ele ajuda com:</li><li>coisas de que você realmente precisa</li><li>itens da casa</li><li>em alguns casos, reparos na estrutura da casa</li><li>Ele não cobre perdas que o seguro residencial cobre.</li><li>Ele não cobre perdas que você razoavelmente deveria ter segurado.</li><li>Ele só é aberto para alguns eventos climáticos.</li><li>Então confira se ele está aberto para o seu.</li><li>Community Welfare Service: <strong>0818 60 70 80</strong>.</li><li><strong>Faça o pedido rápido.</strong></li><li>A Etapa 1 é para coisas de que você realmente precisa.</li><li>Por exemplo, comida, roupas e roupa de cama.</li><li>A Etapa 1 tem um <strong>prazo</strong> curto depois do evento.</li><li>Às vezes o prazo fica mais longo.</li><li>Confira a data de encerramento para o seu evento:</li><li>na página do gov.ie (nos links abaixo)</li><li>ou ligue para o Community Welfare Service</li><li>Você tem uma pequena empresa?</li><li>Ou faz parte de um grupo comunitário, voluntário ou esportivo?</li><li>Vocês não conseguiram seguro contra enchentes?</li><li>Então vocês talvez consigam ajuda de um programa separado.</li><li>A Cruz Vermelha Irlandesa administra esse programa, quando ele está aberto.</li></ul>
+<h3 id="eua">EUA</h3>
+<ul><li><strong>FEMA Individual Assistance.</strong></li><li>É só para áreas com uma <strong>declaração presidencial de desastre</strong>.</li><li>O Presidente dos EUA declarou oficialmente que a área é uma área de desastre.</li><li>Ela pode ajudar a pagar:</li><li>um lugar para ficar por pouco tempo</li><li>reparos na sua casa principal</li><li>outros custos do desastre que não têm seguro, e necessidades graves</li><li>A FEMA não pode pagar danos ou custos que o seguro cobre.</li><li>Como fazer o pedido:</li><li>on-line em disasterassistance.gov</li><li>ou por telefone no <strong>1-800-621-3362</strong></li><li>ou pessoalmente em um Disaster Recovery Center</li><li><strong>Não há desastre declarado?</strong></li><li>Por exemplo, depois de um incêndio em uma só casa.</li><li>Ligue para a Cruz Vermelha (acima) ou para <strong>211</strong> para ajuda local.</li></ul>
+<h3 id="canad">Canadá</h3>
+<ul><li><strong>A ajuda com dinheiro para desastres vem da sua província ou território.</strong></li><li>Ela não vem diretamente do governo federal.</li><li>(Public Safety Canada)</li><li>Os programas variam.</li><li>Então confira a página da sua província ou território.</li><li><strong>Exemplo: British Columbia.</strong></li><li>A Disaster Financial Assistance ajuda com perdas que não podem ser seguradas.</li><li>Depois de um desastre que causou danos em uma área ampla.</li><li>Entre em contato primeiro com o seu corretor de seguros.</li><li>Ela só fica aberta para eventos que foram declarados <strong>elegíveis</strong>.</li><li>Então confira primeiro.</li><li>Faça o pedido em até 90 dias depois de o desastre ser declarado elegível.</li><li>Equipe da DFA: <strong>1-888-257-4777</strong>.</li></ul>
+<h3 id="austr-lia">Austrália</h3>
+<ul><li><strong>Australian Government Disaster Recovery Payment.</strong></li><li>É um pagamento único.</li><li><strong>$1,000 para cada adulto com direito.</strong></li><li><strong>$400 para cada criança com direito.</strong></li><li>É para pessoas muito afetadas por um grande desastre declarado.</li><li>Você precisa ter tido pelo menos 16 anos quando o desastre aconteceu.</li><li>Você precisa ser residente na Austrália ou titular de um <strong>visto</strong> que dê direito.</li><li>Os prazos para pedir dependem do desastre.</li><li>A Services Australia lista os desastres declarados e os seus prazos.</li><li>(business.gov.au)</li><li>Faça o pedido on-line pelo myGov (Centrelink).</li><li>Ou ligue para a Australian Government Emergency Information Line no <strong>180 22 66</strong>.</li><li><strong>Ajuda dos estados e territórios.</strong></li><li>Cada estado tem os seus próprios pagamentos de ajuda urgente.</li><li>Normalmente depois de uma grande emergência.</li><li><strong>Victoria:</strong> depois de um incêndio em uma só casa, entre em contato com a sua prefeitura.</li></ul>
+<h2 id="substituir-documentos-perdidos">Substituir documentos perdidos</h2>
+<p><img class="er-icon" src="../easy-read-icons/id-card.svg" alt="" width="48" height="48"></p>
+<p>Comece pelos documentos de que você mais precisa.</p>
+<p>Por exemplo, o documento de identidade para benefícios, banco e seguro.</p>
+<p>Também existe o nosso guia sobre como substituir documentos de identidade perdidos.</p>
+<ul><li><strong>Cartões e papéis do banco.</strong></li><li>Entre em contato com o seu banco ou building society (cooperativa de crédito) (Essex Fire and Rescue).</li><li><strong>Passaporte do Reino Unido.</strong></li><li>Ele foi perdido?</li><li>Comunique a perda no GOV.UK o quanto antes.</li><li>Isso cancela o passaporte.</li><li>Depois peça um novo.</li><li><strong>Certidões de nascimento, casamento ou óbito (Inglaterra e País de Gales).</strong></li><li>Peça as certidões ao General Register Office (GOV.UK).</li><li>Custa <strong>£12.50</strong>.</li><li>Escócia e Irlanda do Norte têm o seu próprio processo.</li><li><strong>EUA</strong> (USA.gov):</li><li>Peça uma certidão de nascimento ao cartório de <strong>registros vitais</strong> (vital records).</li><li>Use o cartório do estado onde você nasceu.</li><li>Substitua o cartão da Social Security pela Social Security Administration.</li><li>Tire uma nova carteira de motorista ou identidade estadual.</li><li>Tire na agência de veículos motorizados do seu estado.</li><li><strong>Canadá e Austrália:</strong></li><li>Entre em contato com o <strong>registro civil</strong> (births, deaths and marriages registry).</li><li>Use o da sua província ou estado.</li><li>Para documentos federais, entre em contato com a Service Canada ou a Services Australia.</li><li><strong>Da próxima vez:</strong></li><li>O Ready.gov sugere fazer cópias digitais de documentos importantes.</li><li>Por exemplo, certidões de nascimento.</li></ul>
+<h2 id="apoio-emocional">Apoio emocional</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Um desastre pode afetar o seu sono, o seu humor e a sua saúde por semanas.</p>
+<p>Isso é normal.</p>
+<p>Converse com alguém de confiança.</p>
+<p>Peça ajuda.</p>
+<ul><li><strong>Reino Unido:</strong></li><li>Linha de apoio da British Red Cross: <strong>0808 196 3651</strong>.</li><li>É para qualquer pessoa afetada por um incêndio, enchente ou outra emergência.</li><li>Segundas e quintas, das 10am às 8pm.</li><li>Terças, quartas e sextas, das 10am às 5pm.</li><li>Fica fechada em 25 de dezembro e 1 de janeiro.</li><li>Samaritans: <strong>116 123</strong>.</li><li>É grátis.</li><li>Funciona 24 horas por dia.</li><li><strong>EUA, Canadá e Austrália:</strong></li><li>Veja as linhas de crise no início deste guia.</li></ul>
+<h2 id="lista-de-verifica-o">Lista de verificação</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Todos estão em segurança.</li><li>☐ Eu tenho onde dormir esta noite.</li><li>☐ Eu esperei para entrar de novo até me dizerem que é seguro.</li><li>☐ Eu esperei para religar o gás, a eletricidade ou a água.</li><li>Até me dizerem que é seguro.</li><li>☐ Eu liguei para a minha seguradora (se eu tenho seguro).</li><li>☐ Eu liguei para o dono do imóvel (se eu moro de aluguel).</li><li>☐ Eu tirei fotos de todos os danos antes de limpar.</li><li>☐ Eu guardei todos os recibos.</li><li>☐ Eu perguntei sobre pagamentos urgentes.</li><li>Eu perguntei à minha prefeitura ou ao serviço oficial de desastres.</li><li>☐ Eu comecei a substituir o meu documento de identidade e os meus cartões do banco.</li><li>☐ Eu salvei o número de uma linha de apoio no meu celular.</li></ul>
+<h2 id="palavras-dif-ceis">Palavras difíceis</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Seguro:</strong> você paga uma empresa. Ela pode pagar algumas perdas se algo der errado.</li><li><strong>Seguradora:</strong> a empresa de seguros.</li><li><strong>Auxílio financeiro (grant):</strong> dinheiro que você não precisa devolver.</li><li><strong>Empresa fornecedora (utility):</strong> gás, energia ou água para a sua casa.</li><li><strong>Contaminada:</strong> suja ou não segura.</li><li><strong>Destroços:</strong> pedaços quebrados de coisas.</li><li><strong>Esgoto:</strong> água suja e resíduos de vasos sanitários e ralos.</li><li><strong>Monóxido de carbono:</strong> um gás perigoso. Ele pode envenenar você.</li><li><strong>Gerador:</strong> uma máquina que produz eletricidade com combustível.</li><li><strong>Dono do imóvel:</strong> a pessoa ou a empresa que aluga a casa para você.</li><li><strong>Recibo:</strong> um papel que mostra o que você pagou.</li><li><strong>Necessidade prioritária (priority need):</strong> pode significar que a prefeitura coloca você em primeiro lugar para ajuda com moradia.</li><li><strong>Ombudsman:</strong> um serviço gratuito que analisa reclamações.</li><li><strong>Fraude:</strong> um crime em que alguém mente para conseguir dinheiro.</li><li><strong>Contrato:</strong> um acordo que você assina.</li><li><strong>Prazo:</strong> o último dia em que você pode fazer algo.</li><li><strong>Declaração presidencial de desastre:</strong> uma área que o Presidente dos EUA declarou como área de desastre.</li><li><strong>Elegível:</strong> com direito a receber algo porque você cumpre as regras.</li><li><strong>Visto:</strong> permissão para estar em um país.</li><li><strong>Registros vitais (vital records):</strong> papéis oficiais, como certidões de nascimento.</li><li><strong>Registro civil:</strong> um escritório que guarda registros oficiais.</li></ul>
+<h2 id="links">Links</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, What to do after a flood (o que fazer depois de uma enchente): <a href="https://www.gov.uk/after-flood" rel="noopener noreferrer">https://www.gov.uk/after-flood</a></li><li>GOV.UK, If you're homeless or at risk of homelessness (se você está sem moradia ou em risco de ficar sem moradia): <a href="https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness" rel="noopener noreferrer">https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness</a></li><li>GOV.UK, Report a lost or stolen passport (comunicar a perda ou o roubo de um passaporte): <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Order a copy of a birth, death or marriage certificate (pedir uma cópia de certidão de nascimento, óbito ou casamento): <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Essex County Fire and Rescue Service, What to do after a fire in your home (o que fazer depois de um incêndio na sua casa): <a href="https://www.essex-fire.gov.uk/what-do-after-fire-your-home" rel="noopener noreferrer">https://www.essex-fire.gov.uk/what-do-after-fire-your-home</a></li><li>British Red Cross, Emergency support in the UK (apoio em emergências no Reino Unido): <a href="https://www.redcross.org.uk/about-us/what-we-do/uk-emergency-response" rel="noopener noreferrer">https://www.redcross.org.uk/about-us/what-we-do/uk-emergency-response</a></li><li>Financial Ombudsman Service (Reino Unido), How to complain (como reclamar): <a href="https://www.financial-ombudsman.org.uk/consumers/how-to-complain" rel="noopener noreferrer">https://www.financial-ombudsman.org.uk/consumers/how-to-complain</a></li><li>Louth County Council (Irlanda), Emergency Response Payment: <a href="https://louthcoco.ie/services/community/humanitarian-assistance-programme/" rel="noopener noreferrer">https://louthcoco.ie/services/community/humanitarian-assistance-programme/</a></li><li>gov.ie, Emergency Response Payment (antes Humanitarian Assistance Scheme): <a href="https://www.gov.ie/en/department-of-social-protection/services/emergency-response-payment/" rel="noopener noreferrer">https://www.gov.ie/en/department-of-social-protection/services/emergency-response-payment/</a></li><li>FEMA, Individual Assistance: <a href="https://www.fema.gov/assistance/individual" rel="noopener noreferrer">https://www.fema.gov/assistance/individual</a></li><li>FEMA, How to avoid potential fraud after a disaster (como evitar possíveis fraudes depois de um desastre): <a href="https://www.fema.gov/fact-sheet/how-avoid-potential-fraud-after-disaster" rel="noopener noreferrer">https://www.fema.gov/fact-sheet/how-avoid-potential-fraud-after-disaster</a></li><li>FEMA, Beware of fraud and scam artists (cuidado com fraudes e golpistas; arquivado): <a href="https://www.fema.gov/fact-sheet/beware-fraud-and-scam-artists-1" rel="noopener noreferrer">https://www.fema.gov/fact-sheet/beware-fraud-and-scam-artists-1</a></li><li>DisasterAssistance.gov: <a href="https://www.disasterassistance.gov/" rel="noopener noreferrer">https://www.disasterassistance.gov/</a></li><li>Ready.gov, Home fires (incêndios em casa): <a href="https://www.ready.gov/home-fires" rel="noopener noreferrer">https://www.ready.gov/home-fires</a></li><li>Ready.gov, Floods (enchentes): <a href="https://www.ready.gov/floods" rel="noopener noreferrer">https://www.ready.gov/floods</a></li><li>Ready.gov, Power outages (faltas de energia; segurança com geradores): <a href="https://www.ready.gov/power-outages" rel="noopener noreferrer">https://www.ready.gov/power-outages</a></li><li>NHS, Carbon monoxide poisoning (intoxicação por monóxido de carbono; e National Gas Helpline): <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/" rel="noopener noreferrer">https://www.nhs.uk/conditions/carbon-monoxide-poisoning/</a></li><li>nidirect (Irlanda do Norte), Energy, power supply and utilities (energia e serviços de fornecimento; Gas Emergency Service): <a href="https://www.nidirect.gov.uk/articles/energy-power-supply-and-utilities" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/energy-power-supply-and-utilities</a></li><li>Texas Department of Insurance, Power line safety (segurança com fios elétricos): <a href="https://www.tdi.texas.gov/tips/safety/powerline.html" rel="noopener noreferrer">https://www.tdi.texas.gov/tips/safety/powerline.html</a></li><li>NAIC, Navigating the claims process (como passar pelo processo de indenização): <a href="https://content.naic.org/article/consumer-insight-navigating-claims-process-recover-rebuild" rel="noopener noreferrer">https://content.naic.org/article/consumer-insight-navigating-claims-process-recover-rebuild</a></li><li>NAIC, Post-disaster claims guide (guia de pedidos de indenização depois de um desastre): <a href="https://content.naic.org/sites/default/files/inline-files/Claim%20Disaster%20Guide%20-%20Generic%20FINAL%207%2023%202019.pdf" rel="noopener noreferrer">https://content.naic.org/sites/default/files/inline-files/Claim%20Disaster%20Guide%20-%20Generic%20FINAL%207%2023%202019.pdf</a></li><li>American Red Cross: <a href="https://www.redcross.org/" rel="noopener noreferrer">https://www.redcross.org/</a></li><li>211 (EUA): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>USA.gov, Replace your vital documents (substituir os seus documentos vitais): <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>Public Safety Canada, About the DFAA (sobre o DFAA): <a href="https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/bt-dfaa-en.aspx" rel="noopener noreferrer">https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc-rrngmnts/bt-dfaa-en.aspx</a></li><li>Government of British Columbia, Disaster Financial Assistance: <a href="https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance" rel="noopener noreferrer">https://www2.gov.bc.ca/gov/content/safety/emergency-management/preparedbc/evacuation-recovery/disaster-financial-assistance</a></li><li>Canadian Red Cross, Get help with disaster relief and recovery (receba ajuda e apoio para se recuperar de desastres): <a href="https://www.redcross.ca/how-we-help/emergencies-and-disasters-in-canada/get-help-disaster-relief-and-recovery" rel="noopener noreferrer">https://www.redcross.ca/how-we-help/emergencies-and-disasters-in-canada/get-help-disaster-relief-and-recovery</a></li><li>National Emergency Management Agency (Austrália), Commonwealth disaster recovery payments (pagamentos federais de recuperação de desastres): <a href="https://www.nema.gov.au/our-work/disaster-recovery/disaster-recovery-payments" rel="noopener noreferrer">https://www.nema.gov.au/our-work/disaster-recovery/disaster-recovery-payments</a></li><li>business.gov.au, Disaster Recovery Payment (DRP): <a href="https://business.gov.au/Grants-and-Programs/Disaster-Recovery-Payment-DRP" rel="noopener noreferrer">https://business.gov.au/Grants-and-Programs/Disaster-Recovery-Payment-DRP</a></li><li>Services Australia, Claim the Disaster Recovery Payment (pedir o Disaster Recovery Payment): <a href="https://www.servicesaustralia.gov.au/centrelink-online-account-help-claim-disaster-recovery-payment" rel="noopener noreferrer">https://www.servicesaustralia.gov.au/centrelink-online-account-help-claim-disaster-recovery-payment</a></li><li>Victorian Government, Emergency relief and recovery services (serviços de ajuda urgente e de recuperação): <a href="https://services.dffh.vic.gov.au/emergency-relief-and-recovery-services" rel="noopener noreferrer">https://services.dffh.vic.gov.au/emergency-relief-and-recovery-services</a></li><li>AFCA (Austrália), Floods and storms disaster support (apoio em desastres de enchentes e tempestades): <a href="https://www.afca.org.au/make-a-complaint/insurance/floods-and-storms-disaster-support" rel="noopener noreferrer">https://www.afca.org.au/make-a-complaint/insurance/floods-and-storms-disaster-support</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EUA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canadá): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>O site diz: a sua segurança está em risco? Ligue para 9-1-1.</li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li></ul>
+<h2 id="de-onde-vem-esta-informa-o">De onde vem esta informação</h2>
+<p>Este guia em Leitura Fácil usa só fatos do guia completo.</p>
+<p>Ele segue as regras de Leitura Fácil da <strong>Inclusion Europe</strong>.</p>
+<p>As regras deles se chamam "Information for all" (Informação para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Livre para compartilhar (CC0). Criado por IA (Claude) a pedido de Mick Paja. Informação geral, não é aconselhamento profissional. Esta é uma versão em Leitura Fácil de: Depois de um incêndio, enchente ou tempestade em casa: ajuda urgente gratuita</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: After a House Fire, Flood or Storm: Free Emergency Help English version: free-help/guides/easy-read-after-fire-flood-storm-free-help.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-after-fire-flood-storm-free-help.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pt-BR/index.html">Todas as páginas em português</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
