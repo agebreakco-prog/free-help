@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <ul><li><strong>EUA:</strong> ligue ou mande mensagem para o <strong>988</strong> (988 Suicide &amp; Crisis Lifeline): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>Reino Unido e Irlanda:</strong> Samaritans, ligue grátis para o <strong>116 123</strong>: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
 <h2 id="2-encontre-um-servi-o-de-orienta-o-na-sua-regi-o">2. Encontre um serviço de orientação na sua região</h2>
 <p>Estes serviços conectam você a ajuda local com comida, moradia, contas e apoio:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Onde</th><th scope="col">Serviço</th></tr></thead><tbody><tr><td>EUA</td><td><strong>211</strong> - disque 211, confidencial: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Canadá</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Austrália</td><td><strong>Ask Izzy</strong> - busca gratuita de comida, moradia, ajuda financeira e mais, mantida pela organização sem fins lucrativos Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Outros países</td><td>Pesquise "[sua cidade] ajuda comida moradia" ou procure a prefeitura ou o serviço de assistência social local</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2. Encontre um serviço de orientação na sua região"><table><thead><tr><th scope="col">Onde</th><th scope="col">Serviço</th></tr></thead><tbody><tr><td>EUA</td><td><strong>211</strong> - disque 211, confidencial: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Canadá</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Austrália</td><td><strong>Ask Izzy</strong> - busca gratuita de comida, moradia, ajuda financeira e mais, mantida pela organização sem fins lucrativos Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Outros países</td><td>Pesquise "[sua cidade] ajuda comida moradia" ou procure a prefeitura ou o serviço de assistência social local</td></tr></tbody></table></div>
 <h2 id="3-comida-de-emerg-ncia">3. Comida de emergência</h2>
 <p>Os <strong>bancos de alimentos</strong> dão comida grátis a quem precisa. Normalmente funcionam por meio de instituições de caridade locais.</p>
 <ul><li><strong>Global FoodBanking Network</strong> - membros em mais de 50 países; tem um mapa dos membros: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Federação Europeia de Bancos Alimentares (FEBA)</strong> - membros em 28 países europeus. A maioria distribui comida por meio de instituições locais; em alguns países é possível ir diretamente: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>EUA:</strong> buscador de bancos de alimentos da Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>Reino Unido:</strong> bancos de alimentos Trussell: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>

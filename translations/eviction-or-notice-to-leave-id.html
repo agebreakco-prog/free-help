@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -117,7 +121,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="24-jam-pertama-daftar-periksa">24 jam pertama: daftar periksa</h2>
 <ul><li>☐ <strong>Jangan panik dan jangan pindah dulu.</strong> Pergi lebih awal bisa membuat Anda lebih sulit mendapat bantuan nanti.</li><li>☐ <strong>Baca pemberitahuan dengan teliti.</strong> Cari: tanggal pemberitahuan diberikan, tanggal Anda harus pindah, dan alasannya.</li><li>☐ <strong>Catat batas waktunya</strong> dan taruh di tempat yang akan Anda lihat.</li><li>☐ <strong>Foto</strong> pemberitahuan, amplop, dan surat lainnya.</li><li>☐ <strong>Periksa siapa pengirimnya.</strong> Dari pemilik rumah, agen, atau pengadilan? Surat pengadilan lebih mendesak.</li><li>☐ <strong>Hubungi layanan nasihat perumahan gratis atau bantuan hukum.</strong> Lakukan hari ini, bukan minggu depan.</li><li>☐ <strong>Tetap bayar sewa jika Anda mampu.</strong> Tunggakan bisa memberi pemilik rumah alasan baru untuk mengusir Anda.</li></ul>
 <h2 id="pahami-jenis-surat-yang-anda-terima">Pahami jenis surat yang Anda terima</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Surat</th><th scope="col">Biasanya artinya</th><th scope="col">Seberapa mendesak</th></tr></thead><tbody><tr><td>Surat atau pemberitahuan dari pemilik rumah</td><td>Pemilik rumah ingin Anda pergi. Ini langkah pertama.</td><td>Cari nasihat minggu ini</td></tr><tr><td>Dokumen pengadilan atau surat panggilan</td><td>Pemilik rumah sudah meminta perintah dari pengadilan</td><td>Cari nasihat hari ini. Jangan lewatkan tanggalnya</td></tr><tr><td>Perintah atau putusan pengadilan</td><td>Hakim sudah memutuskan</td><td>Cari nasihat hari ini. Anda mungkin masih bisa meminta tambahan waktu</td></tr><tr><td>Pemberitahuan juru sita</td><td>Petugas akan datang pada tanggal yang ditetapkan</td><td>Mendesak. Telepon layanan nasihat dan pemerintah daerah Anda sekarang</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Pahami jenis surat yang Anda terima"><table><thead><tr><th scope="col">Surat</th><th scope="col">Biasanya artinya</th><th scope="col">Seberapa mendesak</th></tr></thead><tbody><tr><td>Surat atau pemberitahuan dari pemilik rumah</td><td>Pemilik rumah ingin Anda pergi. Ini langkah pertama.</td><td>Cari nasihat minggu ini</td></tr><tr><td>Dokumen pengadilan atau surat panggilan</td><td>Pemilik rumah sudah meminta perintah dari pengadilan</td><td>Cari nasihat hari ini. Jangan lewatkan tanggalnya</td></tr><tr><td>Perintah atau putusan pengadilan</td><td>Hakim sudah memutuskan</td><td>Cari nasihat hari ini. Anda mungkin masih bisa meminta tambahan waktu</td></tr><tr><td>Pemberitahuan juru sita</td><td>Petugas akan datang pada tanggal yang ditetapkan</td><td>Mendesak. Telepon layanan nasihat dan pemerintah daerah Anda sekarang</td></tr></tbody></table></div>
 <p>Di banyak negara, hanya pengadilan yang bisa memaksa Anda pindah. Pemilik rumah yang mengeluarkan Anda tanpa perintah pengadilan mungkin melanggar hukum.</p>
 <h2 id="pertanyaan-untuk-penasihat">Pertanyaan untuk penasihat</h2>
 <ul><li>Apakah pemberitahuan ini sah? Apakah diberikan dengan cara yang benar dan dengan waktu yang cukup?</li><li>Apakah pemilik rumah perlu alasan? Apakah alasannya benar?</li><li>Bisakah saya menghentikan atau menunda ini? Misalnya, dengan melunasi tunggakan atau dengan rencana cicilan?</li><li>Apakah pemilik rumah yang bersalah? Misalnya, soal perbaikan atau uang jaminan (deposit)?</li><li>Jika saya harus pindah, apakah pemerintah daerah akan membantu saya mencari tempat tinggal?</li></ul>

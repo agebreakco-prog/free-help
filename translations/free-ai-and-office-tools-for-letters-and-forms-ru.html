@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -114,7 +118,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p>Многие откладывают важные письма и формы. Они не уверены в формулировках или у них нет Microsoft Word. Платить ни за что не нужно. Бесплатные инструменты помогут написать понятное письмо, проверить орфографию и сохранить аккуратную копию.</p>
 <p>Это руководство объясняет, какими бесплатными инструментами пользоваться, как попросить помощи у ИИ-ассистента и как при этом сохранить безопасность.</p>
 <h2 id="">Бесплатные офисные программы (платить не нужно)</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Инструмент</th><th scope="col">Что это</th><th scope="col">Что нужно</th></tr></thead><tbody><tr><td>Google Docs</td><td>Создание документов в браузере или в приложении на телефоне</td><td>Бесплатный аккаунт Google</td></tr><tr><td>Microsoft 365 для веба</td><td>Бесплатные онлайн-версии Word, Excel и PowerPoint</td><td>Бесплатная учётная запись Microsoft</td></tr><tr><td>LibreOffice</td><td>Бесплатный офисный пакет, который устанавливается на компьютер</td><td>Компьютер с Windows, Mac или Linux</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Бесплатные офисные программы (платить не нужно)"><table><thead><tr><th scope="col">Инструмент</th><th scope="col">Что это</th><th scope="col">Что нужно</th></tr></thead><tbody><tr><td>Google Docs</td><td>Создание документов в браузере или в приложении на телефоне</td><td>Бесплатный аккаунт Google</td></tr><tr><td>Microsoft 365 для веба</td><td>Бесплатные онлайн-версии Word, Excel и PowerPoint</td><td>Бесплатная учётная запись Microsoft</td></tr><tr><td>LibreOffice</td><td>Бесплатный офисный пакет, который устанавливается на компьютер</td><td>Компьютер с Windows, Mac или Linux</td></tr></tbody></table></div>
 <p>Все три умеют:</p>
 <ul><li>создавать и оформлять письма,</li><li>проверять орфографию,</li><li>сохранять работу в PDF (самый надёжный формат для отправки или печати),</li><li>открывать файлы Word (.docx), которые вам присылают.</li></ul>
 <p><strong>Совет:</strong> в Google Docs есть бесплатный голосовой ввод (Инструменты &gt; Голосовой ввод) в последних версиях браузеров Chrome, Edge и Safari. В Word для веба есть кнопка «Диктовать». Это помогает, если вам трудно печатать.</p>
