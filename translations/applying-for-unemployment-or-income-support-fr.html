@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -115,7 +119,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h2 id="les-r-gles-d-or">Les règles d'or</h2>
 <ul><li><strong>Faites la demande le plus tôt possible.</strong> Dans beaucoup de systèmes, les versements commencent à partir du jour de la demande, pas du jour où vous avez perdu votre emploi.</li><li><strong>Faites la demande même si vous n'êtes pas sûr d'y avoir droit.</strong> Laissez l'organisme décider.</li><li><strong>Utilisez uniquement les sites officiels du gouvernement.</strong> La demande est gratuite. Personne ne devrait vous faire payer pour la déposer.</li><li><strong>Dites la vérité.</strong> De mauvaises réponses, même par erreur, peuvent vous obliger à rembourser de l'argent plus tard.</li></ul>
 <h2 id="tape-1-trouvez-le-bon-portail-officiel">Étape 1 : trouvez le bon portail officiel</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Où vous vivez</th><th scope="col">Par où commencer</th></tr></thead><tbody><tr><td>États-Unis</td><td>Chaque État gère sa propre assurance chômage. Utilisez l'outil de recherche CareerOneStop ou USA.gov pour accéder au site de votre État.</td></tr><tr><td>Royaume-Uni</td><td>GOV.UK : vérifiez vos droits aux aides, puis Universal Credit ou New Style Jobseeker's Allowance.</td></tr><tr><td>Irlande</td><td>Citizens Information explique le Jobseeker's Benefit et le Jobseeker's Allowance.</td></tr><tr><td>Pays de l'UE</td><td>Le portail L'Europe est à vous (Your Europe) explique les allocations chômage et renvoie vers chaque pays.</td></tr><tr><td>Ailleurs</td><td>Cherchez « [votre pays] allocation chômage officiel ». Repérez une adresse web du gouvernement.</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Étape 1 : trouvez le bon portail officiel"><table><thead><tr><th scope="col">Où vous vivez</th><th scope="col">Par où commencer</th></tr></thead><tbody><tr><td>États-Unis</td><td>Chaque État gère sa propre assurance chômage. Utilisez l'outil de recherche CareerOneStop ou USA.gov pour accéder au site de votre État.</td></tr><tr><td>Royaume-Uni</td><td>GOV.UK : vérifiez vos droits aux aides, puis Universal Credit ou New Style Jobseeker's Allowance.</td></tr><tr><td>Irlande</td><td>Citizens Information explique le Jobseeker's Benefit et le Jobseeker's Allowance.</td></tr><tr><td>Pays de l'UE</td><td>Le portail L'Europe est à vous (Your Europe) explique les allocations chômage et renvoie vers chaque pays.</td></tr><tr><td>Ailleurs</td><td>Cherchez « [votre pays] allocation chômage officiel ». Repérez une adresse web du gouvernement.</td></tr></tbody></table></div>
 <p><strong>Conseil :</strong> au Royaume-Uni, le simulateur gratuit d'aides de GOV.UK montre ce que vous pourriez recevoir. Aux États-Unis, Benefits.gov (qui fait désormais partie de USA.gov) aide aussi à trouver d'autres programmes.</p>
 <p>Remarque : les services des États-Unis, du Royaume-Uni, d'Irlande et de l'UE cités ici sont des exemples. Cherchez l'équivalent officiel dans votre pays (service public de l'emploi, caisse d'allocations, organisme de sécurité sociale).</p>
 <h2 id="tape-2-rassemblez-vos-documents">Étape 2 : rassemblez vos documents</h2>

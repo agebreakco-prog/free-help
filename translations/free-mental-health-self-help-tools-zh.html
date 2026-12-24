@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -122,7 +126,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <h3 id="who-doing-what-matters-in-times-of-stress">WHO《压力之下，做最重要的事》（Doing What Matters in Times of Stress）</h3>
 <ul><li>一本配有插图的压力应对指南，附带音频练习。</li><li>有多种语言版本。可免费下载。</li><li>每天几分钟就足以练习这些技巧。</li></ul>
 <h2 id="cbt">免费在线 CBT 课程</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">工具</th><th scope="col">是什么</th><th scope="col">费用</th></tr></thead><tbody><tr><td>THIS WAY UP（澳大利亚，全球可用）</td><td>由 St Vincent's Hospital 和 UNSW Sydney 提供的在线 CBT 课程。无需转诊。</td><td>部分课程免费。其他课程如由医护人员开具则免费。</td></tr><tr><td>Living Life to the Full</td><td>基于 CBT 的课程，针对压力、焦虑和情绪低落。苏格兰的 NHS 24 在使用。</td><td>入门课程免费。部分额外内容收费。</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="免费在线 CBT 课程"><table><thead><tr><th scope="col">工具</th><th scope="col">是什么</th><th scope="col">费用</th></tr></thead><tbody><tr><td>THIS WAY UP（澳大利亚，全球可用）</td><td>由 St Vincent's Hospital 和 UNSW Sydney 提供的在线 CBT 课程。无需转诊。</td><td>部分课程免费。其他课程如由医护人员开具则免费。</td></tr><tr><td>Living Life to the Full</td><td>基于 CBT 的课程，针对压力、焦虑和情绪低落。苏格兰的 NHS 24 在使用。</td><td>入门课程免费。部分额外内容收费。</td></tr></tbody></table></div>
 <h2 id="">免费应用</h2>
 <ul><li><strong>PTSD Coach</strong>（美国退伍军人事务部）：一款免费应用，适合任何经历过创伤的人，包括家人。它有应对愤怒、睡眠、担忧和闪回的工具。还有网页版，供没有智能手机的人使用。</li></ul>
 <p><strong>选择其他应用？</strong> 请看这些迹象：</p>

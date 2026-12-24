@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -123,7 +127,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <ul><li><strong>Marekani:</strong> Piga au tuma ujumbe kwa <strong>988</strong> (988 Suicide &amp; Crisis Lifeline): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>Uingereza na Ayalandi:</strong> Samaritans, piga <strong>116 123</strong> bure: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
 <h2 id="2-tafuta-huduma-ya-kukuelekeza-kwenye-msaada-katika-eneo-lak">2. Tafuta huduma ya "kukuelekeza kwenye msaada" katika eneo lako</h2>
 <p>Huduma hizi zinakuunganisha na msaada wa chakula, makazi, bili na mengineyo karibu nawe:</p>
-<div class="tablewrap"><table><thead><tr><th scope="col">Wapi</th><th scope="col">Huduma</th></tr></thead><tbody><tr><td>Marekani</td><td><strong>211</strong> - piga 211, ni siri: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Kanada</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Australia</td><td><strong>Ask Izzy</strong> - utafutaji wa bure wa chakula, makazi, msaada wa fedha na zaidi, unaoendeshwa na shirika lisilo la faida Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Nchi nyingine</td><td>Tafuta "[mji wako] simu ya msaada chakula makazi" au uliza ofisi ya serikali ya mtaa, halmashauri ya mji au ofisi ya ustawi wa jamii</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2. Tafuta huduma ya &quot;kukuelekeza kwenye msaada&quot; katika eneo lako"><table><thead><tr><th scope="col">Wapi</th><th scope="col">Huduma</th></tr></thead><tbody><tr><td>Marekani</td><td><strong>211</strong> - piga 211, ni siri: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Kanada</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Australia</td><td><strong>Ask Izzy</strong> - utafutaji wa bure wa chakula, makazi, msaada wa fedha na zaidi, unaoendeshwa na shirika lisilo la faida Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Nchi nyingine</td><td>Tafuta "[mji wako] simu ya msaada chakula makazi" au uliza ofisi ya serikali ya mtaa, halmashauri ya mji au ofisi ya ustawi wa jamii</td></tr></tbody></table></div>
 <h2 id="3-chakula-cha-dharura">3. Chakula cha dharura</h2>
 <p><strong>Benki za chakula</strong> hutoa chakula bure kwa watu wenye uhitaji. Kwa kawaida hufanya kazi kupitia mashirika ya hisani ya eneo husika.</p>
 <ul><li><strong>Global FoodBanking Network</strong> - wanachama katika nchi zaidi ya 50; ina ramani ya wanachama: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Shirikisho la Benki za Chakula Ulaya (FEBA)</strong> - wanachama katika nchi 28 za Ulaya. Wengi hutoa chakula kupitia mashirika ya hisani ya eneo; katika baadhi ya nchi watu wanaweza kwenda moja kwa moja: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>Marekani:</strong> Kitafutaji cha benki za chakula cha Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>Uingereza:</strong> Benki za chakula za Trussell: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>

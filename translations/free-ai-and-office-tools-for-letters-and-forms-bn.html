@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
 .skip:focus{top:8px}
 header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
 label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
 input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -46,6 +49,7 @@ th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertic
 th{font-size:.92rem;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
@@ -114,7 +118,7 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 <p>অনেকেই গুরুত্বপূর্ণ চিঠি ও ফর্ম ফেলে রাখেন। কী লিখবেন তা নিয়ে তারা অনিশ্চিত বোধ করেন, অথবা তাদের কাছে Microsoft Word নেই। আপনাকে কোনো কিছুর জন্য টাকা দিতে হবে না। বিনামূল্যের টুল দিয়ে আপনি একটি পরিষ্কার চিঠি লিখতে, বানান যাচাই করতে এবং একটি গোছানো কপি রাখতে পারেন।</p>
 <p>এই নির্দেশিকায় কোন বিনামূল্যের টুল ব্যবহার করবেন, কীভাবে AI সহকারীর কাছে সাহায্য চাইবেন, এবং তা করার সময় কীভাবে নিরাপদ থাকবেন তা ব্যাখ্যা করা হয়েছে।</p>
 <h2 id="">বিনামূল্যের অফিস টুল (কোনো টাকা লাগবে না)</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">টুল</th><th scope="col">এটা কী</th><th scope="col">যা লাগবে</th></tr></thead><tbody><tr><td>Google Docs</td><td>ওয়েব ব্রাউজার বা ফোন অ্যাপে ডকুমেন্ট লেখা</td><td>একটি বিনামূল্যের Google অ্যাকাউন্ট</td></tr><tr><td>Microsoft 365 for the web</td><td>বিনামূল্যের অনলাইন Word, Excel ও PowerPoint</td><td>একটি বিনামূল্যের Microsoft অ্যাকাউন্ট</td></tr><tr><td>LibreOffice</td><td>কম্পিউটারে ইনস্টল করার বিনামূল্যের অফিস স্যুট</td><td>একটি Windows, Mac বা Linux কম্পিউটার</td></tr></tbody></table></div>
+<div class="tablewrap" tabindex="0" role="region" aria-label="বিনামূল্যের অফিস টুল (কোনো টাকা লাগবে না)"><table><thead><tr><th scope="col">টুল</th><th scope="col">এটা কী</th><th scope="col">যা লাগবে</th></tr></thead><tbody><tr><td>Google Docs</td><td>ওয়েব ব্রাউজার বা ফোন অ্যাপে ডকুমেন্ট লেখা</td><td>একটি বিনামূল্যের Google অ্যাকাউন্ট</td></tr><tr><td>Microsoft 365 for the web</td><td>বিনামূল্যের অনলাইন Word, Excel ও PowerPoint</td><td>একটি বিনামূল্যের Microsoft অ্যাকাউন্ট</td></tr><tr><td>LibreOffice</td><td>কম্পিউটারে ইনস্টল করার বিনামূল্যের অফিস স্যুট</td><td>একটি Windows, Mac বা Linux কম্পিউটার</td></tr></tbody></table></div>
 <p>তিনটিই পারে:</p>
 <ul><li>চিঠি লিখতে ও সাজাতে,</li><li>বানান যাচাই করতে,</li><li>আপনার কাজ PDF হিসেবে সেভ করতে (পাঠানো বা প্রিন্ট করার জন্য সবচেয়ে নিরাপদ ফরম্যাট),</li><li>অন্যদের পাঠানো Word (.docx) ফাইল খুলতে।</li></ul>
 <p><strong>পরামর্শ:</strong> সাম্প্রতিক Chrome, Edge ও Safari ব্রাউজারে Google Docs-এ বিনামূল্যে ভয়েস টাইপিং আছে (Tools &gt; Voice typing)। Word for the web-এ একটি Dictate বোতাম আছে। টাইপ করা কঠিন হলে এটি সাহায্য করে।</p>
