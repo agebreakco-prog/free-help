@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: প্রতিবন্ধিতা সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: প্রতিবন্ধিতা সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: প্রতিবন্ধিতা সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="">সহজ ভাষা: প্রতিবন্ধিতা সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাষ্ট্র, যুক্তরাজ্য, কানাডা, অস্ট্রেলিয়া ও অন্য দেশের সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">আপনি কি একা বা মন খারাপ বোধ করছেন?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="একটি হৃদয়" width="48" height="48"></p>
+<p>আপনি কি <strong>বিচ্ছিন্ন</strong> বা মন খারাপ বোধ করছেন?</p>
+<p>এখানে একটি বিনামূল্যের <strong>হেল্পলাইন</strong> খুঁজুন:</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="একটি তথ্যের চিহ্ন" width="48" height="48"></p>
+<p>প্রায় 1.3 বিলিয়ন (130 কোটি) মানুষ <strong>উল্লেখযোগ্য প্রতিবন্ধিতা</strong> নিয়ে বাস করেন।</p>
+<p>অর্থাৎ বিশ্বের প্রতি 6 জনে 1 জন।</p>
+<p>এই তথ্য <strong>বিশ্ব স্বাস্থ্য সংস্থা (WHO)</strong> থেকে এসেছে।</p>
+<p>2.5 বিলিয়নের (250 কোটির) বেশি মানুষের একটি <strong>সহায়ক পণ্য</strong> দরকার।</p>
+<p>তাদের অন্তত 1টি দরকার।</p>
+<p>যেমন:</p>
+<ul><li>চশমা</li><li>শ্রবণযন্ত্র</li><li>হুইলচেয়ার</li><li>সফটওয়্যার</li></ul>
+<p>অনেক কাজের জিনিস বিনামূল্যে পাওয়া যায়।</p>
+<p>অনেকগুলো আগে থেকেই আপনার ফোন বা কম্পিউটারে আছে।</p>
+<p>এই গাইড দেখায় কোথা থেকে শুরু করবেন।</p>
+<p>প্রতিবন্ধিতা <strong>ভাতা</strong> ও <strong>অধিকার</strong> নিয়ে প্রতিটি দেশের নিজস্ব নিয়ম আছে।</p>
+<p>আপনার সরকারের অফিশিয়াল ওয়েবসাইট দেখুন।</p>
+<h2 id="1">1. আপনার ডিভাইসে আগে থেকেই থাকা বিনামূল্যের টুল</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="একটি কম্পিউটার" width="48" height="48"></p>
+<p>এগুলো চেষ্টা করতে আপনাকে কিছু কিনতে হবে না।</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>Narrator</strong> (ন্যারেটর) হলো Windows-এ তৈরি করা <strong>স্ক্রিন রিডার</strong>।</li><li>এটি লেখা জোরে পড়ে শোনায়।</li><li>এটি স্ক্রিন না দেখেই কম্পিউটার ব্যবহার করতে সাহায্য করে।</li><li>Microsoft-এর পূর্ণ গাইড: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Windows-এ তৈরি করা অন্য সুবিধা:</li><li>Magnifier (ম্যাগনিফায়ার)</li><li>হাই কনট্রাস্ট</li><li>লাইভ ক্যাপশন</li><li>কথা বলে টাইপ করা</li></ul>
+<p><strong>Apple (iPhone, iPad, Mac)</strong></p>
+<ul><li><strong>VoiceOver</strong> হলো Apple-এর নিজস্ব স্ক্রিন রিডার।</li><li>এটি চালু করা ও অনুশীলনের উপায়: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Apple-এ আরও আছে:</li><li>Zoom (জুম)</li><li>Magnifier (ম্যাগনিফায়ার)</li><li>Speak Screen (স্ক্রিন পড়ে শোনানো)</li><li>Voice Control (কণ্ঠ দিয়ে নিয়ন্ত্রণ)</li><li>শ্রবণ যন্ত্রের সহায়তা</li><li>Apple-এর <strong>অ্যাক্সেসিবিলিটি</strong> সহায়তা: <a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> হলো Android-এর নিজস্ব স্ক্রিন রিডার।</li><li><a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>Google-এর সব পণ্যের জন্য অ্যাক্সেসিবিলিটি সাহায্য:</li><li><a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> একটি বিনামূল্যের স্ক্রিন রিডার।</li><li>এটি GNOME ডেস্কটপের জন্য।</li><li><a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p><strong>পরামর্শ:</strong></p>
+<ol><li>Settings (সেটিংস)-এ যান।</li><li>"Accessibility" (অ্যাক্সেসিবিলিটি) লিখে খুঁজুন।</li><li>একবারে 1টি সুবিধা চেষ্টা করুন।</li></ol>
+<h2 id="2-windows-nvda">2. Windows-এর জন্য বিনামূল্যের স্ক্রিন রিডার: NVDA</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="একটি কম্পিউটার" width="48" height="48"></p>
+<p><strong>NVDA</strong> মানে NonVisual Desktop Access।</p>
+<p>এটি Windows-এর জন্য একটি বিনামূল্যের স্ক্রিন রিডার।</p>
+<p>এটি Windows 10 ও তার পরের সংস্করণে চলে।</p>
+<p>এটি <strong>ওপেন-সোর্স</strong>।</p>
+<p>যে কেউ এটি বিনামূল্যে ডাউনলোড করতে পারেন।</p>
+<p>ওয়েবসাইটটি <strong>দান</strong> চায়।</p>
+<p>কিন্তু কোনো দান না দেওয়ার বিকল্পও আছে।</p>
+<ul><li>ডাউনলোড: <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>NVDA সম্পর্কে: <a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3">3. অন্ধ ও কম দৃষ্টির মানুষের জন্য বিনামূল্যের ফোন অ্যাপ</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="একটি মোবাইল ফোন" width="48" height="48"></p>
+<ul><li><strong>Be My Eyes</strong></li><li>এটি ভিডিও কলের মাধ্যমে আপনাকে <strong>দৃষ্টিসম্পন্ন স্বেচ্ছাসেবকদের</strong> সঙ্গে যুক্ত করে।</li><li>স্বেচ্ছাসেবকরা সারা বিশ্বে আছেন।</li><li>কল বিনামূল্যে।</li><li>আপনি যত খুশি কল করতে পারেন।</li><li><a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li><strong>Seeing AI</strong></li><li>এটি Microsoft-এর একটি বিনামূল্যের অ্যাপ।</li><li>এটি আপনার ফোনের ক্যামেরা ব্যবহার করে।</li><li>এটি আপনার চারপাশের জগৎ সম্পর্কে আপনাকে জানায়।</li><li>যেমন: লেখা ও জিনিসপত্র।</li><li><a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4">4. আপনি যেখানে থাকেন সেখানে সহায়তা খোঁজা</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="মানচিত্রে একটি জায়গা" width="48" height="48"></p>
+<p><strong>ইউরোপ</strong></p>
+<ul><li><strong>European Disability Forum</strong> (ইউরোপিয়ান ডিজঅ্যাবিলিটি ফোরাম)</li><li>এটি ইউরোপের প্রতিবন্ধী সংগঠনগুলোর <strong>ছাতা সংগঠন</strong>।</li><li>এটি আপনাকে বিভিন্ন দেশে এর সদস্য সংগঠনের কাছে পাঠাতে পারে।</li><li><a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>European Disability Card</strong> (ইউরোপীয় প্রতিবন্ধী কার্ড)</li><li>EU-র একটি আইন এই কার্ড তৈরি করেছে।</li><li>আইনটি 2024 সালে গৃহীত হয়।</li><li>এটি একটি উন্নত <strong>European Parking Card</strong> (ইউরোপীয় পার্কিং কার্ড)-ও তৈরি করেছে।</li><li>অন্য EU দেশে ভ্রমণের সময় কার্ডগুলো কাজে লাগে।</li><li>এগুলো সেখানে আপনার <strong>প্রতিবন্ধিতার স্বীকৃতি</strong> পেতে সাহায্য করে।</li><li>যেমন: <strong>ছাড়</strong> বা <strong>প্রবেশাধিকারের</strong> জন্য।</li><li>আপনার দেশ কবে থেকে কার্ড দেওয়া শুরু করবে, তা জেনে নিন।</li><li><a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>যুক্তরাষ্ট্র</strong></p>
+<ul><li>USAGov প্রতিবন্ধী সেবাগুলোর তালিকা দেয়।</li><li>এটি ভাতা ও বাসস্থানের সাহায্যের তালিকাও দেয়।</li><li><a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov আপনার অধিকার ব্যাখ্যা করে।</li><li>এগুলো <strong>Americans with Disabilities Act</strong>-এর অধীনে অধিকার।</li><li><a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>যুক্তরাজ্য (UK)</strong></p>
+<ul><li><strong>Scope</strong> বিনামূল্যে তথ্য ও সহায়তা দেয়।</li><li><a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong>-এর কাছে ভাতা ও অধিকার নিয়ে গাইড আছে।</li><li><a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>অন্য সব জায়গায়</strong></p>
+<ul><li>"[আপনার দেশ] disability services" (প্রতিবন্ধী সেবা) লিখে খুঁজুন।</li><li>সরকারের অফিশিয়াল ওয়েবসাইটে খুঁজুন।</li><li>এগুলোর শেষে প্রায়ই .gov থাকে।</li><li>অথবা শেষে আপনার দেশের সরকারি <strong>ডোমেইন</strong> থাকে।</li><li>আপনার ডাক্তার বা একজন <strong>সমাজকর্মীর</strong> কাছে <strong>রেফারেল</strong> চান।</li></ul>
+<h2 id="5">5. সহায়ক পণ্য বিনামূল্যে বা সস্তায় পাওয়া</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="একটি ব্যাগ" width="48" height="48"></p>
+<p><strong>চেকলিস্ট:</strong></p>
+<ul><li>☐ আপনার ডাক্তার বা স্বাস্থ্যসেবাকে জিজ্ঞেস করুন।</li><li>অনেক দেশ হুইলচেয়ার, শ্রবণযন্ত্র বা <strong>যোগাযোগ যন্ত্রের</strong> খরচ দেয়।</li><li>☐ আপনার স্কুল, কলেজ বা নিয়োগকর্তাকে জিজ্ঞেস করুন।</li><li>কিছু প্রতিষ্ঠানকে আইন অনুযায়ী <strong>যুক্তিসঙ্গত সমন্বয়</strong> বা <strong>সুবিধা</strong> দিতে হয়।</li><li>☐ একটি প্রতিবন্ধী <strong>দাতব্য সংস্থার</strong> সঙ্গে যোগাযোগ করুন।</li><li>কিছু সংস্থা সরঞ্জাম ধার দেয় বা দিয়ে দেয়।</li><li>☐ আপনার এলাকায় <strong>সরঞ্জাম পুনর্ব্যবহার</strong> বা <strong>ধার দেওয়ার প্রকল্প</strong> খুঁজুন।</li><li>☐ কেনার আগে বিনামূল্যের সফটওয়্যার ও নিজস্ব সুবিধাগুলো চেষ্টা করুন।</li></ul>
+<h2 id="6">6. কাজ ও স্কুলে আপনার অধিকার জানুন</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="ন্যায়ের দাঁড়িপাল্লা" width="48" height="48"></p>
+<p>অনেক দেশে:</p>
+<ul><li>নিয়োগকর্তাকে যুক্তিসঙ্গত পরিবর্তন করতে হয়, যাতে আপনি কাজ করতে পারেন।</li><li>স্কুল ও বিশ্ববিদ্যালয়কে প্রতিবন্ধী শিক্ষার্থীদের সহায়তা করতে হয়।</li><li>সাধারণত আপনাকে চিকিৎসার খুঁটিনাটি জানাতে হয় না।</li><li>শুধু যতটুকু দরকার।</li></ul>
+<p><strong>রেকর্ড রাখুন:</strong></p>
+<ol><li>আপনি কী চেয়েছেন, লিখে রাখুন।</li><li>কী উত্তর পেয়েছেন, লিখে রাখুন।</li><li>ইমেইলের কপি রাখুন।</li></ol>
+<p>আপনাকে কি না বলা হয়েছে?</p>
+<p>তাহলে একটি প্রতিবন্ধী সংগঠনের কাছে সাহায্য চান।</p>
+<p>অথবা একটি বিনামূল্যের <strong>আইনি সেবার</strong> কাছে সাহায্য চান।</p>
+<h2 id="7">7. স্বাস্থ্য ও সুস্থতা</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="একজন ডাক্তার" width="48" height="48"></p>
+<p>WHO বলে, প্রতিবন্ধী মানুষেরা স্বাস্থ্যে অনেক <strong>বৈষম্যের</strong> মুখোমুখি হন।</p>
+<p>কিছু রোগের ঝুঁকি তাদের বেশি।</p>
+<p>নিয়মিত <strong>স্বাস্থ্য পরীক্ষা</strong> জরুরি।</p>
+<ul><li>☐ <strong>সুবিধাজনক অ্যাপয়েন্টমেন্ট</strong> চান।</li><li>যেমন: বেশি সময়।</li><li>অথবা একজন <strong>ইশারা ভাষার দোভাষী</strong>।</li><li>অথবা <strong>সহজ ভাষায়</strong> লেখা চিঠি।</li><li>☐ সাহায্য হলে, বিশ্বাসযোগ্য কাউকে সঙ্গে আনুন।</li><li>☐ আপনি কি বিচ্ছিন্ন বা মন খারাপ বোধ করছেন?</li><li>একটি বিনামূল্যের হেল্পলাইন খুঁজুন: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="একটি চেকলিস্ট" width="48" height="48"></p>
+<ul><li>☐ আমি আমার ডিভাইসের অ্যাক্সেসিবিলিটি সেটিংস চেষ্টা করেছি।</li><li>☐ আমি কি Windows ব্যবহার করি এবং আমার কি স্ক্রিন রিডার দরকার?</li><li>তাহলে আমি NVDA ইনস্টল করেছি।</li><li>☐ আমি আমার দেশের প্রতিবন্ধী সংগঠন খুঁজে পেয়েছি।</li><li>☐ আমি <strong>অর্থায়িত</strong> সরঞ্জাম নিয়ে জিজ্ঞেস করেছি।</li><li>☐ আমি কাজ বা স্কুলে আমার অধিকার জেনেছি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="একটি বই" width="48" height="48"></p>
+<ul><li><strong>বিচ্ছিন্ন:</strong> অন্য মানুষ থেকে আলাদা হয়ে থাকা।</li><li><strong>হেল্পলাইন:</strong> এমন একটি সেবা, যেখানে কথা বলতে বা সাহায্য পেতে যোগাযোগ করা যায়।</li><li><strong>উল্লেখযোগ্য প্রতিবন্ধিতা:</strong> এমন প্রতিবন্ধিতা, যার জীবনে বড় প্রভাব আছে।</li><li><strong>বিশ্ব স্বাস্থ্য সংস্থা (WHO):</strong> স্বাস্থ্য নিয়ে কাজ করা একটি বিশ্ব সংস্থা।</li><li><strong>সহায়ক পণ্য:</strong> এমন জিনিস, যা একজন মানুষকে প্রতিদিনের কাজ করতে সাহায্য করে।</li><li><strong>ভাতা:</strong> সরকারের কাছ থেকে পাওয়া টাকা বা সাহায্য।</li><li><strong>অধিকার:</strong> আইন অনুযায়ী আপনার যা প্রাপ্য।</li><li><strong>স্ক্রিন রিডার:</strong> এমন সফটওয়্যার, যা স্ক্রিনে যা আছে তা পড়ে শোনায়।</li><li><strong>অ্যাক্সেসিবিলিটি:</strong> জিনিসগুলো সবার জন্য সহজে ব্যবহারযোগ্য করা।</li><li><strong>ওপেন-সোর্স:</strong> এর কোড যে কেউ দেখতে পারে।</li><li><strong>দান:</strong> সাহায্যের জন্য আপনি যে টাকা দেন।</li><li><strong>দৃষ্টিসম্পন্ন:</strong> যিনি দেখতে পান।</li><li><strong>স্বেচ্ছাসেবক:</strong> যে মানুষ নিজের ইচ্ছায় অন্যদের সাহায্য করেন।</li><li><strong>ছাতা সংগঠন:</strong> অনেকগুলো সংগঠন নিয়ে তৈরি একটি সংগঠন।</li><li><strong>প্রতিবন্ধিতার স্বীকৃতি:</strong> প্রতিবন্ধী হিসেবে স্বীকৃত হওয়া।</li><li><strong>ছাড়:</strong> কম দাম।</li><li><strong>প্রবেশাধিকার:</strong> কোথাও ঢুকতে পারা বা কিছু ব্যবহার করতে পারা।</li><li><strong>Americans with Disabilities Act (ADA):</strong> প্রতিবন্ধীদের অধিকার নিয়ে যুক্তরাষ্ট্রের একটি আইন।</li><li><strong>ডোমেইন:</strong> ওয়েবসাইটের ঠিকানার শেষ অংশ।</li><li><strong>সমাজকর্মী:</strong> যার কাজ সমস্যায় পড়া মানুষকে সাহায্য করা।</li><li><strong>রেফারেল:</strong> যখন কেউ আপনাকে অন্য একটি সেবার কাছে পাঠায়।</li><li><strong>যোগাযোগ যন্ত্র:</strong> এমন যন্ত্র, যা অন্যদের সঙ্গে কথা বলতে সাহায্য করে।</li><li><strong>যুক্তিসঙ্গত সমন্বয়</strong> বা <strong>সুবিধা:</strong> এমন পরিবর্তন, যা একজন প্রতিবন্ধী মানুষকে সাহায্য করে।</li><li><strong>দাতব্য সংস্থা:</strong> এমন সংগঠন, যা মানুষকে সাহায্য করে। এটি টাকা কামানোর জন্য কাজ করে না।</li><li><strong>অর্থায়িত:</strong> যার খরচ অন্য কেউ দেয়।</li><li><strong>সরঞ্জাম পুনর্ব্যবহার:</strong> ব্যবহার করা সরঞ্জাম নতুন কাউকে দিয়ে দেওয়া।</li><li><strong>ধার দেওয়ার প্রকল্প:</strong> এমন সেবা, যা আপনাকে জিনিস ধার দেয়।</li><li><strong>আইনি সেবা:</strong> এমন জায়গা, যেখানে আইন নিয়ে সাহায্য পাওয়া যায়।</li><li><strong>স্বাস্থ্যে বৈষম্য:</strong> স্বাস্থ্যে অন্যায্য পার্থক্য।</li><li><strong>স্বাস্থ্য পরীক্ষা:</strong> আপনার স্বাস্থ্য পরীক্ষা করানোর জন্য একটি ভিজিট।</li><li><strong>সুবিধাজনক অ্যাপয়েন্টমেন্ট:</strong> আপনার প্রয়োজন অনুযায়ী সাজানো একটি স্বাস্থ্য ভিজিট।</li><li><strong>ইশারা ভাষার দোভাষী:</strong> যিনি মুখের কথা ইশারা ভাষায় বদলে দেন।</li><li>আর ইশারা ভাষা মুখের কথায়।</li><li><strong>সহজ ভাষা:</strong> সহজ শব্দে লেখা।</li></ul>
+<h2 id="">লিংক</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="একটি কম্পিউটার" width="48" height="48"></p>
+<ul><li>WHO তথ্যপত্র, প্রতিবন্ধিতা: <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>WHO তথ্যপত্র, সহায়ক প্রযুক্তি: <a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access (NVDA): <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Microsoft, Narrator-এর পূর্ণ গাইড: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Apple Support, VoiceOver: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google, TalkBack: <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME, Orca: <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes: <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI: <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>European Disability Forum (ইউরোপিয়ান ডিজঅ্যাবিলিটি ফোরাম): <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>European Commission (ইউরোপীয় কমিশন), European Disability Card: <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov, প্রতিবন্ধী সেবা: <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov: <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope: <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK: <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>বিনামূল্যে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: প্রতিবন্ধিতা নিয়ে জীবনযাপন: সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি খুঁজে পাওয়া</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Living With a Disability: Finding Support and Free Assistive Technology English version: free-help/guides/easy-read-disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

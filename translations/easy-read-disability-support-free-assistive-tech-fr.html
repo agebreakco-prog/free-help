@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Aide pour le handicap et aides techniques gratuites</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Aide pour le handicap et aides techniques gratuites">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Aide pour le handicap et aides techniques gratuites">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-aide-pour-le-handicap-et-aides-techniques-gratuites">FALC : Aide pour le handicap et aides techniques gratuites</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="vous-vous-sentez-seul-ou-triste">Vous vous sentez seul ou triste ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<p>Vous vous sentez <strong>isolé</strong> ou triste ?</p>
+<p>Trouvez une <strong>ligne d'écoute</strong> gratuite ici :</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Environ 1,3 milliard de personnes vivent avec un <strong>handicap important</strong>.</p>
+<p>C'est 1 personne sur 6 dans le monde.</p>
+<p>Cette information vient de l'<strong>Organisation mondiale de la santé (OMS)</strong>.</p>
+<p>Plus de 2,5 milliards de personnes ont besoin d'une <strong>aide technique</strong>.</p>
+<p>Elles ont besoin d'au moins 1 aide.</p>
+<p>Par exemple :</p>
+<ul><li>des lunettes</li><li>un appareil auditif</li><li>un fauteuil roulant</li><li>un logiciel</li></ul>
+<p>Beaucoup d'outils utiles sont gratuits.</p>
+<p>Beaucoup sont déjà sur votre téléphone ou votre ordinateur.</p>
+<p>Ce guide montre par où commencer.</p>
+<p>Chaque pays a ses propres règles sur les <strong>prestations</strong> et les <strong>droits</strong> des personnes handicapées.</p>
+<p>Regardez le site officiel de votre gouvernement.</p>
+<h2 id="1-outils-gratuits-d-j-sur-vos-appareils">1. Outils gratuits déjà sur vos appareils</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<p>Vous n'avez rien à acheter pour les essayer.</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>Narrateur</strong> est le <strong>lecteur d'écran</strong> intégré à Windows.</li><li>Il lit le texte à voix haute.</li><li>Il vous aide à utiliser l'ordinateur sans regarder l'écran.</li><li>Le guide complet de Microsoft : <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Autres fonctions intégrées à Windows :</li><li>la Loupe</li><li>le contraste élevé</li><li>les sous-titres en direct</li><li>la saisie vocale</li></ul>
+<p><strong>Apple (iPhone, iPad, Mac)</strong></p>
+<ul><li><strong>VoiceOver</strong> est le lecteur d'écran intégré d'Apple.</li><li>Comment l'activer et s'entraîner : <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Apple a aussi :</li><li>Zoom</li><li>la Loupe</li><li>Énoncer le contenu de l'écran</li><li>Commande vocale</li><li>l'aide pour les appareils auditifs</li><li>Aide <strong>accessibilité</strong> d'Apple : <a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> est le lecteur d'écran intégré d'Android.</li><li><a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>L'aide accessibilité de Google pour tous ses produits :</li><li><a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> est un lecteur d'écran gratuit.</li><li>Il est fait pour le bureau GNOME.</li><li><a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p><strong>Conseil :</strong></p>
+<ol><li>Allez dans les Paramètres.</li><li>Cherchez « Accessibilité ».</li><li>Essayez 1 fonction à la fois.</li></ol>
+<h2 id="2-lecteur-d-cran-gratuit-pour-windows-nvda">2. Lecteur d'écran gratuit pour Windows : NVDA</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<p><strong>NVDA</strong> veut dire NonVisual Desktop Access.</p>
+<p>C'est un lecteur d'écran gratuit pour Windows.</p>
+<p>Il marche sur Windows 10 et les versions plus récentes.</p>
+<p>Il est <strong>open source</strong>.</p>
+<p>Tout le monde peut le télécharger gratuitement.</p>
+<p>Le site demande un <strong>don</strong>.</p>
+<p>Mais vous pouvez choisir de ne rien donner.</p>
+<ul><li>Télécharger : <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>À propos de NVDA : <a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3-applications-gratuites-pour-les-personnes-aveugles-et-malv">3. Applications gratuites pour les personnes aveugles et malvoyantes</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Un téléphone portable" width="48" height="48"></p>
+<ul><li><strong>Be My Eyes</strong></li><li>Elle vous met en contact par appel vidéo avec des <strong>bénévoles voyants</strong>.</li><li>Les bénévoles sont partout dans le monde.</li><li>Les appels sont gratuits.</li><li>Vous pouvez faire autant d'appels que vous voulez.</li><li><a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li><strong>Seeing AI</strong></li><li>C'est une application gratuite de Microsoft.</li><li>Elle utilise l'appareil photo de votre téléphone.</li><li>Elle vous décrit le monde autour de vous.</li><li>Par exemple : du texte et des objets.</li><li><a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4-trouver-de-l-aide-pr-s-de-chez-vous">4. Trouver de l'aide près de chez vous</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="Un lieu sur une carte" width="48" height="48"></p>
+<p><strong>Europe</strong></p>
+<ul><li><strong>European Disability Forum</strong> (Forum européen des personnes handicapées)</li><li>C'est le <strong>groupe qui réunit</strong> les associations de personnes handicapées en Europe.</li><li>Il peut vous orienter vers ses associations membres dans différents pays.</li><li><a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>Carte européenne du handicap</strong></li><li>Une loi de l'UE a créé cette carte.</li><li>La loi a été adoptée en 2024.</li><li>Elle a aussi créé une meilleure <strong>carte européenne de stationnement</strong>.</li><li>Les cartes aident quand vous voyagez dans d'autres pays de l'UE.</li><li>Elles aident à faire reconnaître votre <strong>statut de personne handicapée</strong> là-bas.</li><li>Par exemple : pour des <strong>réductions</strong> ou pour l'<strong>accès</strong>.</li><li>Vérifiez quand votre pays commence à donner les cartes.</li><li><a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>États-Unis</strong></p>
+<ul><li>USAGov liste les services pour les personnes handicapées.</li><li>Il liste aussi les prestations et les aides au logement.</li><li><a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov explique vos droits.</li><li>Ce sont les droits de la loi <strong>Americans with Disabilities Act</strong>.</li><li><a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>Royaume-Uni</strong></p>
+<ul><li><strong>Scope</strong> donne des informations et de l'aide gratuites.</li><li><a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong> a des guides sur les prestations et les droits.</li><li><a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>Partout ailleurs</strong></p>
+<ul><li>Cherchez « services handicap [votre pays] ».</li><li>Cherchez sur les sites officiels du gouvernement.</li><li>Leur adresse finit souvent par .gov.</li><li>Ou elle finit par le <strong>domaine</strong> du gouvernement de votre pays.</li><li>Demandez une <strong>orientation</strong> à votre médecin ou à un <strong>travailleur social</strong>.</li></ul>
+<h2 id="5-avoir-des-aides-techniques-gratuites-ou-pas-ch-res">5. Avoir des aides techniques gratuites ou pas chères</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="Un sac" width="48" height="48"></p>
+<p><strong>Liste à cocher :</strong></p>
+<ul><li>☐ Demandez à votre médecin ou à votre service de santé.</li><li>Beaucoup de pays paient les fauteuils roulants, les appareils auditifs ou les <strong>appareils de communication</strong>.</li><li>☐ Demandez à votre école, à votre université ou à votre employeur.</li><li>Certains doivent faire des <strong>aménagements raisonnables</strong> selon la loi.</li><li>☐ Contactez une <strong>association caritative</strong> pour les personnes handicapées.</li><li>Certaines prêtent ou donnent du matériel.</li><li>☐ Cherchez du <strong>matériel recyclé</strong> ou des <strong>services de prêt</strong> près de chez vous.</li><li>☐ Essayez les logiciels gratuits et les fonctions intégrées avant d'acheter.</li></ul>
+<h2 id="6-conna-tre-vos-droits-au-travail-et-l-cole">6. Connaître vos droits au travail et à l'école</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="Une balance de la justice" width="48" height="48"></p>
+<p>Dans beaucoup de pays :</p>
+<ul><li>Les employeurs doivent faire des changements raisonnables pour que vous puissiez faire votre travail.</li><li>Les écoles et les universités doivent aider les élèves et étudiants handicapés.</li><li>En général, vous n'êtes pas obligé de donner vos informations médicales.</li><li>Seulement ce qui est nécessaire.</li></ul>
+<p><strong>Gardez une trace :</strong></p>
+<ol><li>Notez ce que vous demandez.</li><li>Notez les réponses.</li><li>Gardez des copies des e-mails.</li></ol>
+<p>On vous a dit non ?</p>
+<p>Alors demandez de l'aide à une association de personnes handicapées.</p>
+<p>Ou demandez à un <strong>service juridique</strong> gratuit.</p>
+<h2 id="7-sant-et-bien-tre">7. Santé et bien-être</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="Un médecin" width="48" height="48"></p>
+<p>L'OMS dit que les personnes handicapées font face à beaucoup d'<strong>inégalités de santé</strong>.</p>
+<p>Elles ont plus de risques d'avoir certains problèmes de santé.</p>
+<p>Les <strong>bilans de santé</strong> réguliers sont importants.</p>
+<ul><li>☐ Demandez des <strong>rendez-vous adaptés</strong>.</li><li>Par exemple : un rendez-vous plus long.</li><li>Ou un <strong>interprète en langue des signes</strong>.</li><li>Ou des lettres en <strong>FALC</strong>.</li><li>☐ Venez avec une personne de confiance, si cela vous aide.</li><li>☐ Vous vous sentez isolé ou triste ?</li><li>Trouvez une ligne d'écoute gratuite : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ J'ai essayé les réglages d'accessibilité de mes appareils.</li><li>☐ Est-ce que j'utilise Windows et ai besoin d'un lecteur d'écran ?</li><li>Alors j'ai installé NVDA.</li><li>☐ J'ai trouvé l'association de personnes handicapées de mon pays.</li><li>☐ J'ai demandé du matériel <strong>financé</strong>.</li><li>☐ J'ai appris mes droits au travail ou à l'école.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Isolé :</strong> coupé des autres personnes.</li><li><strong>Ligne d'écoute :</strong> un service que vous pouvez contacter pour parler ou avoir de l'aide.</li><li><strong>Handicap important :</strong> un handicap qui a un grand effet sur la vie.</li><li><strong>Organisation mondiale de la santé (OMS) :</strong> un groupe mondial qui travaille sur la santé.</li><li><strong>Aide technique :</strong> un objet qui aide une personne à faire les choses de tous les jours.</li><li><strong>Prestations :</strong> de l'argent ou de l'aide du gouvernement.</li><li><strong>Droits :</strong> ce que la loi dit que l'on vous doit.</li><li><strong>Lecteur d'écran :</strong> un logiciel qui lit à voix haute ce qui est sur l'écran.</li><li><strong>Accessibilité :</strong> rendre les choses faciles à utiliser pour tout le monde.</li><li><strong>Open source :</strong> son code est ouvert, tout le monde peut le voir.</li><li><strong>Don :</strong> de l'argent que vous donnez pour aider.</li><li><strong>Voyant :</strong> qui peut voir.</li><li><strong>Bénévole :</strong> une personne qui choisit d'aider les autres.</li><li><strong>Groupe qui réunit :</strong> un groupe formé de beaucoup d'autres groupes.</li><li><strong>Statut de personne handicapée :</strong> être reconnu comme personne handicapée.</li><li><strong>Réduction :</strong> un prix plus bas.</li><li><strong>Accès :</strong> pouvoir entrer quelque part ou utiliser quelque chose.</li><li><strong>Americans with Disabilities Act (ADA) :</strong> une loi des États-Unis sur les droits des personnes handicapées.</li><li><strong>Domaine :</strong> la fin de l'adresse d'un site internet.</li><li><strong>Travailleur social :</strong> une personne dont le métier est d'aider les gens qui ont des problèmes.</li><li><strong>Orientation :</strong> quand quelqu'un vous envoie vers un autre service.</li><li><strong>Appareil de communication :</strong> une machine qui vous aide à parler avec les autres.</li><li><strong>Aménagements raisonnables :</strong> des changements qui aident une personne handicapée.</li><li><strong>Association caritative :</strong> un groupe qui aide les gens. Il ne travaille pas pour gagner de l'argent.</li><li><strong>Financé :</strong> payé par quelqu'un d'autre.</li><li><strong>Matériel recyclé :</strong> du matériel déjà utilisé, donné à une nouvelle personne.</li><li><strong>Service de prêt :</strong> un service qui vous prête des choses.</li><li><strong>Service juridique :</strong> un lieu qui aide pour les questions de loi.</li><li><strong>Inégalités de santé :</strong> des différences injustes de santé.</li><li><strong>Bilan de santé :</strong> une visite pour vérifier votre santé.</li><li><strong>Rendez-vous adapté :</strong> une visite médicale organisée selon vos besoins.</li><li><strong>Interprète en langue des signes :</strong> une personne qui traduit la parole en langue des signes.</li><li>Et la langue des signes en parole.</li><li><strong>FALC :</strong> écrit avec des mots faciles.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>OMS, fiche d'information, Handicap : <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>OMS, fiche d'information, Aides techniques : <a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access (NVDA) : <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Microsoft, guide complet du Narrateur : <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Assistance Apple, VoiceOver : <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google, TalkBack : <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME, Orca : <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes : <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI : <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>European Disability Forum (Forum européen des personnes handicapées) : <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>Commission européenne, carte européenne du handicap : <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov, services pour les personnes handicapées : <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov : <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope : <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK : <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Vivre avec un handicap : trouver du soutien et des aides techniques gratuites</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Living With a Disability: Finding Support and Free Assistive Technology English version: free-help/guides/easy-read-disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

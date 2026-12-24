@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectura Fácil: Apoyo para la discapacidad y tecnología de apoyo gratuita</title>
+<meta name="description" content="Busque el servicio oficial de su país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Lectura Fácil: Apoyo para la discapacidad y tecnología de apoyo gratuita">
+<meta property="og:description" content="Busque el servicio oficial de su país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lectura Fácil: Apoyo para la discapacidad y tecnología de apoyo gratuita">
+<meta name="twitter:description" content="Busque el servicio oficial de su país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="lectura-f-cil-apoyo-para-la-discapacidad-y-tecnolog-a-de-apo">Lectura Fácil: Apoyo para la discapacidad y tecnología de apoyo gratuita</h1>
+<p><strong>Nota:</strong> los servicios de EE. UU., Reino Unido, Canadá, Australia y otros países en esta guía son ejemplos.</p>
+<p>Busque el servicio oficial de su país.</p>
+<h2 id="se-siente-solo-o-triste">¿Se siente solo o triste?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un corazón" width="48" height="48"></p>
+<p>¿Se siente <strong>aislado</strong> o triste?</p>
+<p>Encuentre una <strong>línea de ayuda</strong> gratuita aquí:</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="para-qu-sirve-esta-gu-a">Para qué sirve esta guía</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Una señal de información" width="48" height="48"></p>
+<p>Unos 1300 millones de personas viven con una <strong>discapacidad importante</strong>.</p>
+<p>Es 1 de cada 6 personas en el mundo.</p>
+<p>Este dato viene de la <strong>Organización Mundial de la Salud (OMS)</strong>.</p>
+<p>Más de 2500 millones de personas necesitan un <strong>producto de apoyo</strong>.</p>
+<p>Necesitan al menos 1.</p>
+<p>Por ejemplo:</p>
+<ul><li>gafas</li><li>un audífono</li><li>una silla de ruedas</li><li>programas de ordenador</li></ul>
+<p>Muchas herramientas útiles son gratis.</p>
+<p>Muchas ya están en su teléfono o en su ordenador.</p>
+<p>Esta guía le muestra por dónde empezar.</p>
+<p>Cada país tiene sus propias reglas sobre <strong>prestaciones</strong> y <strong>derechos</strong> por discapacidad.</p>
+<p>Mire la página web oficial de su gobierno.</p>
+<h2 id="1-herramientas-gratis-que-ya-est-n-en-sus-aparatos">1. Herramientas gratis que ya están en sus aparatos</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordenador" width="48" height="48"></p>
+<p>No necesita comprar nada para probarlas.</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>Narrador</strong> es el <strong>lector de pantalla</strong> incluido en Windows.</li><li>Lee el texto en voz alta.</li><li>Le ayuda a usar el ordenador sin ver la pantalla.</li><li>Guía completa de Microsoft: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Otras funciones incluidas en Windows:</li><li>Lupa</li><li>alto contraste</li><li>subtítulos en directo</li><li>escritura por voz</li></ul>
+<p><strong>Apple (iPhone, iPad, Mac)</strong></p>
+<ul><li><strong>VoiceOver</strong> es el lector de pantalla incluido por Apple.</li><li>Cómo activarlo y practicar: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Apple también tiene:</li><li>Zoom</li><li>Lupa</li><li>Leer pantalla</li><li>Control por voz</li><li>ayuda para audífonos y otros aparatos de audición</li><li>Ayuda de <strong>accesibilidad</strong> de Apple: <a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> es el lector de pantalla incluido en Android.</li><li><a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>Ayuda de accesibilidad de Google para todos sus productos:</li><li><a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> es un lector de pantalla gratis.</li><li>Es para el escritorio GNOME.</li><li><a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p><strong>Consejo:</strong></p>
+<ol><li>Vaya a Configuración.</li><li>Busque "Accesibilidad".</li><li>Pruebe 1 función cada vez.</li></ol>
+<h2 id="2-lector-de-pantalla-gratis-para-windows-nvda">2. Lector de pantalla gratis para Windows: NVDA</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordenador" width="48" height="48"></p>
+<p><strong>NVDA</strong> significa NonVisual Desktop Access (acceso no visual al escritorio).</p>
+<p>Es un lector de pantalla gratis para Windows.</p>
+<p>Funciona en Windows 10 y versiones posteriores.</p>
+<p>Es de <strong>código abierto</strong>.</p>
+<p>Cualquier persona puede descargarlo gratis.</p>
+<p>La página web pide una <strong>donación</strong>.</p>
+<p>Pero puede elegir no dar ninguna donación.</p>
+<ul><li>Descarga: <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Sobre NVDA: <a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3-aplicaciones-gratis-para-personas-ciegas-o-con-baja-visi-n">3. Aplicaciones gratis para personas ciegas o con baja visión</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Un teléfono móvil" width="48" height="48"></p>
+<ul><li><strong>Be My Eyes</strong></li><li>Le conecta por videollamada con <strong>voluntarios videntes</strong>.</li><li>Los voluntarios están en todo el mundo.</li><li>Las llamadas son gratis.</li><li>Puede hacer todas las llamadas que quiera.</li><li><a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li><strong>Seeing AI</strong></li><li>Es una aplicación gratis de Microsoft.</li><li>Usa la cámara de su teléfono.</li><li>Le dice cómo es el mundo a su alrededor.</li><li>Por ejemplo: textos y objetos.</li><li><a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4-encontrar-apoyo-donde-usted-vive">4. Encontrar apoyo donde usted vive</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="Un lugar en un mapa" width="48" height="48"></p>
+<p><strong>Europa</strong></p>
+<ul><li><strong>European Disability Forum</strong> (Foro Europeo de la Discapacidad)</li><li>Es la <strong>organización paraguas</strong> de los grupos de discapacidad en Europa.</li><li>Puede indicarle sus grupos miembros en distintos países.</li><li><a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>Tarjeta Europea de Discapacidad</strong></li><li>Una ley de la UE creó esta tarjeta.</li><li>La ley se aprobó en 2024.</li><li>También creó una <strong>Tarjeta Europea de Estacionamiento</strong> mejor.</li><li>Las tarjetas ayudan cuando viaja a otros países de la UE.</li><li>Ayudan a que allí se reconozca su <strong>situación de discapacidad</strong>.</li><li>Por ejemplo: para <strong>descuentos</strong> o para el <strong>acceso</strong>.</li><li>Mire cuándo empieza su país a dar las tarjetas.</li><li><a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>Estados Unidos</strong></p>
+<ul><li>USAGov tiene una lista de servicios para la discapacidad.</li><li>También tiene una lista de prestaciones y ayudas para la vivienda.</li><li><a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov explica sus derechos.</li><li>Son derechos según la <strong>Americans with Disabilities Act</strong> (Ley para Estadounidenses con Discapacidades).</li><li><a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>Reino Unido</strong></p>
+<ul><li><strong>Scope</strong> da información y apoyo gratis.</li><li><a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong> tiene guías sobre prestaciones y derechos.</li><li><a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>En cualquier otro lugar</strong></p>
+<ul><li>Busque "servicios de discapacidad [su país]".</li><li>Busque en páginas web oficiales del gobierno.</li><li>Muchas veces terminan en .gov.</li><li>O terminan en el <strong>dominio</strong> del gobierno de su país.</li><li>Pida a su médico o a un <strong>trabajador social</strong> una <strong>derivación</strong>.</li></ul>
+<h2 id="5-conseguir-productos-de-apoyo-gratis-o-baratos">5. Conseguir productos de apoyo gratis o baratos</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="Una bolsa" width="48" height="48"></p>
+<p><strong>Lista de comprobación:</strong></p>
+<ul><li>☐ Pregunte a su médico o a su servicio de salud.</li><li>Muchos países pagan sillas de ruedas, audífonos o <strong>aparatos de comunicación</strong>.</li><li>☐ Pregunte en su escuela, su universidad o a su empleador.</li><li>Algunos están obligados por ley a hacer <strong>ajustes razonables</strong> o <strong>adaptaciones</strong>.</li><li>☐ Contacte con una <strong>organización benéfica</strong> de discapacidad.</li><li>Algunas prestan o regalan equipos.</li><li>☐ Busque programas de <strong>reciclaje de equipos</strong> o de <strong>préstamo</strong> en su zona.</li><li>☐ Pruebe programas gratis y funciones incluidas antes de comprar.</li></ul>
+<h2 id="6-conozca-sus-derechos-en-el-trabajo-y-en-los-estudios">6. Conozca sus derechos en el trabajo y en los estudios</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="Una balanza de la justicia" width="48" height="48"></p>
+<p>En muchos países:</p>
+<ul><li>Las empresas deben hacer cambios razonables para que usted pueda hacer su trabajo.</li><li>Las escuelas y universidades deben apoyar a los estudiantes con discapacidad.</li><li>Normalmente no tiene que contar detalles médicos.</li><li>Solo lo que sea necesario.</li></ul>
+<p><strong>Guarde un registro:</strong></p>
+<ol><li>Escriba lo que pide.</li><li>Escriba las respuestas.</li><li>Guarde copias de los correos electrónicos.</li></ol>
+<p>¿Le dijeron que no?</p>
+<p>Entonces pida ayuda a un grupo de discapacidad.</p>
+<p>O pida ayuda a un <strong>servicio legal</strong> gratuito.</p>
+<h2 id="7-salud-y-bienestar">7. Salud y bienestar</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="Un médico" width="48" height="48"></p>
+<p>La OMS dice que las personas con discapacidad sufren muchas <strong>desigualdades en salud</strong>.</p>
+<p>Tienen más riesgo de tener algunas enfermedades.</p>
+<p>Las <strong>revisiones</strong> regulares son importantes.</p>
+<ul><li>☐ Pida <strong>citas accesibles</strong>.</li><li>Por ejemplo: más tiempo.</li><li>O un <strong>intérprete de lengua de signos</strong>.</li><li>O cartas en <strong>lectura fácil</strong>.</li><li>☐ Lleve a una persona de confianza, si le ayuda.</li><li>☐ ¿Se siente aislado o triste?</li><li>Encuentre una línea de ayuda gratuita: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="lista-de-comprobaci-n">Lista de comprobación</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Una lista de comprobación" width="48" height="48"></p>
+<ul><li>☐ Probé la configuración de accesibilidad de mis aparatos.</li><li>☐ ¿Uso Windows y necesito un lector de pantalla?</li><li>Entonces instalé NVDA.</li><li>☐ Encontré el grupo de discapacidad de mi país.</li><li>☐ Pregunté por equipos <strong>financiados</strong>.</li><li>☐ Aprendí mis derechos en el trabajo o en los estudios.</li></ul>
+<h2 id="palabras-dif-ciles">Palabras difíciles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un libro" width="48" height="48"></p>
+<ul><li><strong>Aislado:</strong> separado de otras personas.</li><li><strong>Línea de ayuda:</strong> un servicio al que puede llamar o escribir para hablar o recibir ayuda.</li><li><strong>Discapacidad importante:</strong> una discapacidad que afecta mucho a la vida.</li><li><strong>Organización Mundial de la Salud (OMS):</strong> un grupo mundial que trabaja en la salud.</li><li><strong>Producto de apoyo:</strong> una cosa que ayuda a una persona a hacer cosas de cada día.</li><li><strong>Prestaciones:</strong> dinero o ayuda del gobierno.</li><li><strong>Derechos:</strong> lo que la ley dice que le corresponde a usted.</li><li><strong>Lector de pantalla:</strong> un programa que lee en voz alta lo que hay en la pantalla.</li><li><strong>Accesibilidad:</strong> hacer que las cosas sean fáciles de usar para todos.</li><li><strong>Código abierto:</strong> su código está abierto para que cualquiera lo vea.</li><li><strong>Donación:</strong> dinero que usted da para ayudar.</li><li><strong>Vidente:</strong> que puede ver.</li><li><strong>Voluntario:</strong> una persona que elige ayudar a otras.</li><li><strong>Organización paraguas:</strong> un grupo formado por muchos otros grupos.</li><li><strong>Situación de discapacidad:</strong> ser reconocido como persona con discapacidad.</li><li><strong>Descuento:</strong> un precio más bajo.</li><li><strong>Acceso:</strong> poder entrar en un sitio o usar algo.</li><li><strong>Americans with Disabilities Act (ADA):</strong> una ley de EE. UU. sobre los derechos de las personas con discapacidad.</li><li><strong>Dominio:</strong> la parte final de la dirección de una página web.</li><li><strong>Trabajador social:</strong> una persona cuyo trabajo es ayudar a personas con problemas.</li><li><strong>Derivación:</strong> cuando alguien le envía a otro servicio.</li><li><strong>Aparato de comunicación:</strong> una máquina que le ayuda a hablar con otras personas.</li><li><strong>Ajustes razonables</strong> o <strong>adaptaciones:</strong> cambios que ayudan a una persona con discapacidad.</li><li><strong>Organización benéfica:</strong> un grupo que ayuda a las personas. No trabaja para ganar dinero.</li><li><strong>Financiado:</strong> pagado por otra persona u organización.</li><li><strong>Reciclaje de equipos:</strong> dar equipos usados a una persona nueva.</li><li><strong>Préstamo:</strong> un servicio que le presta cosas.</li><li><strong>Servicio legal:</strong> un lugar que da ayuda con la ley.</li><li><strong>Desigualdades en salud:</strong> diferencias injustas en la salud.</li><li><strong>Revisión:</strong> una visita para controlar su salud.</li><li><strong>Cita accesible:</strong> una visita de salud preparada según sus necesidades.</li><li><strong>Intérprete de lengua de signos:</strong> una persona que pasa lo que se habla a lengua de signos.</li><li>Y la lengua de signos a palabras habladas.</li><li><strong>Lectura fácil:</strong> escrito con palabras fáciles.</li></ul>
+<h2 id="enlaces">Enlaces</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordenador" width="48" height="48"></p>
+<ul><li>OMS, nota descriptiva sobre discapacidad: <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>OMS, nota descriptiva sobre tecnología de apoyo: <a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access (NVDA): <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Microsoft, guía completa de Narrador: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Soporte de Apple, VoiceOver: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google, TalkBack: <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME, Orca: <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes: <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI: <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>European Disability Forum (Foro Europeo de la Discapacidad): <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>Comisión Europea, Tarjeta Europea de Discapacidad: <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov, servicios para la discapacidad: <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov: <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope: <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK: <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<h2 id="de-d-nde-viene-esta-informaci-n">De dónde viene esta información</h2>
+<p>Esta guía en Lectura Fácil usa solo datos de la guía completa.</p>
+<p>Sigue las reglas de Lectura Fácil de <strong>Inclusion Europe</strong>.</p>
+<p>Sus reglas se llaman "Information for all" (Información para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional. Esta es una versión en Lectura Fácil de: Vivir con una discapacidad: cómo encontrar apoyo y tecnología de apoyo gratuita</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Living With a Disability: Finding Support and Free Assistive Technology English version: free-help/guides/easy-read-disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

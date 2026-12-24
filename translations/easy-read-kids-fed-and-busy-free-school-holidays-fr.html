@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Repas et activités gratuits pour les enfants pendant les vacances scolaires</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Repas et activités gratuits pour les enfants pendant les vacances scolaires">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Repas et activités gratuits pour les enfants pendant les vacances scolaires">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-kids-fed-and-busy-free-school-holidays.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-kids-fed-and-busy-free-school-holidays-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-kids-fed-and-busy-free-school-holidays.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-repas-et-activit-s-gratuits-pour-les-enfants-pendant-le">FALC : Repas et activités gratuits pour les enfants pendant les vacances scolaires</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="Un gyrophare d&#x27;urgence" width="48" height="48"></p>
+<p>Avez-vous du mal à nourrir vos enfants ?</p>
+<p>Ou vous sentez-vous <strong>débordé</strong> ?</p>
+<p>Demandez de l'aide tôt.</p>
+<p>Parlez à l'école, à un <strong>travailleur social</strong> ou à une <strong>ligne d'écoute</strong> gratuite.</p>
+<ul><li>Trouvez une ligne d'écoute : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<p>Les enfants peuvent aussi trouver leur propre ligne d'écoute gratuite.</p>
+<ul><li>Child Helpline International : <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Les vacances scolaires peuvent coûter cher aux familles.</p>
+<p>Elles peuvent être la période la plus chère de l'année.</p>
+<p>Il n'y a pas de repas à la cantine.</p>
+<p>Les enfants veulent des choses à faire.</p>
+<p>Ce guide parle de :</p>
+<ul><li><strong>programmes</strong> de repas gratuits</li><li>activités gratuites</li><li>idées simples qui ne coûtent rien</li></ul>
+<p>Les programmes sont différents dans chaque pays.</p>
+<p>Ils peuvent même être différents dans chaque ville.</p>
+<p>Vérifiez toujours ce qui existe près de chez vous.</p>
+<p>Demandez à votre <strong>mairie</strong> (council), à votre <strong>district scolaire</strong> ou aux services de votre ville.</p>
+<h2 id="1-programmes-de-repas-gratuits-pendant-les-vacances">1. Programmes de repas gratuits pendant les vacances</h2>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="Une assiette, une fourchette et un couteau" width="48" height="48"></p>
+<h3 id="angleterre-holiday-activities-and-food-programme-haf">Angleterre : Holiday Activities and Food programme (HAF)</h3>
+<ul><li>Le HAF propose des centres de loisirs gratuits avec un repas sain.</li><li>Le gouvernement le paie.</li><li>Les conseils locaux (councils) l'organisent.</li><li>Il existe seulement en Angleterre.</li><li>Les règles sur son financement sont publiées pour 2026 à 2027.</li><li>Et pour 2027 à 2028.</li><li>Il est surtout pour certains enfants d'âge scolaire.</li><li>Ces enfants reçoivent des <strong>repas scolaires gratuits</strong> à cause des <strong>prestations</strong> sociales de leur famille.</li><li>À partir de septembre 2026, plus de familles ont droit aux repas scolaires gratuits.</li><li>Mais le HAF reste pour les familles aux revenus plus bas.</li><li>Donc les enfants avec des repas scolaires gratuits ne peuvent pas tous avoir le HAF.</li><li>Les conseils locaux décident des détails.</li><li>Regardez le site de votre conseil local.</li><li>Page du gouvernement : <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>Trouvez votre conseil local : <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li></ul>
+<h3 id="tats-unis-repas-d-t-et-summer-ebt">États-Unis : repas d'été et Summer EBT</h3>
+<ul><li><strong>Summer Food Service Program</strong> (aussi appelé <strong>SUN Meals</strong>) :</li><li>Repas et goûters gratuits en été.</li><li>Pour les enfants de 18 ans et moins.</li><li>Les repas sont dans des écoles, des parcs et d'autres lieux du quartier.</li><li>C'est dans les zones <strong>éligibles</strong>.</li><li>Certaines zones <strong>rurales</strong> proposent des repas à emporter ou livrés à la maison.</li><li>La page donne un lien vers un <strong>outil pour trouver un lieu</strong>.</li><li><a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li><strong>Summer EBT</strong> (aussi appelé <strong>SUN Bucks</strong>) :</li><li>De l'argent pour acheter à manger en été.</li><li>120 $ pour chaque enfant d'âge scolaire éligible.</li><li>Tous les États ne participent pas.</li><li>Beaucoup d'enfants sont inscrits <strong>automatiquement</strong>.</li><li>C'est le cas si la famille reçoit SNAP, TANF ou des prestations semblables.</li><li>Les autres familles peuvent faire une demande à leur État.</li><li>Vérifiez votre État sur la page de l'USDA : <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>Vous pouvez aussi appeler ou envoyer un SMS au <strong>211</strong>.</li><li>Ou allez sur <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<h3 id="autres-pays">Autres pays</h3>
+<ul><li>Demandez s'il y a des repas ou des centres de loisirs pendant les vacances.</li><li>Demandez à l'école de votre enfant, à votre mairie ou aux services de votre ville.</li><li>Vos enfants peuvent-ils avoir des repas scolaires gratuits <strong>pendant l'année scolaire</strong> ?</li><li>Vérifiez-le.</li><li>Cela peut ouvrir la porte à de l'aide pendant les vacances.</li><li><strong>Angleterre :</strong> <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>L'Écosse, le pays de Galles et l'Irlande du Nord ont leur propre façon de faire la demande.</li><li>Les <strong>banques alimentaires</strong> et les <strong>épiceries solidaires</strong> peuvent aussi aider.</li><li>Lisez notre guide :</li><li>« Aller à une banque alimentaire ou une épicerie solidaire pour la première fois ».</li></ul>
+<h2 id="2-des-repas-pas-chers-et-nourrissants-la-maison">2. Des repas pas chers et nourrissants à la maison</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="Une calculatrice" width="48" height="48"></p>
+<ul><li>☐ Prévoyez des repas simples pour la semaine avant de faire les courses.</li><li>☐ Cuisinez de grandes quantités de sauce pour les pâtes, de soupe ou de chili.</li><li>Congelez-en une partie en <strong>portions</strong>.</li><li>☐ Gardez des en-cas faciles.</li><li>Par exemple : bananes, carottes, grains de maïs à pop-corn, flocons d'avoine.</li><li>☐ Laissez les enfants vous aider à cuisiner.</li><li>Cela les occupe.</li><li>Cela leur apprend des choses.</li><li>☐ Préparez un pique-nique pour les sorties.</li><li>Ainsi, vous n'avez pas besoin d'acheter à manger sur place.</li><li>☐ Demandez s'il existe des repas de midi pendant les vacances.</li><li>Demandez dans les églises, les mosquées et les temples.</li><li>Demandez dans les centres sociaux.</li></ul>
+<h2 id="3-activit-s-gratuites-dehors">3. Activités gratuites : dehors</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="Un lieu sur une carte" width="48" height="48"></p>
+<ul><li><strong>Bibliothèques.</strong></li><li>L'inscription est gratuite dans la plupart d'entre elles.</li><li>Beaucoup proposent des activités, du bricolage et des heures du conte pendant les vacances.</li><li>Au Royaume-Uni, beaucoup de bibliothèques proposent des défis lecture pour les enfants.</li><li>Par exemple : le Summer Reading Challenge.</li><li><a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li><strong>Parcs et aires de jeux.</strong></li><li>Ils sont gratuits.</li><li>Beaucoup ont des événements gratuits en été.</li><li><strong>Musées et galeries.</strong></li><li>Beaucoup de musées nationaux sont gratuits.</li><li>Cherchez les parcours pour les familles et les livrets d'activités.</li><li><strong>Balades dans la nature.</strong></li><li>Faites une « liste à trouver » avec des choses à chercher.</li><li>Par exemple : un oiseau, une feuille rouge, un escargot.</li><li>Ou un nuage en forme d'animal.</li><li><strong>Centres sociaux et maisons des jeunes.</strong></li><li>Demandez s'il y a du sport gratuit, des centres de loisirs et des groupes de jeunes.</li><li><strong>Événements locaux.</strong></li><li>Cherchez les journées de fête gratuites.</li><li>Regardez le site de votre conseil local.</li><li>Regardez les <strong>panneaux d'affichage</strong> du quartier.</li></ul>
+<p><strong>Liste de sécurité pour les sorties :</strong></p>
+<ul><li>☐ Choisissez ensemble un lieu de rendez-vous si quelqu'un se perd.</li><li>☐ Écrivez votre numéro de téléphone sur une carte.</li><li>Mettez-la dans la poche des plus jeunes enfants.</li><li>☐ Prenez ce qu'il faut pour la météo.</li><li>Par exemple : de l'eau, de la crème solaire ou des vêtements chauds.</li></ul>
+<h2 id="4-activit-s-gratuites-la-maison">4. Activités gratuites : à la maison</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="Une maison" width="48" height="48"></p>
+<p><strong>Idées qui ne coûtent rien :</strong></p>
+<ul><li>☐ Construisez une <strong>cabane</strong> avec des couvertures et des chaises.</li><li>☐ Organisez un spectacle de talents ou un quiz en famille.</li><li>☐ Fabriquez une sculpture avec des boîtes et des tubes de récupération.</li><li>☐ Faites pousser des graines dans un gobelet.</li><li>Utilisez des graines de fruits, des haricots ou des lentilles.</li><li>☐ Faites une « heure sans écran » chaque jour.</li><li>Utilisez des livres, du dessin ou des jeux de société.</li></ul>
+<p><strong>Apprendre gratuitement en ligne :</strong></p>
+<ul><li><strong>Scratch</strong></li><li>Les enfants peuvent créer leurs propres jeux et <strong>animations</strong>.</li><li>C'est gratuit.</li><li><a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li><strong>BBC Bitesize</strong></li><li>Jeux éducatifs et vidéos gratuits.</li><li>Pour les âges scolaires du Royaume-Uni.</li><li><a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li><strong>NASA Learning Resources</strong></li><li>Activités gratuites sur l'espace et les sciences.</li><li><a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li></ul>
+<p>Gardez un <strong>temps d'écran</strong> équilibré.</p>
+<p>Vérifiez que les applications et les sites conviennent à l'âge de votre enfant.</p>
+<h2 id="5-partagez-la-charge-avec-d-autres-parents">5. Partagez la charge avec d'autres parents</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="Deux amis" width="48" height="48"></p>
+<ul><li>☐ Gardez les enfants les uns des autres à tour de rôle pendant une matinée.</li><li>☐ Organisez une sortie en groupe dans un parc.</li><li>Partagez les en-cas.</li><li>☐ Échangez des jouets, des livres et des jeux.</li><li>Ainsi, vous n'avez pas besoin d'en acheter de nouveaux.</li><li>☐ Rejoignez un groupe de parents de votre quartier en ligne.</li><li>Vous pouvez y apprendre les événements gratuits.</li></ul>
+<h2 id="6-un-plan-simple-pour-une-semaine-de-vacances">6. Un plan simple pour une semaine de vacances</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="Un calendrier" width="48" height="48"></p>
+<ul><li><strong>Lundi :</strong></li><li>Matin : allez à la bibliothèque.</li><li>Après-midi : construisez une cabane à la maison.</li><li><strong>Mardi :</strong></li><li>Matin : centre de loisirs ou programme de repas gratuits.</li><li>Après-midi : pique-nique au parc.</li><li><strong>Mercredi :</strong></li><li>Matin : faites de la pâtisserie ensemble.</li><li>Après-midi : Scratch ou dessin.</li><li><strong>Jeudi :</strong></li><li>Matin : balade dans la nature avec une liste à trouver.</li><li>Après-midi : quiz en famille.</li><li><strong>Vendredi :</strong></li><li>Matin : musée gratuit.</li><li>Après-midi : film à la maison.</li></ul>
+<p>Changez le plan selon l'âge de vos enfants.</p>
+<p>Changez-le selon ce qui existe près de chez vous.</p>
+<h2 id="7-prenez-soin-de-vous-aussi">7. Prenez soin de vous aussi</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="Un cœur" width="48" height="48"></p>
+<p>Les vacances peuvent être <strong>stressantes</strong>.</p>
+<p>C'est encore plus vrai quand l'argent manque.</p>
+<p>Ce n'est pas grave si chaque jour n'est pas passionnant.</p>
+<p>Les enfants se souviennent souvent surtout des choses simples.</p>
+<p>Avez-vous du mal à nourrir vos enfants ?</p>
+<p>Ou vous sentez-vous débordé ?</p>
+<ul><li>Demandez de l'aide tôt.</li><li>Parlez à l'école, à un travailleur social ou à une ligne d'écoute gratuite.</li><li>Trouvez une ligne d'écoute : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Les enfants peuvent trouver leur propre ligne d'écoute gratuite.</li><li>Utilisez Child Helpline International : <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ J'ai vérifié les programmes de repas pendant les vacances.</li><li>Le HAF en Angleterre.</li><li>Les repas d'été et Summer EBT aux États-Unis.</li><li>☐ J'ai demandé à l'école et au conseil local ce qui existe près de chez moi.</li><li>☐ J'ai prévu des repas simples en grande quantité et des pique-niques.</li><li>☐ Je suis allé à la bibliothèque et dans des musées gratuits.</li><li>☐ J'ai fait un plan de la semaine avec des activités gratuites.</li><li>☐ J'ai partagé la garde des enfants avec d'autres parents.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Débordé :</strong> sentir que c'est trop.</li><li><strong>Travailleur social :</strong> une personne dont le métier est d'aider les gens qui ont des problèmes.</li><li><strong>Ligne d'écoute :</strong> un service que vous pouvez contacter pour parler ou avoir de l'aide.</li><li><strong>Programme :</strong> un plan qui donne de l'aide.</li><li><strong>Mairie</strong> ou <strong>conseil local (council) :</strong> votre administration locale.</li><li><strong>District scolaire :</strong> le groupe local qui gère les écoles d'une zone.</li><li><strong>Repas scolaires gratuits :</strong> des repas à l'école que votre enfant reçoit sans payer.</li><li><strong>Prestations :</strong> de l'argent ou de l'aide du gouvernement.</li><li><strong>Éligible :</strong> qui a le droit de l'avoir.</li><li><strong>Outil pour trouver un lieu :</strong> un outil qui aide à trouver un endroit.</li><li><strong>Rural :</strong> à la campagne.</li><li><strong>Automatiquement :</strong> sans que vous fassiez quoi que ce soit.</li><li><strong>Année scolaire :</strong> les semaines où l'école est ouverte.</li><li><strong>Banque alimentaire</strong> ou <strong>épicerie solidaire :</strong> un lieu qui donne de la nourriture.</li><li><strong>Portion :</strong> la quantité de nourriture pour 1 personne ou 1 repas.</li><li><strong>Panneau d'affichage :</strong> un panneau où les gens mettent des nouvelles.</li><li><strong>Cabane :</strong> une petite cachette pour jouer.</li><li><strong>Animation :</strong> des images qui bougent.</li><li><strong>Temps d'écran :</strong> le temps passé sur un téléphone, une tablette, un ordinateur ou la télé.</li><li><strong>Stressant :</strong> qui vous rend inquiet et sous pression.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>GOV.UK, Holiday activities and food programme (Angleterre) : <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme</a></li><li>GOV.UK, règles du HAF 2026 à 2027 (qui peut l'avoir) : <a href="https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/holiday-activities-and-food-programme/holiday-activities-and-food-programme-2026-to-2027</a></li><li>GOV.UK, trouver votre conseil local : <a href="https://www.gov.uk/find-local-council" rel="noopener noreferrer">https://www.gov.uk/find-local-council</a></li><li>GOV.UK, demander des repas scolaires gratuits (Angleterre) : <a href="https://www.gov.uk/apply-free-school-meals" rel="noopener noreferrer">https://www.gov.uk/apply-free-school-meals</a></li><li>USDA, Summer Food Service Program (États-Unis) : <a href="https://www.fna.usda.gov/sfsp" rel="noopener noreferrer">https://www.fna.usda.gov/sfsp</a></li><li>USDA, Summer EBT (États-Unis) : <a href="https://www.fna.usda.gov/sebt" rel="noopener noreferrer">https://www.fna.usda.gov/sebt</a></li><li>211 (United Way, États-Unis) : <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Summer Reading Challenge (Royaume-Uni, The Reading Agency) : <a href="https://summerreadingchallenge.org.uk/" rel="noopener noreferrer">https://summerreadingchallenge.org.uk/</a></li><li>Scratch : <a href="https://scratch.mit.edu/" rel="noopener noreferrer">https://scratch.mit.edu/</a></li><li>BBC Bitesize : <a href="https://www.bbc.co.uk/bitesize" rel="noopener noreferrer">https://www.bbc.co.uk/bitesize</a></li><li>NASA Learning Resources : <a href="https://www.nasa.gov/learning-resources/" rel="noopener noreferrer">https://www.nasa.gov/learning-resources/</a></li><li>Find A Helpline : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Child Helpline International : <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Nourrir et occuper les enfants gratuitement pendant les vacances scolaires</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Keeping Kids Fed and Busy for Free in the School Holidays English version: free-help/guides/easy-read-kids-fed-and-busy-free-school-holidays.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-kids-fed-and-busy-free-school-holidays.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

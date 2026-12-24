@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Payer moins cher votre téléphone et internet</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Payer moins cher votre téléphone et internet">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Payer moins cher votre téléphone et internet">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cut-phone-and-internet-costs.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-id.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cut-phone-and-internet-costs-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cut-phone-and-internet-costs.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="falc-payer-moins-cher-votre-t-l-phone-et-internet">FALC : Payer moins cher votre téléphone et internet</h1>
+<p><strong>Remarque :</strong> les services des États-Unis, du Royaume-Uni, du Canada, de l'Australie et d'autres pays dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="Un panneau d&#x27;information" width="48" height="48"></p>
+<p>Vous avez besoin d'un téléphone et d'internet.</p>
+<p>Vous en avez besoin pour chercher du travail.</p>
+<p>Vous en avez besoin pour vos <strong>prestations</strong>.</p>
+<p>Vous en avez besoin pour garder le contact.</p>
+<p>Mais beaucoup de personnes paient plus que nécessaire.</p>
+<p>Ce guide montre des moyens simples de payer moins.</p>
+<p>Ils marchent dans tous les pays.</p>
+<p>Il y a aussi de l'aide pour certains pays.</p>
+<h2 id="tape-1-regardez-ce-que-vous-payez-maintenant">Étape 1 : Regardez ce que vous payez maintenant</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="Un document papier" width="48" height="48"></p>
+<p>Cela prend environ 15 minutes.</p>
+<p>Trouvez votre dernière facture.</p>
+<p>Ou connectez-vous à votre compte.</p>
+<p>Notez :</p>
+<ul><li>☐ Ce que vous payez chaque mois pour votre téléphone.</li><li>☐ Ce que vous payez chaque mois pour internet à la maison.</li><li>☐ Quand votre <strong>contrat</strong> se termine.</li><li>☐ Combien de <strong>données</strong> vous utilisez vraiment chaque mois.</li><li>Regardez les paramètres de votre téléphone.</li><li>Cherchez « Utilisation des données » ou « Données mobiles ».</li><li>☐ Les frais en plus.</li><li>Par exemple : <strong>options</strong>, assurance, offres de <strong>streaming</strong>.</li><li>Ou <strong>numéros surtaxés</strong> et <strong>itinérance</strong> (roaming).</li></ul>
+<p>Beaucoup de personnes paient pour beaucoup plus de données qu'elles n'en utilisent.</p>
+<h2 id="tape-2-supprimez-les-options-dont-vous-n-avez-pas-besoin">Étape 2 : Supprimez les options dont vous n'avez pas besoin</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="Un panneau stop" width="48" height="48"></p>
+<p>Cherchez ces options :</p>
+<ul><li>Une assurance téléphone que vous n'utilisez jamais.</li><li>Des offres de streaming ou de musique ajoutées à votre facture.</li><li>Une <strong>messagerie vocale</strong> payante, des sonneries d'attente ou des services « à valeur ajoutée ».</li><li>Des paiements pour un téléphone que vous avez déjà fini de payer.</li><li>Votre facture a-t-elle baissé quand le téléphone a été payé ?</li><li>Vérifiez-le.</li></ul>
+<p>Appelez votre <strong>opérateur</strong> pour les supprimer.</p>
+<p>Ou utilisez votre compte en ligne.</p>
+<h2 id="tape-3-passez-un-forfait-moins-cher">Étape 3 : Passez à un forfait moins cher</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="De l&#x27;argent" width="48" height="48"></p>
+<p><strong>Pour les téléphones portables :</strong></p>
+<ul><li><strong>Forfaits SIM seule</strong></li><li>Ils sont en général beaucoup moins chers que les forfaits avec un nouveau téléphone.</li><li>Gardez le téléphone que vous avez maintenant.</li><li><strong>Prépayé</strong> (aussi appelé <strong>carte de recharge</strong>)</li><li>Il vous permet de contrôler ce que vous dépensez.</li><li>Il n'y a pas de contrat.</li><li>Il n'y a pas de factures surprises.</li><li><strong>Petits opérateurs</strong></li><li>On les appelle souvent <strong>MVNO</strong>.</li><li>Ils utilisent les grands réseaux.</li><li>Mais ils peuvent coûter moins cher.</li><li>Comparez-en quelques-uns.</li><li><strong>Achetez seulement les données que vous utilisez.</strong></li><li>Vous utilisez 3 Go par mois ?</li><li>Alors ne payez pas pour 50 Go.</li></ul>
+<p><strong>Pour internet à la maison :</strong></p>
+<ul><li>Demandez si une vitesse plus lente et moins chère suffit.</li><li>Une utilisation simple d'internet n'a pas besoin du forfait le plus rapide.</li><li>Cela comprend les e-mails et les appels vidéo.</li><li>Vous utilisez internet seulement sur votre téléphone ?</li><li>Alors un forfait de données mobiles peut remplacer internet à la maison.</li><li>Ou le <strong>partage de connexion</strong> de votre téléphone peut le remplacer.</li></ul>
+<p><strong>Avant de changer :</strong></p>
+<ul><li>Vérifiez la date de fin de votre contrat.</li><li>Partir plus tôt peut coûter de l'argent.</li></ul>
+<h2 id="tape-4-appelez-votre-op-rateur-et-demandez">Étape 4 : Appelez votre opérateur et demandez</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="Un téléphone" width="48" height="48"></p>
+<p>Les opérateurs ont souvent des forfaits moins chers dont ils ne font pas la publicité.</p>
+<p>Essayez de dire ceci :</p>
+<blockquote><p>« J'ai du mal à payer ma facture.</p>
+<p>J'ai besoin d'un forfait moins cher.</p>
+<p>Quelles options avez-vous ?</p>
+<p>Avez-vous un <strong>tarif social</strong> ou un <strong>programme d'aide pour les difficultés</strong> ? »</p></blockquote>
+<p>Ils disent non ?</p>
+<p>Alors essayez ceci :</p>
+<blockquote><p>« Je regarde d'autres opérateurs.</p>
+<p>Que pouvez-vous me proposer pour que je reste ? »</p></blockquote>
+<p>Notez :</p>
+<ul><li>la date</li><li>le nom de la personne</li><li>l'offre</li></ul>
+<p>Demandez l'offre par écrit.</p>
+<p><strong>Avez-vous du retard dans vos paiements ?</strong></p>
+<ul><li>Dites-le tôt.</li><li>Demandez un <strong>plan de paiement</strong> ou parlez à l'<strong>équipe d'aide pour les difficultés</strong>.</li><li>Lisez notre guide pour parler à vos <strong>créanciers</strong>.</li></ul>
+<h2 id="tape-5-v-rifiez-l-aide-du-gouvernement-ou-pour-les-petits-re">Étape 5 : Vérifiez l'aide du gouvernement ou pour les petits revenus</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="Un globe terrestre" width="48" height="48"></p>
+<p>Beaucoup de pays ont des forfaits moins chers pour les personnes avec de <strong>petits revenus</strong>.</p>
+<p>Voici quelques exemples.</p>
+<h3 id="tats-unis-lifeline">États-Unis : Lifeline</h3>
+<ul><li>Un programme <strong>fédéral</strong>.</li><li>Une réduction sur votre facture de téléphone ou d'internet chaque mois.</li><li>Jusqu'à 9,25 $ de réduction.</li><li>Jusqu'à 34,25 $ de réduction sur les <strong>terres tribales</strong>.</li><li>Vous pouvez peut-être l'avoir si 1 de ces choses est vraie :</li><li>Votre revenu est de 135 % ou moins des <strong>seuils fédéraux de pauvreté</strong>.</li><li>Ou vous participez à des programmes comme SNAP ou Medicaid.</li><li>Demande : <a href="https://www.lifelinesupport.org/" rel="noopener noreferrer">https://www.lifelinesupport.org/</a></li><li>Plus d'informations : <a href="https://www.usac.org/lifeline/" rel="noopener noreferrer">https://www.usac.org/lifeline/</a></li></ul>
+<h3 id="royaume-uni-tarifs-sociaux">Royaume-Uni : tarifs sociaux</h3>
+<ul><li>Des offres d'<strong>internet haut débit</strong> et de téléphone moins chères.</li><li>Pour les personnes qui reçoivent certaines prestations.</li><li>Par exemple : <strong>Universal Credit</strong>.</li><li>La plupart des grands opérateurs acceptent aussi d'autres prestations.</li><li>Ce sont Pension Credit, ESA, JSA et Income Support.</li><li>Les prix sont d'environ 10 £ à 24 £ par mois.</li><li>Cela vient d'informations de conseils locaux.</li><li>Vérifiez les offres actuelles.</li><li>Qui reçoit la prestation ?</li><li>Cette personne doit être la personne principale sur le contrat.</li><li>Demandez d'abord à votre opérateur.</li><li>Il n'en propose pas ?</li><li>Alors vous pouvez changer d'opérateur.</li><li>Cherchez « Ofcom social tariffs » pour avoir la liste officielle.</li></ul>
+<h3 id="canada-familles-branch-es-connecting-families">Canada : Familles branchées (Connecting Families)</h3>
+<ul><li>Internet à la maison à petit prix.</li><li>10 $ ou 20 $ par mois.</li><li>Pour les familles et les personnes âgées <strong>éligibles</strong> avec de petits revenus.</li><li>Vous <strong>devez recevoir une lettre</strong> du gouvernement du Canada.</li><li>La lettre contient un <strong>code d'accès</strong>.</li><li>Vous ne pouvez pas faire de demande sans ce code.</li><li>Détails : <a href="https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/connecting-families-initiative" rel="noopener noreferrer">https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/connecting-families-initiative</a></li></ul>
+<h3 id="union-europ-enne-itin-rance">Union européenne : itinérance</h3>
+<ul><li>Vous voyagez dans un autre pays de l'UE ?</li><li>Alors en général, vous ne payez <strong>pas de frais d'itinérance en plus</strong>.</li><li>Cela s'appelle « roaming comme à la maison ».</li><li>C'est aussi valable pour l'Islande, le Liechtenstein et la Norvège.</li><li>Et pour certains autres pays.</li><li>Des <strong>limites d'utilisation raisonnable</strong> s'appliquent.</li><li>Détails : <a href="https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm</a></li></ul>
+<h3 id="autres-pays">Autres pays</h3>
+<ul><li>Cherchez : « réduction internet petits revenus [votre pays] ».</li><li>Ou cherchez : « tarif social téléphone [votre pays] ».</li><li>Regardez le site du <strong>régulateur des télécoms</strong> de votre pays.</li><li>Cherchez les programmes officiels.</li></ul>
+<h2 id="tape-6-utilisez-le-wi-fi-gratuit-et-les-appels-gratuits">Étape 6 : Utilisez le Wi-Fi gratuit et les appels gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>Les <strong>bibliothèques publiques</strong> ont souvent du <strong>Wi-Fi</strong> et des ordinateurs gratuits.</li><li>Les <strong>appels Wi-Fi</strong> vous permettent d'appeler avec le Wi-Fi.</li><li>Ainsi, vous n'utilisez pas vos minutes.</li><li>Regardez les paramètres de votre téléphone et demandez à votre opérateur.</li><li>Les <strong>applications d'appel gratuites</strong> ne coûtent rien avec le Wi-Fi.</li><li>Par exemple : WhatsApp, Signal, Google Meet ou FaceTime.</li><li><strong>Téléchargez les cartes, la musique et les vidéos avec le Wi-Fi.</strong></li><li>Faites-le avant de sortir.</li><li>Ainsi, vous utilisez moins de données mobiles.</li><li><strong>Coupez les données en arrière-plan</strong> pour les applications dont vous n'avez pas besoin.</li><li><strong>Coupez la lecture automatique des vidéos.</strong></li></ul>
+<p><strong>Conseil de sécurité :</strong></p>
+<p>Ne vous connectez pas à votre banque sur un <strong>Wi-Fi public</strong>.</p>
+<p>N'écrivez pas de mots de passe sur un Wi-Fi public.</p>
+<p>Il y a 1 exception.</p>
+<p>Ces 2 choses doivent être vraies :</p>
+<ol><li>Le site utilise « https ».</li><li>Vous avez confiance dans le réseau.</li></ol>
+<h2 id="tape-7-vitez-les-factures-choc">Étape 7 : Évitez les factures choc</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="Un panneau d&#x27;avertissement" width="48" height="48"></p>
+<ul><li>Coupez l'<strong>itinérance des données mobiles</strong> en dehors des zones d'itinérance gratuite.</li><li>C'est quand vous êtes à l'étranger.</li><li>Bloquez les <strong>numéros surtaxés</strong> et les <strong>achats intégrés</strong>.</li><li>Demandez à votre opérateur.</li><li>Sur les téléphones, utilisez les paramètres.</li><li>Mettez un <strong>plafond de dépenses</strong>.</li><li>Seulement si votre opérateur en propose un.</li><li>Faites attention aux numéros qui commencent par des codes spéciaux.</li><li>Ils peuvent coûter cher par minute.</li></ul>
+<h2 id="besoin-d-un-t-l-phone">Besoin d'un téléphone ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="Un téléphone portable" width="48" height="48"></p>
+<ul><li>Les téléphones anciens ou <strong>reconditionnés</strong> sont moins chers.</li><li>Ils marchent bien pour les appels, les messages et les applications pour chercher du travail.</li><li>Certaines associations et certains services pour l'emploi aident les demandeurs d'emploi.</li><li>Ils les aident à avoir un téléphone simple ou une carte SIM.</li><li>Demandez à votre service pour l'emploi ou à un service de conseil près de chez vous.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="Une liste à cocher" width="48" height="48"></p>
+<ul><li>☐ J'ai vérifié combien de données j'utilise vraiment.</li><li>☐ J'ai supprimé les options et les frais en plus.</li><li>☐ J'ai comparé les forfaits SIM seule et prépayés.</li><li>☐ J'ai appelé mon opérateur.</li><li>J'ai demandé un forfait moins cher ou un tarif social.</li><li>☐ J'ai vérifié le programme de mon pays pour les petits revenus.</li><li>☐ J'ai activé les appels Wi-Fi et des applications d'appel gratuites.</li><li>☐ J'ai coupé l'itinérance.</li><li>☐ J'ai bloqué les numéros surtaxés.</li><li>☐ J'ai noté la date de fin de mon contrat.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="Un livre" width="48" height="48"></p>
+<ul><li><strong>Prestations :</strong> de l'argent ou de l'aide du gouvernement.</li><li><strong>Contrat :</strong> un accord écrit.</li><li><strong>Données :</strong> ce que votre téléphone utilise pour aller sur internet.</li><li><strong>Option :</strong> quelque chose en plus ajouté à votre forfait.</li><li><strong>Streaming :</strong> regarder des vidéos ou écouter de la musique en ligne.</li><li><strong>Numéros surtaxés :</strong> des numéros qui coûtent plus cher à appeler.</li><li><strong>Itinérance (roaming) :</strong> utiliser votre téléphone dans un autre pays.</li><li><strong>Messagerie vocale :</strong> un service qui enregistre des messages téléphoniques pour vous.</li><li><strong>Opérateur :</strong> l'entreprise de téléphone ou d'internet.</li><li><strong>Forfait SIM seule :</strong> un forfait avec seulement une carte SIM, sans téléphone.</li><li><strong>Prépayé</strong> ou <strong>carte de recharge :</strong> vous payez avant d'utiliser votre téléphone.</li><li><strong>MVNO :</strong> une petite entreprise de téléphone qui utilise un grand réseau.</li><li><strong>Partage de connexion :</strong> partager l'internet de votre téléphone avec d'autres appareils.</li><li><strong>Tarif social :</strong> un prix plus bas pour les personnes qui reçoivent certaines prestations.</li><li><strong>Programme d'aide</strong> ou <strong>équipe d'aide pour les difficultés :</strong> de l'aide pour les personnes qui ont du mal à payer.</li><li><strong>Plan de paiement :</strong> payer ce que vous devez en petites sommes, petit à petit.</li><li><strong>Créancier :</strong> une personne ou une entreprise à qui vous devez de l'argent.</li><li><strong>Petits revenus :</strong> avoir peu d'argent qui rentre.</li><li><strong>Fédéral :</strong> du gouvernement national aux États-Unis.</li><li><strong>Terres tribales :</strong> les territoires des nations tribales aux États-Unis.</li><li><strong>Seuils fédéraux de pauvreté :</strong> une limite de revenus bas fixée par le gouvernement des États-Unis.</li><li><strong>Internet haut débit :</strong> une connexion internet à la maison.</li><li><strong>Universal Credit :</strong> une prestation au Royaume-Uni.</li><li><strong>Éligible :</strong> qui a le droit de l'avoir.</li><li><strong>Code d'accès :</strong> un code dont vous avez besoin pour faire la demande.</li><li><strong>Limites d'utilisation raisonnable :</strong> des limites sur ce que vous pouvez utiliser.</li><li><strong>Régulateur des télécoms :</strong> le groupe officiel qui contrôle les entreprises de téléphone et d'internet.</li><li><strong>Wi-Fi :</strong> internet sans câble.</li><li><strong>Wi-Fi public :</strong> du Wi-Fi que beaucoup de personnes partagent dans les lieux publics.</li><li><strong>Itinérance des données mobiles :</strong> utiliser les données mobiles dans un autre pays.</li><li><strong>Achat intégré :</strong> payer quelque chose à l'intérieur d'une application.</li><li><strong>Plafond de dépenses :</strong> une limite sur ce que vous pouvez dépenser.</li><li><strong>Reconditionné :</strong> déjà utilisé, puis remis en état.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="Un ordinateur" width="48" height="48"></p>
+<ul><li>USAC, programme Lifeline : <a href="https://www.usac.org/lifeline/" rel="noopener noreferrer">https://www.usac.org/lifeline/</a></li><li>Lifeline National Verifier / demande : <a href="https://www.lifelinesupport.org/" rel="noopener noreferrer">https://www.lifelinesupport.org/</a></li><li>Nottinghamshire County Council (Royaume-Uni), tarifs sociaux : <a href="https://www.nottinghamshire.gov.uk/business-community/digital-connectivity/social-tariffs-cheaper-broadband-and-phone-packages" rel="noopener noreferrer">https://www.nottinghamshire.gov.uk/business-community/digital-connectivity/social-tariffs-cheaper-broadband-and-phone-packages</a></li><li>Renfrewshire Council (Royaume-Uni), aide pour les factures d'internet et de téléphone : <a href="https://www.renfrewshire.gov.uk/benefits-and-money/help-broadband-and-phone-bills-social-tariff" rel="noopener noreferrer">https://www.renfrewshire.gov.uk/benefits-and-money/help-broadband-and-phone-bills-social-tariff</a></li><li>Gouvernement du Canada (ISDE), initiative Familles branchées : <a href="https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/connecting-families-initiative" rel="noopener noreferrer">https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/connecting-families-initiative</a></li><li>L'Europe est à vous (Union européenne), coûts de l'itinérance mobile : <a href="https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/index_en.htm</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Comment réduire vos frais de téléphone et d'internet</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: How to Cut Your Phone and Internet Costs English version: free-help/guides/easy-read-cut-phone-and-internet-costs.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-cut-phone-and-internet-costs.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
