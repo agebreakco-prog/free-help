@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Humidité, moisissure et réparations dans un logement loué</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Humidité, moisissure et réparations dans un logement loué">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Humidité, moisissure et réparations dans un logement loué">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-damp-mould-and-repairs-in-a-rented-home.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-damp-mould-and-repairs-in-a-rented-home-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-damp-mould-and-repairs-in-a-rented-home.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-humidit-moisissure-et-r-parations-dans-un-logement-lou">FALC : Humidité, moisissure et réparations dans un logement loué</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>États-Unis :</strong> 911</li></ul>
+<p><strong>Vous sentez une odeur de gaz au Royaume-Uni ?</strong></p>
+<p><strong>Ou vous pensez qu'il y a du monoxyde de carbone ?</strong></p>
+<ul><li>Appelez le National Gas Emergency Service (la ligne d'urgence gaz) au <strong>0800 111 999</strong>.</li><li>C'est gratuit.</li><li>C'est ouvert 24 heures sur 24.</li><li>Ouvrez les fenêtres et les portes.</li><li>Coupez le gaz au compteur si vous le pouvez.</li><li>Ne fumez pas et n'utilisez pas de flamme.</li><li>Ne touchez pas aux interrupteurs électriques.</li><li>En Irlande du Nord, le numéro peut être différent.</li><li>Vérifiez sur le site de votre fournisseur de gaz.</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est gratuit et confidentiel.</li><li>C'est ouvert 24 h/24 et 7 j/7.</li></ul>
+<p><strong>On vous demande de quitter votre logement ?</strong></p>
+<ul><li>Lisez notre guide « Vous avez reçu une lettre d'expulsion ou un « avis de départ » ? Que faire maintenant ».</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>L'humidité et la moisissure peuvent vous rendre malade.</p>
+<p>Si vous êtes locataire, régler la cause est généralement le travail de votre <strong>propriétaire</strong>.</p>
+<p>Ce guide explique :</p>
+<ul><li>comment prévenir votre propriétaire</li><li>ce que votre propriétaire doit faire</li><li>où trouver de l'aide gratuite</li><li>que faire si rien ne se passe</li></ul>
+<p>Il parle de la situation :</p>
+<ul><li>au Royaume-Uni</li><li>aux États-Unis</li><li>ailleurs</li></ul>
+<p><strong>L'étape la plus importante est la même partout :</strong></p>
+<ul><li>Prévenez votre propriétaire <strong>par écrit</strong>.</li><li>Gardez une copie.</li><li>Gardez des preuves, comme des photos.</li></ul>
+<p>Les règles changent.</p>
+<p><strong>Vérifiez toujours la page officielle ou demandez à un conseiller gratuit.</strong></p>
+<p>Faites-le avant de décider quoi que ce soit.</p>
+<h2 id="est-ce-ma-faute">Est-ce ma faute ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p><strong>En général, non.</strong></p>
+<p>Les recommandations du gouvernement britannique disent ceci :</p>
+<p>Attribuer l'humidité et la moisissure à la façon de vivre des locataires est « totalement déraisonnable ».</p>
+<p>Elles disent que les causes principales sont généralement :</p>
+<ul><li>des problèmes liés au bâtiment</li><li>une mauvaise ventilation</li><li>un chauffage insuffisant</li><li>un logement qui perd facilement sa chaleur</li></ul>
+<p>Citizens Advice dit que votre propriétaire ne devrait pas vous le reprocher.</p>
+<p>C'est au propriétaire de trouver la cause.</p>
+<p><strong>Vous pouvez quand même aider en attendant les réparations.</strong></p>
+<p>Shelter dit que vous pouvez :</p>
+<ul><li>ouvrir les fenêtres quand vous le pouvez</li><li>couvrir les casseroles quand vous cuisinez</li><li>faire sécher le linge dehors ou dans un sèche-linge si vous le pouvez</li><li>utiliser des ventilateurs dans la cuisine et la salle de bain</li><li>fermer les portes intérieures quand vous cuisinez ou prenez une douche</li><li>laisser un espace entre les meubles et les murs extérieurs</li><li>essuyer l'eau sur les rebords de fenêtre chaque matin</li></ul>
+<p>Ces gestes ne remplacent pas les réparations.</p>
+<p>L'humidité ou la moisissure revient ?</p>
+<ul><li>Prévenez à nouveau votre propriétaire.</li></ul>
+<h2 id="l-humidit-la-moisissure-et-votre-sant">L'humidité, la moisissure et votre santé</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>Les recommandations du gouvernement britannique disent que l'humidité et la moisissure touchent surtout votre <strong>respiration</strong>.</p>
+<p>Elles peuvent causer :</p>
+<ul><li>de la toux</li><li>une respiration sifflante</li><li>un essoufflement</li><li>un asthme plus grave</li><li>des infections pulmonaires</li></ul>
+<p>Elles peuvent aussi nuire à :</p>
+<ul><li>vos yeux</li><li>votre peau</li><li>votre santé mentale</li></ul>
+<p><strong>Tout le monde peut être touché.</strong></p>
+<p>Ces personnes sont plus à risque :</p>
+<ul><li>les personnes qui ont de l'asthme ou d'autres problèmes aux poumons ou au cœur</li><li>les personnes qui ont un système immunitaire faible</li><li>les personnes qui ont un trouble de santé mentale</li><li>les femmes enceintes et les personnes qui viennent d'avoir un bébé</li><li>les enfants et les jeunes</li><li>les personnes âgées</li><li>les personnes qui ne peuvent pas facilement quitter leur lit ou leur logement</li></ul>
+<p><strong>L'humidité ou la moisissure rend quelqu'un malade ?</strong></p>
+<ul><li>Parlez-en à votre médecin.</li><li>Demandez une lettre.</li><li>Une lettre de votre médecin peut aider.</li></ul>
+<h3 id="nettoyer-de-petites-taches-en-toute-s-curit">Nettoyer de petites taches en toute sécurité</h3>
+<p>Le CDC est une agence de santé des États-Unis.</p>
+<p>Elle dit :</p>
+<ul><li>Portez des gants, des lunettes de protection et des bottes en caoutchouc.</li><li>Ouvrez les fenêtres.</li><li><strong>Ne mélangez jamais l'eau de Javel avec de l'ammoniaque ou d'autres produits ménagers.</strong></li><li>Cela produit un gaz toxique.</li></ul>
+<p>Le nettoyage ne règle pas la cause.</p>
+<p>Le problème d'humidité doit toujours être réglé.</p>
+<h2 id="avant-de-contacter-votre-propri-taire-6-choses-qui-aident">Avant de contacter votre propriétaire : 6 choses qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Prenez des photos et des vidéos.</strong></li><li>De l'humidité, de la moisissure et de tous les dégâts.</li><li>Avec les dates.</li><li>☐ <strong>Notez :</strong></li><li>quand cela a commencé</li><li>où c'est</li><li>ce que vous avez essayé</li><li>☐ <strong>Prévenez votre propriétaire par écrit.</strong></li><li>Un e-mail convient.</li><li>Gardez une copie de tout.</li><li>☐ <strong>Dites si une personne du foyer est plus à risque.</strong></li><li>Par exemple, un bébé, une personne âgée ou une personne qui a de l'asthme.</li><li>☐ <strong>Gardez les reçus</strong> des choses qui ont été abîmées.</li><li>Par exemple, des vêtements, de la literie ou des meubles.</li><li>☐ <strong>Laissez entrer votre propriétaire</strong> pour vérifier et réparer.</li><li>Convenez d'un horaire par écrit.</li></ul>
+<p><strong>Obtenez des conseils avant de faire ces choses :</strong></p>
+<ul><li>arrêter de payer le loyer</li><li>faire des réparations vous-même</li></ul>
+<p>Shelter dit qu'on peut quand même vous expulser si vous ne payez pas le loyer.</p>
+<p>C'est vrai même si les réparations ne sont pas faites.</p>
+<p>Shelter met aussi en garde au sujet du paiement des réparations.</p>
+<p>Vous pourriez ne pas récupérer cet argent.</p>
+<h2 id="angleterre">Angleterre</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="locataires-de-la-mairie-council-ou-d-une-association-de-loge">Locataires de la mairie (council) ou d'une association de logement (housing association) : Awaab's Law</h3>
+<p>L'Awaab's Law (loi d'Awaab) est une loi en Angleterre.</p>
+<p>Elle concerne les mairies et les associations de logement.</p>
+<p>Elle fixe des <strong>délais</strong> pour régler les problèmes dangereux.</p>
+<ul><li>La <strong>Phase 1</strong> a commencé le <strong>27 octobre 2025</strong>.</li><li>Elle couvre les dangers urgents.</li><li>Elle couvre l'humidité et la moisissure graves.</li><li>La <strong>Phase 2</strong> a commencé le <strong>30 novembre 2026</strong>.</li><li>Elle ajoute d'autres problèmes.</li><li>Par exemple, le froid, la chaleur, les chutes, l'incendie et les problèmes électriques.</li><li>La <strong>Phase 3</strong> est prévue.</li><li>Il n'y a pas encore de date.</li><li>C'est la situation au 25 décembre 2026.</li></ul>
+<p><strong>Les délais</strong></p>
+<p>Ces délais viennent de GOV.UK, situation au 25 décembre 2026.</p>
+<p><strong>Dangers urgents :</strong></p>
+<ul><li>Le propriétaire doit vérifier et rendre le logement sûr <strong>dans les 24 heures</strong>.</li></ul>
+<p><strong>Dangers importants :</strong></p>
+<ul><li>Le propriétaire doit vérifier <strong>dans les 10 jours ouvrés</strong>.</li><li>Ensuite, vous devez recevoir un <strong>résumé écrit dans les 3 jours ouvrés</strong>.</li><li>Il doit rendre le logement sûr <strong>dans les 5 jours ouvrés</strong> après la vérification.</li></ul>
+<p><strong>Le logement ne peut pas être rendu sûr à temps ?</strong></p>
+<ul><li>Le propriétaire doit vous trouver un autre endroit adapté où loger.</li><li>Le propriétaire le paie.</li><li>Cela dure jusqu'à la fin des travaux.</li></ul>
+<p>L'Awaab's Law fait partie de votre contrat de location.</p>
+<p>Vous pouvez donc engager une action en justice si votre propriétaire ne la respecte pas.</p>
+<p>GOV.UK dit qu'elle concerne seulement le logement social.</p>
+<p>Elle ne concerne pas les locataires du privé.</p>
+<p>C'est la situation au 25 décembre 2026.</p>
+<p><strong>Votre mairie ou votre association de logement ne règle pas le problème ?</strong></p>
+<ol><li>Utilisez la <strong>procédure de réclamation</strong> de votre propriétaire.</li><li>Ensuite, contactez le <strong>Housing Ombudsman</strong> (médiateur du logement).</li></ol>
+<ul><li>Vous pouvez le faire quand la procédure de réclamation est terminée.</li><li>Et que le problème n'est pas réglé.</li><li>Ou quand votre propriétaire ne répond pas à votre réclamation.</li><li>C'est gratuit.</li><li>Appelez le <strong>0300 111 3000</strong>.</li><li>Lundi, mardi, mercredi et vendredi : de 9am à 5pm.</li><li>Jeudi : de 9am à 3:30pm.</li><li>Ou utilisez le chat en direct sur son site.</li><li>Il n'accepte pas les nouveaux dossiers par e-mail.</li></ul>
+<h3 id="locataires-du-priv">Locataires du privé</h3>
+<ol><li><strong>Prévenez votre propriétaire ou l'agence de location par écrit.</strong></li></ol>
+<ul><li>Shelter propose des modèles de lettre gratuits.</li></ul>
+<ol><li><strong>Ils vous ignorent ?</strong></li></ol>
+<ul><li>Contactez votre <strong>mairie</strong>.</li><li>Demandez par écrit une <strong>inspection du logement</strong>.</li></ul>
+<ol><li><strong>La mairie peut agir.</strong></li></ol>
+<ul><li>Elle peut envoyer à votre propriétaire un <strong>avis d'amélioration</strong>.</li><li>Cet avis dit ce qu'il faut réparer et dans quel délai.</li><li>Quelqu'un court un risque très grave ?</li><li>Alors elle peut prendre des mesures d'urgence.</li></ul>
+<ol><li><strong>La mairie ne vous aide pas ?</strong></li></ol>
+<ul><li>Utilisez la procédure de réclamation de la mairie.</li><li>Ensuite, portez plainte auprès du <strong>Local Government and Social Care Ombudsman</strong>.</li><li>Vous pouvez aussi contacter votre conseiller municipal (councillor) ou votre député (MP).</li></ul>
+<p><strong>Mon propriétaire peut-il m'expulser parce que je demande des réparations ?</strong></p>
+<p>Shelter dit :</p>
+<ul><li>Depuis le <strong>1er mai 2026</strong>, les propriétaires privés <strong>ne peuvent pas</strong> donner d'avis <strong>section 21</strong>.</li><li>Un propriétaire peut toujours utiliser un avis <strong>section 8</strong>.</li><li>Il lui faut un autre motif légal.</li></ul>
+<p>Un avis section 21 a été donné avant le 1er mai 2026 ?</p>
+<ul><li>GOV.UK dit ceci.</li><li>L'action en justice devait commencer au plus tard le <strong>31 juillet 2026</strong>.</li><li>Cette date est passée.</li><li>Une procédure judiciaire commencée au plus tard à cette date peut continuer.</li></ul>
+<p><strong>Vous avez reçu un avis d'expulsion, quel qu'il soit ?</strong></p>
+<ul><li>Obtenez tout de suite des conseils gratuits.</li></ul>
+<p><strong>Indemnisation pour un préjudice ou des dégâts</strong></p>
+<ul><li>Shelter dit que vous avez généralement au moins 3 ans.</li><li>C'est le délai pour engager une demande.</li><li>Obtenez d'abord des conseils.</li></ul>
+<h2 id="cosse">Écosse</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Le Scottish Government (gouvernement écossais) dit ceci.</p>
+<p>À partir du <strong>6 octobre 2026</strong>, les propriétaires doivent :</p>
+<ul><li>vérifier les signalements d'humidité ou de moisissure</li><li>commencer les réparations dans des délais fixés</li></ul>
+<p>Cela concerne les locataires :</p>
+<ul><li>des mairies</li><li>des associations de logement</li><li>des propriétaires privés</li></ul>
+<p>Votre logement doit être maintenu « en grande partie exempt d'humidité et de moisissure ».</p>
+<p><strong>Les délais</strong></p>
+<p>Ces délais viennent de Citizens Advice Scotland et de Shelter Scotland.</p>
+<p>C'est la situation au 25 décembre 2026.</p>
+<ul><li>Le propriétaire doit faire <strong>examiner le problème dans les 10 jours ouvrés</strong>.</li><li>Vous devriez recevoir un <strong>résumé écrit dans les 3 jours ouvrés</strong>.</li><li>Les réparations devraient <strong>commencer dans les 5 jours ouvrés</strong>.</li><li>Le propriétaire ne peut pas respecter un délai ?</li><li>Shelter Scotland dit qu'il doit vous écrire.</li><li>Il doit donner la raison et une nouvelle date.</li><li>Il doit vous aider en attendant.</li><li>Par exemple, vous donner un appareil qui sèche l'air.</li></ul>
+<p><strong>Terminer la réparation :</strong></p>
+<ul><li>Les mairies et les associations de logement doivent terminer dans les <strong>20 jours ouvrés</strong>.</li><li>Les propriétaires privés doivent terminer dès que possible.</li></ul>
+<p>Shelter Scotland dit ceci sur les délais.</p>
+<p>Ils concernent les signalements faits le 6 octobre 2026 ou après.</p>
+<p><strong>Votre mairie ou votre association de logement n'agit pas ?</strong></p>
+<ul><li>Vous pourrez peut-être récupérer de l'argent grâce au dispositif <strong>Right to Repair</strong> (droit à la réparation).</li><li>Jusqu'à <strong>£100</strong> pour chaque type de manquement.</li><li>C'est la situation au 25 décembre 2026.</li><li>Vous pouvez porter plainte auprès du <strong>Scottish Public Services Ombudsman (SPSO)</strong>.</li><li>Appelez le <strong>0800 377 7330</strong>.</li><li>spso.org.uk</li></ul>
+<p><strong>Votre propriétaire privé n'agit pas ?</strong></p>
+<ul><li>Vous pouvez saisir le <strong>tribunal du logement</strong>.</li><li>Son nom complet est long.</li><li>First-tier Tribunal for Scotland (Housing and Property Chamber).</li><li>La demande est gratuite.</li><li>Vous n'avez pas besoin d'avocat (solicitor).</li><li>Il vous faut une preuve que vous avez prévenu votre propriétaire <strong>par écrit</strong>.</li><li>Le tribunal peut ordonner à votre propriétaire de faire les réparations.</li><li>Shelter Scotland dit ceci.</li><li>Votre propriétaire ne peut pas vous expulser parce que vous demandez des réparations.</li></ul>
+<h2 id="pays-de-galles">Pays de Galles</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Le Welsh Government (gouvernement gallois) dit ceci.</p>
+<p>Depuis le <strong>1er décembre 2022</strong>, les logements doivent être <strong>propres à l'habitation</strong>.</p>
+<ul><li>C'est le cas dès votre entrée dans le logement.</li><li>Et pendant toute votre location.</li></ul>
+<p>Il y a 29 éléments qui décident si un logement est propre à l'habitation.</p>
+<p>L'humidité et la moisissure en font partie.</p>
+<ul><li><strong>Prévenez votre propriétaire par écrit.</strong></li><li>Gardez des traces.</li><li>Les réparations doivent être faites dans un délai raisonnable.</li><li><strong>Aide gratuite :</strong></li><li>Citizens Advice, Shelter Cymru ou votre mairie peuvent aider.</li><li>Ils peuvent contacter votre propriétaire pour vous.</li><li><strong>Tribunal :</strong></li><li>Vous pouvez demander à un tribunal de décider.</li><li>Il décide si votre logement est propre à l'habitation.</li><li>Il peut ordonner à votre propriétaire de régler le problème.</li><li><strong>Loyer :</strong></li><li>Beaucoup de contrats disent ceci.</li><li>Le loyer n'est pas dû quand le logement n'est pas propre à l'habitation.</li><li>Mais que se passe-t-il si votre propriétaire ou un tribunal n'est pas d'accord ?</li><li>Alors vous pourriez devoir ce loyer.</li><li>Il peut être plus sûr de mettre l'argent du loyer de côté.</li><li>Gardez-le jusqu'à ce que le problème soit réglé.</li><li>Vous touchez le Housing Benefit ou l'Universal Credit pour le logement ?</li><li>Obtenez d'abord des conseils.</li></ul>
+<h2 id="irlande-du-nord">Irlande du Nord</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Housing Rights dit :</p>
+<ul><li>Votre propriétaire est responsable :</li><li>de la structure et de l'extérieur du logement</li><li>de l'humidité causée par des problèmes du bâtiment</li><li><strong>Prenez des photos et gardez des traces.</strong></li><li><strong>Demandez les réparations par écrit.</strong></li><li>Même si vous avez déjà demandé par téléphone ou en personne.</li><li>Pas de réponse ?</li><li>Écrivez de nouveau et donnez une date raisonnable pour les travaux.</li><li><strong>Votre propriétaire ne fait toujours rien ?</strong></li><li>Le service d'<strong>hygiène et de santé environnementale</strong> (environmental health) de votre mairie peut inspecter votre logement.</li><li>Ce service peut obliger votre propriétaire à faire les réparations.</li><li><strong>Parlez à un conseiller avant de contacter la mairie.</strong></li><li>Parfois, cela pourrait mettre votre logement en danger.</li><li>Housing Rights a un <strong>service de médiation gratuit</strong>.</li><li>Il aide les locataires et les propriétaires à se mettre d'accord sur les réparations.</li><li><strong>Ligne d'aide de Housing Rights : 028 9024 5640.</strong></li><li>Du lundi au vendredi, de 9:30am à 4:30pm.</li><li>C'est la situation au 25 décembre 2026.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Les règles sont différentes dans chaque État et chaque ville.</p>
+<p>Ces étapes aident presque partout :</p>
+<ul><li><strong>Prévenez votre propriétaire par écrit.</strong></li><li>Gardez une copie.</li><li>Gardez les photos, les SMS, les e-mails et les lettres.</li><li><strong>Contactez l'inspecteur local du logement.</strong></li><li>Ce service s'appelle souvent <strong>code enforcement</strong> (contrôle des normes).</li><li>Cherchez le nom de votre ville ou de votre comté avec « code enforcement ».</li><li>Un inspecteur peut vérifier si votre logement enfreint les règles locales du logement.</li><li>Gardez des copies de ce que vous envoyez.</li><li><strong>Ne faites pas de réparations vous-même</strong> sauf si votre propriétaire est d'accord par écrit.</li><li><strong>Parlez à un avocat avant de retenir le loyer.</strong></li><li>Oregon Law Help dit que c'est risqué.</li><li><strong>Votre propriétaire vous punit parce que vous avez demandé des réparations ?</strong></li><li>Dans certains États, c'est contraire à la loi.</li><li>Demandez à un bureau d'aide juridique ce qui s'applique dans votre État.</li><li>Gardez des traces écrites.</li><li><strong>Trouvez les informations sur les droits des locataires de votre État.</strong></li><li>USA.gov et HUD ont des liens vers chaque État.</li><li><strong>HUD assure ou gère votre immeuble ?</strong></li><li>Vous pouvez signaler votre propriétaire à la ligne de réclamation de HUD.</li><li><strong>Aide juridique gratuite :</strong></li><li>La Legal Services Corporation (LSC) peut aider.</li><li>Elle peut trouver un bureau d'aide juridique près de chez vous.</li><li>LawHelp.org propose des informations juridiques et de l'aide gratuites.</li><li>Lisez notre guide « Comment trouver une aide juridique gratuite ».</li><li><strong>Syndicats de locataires :</strong></li><li>Un syndicat de locataires est un groupe de locataires qui agissent ensemble.</li><li>Il peut être dans un seul immeuble ou dans toute une ville.</li><li>Tenants Together dit que 3 ou 4 locataires peuvent en créer un.</li><li>Demandez à vos voisins s'il existe déjà un groupe.</li></ul>
+<h2 id="partout-ailleurs">Partout ailleurs</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Prévenez votre propriétaire par écrit.</strong></li><li>Gardez des copies, des photos, les dates et les reçus.</li><li><strong>Renseignez-vous sur qui contrôle les logements là où vous vivez.</strong></li><li>C'est souvent votre ville ou votre mairie.</li><li>Ou un inspecteur du logement ou un service de santé.</li><li><strong>Cherchez un conseiller gratuit pour locataires.</strong> Par exemple :</li><li>un syndicat de locataires</li><li>un bureau d'aide juridique</li><li>une clinique juridique d'une faculté de droit</li><li>une association caritative pour le logement</li><li><strong>Demandez conseil avant d'arrêter de payer le loyer ou de faire des réparations vous-même.</strong></li><li>Dans beaucoup d'endroits, cela peut vous faire perdre votre logement.</li><li><strong>Protégez votre santé.</strong></li><li>Parlez à votre médecin si quelqu'un est malade.</li><li>Éloignez les personnes les plus à risque des pièces moisies.</li><li><strong>Ne mélangez jamais l'eau de Javel avec de l'ammoniaque ou d'autres produits ménagers.</strong></li></ul>
+<h2 id="ce-qu-il-faut-viter">Ce qu'il faut éviter</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Ne gardez pas le silence.</strong></li><li>Votre propriétaire n'est peut-être tenu d'agir qu'une fois qu'il est au courant.</li><li><strong>N'utilisez pas seulement des appels téléphoniques.</strong></li><li>Mettez-le par écrit.</li><li><strong>N'arrêtez pas de payer le loyer</strong> sans avoir d'abord obtenu des conseils gratuits.</li><li><strong>Ne vous contentez pas de nettoyer ou de repeindre par-dessus la moisissure.</strong></li><li>Le CDC dit que l'humidité doit aussi être réglée.</li><li><strong>On vous dit de partir ?</strong></li><li>Obtenez des conseils avant de quitter votre logement.</li><li>Shelter Scotland dit de garder votre location pour l'instant.</li><li>Attendez que la mairie décide si vous êtes sans abri.</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai pris des photos et des vidéos avec les dates.</li><li>☐ J'ai prévenu mon propriétaire par écrit.</li><li>J'ai gardé une copie.</li><li>☐ J'ai dit à mon propriétaire qui, chez moi, est plus à risque.</li><li>☐ J'ai prévenu mon médecin si quelqu'un est malade.</li><li>☐ J'ai utilisé la procédure de réclamation de mon propriétaire.</li><li>Logement social.</li><li>☐ Rien ne s'est passé ?</li><li>J'ai contacté la mairie, le service d'hygiène et de santé environnementale ou le service de contrôle des normes (code enforcement).</li><li>☐ Toujours pas réglé ?</li><li>J'ai contacté l'Ombudsman, le tribunal ou une aide juridique gratuite.</li><li>☐ J'ai d'abord obtenu des conseils gratuits.</li><li>Avant de retenir le loyer ou de faire moi-même des réparations.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Propriétaire :</strong> la personne ou l'entreprise qui vous loue votre logement.</li><li><strong>Locataire :</strong> une personne qui loue un logement.</li><li><strong>Humidité :</strong> quand les murs, les sols ou les plafonds sont mouillés.</li><li><strong>Moisissure :</strong> des taches noires, vertes ou blanches qui poussent sur les endroits humides.</li><li><strong>Condensation :</strong> des gouttes d'eau qui se forment sur les fenêtres et les murs froids.</li><li><strong>Logement social :</strong> des logements loués par une mairie ou une association de logement.</li><li><strong>Association de logement :</strong> un organisme qui loue des logements à des prix plus bas.</li><li><strong>Jours ouvrés :</strong> du lundi au vendredi, sans compter les jours fériés.</li><li><strong>Ombudsman (médiateur) :</strong> un service gratuit qui examine les réclamations.</li><li><strong>Tribunal :</strong> un type de juridiction qui tranche certains problèmes de logement.</li><li><strong>Avis d'amélioration :</strong> une lettre de la mairie. Elle dit à un propriétaire ce qu'il faut réparer et dans quel délai.</li><li><strong>Section 21 et section 8 :</strong> des types d'avis d'expulsion en Angleterre.</li><li><strong>Expulser :</strong> vous obliger à quitter votre logement.</li><li><strong>Code enforcement :</strong> un service local aux États-Unis qui vérifie que les logements sont sûrs.</li><li><strong>Aide juridique :</strong> une aide juridique gratuite pour les personnes qui ont de faibles revenus.</li><li><strong>Médiation :</strong> quand quelqu'un aide deux parties à se mettre d'accord.</li><li><strong>Syndicat de locataires :</strong> un groupe de locataires qui agissent ensemble.</li><li><strong>Système immunitaire :</strong> la partie de votre corps qui combat les maladies.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Awaab's Law Phase 2 : recommandations pour les bailleurs sociaux : <a href="https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords" rel="noopener noreferrer">https://www.gov.uk/government/publications/awaabs-law-phase-2-guidance-for-social-housing-landlords/awaabs-law-phase-2-guidance-for-social-landlords</a></li><li>GOV.UK, Awaab's Law : recommandations pour les bailleurs sociaux : <a href="https://www.gov.uk/government/publications/awaabs-law-guidance-for-social-landlords" rel="noopener noreferrer">https://www.gov.uk/government/publications/awaabs-law-guidance-for-social-landlords</a></li><li>GOV.UK, Comprendre et traiter les risques pour la santé liés à l'humidité et à la moisissure dans le logement : <a href="https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2" rel="noopener noreferrer">https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2</a></li><li>Citizens Advice, Si vous avez de l'humidité ou de la moisissure dans votre logement loué (Angleterre) : <a href="https://www.citizensadvice.org.uk/housing/repairs-and-housing/repairs-and-housing-conditions/whos-responsible-for-repairs/repairs-damp/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/housing/repairs-and-housing/repairs-and-housing-conditions/whos-responsible-for-repairs/repairs-damp/</a></li><li>Shelter England, Humidité et moisissure dans les logements loués : <a href="https://england.shelter.org.uk/housing_advice/repairs/damp_and_mould_in_rented_homes" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/repairs/damp_and_mould_in_rented_homes</a></li><li>Shelter England, Porter plainte auprès du service d'hygiène et de santé environnementale au sujet d'un logement locatif privé : <a href="https://england.shelter.org.uk/housing_advice/repairs/complain_to_environmental_health_about_private_rented_housing" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/repairs/complain_to_environmental_health_about_private_rented_housing</a></li><li>Shelter England, Expulsion par représailles si vous demandez des réparations : <a href="https://england.shelter.org.uk/housing_advice/repairs/revenge_eviction_if_you_ask_for_repairs" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/repairs/revenge_eviction_if_you_ask_for_repairs</a></li><li>GOV.UK, Délivrer un avis de reprise du logement aux locataires avant le 1er mai 2026 : <a href="https://www.gov.uk/guidance/giving-notice-of-possession-to-tenants-before-1-may-2026" rel="noopener noreferrer">https://www.gov.uk/guidance/giving-notice-of-possession-to-tenants-before-1-may-2026</a></li><li>Shelter England, Faire les réparations si votre propriétaire ne les fait pas : <a href="https://england.shelter.org.uk/housing_advice/repairs/doing_the_repairs_if_your_landlord_wont" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/repairs/doing_the_repairs_if_your_landlord_wont</a></li><li>Housing Ombudsman Service, Résidents : <a href="https://www.housing-ombudsman.org.uk/residents/" rel="noopener noreferrer">https://www.housing-ombudsman.org.uk/residents/</a></li><li>Housing Ombudsman Service, Nous contacter : <a href="https://www.housing-ombudsman.org.uk/contact-us/" rel="noopener noreferrer">https://www.housing-ombudsman.org.uk/contact-us/</a></li><li>Scottish Government, Awaab's Law : recommandations pour les locataires en Écosse : <a href="https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/4/" rel="noopener noreferrer">https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/4/</a></li><li>Citizens Advice Scotland, Si vous avez de l'humidité ou de la moisissure dans votre logement loué : <a href="https://www.citizensadvice.org.uk/scotland/housing/problems-during-a-tenancy-s/if-you-have-damp-or-mould-in-your-rented-home/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/housing/problems-during-a-tenancy-s/if-you-have-damp-or-mould-in-your-rented-home/</a></li><li>Shelter Scotland, Humidité et moisissure (location privée) : <a href="https://scotland.shelter.org.uk/housing_advice/repairs/damp_mould_private" rel="noopener noreferrer">https://scotland.shelter.org.uk/housing_advice/repairs/damp_mould_private</a></li><li>Welsh Government, Logement propre à l'habitation : recommandations pour les locataires (titulaires de contrat) : <a href="https://www.gov.wales/fitness-human-habitation-guidance-tenants-contract-holders-html" rel="noopener noreferrer">https://www.gov.wales/fitness-human-habitation-guidance-tenants-contract-holders-html</a></li><li>Housing Rights (Irlande du Nord), Réparations pour les locataires du privé : <a href="https://www.housingrights.org.uk/housing-advice/repairs-and-bad-housing/repairs-private-tenants" rel="noopener noreferrer">https://www.housingrights.org.uk/housing-advice/repairs-and-bad-housing/repairs-private-tenants</a></li><li>SGN, Que faire si vous sentez une odeur de gaz : <a href="https://sgn.co.uk/smellgas" rel="noopener noreferrer">https://sgn.co.uk/smellgas</a></li><li>CDC, À propos de la moisissure et de la santé : <a href="https://www.cdc.gov/mold-health/about/index.html" rel="noopener noreferrer">https://www.cdc.gov/mold-health/about/index.html</a></li><li>Oregon Law Help, Que faire si votre propriétaire ne fait pas les réparations : <a href="https://oregonlawhelp.org/topics/housing/rental-housing/repairs-and-safety/what-do-if-your-landlord-wont-make-repairs" rel="noopener noreferrer">https://oregonlawhelp.org/topics/housing/rental-housing/repairs-and-safety/what-do-if-your-landlord-wont-make-repairs</a></li><li>USA.gov, Droits des locataires (y compris la HUD Multifamily Housing Complaint Line) : <a href="https://www.usa.gov/tenant-rights" rel="noopener noreferrer">https://www.usa.gov/tenant-rights</a></li><li>HUD, Droits des locataires (informations par État) : <a href="https://www.hud.gov/topics/rental_assistance/tenantrights" rel="noopener noreferrer">https://www.hud.gov/topics/rental_assistance/tenantrights</a></li><li>Legal Services Corporation, Obtenir de l'aide juridique : <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>LawHelp.org : <a href="https://www.lawhelp.org/" rel="noopener noreferrer">https://www.lawhelp.org/</a></li><li>Tenants Together, Comment créer un syndicat de locataires : <a href="https://tenantstogether.org/?p=590" rel="noopener noreferrer">https://tenantstogether.org/?p=590</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Humidité, moisissure et réparations dans un logement loué : comment obtenir que votre propriétaire règle le problème</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Damp, Mould and Repairs in a Rented Home: How to Get Your Landlord to Fix It English version: free-help/guides/easy-read-damp-mould-and-repairs-in-a-rented-home.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-damp-mould-and-repairs-in-a-rented-home.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

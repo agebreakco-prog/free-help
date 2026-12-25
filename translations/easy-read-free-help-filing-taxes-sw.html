@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toleo Rahisi Kusoma: Msaada wa Bure wa Kuwasilisha Kodi</title>
+<meta name="description" content="Tafuta huduma rasmi katika nchi yako.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Toleo Rahisi Kusoma: Msaada wa Bure wa Kuwasilisha Kodi">
+<meta property="og:description" content="Tafuta huduma rasmi katika nchi yako.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Toleo Rahisi Kusoma: Msaada wa Bure wa Kuwasilisha Kodi">
+<meta name="twitter:description" content="Tafuta huduma rasmi katika nchi yako.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/sw/index.html">Kurasa zote za Kiswahili</a></p>
+<h1 id="toleo-rahisi-kusoma-msaada-wa-bure-wa-kuwasilisha-kodi">Toleo Rahisi Kusoma: Msaada wa Bure wa Kuwasilisha Kodi</h1>
+<p><strong>Kumbuka:</strong> huduma katika mwongozo huu ni mifano kutoka Uingereza, Ayalandi, Marekani, Kanada na Australia.</p>
+<p>Tafuta huduma rasmi katika nchi yako.</p>
+<h2 id="je-unahitaji-msaada-sasa-hivi">Je, unahitaji msaada sasa hivi?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Je, ujumbe mfupi au barua pepe inasema unadai marejesho ya kodi?</strong></p>
+<ul><li><strong>Usibofye kiungo.</strong></li><li>HMRC inasema kamwe haikujulishi kuhusu marejesho ya kodi kwa ujumbe mfupi.</li><li>IRS inasema inatuma ujumbe mfupi au barua pepe tu ikiwa ulikubali.</li><li>Angalia "Utapeli wa kodi" hapa chini.</li></ul>
+<p><strong>Je, una wasiwasi kuhusu deni la kodi, bili au barua?</strong></p>
+<ul><li>Kuna msaada wa bure.</li><li>Angalia sehemu za Marekani na Uingereza hapa chini.</li></ul>
+<p><strong>Je, unajisikia huna matumaini?</strong></p>
+<p><strong>Je, una mawazo ya kujiua?</strong></p>
+<p>Unaweza kuzungumza na mtu bure:</p>
+<ul><li><strong>Uingereza na Ayalandi:</strong> Samaritans. Piga simu <strong>116 123</strong>.</li><li>Ni bure.</li><li>Unaweza kupiga simu mchana au usiku.</li><li><strong>Marekani:</strong> piga simu au tuma ujumbe mfupi kwa <strong>988</strong>.</li><li>Ni bure na ni siri.</li><li>Iko wazi 24/7.</li></ul>
+<p><strong>Je, wasiwasi wa pesa unaongezeka?</strong></p>
+<ul><li>Angalia mwongozo wetu "Ruzuku za Pesa za Haraka na Malipo ya Hali ya Shida".</li><li>Na angalia mwongozo wetu "Jinsi ya Kuzungumza na Wadai na Kupanga Mpango wa Malipo".</li></ul>
+<h2 id="mwongozo-huu-ni-wa-nini">Mwongozo huu ni wa nini</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Huhitaji kulipa ili kuwasilisha ritani rahisi ya kodi.</p>
+<p>Huhitaji kulipa ili kudai marejesho ya kodi.</p>
+<p>Serikali na mashirika ya hisani yana:</p>
+<ul><li>zana za bure za kujaza kodi zako</li><li>msaada wa bure kutoka kwa watu wa kujitolea</li><li>msaada wa kudai pesa unazodai</li></ul>
+<p>Mwongozo huu unahusu:</p>
+<ul><li>Marekani</li><li>Uingereza</li><li>mahali pengine</li></ul>
+<p>Pia unaeleza jinsi ya kutambua utapeli wa kodi.</p>
+<p><strong>Hatua muhimu zaidi ni ile ile kila mahali:</strong></p>
+<ul><li>Anza kwenye <strong>tovuti yenyewe</strong> ya mamlaka yako ya kodi.</li><li>Nchini Marekani hii ni IRS.gov.</li><li>Nchini Uingereza hii ni GOV.UK.</li><li>Andika anwani wewe mwenyewe.</li><li>Usibofye kiungo kilicho kwenye ujumbe mfupi au barua pepe.</li></ul>
+<p>Sheria, mipaka na tarehe za mwisho hubadilika kila mwaka.</p>
+<p><strong>Daima kagua ukurasa rasmi.</strong></p>
+<p>Fanya hivi kabla ya kuamua jambo lolote.</p>
+<h2 id="kabla-ya-kuanza-mambo-5-yanayosaidia">Kabla ya kuanza: mambo 5 yanayosaidia</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Kusanya karatasi zako.</strong></li><li>Karatasi zinazoonyesha ulichopata kutoka kila kazi.</li><li>Nchini Marekani: fomu W-2 na 1099.</li><li>Nchini Uingereza: P60 yako au barua ya P800.</li><li>Karatasi kuhusu mafao unayopata.</li><li>Ritani ya kodi ya mwaka jana ikiwa unayo.</li><li>☐ <strong>Weka namba yako tayari.</strong></li><li>Marekani: Social Security number yako.</li><li>Uingereza: National Insurance number yako.</li><li>Uingereza: Unique Taxpayer Reference yako, ikiwa unayo.</li><li>☐ <strong>Weka taarifa za benki yako tayari.</strong></li><li>Ili marejesho yaingie kwenye akaunti ya benki <strong>yako mwenyewe</strong>.</li><li>☐ <strong>Kagua tarehe ya mwisho</strong> kwenye tovuti rasmi.</li><li>☐ <strong>Uliza kuhusu punguzo la kodi (tax credits).</strong></li><li>Huenda unadai pesa hata kama unapata kipato kidogo sana.</li></ul>
+<h2 id="marekani">Marekani</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-irs-free-file">1. IRS Free File</h3>
+<p>Hii ni programu ya bure ya kujaza kodi zako.</p>
+<ul><li><strong>Programu inayokuongoza:</strong></li><li>Ni bure ikiwa mapato yako ni <strong>$95,000 au chini ya hapo</strong>.</li><li>Mapato haya yanaitwa "adjusted gross income" (mapato ghafi yaliyorekebishwa) au AGI.</li><li>Hii inatoka IRS.gov, kulingana na taarifa za 25 Desemba 2026.</li><li>Kwa ritani za kodi za 2025, kikomo kilikuwa <strong>$89,000</strong>.</li><li>Kagua kikomo cha mwaka wako wa kodi kabla ya kuanza.</li><li><strong>Free File Fillable Forms:</strong></li><li>Fomu za bure unazojaza mtandaoni.</li><li>Kwa <strong>mapato ya kiwango chochote</strong>.</li><li>Zinafaa ikiwa uko tayari kujaza kodi zako mwenyewe.</li><li><strong>Lini:</strong></li><li>IRS.gov inasema Free File imefungwa kwa sasa.</li><li>Inasema urudi kuangalia mwezi <strong>Januari 2027</strong>.</li><li>Hii ni kulingana na taarifa za 25 Desemba 2026.</li><li>Anza kwenye ukurasa wa IRS Free File kwenye <strong>IRS.gov</strong>.</li><li>Si kutoka kwenye tangazo au matokeo ya utafutaji.</li></ul>
+<h3 id="2-vita-na-tce">2. VITA na TCE</h3>
+<p>Huu ni msaada wa bure kutoka kwa watu wa kujitolea waliofunzwa na IRS.</p>
+<p><strong>VITA</strong> ni kwa:</p>
+<ul><li>watu wanaopata <strong>takriban $70,244 au chini ya hapo</strong></li><li>Hii ni kulingana na taarifa za 25 Desemba 2026.</li><li>Hakuna kikomo kimoja kwa kila mtu.</li><li>Uliza kituo cha eneo lako.</li><li>watu wenye ulemavu</li><li>watu wasiozungumza Kiingereza kingi</li></ul>
+<p><strong>TCE</strong> ni kwa:</p>
+<ul><li>watu wenye umri wa <strong>miaka 60 na zaidi</strong></li><li>Inasaidia hasa kuhusu pensheni na kustaafu.</li><li>Vituo vingi vya TCE vinaendeshwa na <strong>AARP Tax-Aide</strong>.</li></ul>
+<p><strong>Tafuta kituo:</strong></p>
+<ul><li>Tumia zana ya kutafuta vituo vya VITA/TCE kwenye IRS.gov.</li><li>Au piga simu <strong>800-906-9887</strong>.</li><li>Kwa AARP Tax-Aide, piga simu <strong>888-227-7669</strong>.</li><li>Januari hadi Aprili.</li></ul>
+<p>Baadhi ya vituo vina <strong>"Self-Prep"</strong>.</p>
+<ul><li>Unajaza kodi zako mwenyewe.</li><li>Mtu wa kujitolea yupo kukusaidia.</li></ul>
+<h3 id="vitu-vya-kuleta-vita-au-tce">Vitu vya kuleta VITA au TCE</h3>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li>kitambulisho chenye picha chako</li><li>na cha mume au mke wako, ikiwa mnawasilisha pamoja</li><li>kadi za Social Security za kila mtu aliye kwenye ritani</li><li>tarehe za kuzaliwa za kila mtu aliye kwenye ritani</li><li>karatasi kutoka kazi zako zote (W-2, W-2G, 1099-R, 1099-MISC)</li><li>taarifa yako ya Social Security (SSA-1099), ikiwa unayo</li><li>karatasi za benki kuhusu riba (1099)</li><li>ritani za kodi za mwaka jana, ikiwa unazo</li><li>taarifa za benki yako kwa ajili ya marejesho</li><li>kwa mfano, hundi tupu</li><li>ulicholipa kwa malezi ya watoto</li><li>na namba ya kodi ya mtoa huduma ya malezi ya watoto</li><li>Form 1095-A, ikiwa unayo</li></ul>
+<p>Je, umeoa au umeolewa na mnawasilisha pamoja?</p>
+<ul><li><strong>Nyote wawili lazima muwepo</strong> ili kusaini.</li></ul>
+<h3 id="3-miltax">3. MilTax</h3>
+<p>Hii ni bure kwa jamii ya wanajeshi.</p>
+<ul><li>Programu ya bure ya kodi.</li><li>Msaada wa bure kutoka kwa wataalamu wa kodi.</li><li>Inatoka Military OneSource.</li></ul>
+<p><strong>Nani anaweza kuitumia:</strong></p>
+<ul><li>watu wanaohudumu jeshini sasa</li><li>familia zao, ikiwa wanastahili</li><li>wafiwa (survivors)</li><li>maveterani, hadi siku 365 baada ya kuondoka jeshini</li></ul>
+<p><strong>Inahusu nini:</strong></p>
+<ul><li>ritani yako ya kodi ya serikali kuu (federal)</li><li>hadi <strong>ritani 5 za majimbo</strong></li></ul>
+<p><strong>Lini:</strong></p>
+<ul><li>Programu itakuwa tayari mwezi <strong>Januari 2027</strong>.</li><li>Hii ni kulingana na taarifa za 25 Desemba 2026.</li></ul>
+<p><strong>Simu:</strong> <strong>800-342-9647</strong>.</p>
+<h3 id="4-punguzo-la-kodi-ambalo-huenda-unakosa">4. Punguzo la kodi ambalo huenda unakosa</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Earned Income Tax Credit (EITC)</strong> inasaidia wafanyakazi na familia.</p>
+<p>Ni kwa watu wenye kipato cha chini au cha kati.</p>
+<ul><li>Inaweza kupunguza kodi unayodaiwa.</li><li>Huenda ikaongeza marejesho yako.</li><li>Kiasi unachopata kinategemea mambo kama:</li><li>kipato chako</li><li>watoto wako</li><li>Kagua kiasi cha sasa kwenye IRS.gov.</li></ul>
+<p>Je, uliikosa hapo awali?</p>
+<ul><li>IRS.gov inaeleza jinsi ya kuidai <strong>kwa miaka iliyopita</strong>.</li><li>Muulize mtu wa kujitolea wa VITA.</li></ul>
+<h3 id="5-matatizo-na-irs">5. Matatizo na IRS</h3>
+<p><strong>Low Income Taxpayer Clinics (LITCs)</strong> zinaweza kusaidia kuhusu:</p>
+<ul><li>IRS kukagua kodi zako (audits)</li><li>deni la kodi</li><li>barua za IRS</li></ul>
+<p>Ni <strong>bure au kwa ada ndogo</strong>.</p>
+<ul><li>Kila kliniki huamua kama kipato chako ni cha chini vya kutosha.</li><li>Pesa mnazobishania kwa kawaida ni chini ya $50,000.</li></ul>
+<p><strong>Taxpayer Advocate Service</strong> ni sehemu ya IRS.</p>
+<ul><li>Lakini inafanya kazi kwa kujitegemea.</li><li>Inasaidia watu kutatua matatizo na IRS.</li><li>Tumia zana yake ya mtandaoni kuona kama inaweza kukusaidia.</li></ul>
+<h2 id="uingereza">Uingereza</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-dai-marejesho-ya-kodi-wewe-mwenyewe-bure">1. Dai marejesho ya kodi wewe mwenyewe, bure</h3>
+<p>Je, ulilipa kodi nyingi mno?</p>
+<p>Huenda ukarudishiwa pesa.</p>
+<p>Kwa mfano, kwenye:</p>
+<ul><li>mshahara kutoka kazini</li><li>gharama za kazi yako</li><li>kama kufanya kazi ukiwa nyumbani, mafuta ya gari, nguo za kazi au vifaa</li><li>pesa ulizopata ulipopoteza kazi yako (redundancy)</li><li>riba ya akiba</li><li>ritani ya kodi ya Self Assessment</li></ul>
+<p>GOV.UK ina zana ya bure ya kukagua mtandaoni:</p>
+<ul><li><strong>gov.uk/claim-tax-refund</strong></li></ul>
+<h3 id="barua-za-p800">Barua za P800</h3>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>Huenda HMRC ikakutumia barua ya <strong>P800</strong>.</p>
+<ul><li>Inasema kama ulilipa kodi nyingi mno au kidogo mno.</li><li>Mwaka wa kodi unaisha tarehe <strong>5 Aprili</strong>.</li><li>Barua hutumwa kati ya <strong>Juni na Novemba</strong>.</li><li>Unapata barua hii tu ikiwa unafanya kazi au unapata pensheni.</li></ul>
+<p><strong>Kupata marejesho yako kutoka kwa P800:</strong></p>
+<ul><li>Dai mtandaoni.</li><li>Unahitaji namba iliyo kwenye barua yako.</li><li>Na National Insurance number yako.</li><li>Au tumia akaunti yako binafsi ya kodi (personal tax account) au HMRC app.</li><li>Unahitaji akaunti ya benki ya Uingereza kwa hili.</li><li>Madai ya mtandaoni hulipwa <strong>ndani ya siku 5 za kazi</strong>.</li><li>Je, barua yako inasema utapata hundi?</li><li>Huhitaji kuwasiliana na HMRC.</li></ul>
+<h3 id="2-usitoe-sehemu-ya-marejesho-yako">2. Usitoe sehemu ya marejesho yako</h3>
+<p>HMRC ilisema hivi mwezi Mei 2023:</p>
+<ul><li>Dai wewe mwenyewe kupitia <strong>huduma yake ya mtandaoni kwenye GOV.UK</strong>.</li><li>Ndiyo njia pekee ya uhakika ya kupata pesa zako <strong>zote</strong>.</li><li>Kampuni zinazodai kwa niaba yako daima hutoza ada.</li><li>Baadhi huchukua <strong>hadi nusu</strong> ya marejesho yako.</li></ul>
+<p>Je, bado unataka kutumia kampuni?</p>
+<ul><li>Soma masharti kwa makini kwanza.</li><li>Kagua watachukua kiasi gani.</li></ul>
+<h3 id="3-ritani-za-kodi-za-self-assessment">3. Ritani za kodi za Self Assessment</h3>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Wasilisha mtandaoni kwa HMRC.</strong></li><li>Je, ni mara yako ya kwanza?</li><li>Lazima <strong>ujiandikishe</strong> kwanza.</li><li>Usisubiri hadi dakika ya mwisho.</li></ul>
+<p><strong>Tarehe za mwisho za mwaka wa kodi 2025 hadi 2026</strong></p>
+<p>Hizi zinatoka GOV.UK, kulingana na taarifa za 25 Desemba 2026.</p>
+<ul><li><strong>Ritani za karatasi:</strong> tarehe ya mwisho ilikuwa 31 Oktoba 2026. Imepita.</li><li><strong>Ritani za mtandaoni:</strong> ifikapo <strong>11:59pm tarehe 31 Januari 2027</strong>.</li><li><strong>Kulipa kodi unayodaiwa:</strong> ifikapo <strong>11:59pm tarehe 31 Januari 2027</strong>.</li></ul>
+<h3 id="4-ushauri-wa-bure-wa-kodi-kutoka-shirika-la-hisani-taxaid">4. Ushauri wa bure wa kodi kutoka shirika la hisani: TaxAid</h3>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>TaxAid</strong> ni shirika la hisani.</p>
+<ul><li>Linatoa msaada wa bure wa kodi.</li><li>Ni kwa watu wasioweza kulipia ushauri.</li><li>Kwa kawaida lazima upate <strong>chini ya £30,500</strong> kwa mwaka.</li><li>Hii ni kulingana na taarifa za 25 Desemba 2026.</li></ul>
+<p><strong>Tax Help for Older People</strong> iliungana na TaxAid mwezi <strong>Julai 2025</strong>.</p>
+<ul><li>Je, wewe ni mzee na una kipato cha chini?</li><li>Wasiliana na TaxAid.</li></ul>
+<p><strong>Simu ya msaada:</strong> <strong>0345 120 3779</strong>.</p>
+<ul><li>TaxAid inasema imefungwa wakati wa sikukuu.</li><li>Inafunguliwa tena saa <strong>9am tarehe 4 Januari</strong>.</li></ul>
+<p>TaxAid haiwezi kusaidia kuhusu kodi za nchi nyingine.</p>
+<h2 id="mahali-pengine-popote">Mahali pengine popote</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Tumia tovuti yenyewe ya mamlaka yako ya kodi.</strong></li><li>Andika anwani wewe mwenyewe.</li><li>Uliza kama ina huduma ya bure ya kuwasilisha mtandaoni au simu ya msaada ya bure.</li><li><strong>Uliza kuhusu msaada wa bure kutoka kwa watu wa kujitolea.</strong></li><li>Baadhi ya mashirika ya hisani, vikundi vya jamii au vyuo vikuu vinaendesha msaada wa bure wa kodi.</li><li><strong>Kagua punguzo la kodi na marejesho.</strong></li><li>Si tu kiasi unachodaiwa.</li><li>Huenda unadai pesa.</li><li><strong>Hifadhi nakala</strong> za:</li><li>ritani yako ya kodi</li><li>karatasi zako za mapato</li><li>kila barua</li><li>Zihifadhi kwa miaka kadhaa.</li><li><strong>Kuwa makini na ada.</strong></li><li>Je, ada ni sehemu ya marejesho yako?</li><li>Basi soma masharti kabla ya kulipa.</li><li>Hakikisha marejesho yoyote yanaingia kwenye akaunti yako mwenyewe ya benki.</li></ul>
+<h2 id="utapeli-wa-kodi-jinsi-ya-kuutambua">Utapeli wa kodi: jinsi ya kuutambua</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<h3 id="ujumbe-mfupi-na-barua-pepe-bandia-za-marejesho-ya-kodi">Ujumbe mfupi na barua pepe bandia za marejesho ya kodi</h3>
+<p><strong>Uingereza:</strong></p>
+<p>HMRC inasema:</p>
+<ul><li>Kamwe haitumi ujumbe mfupi kuhusu marejesho ya kodi (tax rebates).</li><li>Kamwe haiombi taarifa binafsi au za malipo kwa ujumbe mfupi.</li></ul>
+<ul><li>Tuma ujumbe mfupi bandia kwa <strong>60599</strong>.</li><li>Tuma barua pepe bandia kwa <strong>phishing@hmrc.gov.uk</strong>.</li><li>Kisha uzifute.</li></ul>
+<p><strong>Marekani:</strong></p>
+<ul><li>IRS inasema inatuma ujumbe mfupi au barua pepe tu ikiwa ulikubali.</li><li>Kwa kawaida huwasiliana nawe kwanza <strong>kwa barua</strong>.</li><li>Kamwe haitakupigia simu ili kukulazimisha ulipe mara moja kwa:</li><li>kadi ya zawadi (gift card)</li><li>kadi ya debit ya kulipia kabla</li><li>uhamisho wa pesa kwa waya (wire transfer)</li><li>Kamwe haitakutishia kukukamatisha.</li><li>Tuma barua pepe bandia za IRS kwa <strong>phishing@irs.gov</strong>.</li><li>Ujumbe mfupi bandia?</li><li>Tuma barua pepe kwa <strong>phishing@irs.gov</strong> ukiandika "Text" kama kichwa cha barua.</li><li>Na tuma ujumbe huo mfupi kwa <strong>7726</strong>.</li></ul>
+<p><strong>Kila mahali:</strong></p>
+<ul><li>Usibofye viungo.</li><li>Usifungue viambatisho.</li><li>Wasiliana na ofisi yako ya kodi kwa kutumia taarifa kutoka tovuti yake yenyewe.</li></ul>
+<h3 id="watu-wanaotoza-pesa-kujaza-kodi-zako">Watu wanaotoza pesa kujaza kodi zako</h3>
+<p>IRS inaonya:</p>
+<ul><li><strong>Epuka watu ambao ada yao ni sehemu ya marejesho yako.</strong></li><li><strong>Hakikisha marejesho yako yanaingia kwenye akaunti yako mwenyewe ya benki.</strong></li><li>Si kwenye akaunti yao.</li><li><strong>Waandaaji wa kodi wanaolipwa lazima wasaini ritani yako.</strong></li><li>Lazima waweke PTIN yao.</li><li>Hii ni namba yao ya mwandaaji wa kodi.</li><li>Mtu ambaye hatasaini ni "ghost preparer" ("mwandaaji mzimu").</li><li>IRS inasema hii ni ishara kubwa ya hatari.</li><li><strong>Kamwe usisaini ritani ya kodi tupu au isiyokamilika.</strong></li><li><strong>Kuwa makini ikiwa mtu anaahidi marejesho makubwa.</strong></li><li>Bado unawajibika kwa kilicho kwenye ritani yako.</li><li>Hata kama mtu mwingine aliiandaa.</li><li>Unaweza kuripoti mwandaaji mbaya wa kodi kwa IRS.</li><li>Tumia <strong>Form 14157</strong>.</li></ul>
+<h2 id="orodha-ya-ukaguzi">Orodha ya ukaguzi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Nimeweka tayari karatasi zangu za mapato, namba yangu na taarifa za benki.</li><li>☐ Nimeanza kwenye tovuti rasmi ya kodi.</li><li>Si kutoka kiungo kwenye ujumbe mfupi au barua pepe.</li><li>☐ Nimekagua kama naweza kujaza kodi zangu bure.</li><li>Kwa mfano, IRS Free File, VITA/TCE, MilTax au HMRC mtandaoni.</li><li>☐ Nimekagua kama nadai marejesho au punguzo la kodi.</li><li>Ikiwemo kwa miaka iliyopita.</li><li>☐ Nimehakikisha marejesho yoyote yanaingia kwenye akaunti yangu mwenyewe ya benki.</li><li>☐ Sikulipa ada inayotokana na sehemu ya marejesho yangu.</li><li>☐ Nimepata msaada wa bure ikiwa nilikwama au nilikuwa na wasiwasi.</li><li>Kwa mfano, VITA/TCE, LITC au TaxAid.</li><li>☐ Nimeripoti ujumbe mfupi au barua pepe yoyote bandia ya marejesho ya kodi.</li></ul>
+<h2 id="maneno-magumu">Maneno magumu</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Ritani ya kodi (tax return):</strong> fomu inayoiambia ofisi ya kodi ulichopata.</li><li><strong>Marejesho ya kodi (tax refund):</strong> pesa unazorudishiwa ikiwa ulilipa kodi nyingi mno.</li><li><strong>Punguzo la kodi (tax credit):</strong> pesa inayopunguza kodi yako au kuongeza marejesho yako.</li><li><strong>IRS:</strong> ofisi ya kodi ya Marekani.</li><li><strong>HMRC:</strong> ofisi ya kodi ya Uingereza.</li><li><strong>Adjusted gross income (AGI):</strong> mapato yako ukitoa baadhi ya gharama. IRS inayatumia kuamua unachoweza kupata.</li><li><strong>Mtu wa kujitolea:</strong> mtu anayesaidia bure.</li><li><strong>Tarehe ya mwisho:</strong> siku ya mwisho unayoweza kufanya jambo fulani.</li><li><strong>Self Assessment:</strong> njia ya kuiambia HMRC kuhusu mapato yako. Unaitumia wakati kodi haijakatwa tayari.</li><li><strong>Kujiandikisha:</strong> kujisajili.</li><li><strong>P800:</strong> barua ya HMRC. Inasema kama ulilipa kodi nyingi mno au kidogo mno.</li><li><strong>Ukaguzi (audit):</strong> pale ofisi ya kodi inapokagua kodi zako kwa makini.</li><li><strong>Mwandaaji wa kodi (tax preparer):</strong> mtu anayejaza ritani za kodi za watu wengine.</li><li><strong>PTIN:</strong> namba ya utambulisho ya mwandaaji wa kodi nchini Marekani.</li><li><strong>Utapeli:</strong> hila ya kuiba pesa zako au taarifa zako.</li></ul>
+<h2 id="viungo">Viungo</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>IRS, IRS Free File: Do your taxes for free: <a href="https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free" rel="noopener noreferrer">https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free</a></li><li>IRS Tax Tip 2026-19, IRS Free File supports even more complex returns: <a href="https://www.irs.gov/node/157451" rel="noopener noreferrer">https://www.irs.gov/node/157451</a></li><li>IRS, Free tax return preparation for qualifying taxpayers (VITA/TCE): <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener noreferrer">https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers</a></li><li>IRS, Checklist for free tax return preparation: <a href="https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation" rel="noopener noreferrer">https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation</a></li><li>Military OneSource, MilTax: <a href="https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/" rel="noopener noreferrer">https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/</a></li><li>IRS, Earned Income Tax Credit (EITC): <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" rel="noopener noreferrer">https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc</a></li><li>Taxpayer Advocate Service, Low Income Taxpayer Clinics: <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/litc/</a></li><li>Taxpayer Advocate Service, Get help: <a href="https://www.taxpayeradvocate.irs.gov/get-help/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/get-help/</a></li><li>IRS, Report fake IRS, Treasury or tax-related emails and messages: <a href="https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages" rel="noopener noreferrer">https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages</a></li><li>IRS, How to know it's really the IRS calling or knocking on your door: <a href="https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door" rel="noopener noreferrer">https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door</a></li><li>IRS Tax Tip 2025-11, Tips for choosing a tax professional: <a href="https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional" rel="noopener noreferrer">https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional</a></li><li>IRS Tax Tip 2026-27, Be informed, not fooled by ghost preparers and tax credit scams: <a href="https://www.irs.gov/node/158246" rel="noopener noreferrer">https://www.irs.gov/node/158246</a></li><li>GOV.UK, Claim a tax refund: <a href="https://www.gov.uk/claim-tax-refund" rel="noopener noreferrer">https://www.gov.uk/claim-tax-refund</a></li><li>GOV.UK, Tax overpayments and underpayments: <a href="https://www.gov.uk/tax-overpayments-and-underpayments" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments</a></li><li>GOV.UK, Tax overpayments and underpayments: if you're due a refund: <a href="https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund</a></li><li>GOV.UK, Don't miss out on a tax refund for work expenses, HMRC urges (18 May 2023): <a href="https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges" rel="noopener noreferrer">https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges</a></li><li>GOV.UK, Self Assessment tax returns: deadlines: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns/deadlines</a></li><li>GOV.UK, File your Self Assessment tax return online: <a href="https://www.gov.uk/log-in-file-self-assessment-tax-return" rel="noopener noreferrer">https://www.gov.uk/log-in-file-self-assessment-tax-return</a></li><li>GOV.UK, Report suspicious HMRC emails, text messages and phone calls: <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails" rel="noopener noreferrer">https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails</a></li><li>TaxAid: <a href="https://www.taxaid.org.uk/" rel="noopener noreferrer">https://www.taxaid.org.uk/</a></li><li>TaxAid, I need help with tax: <a href="https://www.taxaid.org.uk/i-need-help-with-tax" rel="noopener noreferrer">https://www.taxaid.org.uk/i-need-help-with-tax</a></li><li>Tax Help for Older People: <a href="https://www.taxvol.org.uk/" rel="noopener noreferrer">https://www.taxvol.org.uk/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (US): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="taarifa-hizi-zinatoka-wapi">Taarifa hizi zinatoka wapi</h2>
+<p>Mwongozo huu wa Toleo Rahisi Kusoma unatumia taarifa kutoka mwongozo kamili tu.</p>
+<p>Unafuata kanuni za Toleo Rahisi Kusoma za <strong>Inclusion Europe</strong>.</p>
+<p>Kanuni zao zinaitwa "Information for all" (Taarifa kwa wote).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Unaweza kushiriki kwa uhuru (CC0). Imeundwa na AI (Claude) kwa maelekezo ya Mick Paja. Taarifa za jumla, si ushauri wa kitaalamu. Hili ni toleo rahisi kusoma la: Msaada wa Bure wa Kuwasilisha Kodi: Wasilisha Bure, Dai Marejesho na Punguzo la Kodi, na Epuka Utapeli wa Kodi</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help Filing Taxes: File for Free, Claim Refunds and Credits, and Avoid Tax Scams English version: free-help/guides/easy-read-free-help-filing-taxes.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-filing-taxes.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/sw/index.html">Kurasa zote za Kiswahili</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

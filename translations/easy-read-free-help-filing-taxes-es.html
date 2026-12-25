@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lectura Fácil: Ayuda gratuita para presentar la declaración de impuestos</title>
+<meta name="description" content="Busque el servicio oficial de su país.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Lectura Fácil: Ayuda gratuita para presentar la declaración de impuestos">
+<meta property="og:description" content="Busque el servicio oficial de su país.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Lectura Fácil: Ayuda gratuita para presentar la declaración de impuestos">
+<meta name="twitter:description" content="Busque el servicio oficial de su país.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="lectura-f-cil-ayuda-gratuita-para-presentar-la-declaraci-n-d">Lectura Fácil: Ayuda gratuita para presentar la declaración de impuestos</h1>
+<p><strong>Nota:</strong> los servicios del Reino Unido, Irlanda, EE. UU., Canadá y Australia en esta guía son ejemplos.</p>
+<p>Busque el servicio oficial de su país.</p>
+<h2 id="necesita-ayuda-ahora-mismo">¿Necesita ayuda ahora mismo?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>¿Un mensaje de texto o un correo electrónico dice que le deben una devolución?</strong></p>
+<ul><li><strong>No haga clic en el enlace.</strong></li><li>HMRC dice que nunca le avisa de devoluciones de impuestos por mensaje de texto.</li><li>El IRS dice que solo le envía mensajes de texto o correos electrónicos si usted dio su permiso.</li><li>Vea "Estafas fiscales" más abajo.</li></ul>
+<p><strong>¿Le preocupa una deuda de impuestos, una factura o una carta?</strong></p>
+<ul><li>Hay ayuda gratuita.</li><li>Vea las partes de EE. UU. y del Reino Unido más abajo.</li></ul>
+<p><strong>¿Siente que no hay esperanza?</strong></p>
+<p><strong>¿Tiene pensamientos de quitarse la vida?</strong></p>
+<p>Puede hablar con alguien gratis:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans. Llame al <strong>116 123</strong>.</li><li>Es gratis.</li><li>Puede llamar de día o de noche.</li><li><strong>EE. UU.:</strong> llame o envíe un mensaje de texto al <strong>988</strong>.</li><li>Es gratis y confidencial.</li><li>Está abierto 24/7.</li></ul>
+<p><strong>¿Se le acumulan las preocupaciones de dinero?</strong></p>
+<ul><li>Mire nuestra guía "Subvenciones urgentes en efectivo y pagos de crisis".</li><li>Y mire nuestra guía "Cómo hablar con sus acreedores y acordar un plan de pagos".</li></ul>
+<h2 id="para-qu-sirve-esta-gu-a">Para qué sirve esta guía</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>No tiene que pagar por una declaración de impuestos sencilla.</p>
+<p>No tiene que pagar para reclamar una devolución de impuestos.</p>
+<p>Los gobiernos y las organizaciones benéficas tienen:</p>
+<ul><li>herramientas gratuitas para hacer sus impuestos</li><li>ayuda gratuita de voluntarios</li><li>ayuda para reclamar el dinero que le deben</li></ul>
+<p>Esta guía trata sobre:</p>
+<ul><li>EE. UU.</li><li>el Reino Unido</li><li>otros lugares</li></ul>
+<p>También explica cómo detectar las estafas fiscales.</p>
+<p><strong>El paso más importante es el mismo en todas partes:</strong></p>
+<ul><li>Empiece en el <strong>propio sitio web</strong> de su administración tributaria.</li><li>En EE. UU. es IRS.gov.</li><li>En el Reino Unido es GOV.UK.</li><li>Escriba la dirección usted mismo.</li><li>No haga clic en un enlace de un mensaje de texto o de un correo electrónico.</li></ul>
+<p>Las normas, los límites y los plazos cambian cada año.</p>
+<p><strong>Consulte siempre la página oficial.</strong></p>
+<p>Hágalo antes de decidir nada.</p>
+<h2 id="antes-de-empezar-5-cosas-que-ayudan">Antes de empezar: 5 cosas que ayudan</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Reúna sus papeles.</strong></li><li>Papeles que muestran lo que ganó en cada trabajo.</li><li>En EE. UU.: los formularios W-2 y 1099.</li><li>En el Reino Unido: su P60 o su carta P800.</li><li>Papeles sobre las prestaciones que recibe.</li><li>La declaración de impuestos del año pasado, si la tiene.</li><li>☐ <strong>Tenga a mano su número.</strong></li><li>EE. UU.: su Social Security number.</li><li>Reino Unido: su National Insurance number.</li><li>Reino Unido: su Unique Taxpayer Reference, si tiene una.</li><li>☐ <strong>Tenga a mano sus datos bancarios.</strong></li><li>Así una devolución va a <strong>su propia</strong> cuenta bancaria.</li><li>☐ <strong>Compruebe el plazo</strong> en el sitio web oficial.</li><li>☐ <strong>Pregunte por los créditos fiscales.</strong></li><li>Puede que le deban dinero aunque gane muy poco.</li></ul>
+<h2 id="ee-uu">EE. UU.</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-irs-free-file">1. IRS Free File</h3>
+<p>Es un programa gratuito para hacer sus impuestos.</p>
+<ul><li><strong>Programa guiado:</strong></li><li>Es gratis si sus ingresos son de <strong>$95,000 o menos</strong>.</li><li>Estos ingresos se llaman "ingresos brutos ajustados" (adjusted gross income) o AGI.</li><li>Esto es de IRS.gov, a fecha de 25 de diciembre de 2026.</li><li>Para las declaraciones de 2025, el límite era de <strong>$89,000</strong>.</li><li>Compruebe el límite de su año fiscal antes de empezar.</li><li><strong>Free File Fillable Forms:</strong></li><li>Formularios gratuitos que se rellenan en línea.</li><li>Para <strong>cualquier nivel de ingresos</strong>.</li><li>Bien si le resulta cómodo hacer sus propios impuestos.</li><li><strong>Cuándo:</strong></li><li>IRS.gov dice que Free File está cerrado por ahora.</li><li>Dice que vuelva a consultar en <strong>enero de 2027</strong>.</li><li>Esto es a fecha de 25 de diciembre de 2026.</li><li>Empiece desde la página de IRS Free File en <strong>IRS.gov</strong>.</li><li>No desde un anuncio ni desde un resultado de búsqueda.</li></ul>
+<h3 id="2-vita-y-tce">2. VITA y TCE</h3>
+<p>Es ayuda gratuita de voluntarios formados por el IRS.</p>
+<p><strong>VITA</strong> es para:</p>
+<ul><li>personas que ganan <strong>unos $70,244 o menos</strong></li><li>Esto es a fecha de 25 de diciembre de 2026.</li><li>No hay un límite fijo para todo el mundo.</li><li>Pregunte en su centro local.</li><li>personas con discapacidad</li><li>personas que no hablan mucho inglés</li></ul>
+<p><strong>TCE</strong> es para:</p>
+<ul><li>personas de <strong>60 años o más</strong></li><li>Ayuda sobre todo con las pensiones y la jubilación.</li><li>La mayoría de los centros TCE los gestiona <strong>AARP Tax-Aide</strong>.</li></ul>
+<p><strong>Busque un centro:</strong></p>
+<ul><li>Use el buscador de centros VITA/TCE en IRS.gov.</li><li>O llame al <strong>800-906-9887</strong>.</li><li>Para AARP Tax-Aide, llame al <strong>888-227-7669</strong>.</li><li>De enero a abril.</li></ul>
+<p>Algunos centros tienen <strong>"Self-Prep"</strong>.</p>
+<ul><li>Usted hace sus propios impuestos.</li><li>Hay un voluntario para ayudarle.</li></ul>
+<h3 id="qu-llevar-a-vita-o-tce">Qué llevar a VITA o TCE</h3>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li>un documento de identidad con foto para usted</li><li>y para su esposo o esposa, si presentan la declaración juntos</li><li>las Social Security cards de todas las personas de la declaración</li><li>las fechas de nacimiento de todas las personas de la declaración</li><li>los papeles de todos sus trabajos (W-2, W-2G, 1099-R, 1099-MISC)</li><li>su certificado de Social Security (SSA-1099), si tiene uno</li><li>los papeles del banco sobre intereses (1099)</li><li>las declaraciones de impuestos del año pasado, si las tiene</li><li>sus datos bancarios para la devolución</li><li>por ejemplo, un cheque en blanco</li><li>lo que pagó por el cuidado de los niños</li><li>y el número de identificación fiscal de quien cuida a los niños</li><li>el Form 1095-A, si tiene uno</li></ul>
+<p>¿Están casados y presentan la declaración juntos?</p>
+<ul><li><strong>Tienen que estar los dos</strong> para firmar.</li></ul>
+<h3 id="3-miltax">3. MilTax</h3>
+<p>Es gratis para la comunidad militar.</p>
+<ul><li>Programa gratuito para los impuestos.</li><li>Ayuda gratuita de expertos en impuestos.</li><li>Es de Military OneSource.</li></ul>
+<p><strong>Quién puede usarlo:</strong></p>
+<ul><li>personas que están ahora en el servicio militar</li><li>sus familias, si cumplen los requisitos</li><li>supervivientes</li><li>veteranos, hasta 365 días después de dejar el ejército</li></ul>
+<p><strong>Qué cubre:</strong></p>
+<ul><li>su declaración federal</li><li>hasta <strong>5 declaraciones estatales</strong></li></ul>
+<p><strong>Cuándo:</strong></p>
+<ul><li>El programa estará listo en <strong>enero de 2027</strong>.</li><li>Esto es a fecha de 25 de diciembre de 2026.</li></ul>
+<p><strong>Teléfono:</strong> <strong>800-342-9647</strong>.</p>
+<h3 id="4-cr-ditos-fiscales-que-quiz-no-est-aprovechando">4. Créditos fiscales que quizá no esté aprovechando</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>El <strong>Earned Income Tax Credit (EITC)</strong> ayuda a trabajadores y familias.</p>
+<p>Es para personas con ingresos bajos o medios.</p>
+<ul><li>Puede reducir los impuestos que debe.</li><li>Puede que aumente su devolución.</li><li>Cuánto recibe depende de cosas como:</li><li>sus ingresos</li><li>sus hijos</li><li>Consulte la cantidad actual en IRS.gov.</li></ul>
+<p>¿No lo reclamó antes?</p>
+<ul><li>IRS.gov explica cómo reclamarlo <strong>de años anteriores</strong>.</li><li>Pregunte a un voluntario de VITA.</li></ul>
+<h3 id="5-problemas-con-el-irs">5. Problemas con el IRS</h3>
+<p>Las <strong>Low Income Taxpayer Clinics (LITCs)</strong> pueden ayudar con:</p>
+<ul><li>revisiones de sus impuestos por el IRS (auditorías)</li><li>deudas de impuestos</li><li>cartas del IRS</li></ul>
+<p>Son <strong>gratis o cobran una pequeña tarifa</strong>.</p>
+<ul><li>Cada clínica decide si sus ingresos son lo bastante bajos.</li><li>El dinero sobre el que no está de acuerdo suele ser menos de $50,000.</li></ul>
+<p>El <strong>Taxpayer Advocate Service</strong> forma parte del IRS.</p>
+<ul><li>Pero trabaja de forma independiente.</li><li>Ayuda a las personas a resolver problemas con el IRS.</li><li>Use su herramienta en línea para ver si puede ayudarle.</li></ul>
+<h2 id="reino-unido">Reino Unido</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-reclame-usted-mismo-una-devoluci-n-de-impuestos-gratis">1. Reclame usted mismo una devolución de impuestos, gratis</h3>
+<p>¿Pagó demasiados impuestos?</p>
+<p>Puede que le devuelvan dinero.</p>
+<p>Por ejemplo, sobre:</p>
+<ul><li>el sueldo de un trabajo</li><li>gastos de su trabajo</li><li>como trabajar desde casa, combustible, ropa de trabajo o herramientas</li><li>el dinero que recibió cuando perdió su trabajo (indemnización por despido)</li><li>los intereses de sus ahorros</li><li>una declaración de Self Assessment</li></ul>
+<p>GOV.UK tiene una herramienta gratuita de comprobación en línea:</p>
+<ul><li><strong>gov.uk/claim-tax-refund</strong></li></ul>
+<h3 id="cartas-p800">Cartas P800</h3>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>Puede que HMRC le envíe una carta <strong>P800</strong>.</p>
+<ul><li>Dice si pagó demasiados o demasiado pocos impuestos.</li><li>El año fiscal termina el <strong>5 de abril</strong>.</li><li>Las cartas se envían entre <strong>junio y noviembre</strong>.</li><li>Solo recibe una si trabaja o recibe una pensión.</li></ul>
+<p><strong>Cómo recibir su devolución de una P800:</strong></p>
+<ul><li>Reclámela en línea.</li><li>Necesita el número de su carta.</li><li>Y su National Insurance number.</li><li>O use su cuenta personal de impuestos (personal tax account) o la HMRC app.</li><li>Para esto necesita una cuenta bancaria en el Reino Unido.</li><li>Las reclamaciones en línea se pagan <strong>en un plazo de 5 días hábiles</strong>.</li><li>¿Su carta dice que recibirá un cheque?</li><li>No necesita contactar con HMRC.</li></ul>
+<h3 id="2-no-regale-parte-de-su-devoluci-n">2. No regale parte de su devolución</h3>
+<p>HMRC dijo esto en mayo de 2023:</p>
+<ul><li>Reclame usted mismo en su <strong>servicio en línea en GOV.UK</strong>.</li><li>Es la única forma segura de recibir <strong>todo</strong> su dinero.</li><li>Las empresas que reclaman por usted siempre cobran.</li><li>Algunas se quedan con <strong>hasta la mitad</strong> de su devolución.</li></ul>
+<p>¿Aun así quiere usar una empresa?</p>
+<ul><li>Lea antes las condiciones con atención.</li><li>Compruebe cuánto se van a quedar.</li></ul>
+<h3 id="3-declaraciones-de-self-assessment">3. Declaraciones de Self Assessment</h3>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Hágalo en línea con HMRC.</strong></li><li>¿Es la primera vez?</li><li>Primero tiene que <strong>registrarse</strong>.</li><li>No lo deje para el último momento.</li></ul>
+<p><strong>Plazos del año fiscal 2025 a 2026</strong></p>
+<p>Son de GOV.UK, a fecha de 25 de diciembre de 2026.</p>
+<ul><li><strong>Declaraciones en papel:</strong> el plazo era el 31 de octubre de 2026. Ya ha pasado.</li><li><strong>Declaraciones en línea:</strong> a más tardar a las <strong>11:59pm del 31 de enero de 2027</strong>.</li><li><strong>Pagar los impuestos que debe:</strong> a más tardar a las <strong>11:59pm del 31 de enero de 2027</strong>.</li></ul>
+<h3 id="4-asesoramiento-fiscal-gratuito-de-una-organizaci-n-ben-fica">4. Asesoramiento fiscal gratuito de una organización benéfica: TaxAid</h3>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>TaxAid</strong> es una organización benéfica.</p>
+<ul><li>Da ayuda gratuita con los impuestos.</li><li>Es para personas que no pueden pagar un asesoramiento.</li><li>Normalmente tiene que ganar <strong>menos de £30,500</strong> al año.</li><li>Esto es a fecha de 25 de diciembre de 2026.</li></ul>
+<p><strong>Tax Help for Older People</strong> se unió a TaxAid en <strong>julio de 2025</strong>.</p>
+<ul><li>¿Es usted una persona mayor con ingresos bajos?</li><li>Contacte con TaxAid.</li></ul>
+<p><strong>Línea de ayuda:</strong> <strong>0345 120 3779</strong>.</p>
+<ul><li>TaxAid dice que está cerrado durante las fiestas.</li><li>Vuelve a abrir a las <strong>9am del 4 de enero</strong>.</li></ul>
+<p>TaxAid no puede ayudar con impuestos de otros países.</p>
+<h2 id="en-cualquier-otro-lugar">En cualquier otro lugar</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Use el propio sitio web de su administración tributaria.</strong></li><li>Escriba la dirección usted mismo.</li><li>Pregunte si tiene un servicio gratuito para presentar la declaración en línea o una línea de ayuda gratuita.</li><li><strong>Pregunte por la ayuda gratuita de voluntarios.</strong></li><li>Algunas organizaciones benéficas, grupos comunitarios o universidades ofrecen ayuda gratuita con los impuestos.</li><li><strong>Compruebe si tiene créditos fiscales y devoluciones.</strong></li><li>No solo lo que debe.</li><li>Puede que le deban dinero.</li><li><strong>Guarde copias</strong> de:</li><li>su declaración de impuestos</li><li>sus papeles de ingresos</li><li>cada carta</li><li>Guárdelas durante varios años.</li><li><strong>Tenga cuidado con las tarifas.</strong></li><li>¿La tarifa es una parte de su devolución?</li><li>Entonces lea las condiciones antes de pagar.</li><li>Asegúrese de que cualquier devolución vaya a su propia cuenta bancaria.</li></ul>
+<h2 id="estafas-fiscales-c-mo-detectarlas">Estafas fiscales: cómo detectarlas</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<h3 id="mensajes-de-texto-y-correos-electr-nicos-falsos-sobre-devolu">Mensajes de texto y correos electrónicos falsos sobre devoluciones de impuestos</h3>
+<p><strong>Reino Unido:</strong></p>
+<p>HMRC dice:</p>
+<ul><li>Nunca envía mensajes de texto sobre devoluciones de impuestos.</li><li>Nunca pide datos personales o de pago por mensaje de texto.</li></ul>
+<ul><li>Reenvíe los mensajes de texto falsos al <strong>60599</strong>.</li><li>Reenvíe los correos electrónicos falsos a <strong>phishing@hmrc.gov.uk</strong>.</li><li>Después bórrelos.</li></ul>
+<p><strong>EE. UU.:</strong></p>
+<ul><li>El IRS dice que solo le envía mensajes de texto o correos electrónicos si usted dio su permiso.</li><li>Normalmente contacta con usted primero <strong>por carta</strong>.</li><li>Nunca le llamará para exigirle que pague en el momento con:</li><li>una tarjeta regalo</li><li>una tarjeta de débito prepago</li><li>una transferencia bancaria</li><li>Nunca le amenazará con hacer que le arresten.</li><li>Reenvíe los correos electrónicos falsos del IRS a <strong>phishing@irs.gov</strong>.</li><li>¿Un mensaje de texto falso?</li><li>Envíe un correo electrónico a <strong>phishing@irs.gov</strong> con "Text" como asunto.</li><li>Y reenvíe el mensaje de texto al <strong>7726</strong>.</li></ul>
+<p><strong>En todas partes:</strong></p>
+<ul><li>No haga clic en enlaces.</li><li>No abra archivos adjuntos.</li><li>Contacte con su administración tributaria con los datos de su propio sitio web.</li></ul>
+<h3 id="personas-que-cobran-por-hacer-sus-impuestos">Personas que cobran por hacer sus impuestos</h3>
+<p>El IRS advierte:</p>
+<ul><li><strong>Evite a las personas cuya tarifa es una parte de su devolución.</strong></li><li><strong>Asegúrese de que su devolución vaya a su propia cuenta bancaria.</strong></li><li>No a la de ellos.</li><li><strong>Los preparadores de pago tienen que firmar su declaración.</strong></li><li>Tienen que añadir su PTIN.</li><li>Es su número de preparador de impuestos.</li><li>Alguien que no quiere firmar es un "ghost preparer" (preparador fantasma).</li><li>El IRS dice que esto es una señal de alarma importante.</li><li><strong>Nunca firme una declaración de impuestos en blanco o a medio hacer.</strong></li><li><strong>Tenga cuidado si alguien le promete una gran devolución.</strong></li><li>Usted sigue siendo responsable de lo que dice su declaración.</li><li>Aunque la haya hecho otra persona.</li><li>Puede denunciar ante el IRS a un mal preparador de impuestos.</li><li>Use el <strong>Form 14157</strong>.</li></ul>
+<h2 id="lista-de-comprobaci-n">Lista de comprobación</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Tuve listos mis papeles de ingresos, mi número y mis datos bancarios.</li><li>☐ Empecé en el sitio web oficial de impuestos.</li><li>No desde un enlace de un mensaje de texto o de un correo electrónico.</li><li>☐ Comprobé si puedo hacer mis impuestos gratis.</li><li>Por ejemplo, IRS Free File, VITA/TCE, MilTax o HMRC en línea.</li><li>☐ Comprobé si me deben una devolución o un crédito fiscal.</li><li>También de años anteriores.</li><li>☐ Me aseguré de que cualquier devolución vaya a mi propia cuenta bancaria.</li><li>☐ No pagué ninguna tarifa basada en una parte de mi devolución.</li><li>☐ Recibí ayuda gratuita si no sabía cómo seguir o tenía preocupaciones.</li><li>Por ejemplo, VITA/TCE, una LITC o TaxAid.</li><li>☐ Denuncié cualquier mensaje de texto o correo electrónico falso sobre devoluciones de impuestos.</li></ul>
+<h2 id="palabras-dif-ciles">Palabras difíciles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Declaración de impuestos:</strong> un formulario que dice a la administración tributaria lo que usted ganó.</li><li><strong>Devolución de impuestos:</strong> dinero que le devuelven si pagó demasiados impuestos.</li><li><strong>Crédito fiscal:</strong> dinero que reduce sus impuestos o aumenta su devolución.</li><li><strong>IRS:</strong> la administración tributaria de EE. UU.</li><li><strong>HMRC:</strong> la administración tributaria del Reino Unido.</li><li><strong>Ingresos brutos ajustados (AGI):</strong> sus ingresos menos algunos gastos. El IRS los usa para decidir lo que usted puede recibir.</li><li><strong>Voluntario:</strong> alguien que ayuda gratis.</li><li><strong>Plazo:</strong> el último día en que puede hacer algo.</li><li><strong>Self Assessment:</strong> una forma de informar a HMRC sobre sus ingresos. Se usa cuando los impuestos no se han descontado ya.</li><li><strong>Registrarse:</strong> darse de alta.</li><li><strong>P800:</strong> una carta de HMRC. Dice si pagó demasiados o demasiado pocos impuestos.</li><li><strong>Auditoría:</strong> cuando la administración tributaria revisa sus impuestos con detalle.</li><li><strong>Preparador de impuestos:</strong> una persona que hace declaraciones de impuestos para otras personas.</li><li><strong>PTIN:</strong> el número de identificación del preparador de impuestos en EE. UU.</li><li><strong>Estafa:</strong> un engaño para robar su dinero o sus datos.</li></ul>
+<h2 id="enlaces">Enlaces</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>IRS, IRS Free File: Do your taxes for free: <a href="https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free" rel="noopener noreferrer">https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free</a></li><li>IRS Tax Tip 2026-19, IRS Free File supports even more complex returns: <a href="https://www.irs.gov/node/157451" rel="noopener noreferrer">https://www.irs.gov/node/157451</a></li><li>IRS, Free tax return preparation for qualifying taxpayers (VITA/TCE): <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener noreferrer">https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers</a></li><li>IRS, Checklist for free tax return preparation: <a href="https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation" rel="noopener noreferrer">https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation</a></li><li>Military OneSource, MilTax: <a href="https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/" rel="noopener noreferrer">https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/</a></li><li>IRS, Earned Income Tax Credit (EITC): <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" rel="noopener noreferrer">https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc</a></li><li>Taxpayer Advocate Service, Low Income Taxpayer Clinics: <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/litc/</a></li><li>Taxpayer Advocate Service, Get help: <a href="https://www.taxpayeradvocate.irs.gov/get-help/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/get-help/</a></li><li>IRS, Report fake IRS, Treasury or tax-related emails and messages: <a href="https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages" rel="noopener noreferrer">https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages</a></li><li>IRS, How to know it's really the IRS calling or knocking on your door: <a href="https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door" rel="noopener noreferrer">https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door</a></li><li>IRS Tax Tip 2025-11, Tips for choosing a tax professional: <a href="https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional" rel="noopener noreferrer">https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional</a></li><li>IRS Tax Tip 2026-27, Be informed, not fooled by ghost preparers and tax credit scams: <a href="https://www.irs.gov/node/158246" rel="noopener noreferrer">https://www.irs.gov/node/158246</a></li><li>GOV.UK, Claim a tax refund: <a href="https://www.gov.uk/claim-tax-refund" rel="noopener noreferrer">https://www.gov.uk/claim-tax-refund</a></li><li>GOV.UK, Tax overpayments and underpayments: <a href="https://www.gov.uk/tax-overpayments-and-underpayments" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments</a></li><li>GOV.UK, Tax overpayments and underpayments: if you're due a refund: <a href="https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund</a></li><li>GOV.UK, Don't miss out on a tax refund for work expenses, HMRC urges (18 de mayo de 2023): <a href="https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges" rel="noopener noreferrer">https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges</a></li><li>GOV.UK, Self Assessment tax returns: deadlines: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns/deadlines</a></li><li>GOV.UK, File your Self Assessment tax return online: <a href="https://www.gov.uk/log-in-file-self-assessment-tax-return" rel="noopener noreferrer">https://www.gov.uk/log-in-file-self-assessment-tax-return</a></li><li>GOV.UK, Report suspicious HMRC emails, text messages and phone calls: <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails" rel="noopener noreferrer">https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails</a></li><li>TaxAid: <a href="https://www.taxaid.org.uk/" rel="noopener noreferrer">https://www.taxaid.org.uk/</a></li><li>TaxAid, I need help with tax: <a href="https://www.taxaid.org.uk/i-need-help-with-tax" rel="noopener noreferrer">https://www.taxaid.org.uk/i-need-help-with-tax</a></li><li>Tax Help for Older People: <a href="https://www.taxvol.org.uk/" rel="noopener noreferrer">https://www.taxvol.org.uk/</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EE. UU.): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="de-d-nde-viene-esta-informaci-n">De dónde viene esta información</h2>
+<p>Esta guía en Lectura Fácil usa solo datos de la guía completa.</p>
+<p>Sigue las reglas de Lectura Fácil de <strong>Inclusion Europe</strong>.</p>
+<p>Sus reglas se llaman "Information for all" (Información para todos).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional. Esta es una versión en Lectura Fácil de: Ayuda gratuita para presentar la declaración de impuestos: presente gratis, reclame devoluciones y créditos fiscales, y evite las estafas fiscales</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help Filing Taxes: File for Free, Claim Refunds and Credits, and Avoid Tax Scams English version: free-help/guides/easy-read-free-help-filing-taxes.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-filing-taxes.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

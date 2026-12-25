@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Vergi Beyannamesi İçin Ücretsiz Yardım</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Vergi Beyannamesi İçin Ücretsiz Yardım">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Vergi Beyannamesi İçin Ücretsiz Yardım">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-vergi-beyannamesi-i-in-cretsiz-yard-m">Kolay Okunur: Vergi Beyannamesi İçin Ücretsiz Yardım</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Bir mesaj veya e-posta size vergi iadesi borçlu olunduğunu mu söylüyor?</strong></p>
+<ul><li><strong>Bağlantıya tıklamayın.</strong></li><li>HMRC'ye göre HMRC vergi iadelerini asla kısa mesajla bildirmez.</li><li>IRS'e göre IRS yalnızca izin verdiyseniz mesaj veya e-posta gönderir.</li><li>Aşağıdaki "Vergi dolandırıcılıkları" bölümüne bakın.</li></ul>
+<p><strong>Vergi borcu, bir fatura veya bir mektup yüzünden endişeli misiniz?</strong></p>
+<ul><li>Ücretsiz yardım var.</li><li>Aşağıdaki ABD ve Birleşik Krallık bölümlerine bakın.</li></ul>
+<p><strong>Kendinizi umutsuz mu hissediyorsunuz?</strong></p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong>'ü arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>Ücretsiz ve gizlidir.</li><li>7/24 açıktır.</li></ul>
+<p><strong>Para sıkıntıları üst üste mi biniyor?</strong></p>
+<ul><li>"Acil Nakit Hibeleri ve Kriz Ödemeleri" rehberimize bakın.</li><li>Ve "Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır" rehberimize de bakın.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Basit bir vergi beyannamesi için para ödemeniz gerekmez.</p>
+<p>Vergi iadesi talep etmek için para ödemeniz gerekmez.</p>
+<p>Devletler ve yardım kuruluşları şunları sunar:</p>
+<ul><li>vergi beyanınızı vermek için ücretsiz araçlar</li><li>gönüllülerden ücretsiz yardım</li><li>size borçlu olunan parayı talep etmek için yardım</li></ul>
+<p>Bu rehber şu konuları anlatır:</p>
+<ul><li>ABD</li><li>Birleşik Krallık</li><li>başka yerler</li></ul>
+<p>Ayrıca vergi dolandırıcılıklarını nasıl fark edeceğinizi de anlatır.</p>
+<p><strong>En önemli adım her yerde aynıdır:</strong></p>
+<ul><li>Vergi idarenizin <strong>kendi web sitesinden</strong> başlayın.</li><li>ABD'de bu IRS.gov'dur.</li><li>Birleşik Krallık'ta bu GOV.UK'dir.</li><li>Adresi kendiniz yazın.</li><li>Bir mesajdaki veya e-postadaki bağlantıya tıklamayın.</li></ul>
+<p>Kurallar, sınırlar ve son tarihler her yıl değişir.</p>
+<p><strong>Her zaman resmî sayfayı kontrol edin.</strong></p>
+<p>Bir karar vermeden önce bunu yapın.</p>
+<h2 id="ba-lamadan-nce-i-e-yarayan-5-ey">Başlamadan önce: işe yarayan 5 şey</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Belgelerinizi toplayın.</strong></li><li>Her işten ne kazandığınızı gösteren belgeler.</li><li>ABD'de: W-2 ve 1099 formları.</li><li>Birleşik Krallık'ta: P60 belgeniz veya P800 mektubunuz.</li><li>Aldığınız sosyal yardımlarla ilgili belgeler.</li><li>Varsa geçen yılın vergi beyannamesi.</li><li>☐ <strong>Numaranızı hazır bulundurun.</strong></li><li>ABD: Social Security number'ınız (Sosyal Güvenlik numarası).</li><li>Birleşik Krallık: National Insurance number'ınız (Ulusal Sigorta numarası).</li><li>Birleşik Krallık: varsa Unique Taxpayer Reference'ınız (Vergi Mükellefi Referans Numarası).</li><li>☐ <strong>Banka bilgilerinizi hazır bulundurun.</strong></li><li>Böylece iade <strong>kendi</strong> banka hesabınıza yatar.</li><li>☐ Resmî web sitesinde <strong>son tarihi kontrol edin</strong>.</li><li>☐ <strong>Vergi indirimlerini (tax credit) sorun.</strong></li><li>Çok az kazansanız bile belki size borçlu olunan para olabilir.</li></ul>
+<h2 id="abd">ABD</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-irs-free-file">1. IRS Free File</h3>
+<p>Vergi beyanınızı hazırlamak için ücretsiz bir yazılımdır.</p>
+<ul><li><strong>Rehberli yazılım:</strong></li><li>Geliriniz <strong>$95,000 veya daha az</strong> ise ücretsizdir.</li><li>Bu gelire "düzeltilmiş brüt gelir" (adjusted gross income) veya AGI denir.</li><li>Bu bilgi IRS.gov'dan alınmıştır, 25 Aralık 2026 itibarıyla.</li><li>2025 vergi beyannameleri için sınır <strong>$89,000</strong> idi.</li><li>Başlamadan önce kendi vergi yılınızın sınırını kontrol edin.</li><li><strong>Free File Fillable Forms:</strong></li><li>İnternette doldurduğunuz ücretsiz formlar.</li><li><strong>Her gelir düzeyi</strong> için.</li><li>Vergi beyanınızı kendiniz hazırlamakta rahatsanız uygundur.</li><li><strong>Ne zaman:</strong></li><li>IRS.gov'a göre Free File şimdilik kapalı.</li><li>IRS.gov, <strong>Ocak 2027</strong>'de yeniden kontrol etmenizi söylüyor.</li><li>Bu, 25 Aralık 2026 itibarıyladır.</li><li><strong>IRS.gov</strong> üzerindeki IRS Free File sayfasından başlayın.</li><li>Bir reklamdan veya arama sonucundan değil.</li></ul>
+<h3 id="2-vita-ve-tce">2. VITA ve TCE</h3>
+<p>Bu, IRS tarafından eğitilmiş gönüllülerden ücretsiz yardımdır.</p>
+<p><strong>VITA</strong> şu kişiler içindir:</p>
+<ul><li><strong>yaklaşık $70,244 veya daha az</strong> kazanan kişiler</li><li>Bu, 25 Aralık 2026 itibarıyladır.</li><li>Herkes için sabit bir sınır yoktur.</li><li>Yerel merkezinize sorun.</li><li>engelli kişiler</li><li>İngilizcesi az olan kişiler</li></ul>
+<p><strong>TCE</strong> şu kişiler içindir:</p>
+<ul><li><strong>60 yaş ve üzeri</strong> kişiler</li><li>En çok emeklilik maaşları ve emeklilik konularında yardım eder.</li><li>TCE merkezlerinin çoğu <strong>AARP Tax-Aide</strong> tarafından yürütülür.</li></ul>
+<p><strong>Merkez bulun:</strong></p>
+<ul><li>IRS.gov'daki VITA/TCE arama aracını kullanın.</li><li>Ya da <strong>800-906-9887</strong> numarasını arayın.</li><li>AARP Tax-Aide için <strong>888-227-7669</strong> numarasını arayın.</li><li>Ocak'tan Nisan'a kadar.</li></ul>
+<p>Bazı merkezlerde <strong>"Self-Prep"</strong> (kendin hazırla) vardır.</p>
+<ul><li>Vergi beyanınızı kendiniz hazırlarsınız.</li><li>Yardım için orada bir gönüllü bulunur.</li></ul>
+<h3 id="vita-veya-tce-ye-g-t-recekleriniz">VITA veya TCE'ye götürecekleriniz</h3>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li>sizin için fotoğraflı kimlik</li><li>ve ortak beyan veriyorsanız eşiniz için</li><li>beyannamedeki herkes için Social Security kartları</li><li>beyannamedeki herkesin doğum tarihi</li><li>tüm işlerinizden gelen belgeler (W-2, W-2G, 1099-R, 1099-MISC)</li><li>varsa Social Security belgeniz (SSA-1099)</li><li>bankalardan faizle ilgili belgeler (1099)</li><li>varsa geçen yılın vergi beyannameleri</li><li>iade için banka bilgileriniz</li><li>örneğin boş bir çek</li><li>çocuk bakımı için ne ödediğiniz</li><li>ve çocuk bakımı sağlayıcısının vergi kimlik numarası</li><li>varsa Form 1095-A</li></ul>
+<p>Evli misiniz ve ortak beyan mı veriyorsunuz?</p>
+<ul><li>İmzalamak için <strong>ikinizin de orada bulunması zorunludur</strong>.</li></ul>
+<h3 id="3-miltax">3. MilTax</h3>
+<p>Bu, askerî camia için ücretsizdir.</p>
+<ul><li>Ücretsiz vergi yazılımı.</li><li>Vergi uzmanlarından ücretsiz yardım.</li><li>Military OneSource tarafından sunulur.</li></ul>
+<p><strong>Kimler kullanabilir:</strong></p>
+<ul><li>şu anda orduda görev yapan kişiler</li><li>uygunsa aileleri</li><li>hayatını kaybedenlerin geride kalanları</li><li>ordudan ayrıldıktan sonraki 365 güne kadar gaziler</li></ul>
+<p><strong>Neleri kapsar:</strong></p>
+<ul><li>federal vergi beyannameniz</li><li><strong>5 eyalet beyannamesine kadar</strong></li></ul>
+<p><strong>Ne zaman:</strong></p>
+<ul><li>Yazılım <strong>Ocak 2027</strong>'de hazır olacak.</li><li>Bu, 25 Aralık 2026 itibarıyladır.</li></ul>
+<p><strong>Telefon:</strong> <strong>800-342-9647</strong>.</p>
+<h3 id="4-ka-r-yor-olabilece-iniz-vergi-indirimleri">4. Kaçırıyor olabileceğiniz vergi indirimleri</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Earned Income Tax Credit (EITC)</strong> çalışanlara ve ailelere yardımcı olur.</p>
+<p>Düşük veya orta gelirli kişiler içindir.</p>
+<ul><li>Ödemeniz gereken vergiyi azaltabilir.</li><li>İadenizi artırması mümkündür.</li><li>Ne kadar alacağınız şu gibi şeylere bağlıdır:</li><li>geliriniz</li><li>çocuklarınız</li><li>Güncel tutarı IRS.gov'da kontrol edin.</li></ul>
+<p>Daha önce kaçırdınız mı?</p>
+<ul><li>IRS.gov, bunu <strong>geçmiş yıllar için</strong> nasıl talep edeceğinizi anlatır.</li><li>Bir VITA gönüllüsüne sorun.</li></ul>
+<h3 id="5-irs-ile-sorunlar">5. IRS ile sorunlar</h3>
+<p><strong>Low Income Taxpayer Clinics (LITCs)</strong> şu konularda yardımcı olabilir:</p>
+<ul><li>IRS'in vergilerinizi incelemesi (denetimler)</li><li>vergi borcu</li><li>IRS mektupları</li></ul>
+<p>Bu klinikler <strong>ücretsizdir veya küçük bir ücret alır</strong>.</p>
+<ul><li>Gelirinizin yeterince düşük olup olmadığına her klinik kendisi karar verir.</li><li>Anlaşmazlık konusu tutar genellikle $50,000'ın altındadır.</li></ul>
+<p><strong>Taxpayer Advocate Service</strong>, IRS'in bir parçasıdır.</p>
+<ul><li>Ama bağımsız çalışır.</li><li>İnsanların IRS ile sorunlarını çözmelerine yardım eder.</li><li>Size yardımcı olup olamayacağını görmek için çevrim içi aracını kullanın.</li></ul>
+<h2 id="birle-ik-krall-k">Birleşik Krallık</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-vergi-iadesini-cretsiz-olarak-kendiniz-talep-edin">1. Vergi iadesini ücretsiz olarak kendiniz talep edin</h3>
+<p>Fazla vergi mi ödediniz?</p>
+<p>Belki paranızı geri alabilirsiniz.</p>
+<p>Örneğin şunlar üzerinden:</p>
+<ul><li>bir işten aldığınız maaş</li><li>işinizle ilgili masraflar</li><li>evden çalışma, yakıt, iş kıyafeti veya aletler gibi</li><li>işinizi kaybettiğinizde aldığınız para (işten çıkarılma tazminatı, redundancy)</li><li>birikim faizi</li><li>bir Self Assessment vergi beyannamesi</li></ul>
+<p>GOV.UK'nin ücretsiz bir çevrim içi kontrol aracı vardır:</p>
+<ul><li><strong>gov.uk/claim-tax-refund</strong></li></ul>
+<h3 id="p800-mektuplar">P800 mektupları</h3>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>HMRC'nin size bir <strong>P800</strong> mektubu göndermesi mümkündür.</p>
+<ul><li>Mektup, fazla mı yoksa eksik mi vergi ödediğinizi söyler.</li><li>Vergi yılı <strong>5 Nisan</strong>'da sona erer.</li><li>Mektuplar <strong>Haziran ile Kasım</strong> arasında gönderilir.</li><li>Bu mektubu yalnızca bir işveren yanında çalışıyorsanız veya emeklilik maaşı alıyorsanız alırsınız.</li></ul>
+<p><strong>P800 iadenizi almak:</strong></p>
+<ul><li>Çevrim içi talepte bulunun.</li><li>Mektubunuzdaki numaraya ihtiyacınız vardır.</li><li>Ve National Insurance number'ınıza.</li><li>Ya da kişisel vergi hesabınızı (personal tax account) veya HMRC app'i kullanın.</li><li>Bunun için bir Birleşik Krallık banka hesabına ihtiyacınız vardır.</li><li>Çevrim içi talepler <strong>5 iş günü içinde</strong> ödenir.</li><li>Mektubunuzda size çek gönderileceği mi yazıyor?</li><li>HMRC ile iletişime geçmeniz gerekmez.</li></ul>
+<h3 id="2-i-adenizin-bir-k-sm-n-kapt-rmay-n">2. İadenizin bir kısmını kaptırmayın</h3>
+<p>HMRC Mayıs 2023'te şunu söyledi:</p>
+<ul><li>Talebinizi <strong>GOV.UK'deki çevrim içi hizmeti</strong> üzerinden kendiniz yapın.</li><li>Paranızın <strong>tamamını</strong> almanın tek kesin yolu budur.</li><li>Sizin adınıza talepte bulunan şirketler her zaman ücret alır.</li><li>Bazıları iadenizin <strong>yarısına kadarını</strong> alır.</li></ul>
+<p>Yine de bir şirket kullanmak mı istiyorsunuz?</p>
+<ul><li>Önce koşulları dikkatle okuyun.</li><li>Ne kadar alacaklarını kontrol edin.</li></ul>
+<h3 id="3-self-assessment-vergi-beyannameleri">3. Self Assessment vergi beyannameleri</h3>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>HMRC'ye çevrim içi beyan verin.</strong></li><li>İlk kez mi beyan veriyorsunuz?</li><li>Önce <strong>kaydolmanız</strong> zorunludur.</li><li>Son dakikaya bırakmayın.</li></ul>
+<p><strong>2025-2026 vergi yılı için son tarihler</strong></p>
+<p>Bunlar GOV.UK'den alınmıştır, 25 Aralık 2026 itibarıyla.</p>
+<ul><li><strong>Kâğıt beyannameler:</strong> son tarih 31 Ekim 2026 idi. Bu tarih geçti.</li><li><strong>Çevrim içi beyannameler:</strong> en geç <strong>31 Ocak 2027 saat 11:59pm</strong>'e kadar.</li><li><strong>Borçlu olduğunuz vergiyi ödemek:</strong> en geç <strong>31 Ocak 2027 saat 11:59pm</strong>'e kadar.</li></ul>
+<h3 id="4-bir-yard-m-kurulu-undan-cretsiz-vergi-dan-manl-taxaid">4. Bir yardım kuruluşundan ücretsiz vergi danışmanlığı: TaxAid</h3>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>TaxAid</strong> bir yardım kuruluşudur.</p>
+<ul><li>Ücretsiz vergi yardımı verir.</li><li>Danışmanlık için ödeme yapamayan kişiler içindir.</li><li>Genellikle yılda <strong>£30,500'ın altında</strong> kazanıyor olmanız gerekir.</li><li>Bu, 25 Aralık 2026 itibarıyladır.</li></ul>
+<p><strong>Tax Help for Older People</strong>, <strong>Temmuz 2025</strong>'te TaxAid ile birleşti.</p>
+<ul><li>Yaşlı ve düşük gelirli misiniz?</li><li>TaxAid ile iletişime geçin.</li></ul>
+<p><strong>Yardım hattı:</strong> <strong>0345 120 3779</strong>.</p>
+<ul><li>TaxAid'e göre yardım hattı tatil döneminde kapalıdır.</li><li><strong>4 Ocak saat 9am</strong>'de yeniden açılır.</li></ul>
+<p>TaxAid başka ülkelerdeki vergiler konusunda yardımcı olamaz.</p>
+<h2 id="ba-ka-her-yerde">Başka her yerde</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Vergi idarenizin kendi web sitesini kullanın.</strong></li><li>Adresi kendiniz yazın.</li><li>Ücretsiz çevrim içi beyan veya ücretsiz bir yardım hattı olup olmadığını sorun.</li><li><strong>Gönüllülerden ücretsiz yardım olup olmadığını sorun.</strong></li><li>Bazı yardım kuruluşları, topluluk grupları veya üniversiteler ücretsiz vergi yardımı verir.</li><li><strong>Vergi indirimlerini ve iadeleri kontrol edin.</strong></li><li>Yalnızca borcunuzu değil.</li><li>Belki size borçlu olunan para olabilir.</li><li>Şunların <strong>kopyalarını saklayın</strong>:</li><li>vergi beyannameniz</li><li>gelir belgeleriniz</li><li>her mektup</li><li>Bunları birkaç yıl boyunca saklayın.</li><li><strong>Ücretlere dikkat edin.</strong></li><li>Ücret, iadenizin bir kısmı mı?</li><li>O zaman ödeme yapmadan önce koşulları okuyun.</li><li>Olası bir iadenin kendi banka hesabınıza yatmasını sağlayın.</li></ul>
+<h2 id="vergi-doland-r-c-l-klar-nas-l-fark-edilir">Vergi dolandırıcılıkları: nasıl fark edilir</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<h3 id="sahte-vergi-iadesi-mesajlar-ve-e-postalar">Sahte vergi iadesi mesajları ve e-postaları</h3>
+<p><strong>Birleşik Krallık:</strong></p>
+<p>HMRC şöyle der:</p>
+<ul><li>Vergi iadeleri hakkında asla kısa mesaj göndermez.</li><li>Kişisel bilgilerinizi veya ödeme bilgilerinizi asla kısa mesajla istemez.</li></ul>
+<ul><li>Sahte mesajları <strong>60599</strong> numarasına iletin.</li><li>Sahte e-postaları <strong>phishing@hmrc.gov.uk</strong> adresine iletin.</li><li>Ardından bunları silin.</li></ul>
+<p><strong>ABD:</strong></p>
+<ul><li>IRS'e göre IRS yalnızca izin verdiyseniz mesaj veya e-posta gönderir.</li><li>Genellikle sizinle ilk olarak <strong>mektupla</strong> iletişime geçer.</li><li>Sizi arayıp şunlarla hemen ödeme yapmanızı asla istemez:</li><li>hediye kartı</li><li>ön ödemeli banka kartı</li><li>havale</li><li>Sizi tutuklatmakla asla tehdit etmez.</li><li>Sahte IRS e-postalarını <strong>phishing@irs.gov</strong> adresine iletin.</li><li>Sahte mesaj mı?</li><li>Konu satırına "Text" (mesaj) yazarak <strong>phishing@irs.gov</strong> adresine e-posta gönderin.</li><li>Ve mesajı <strong>7726</strong> numarasına iletin.</li></ul>
+<p><strong>Her yerde:</strong></p>
+<ul><li>Bağlantılara tıklamayın.</li><li>Ekleri açmayın.</li><li>Vergi idarenizle, onun kendi web sitesindeki iletişim bilgilerini kullanarak iletişime geçin.</li></ul>
+<h3 id="vergilerinizi-cret-kar-l-nda-yapan-ki-iler">Vergilerinizi ücret karşılığında yapan kişiler</h3>
+<p>IRS şöyle uyarır:</p>
+<ul><li><strong>Ücreti iadenizin bir kısmı olan kişilerden uzak durun.</strong></li><li><strong>İadenizin kendi banka hesabınıza yatmasını sağlayın.</strong></li><li>Onların hesabına değil.</li><li><strong>Ücretli vergi beyannamesi hazırlayıcıları beyannamenizi imzalamak zorundadır.</strong></li><li>PTIN'lerini eklemek zorundadırlar.</li><li>Bu, onların hazırlayıcı vergi numarasıdır.</li><li>İmza atmayan biri "ghost preparer"dır ("hayalet hazırlayıcı").</li><li>IRS'e göre bu büyük bir tehlike işaretidir.</li><li><strong>Boş veya yarım doldurulmuş bir vergi beyannamesini asla imzalamayın.</strong></li><li><strong>Biri büyük bir iade vaat ederse dikkatli olun.</strong></li><li>Beyannamenizde yazanlardan yine siz sorumlusunuz.</li><li>Beyannameyi başkası hazırlamış olsa bile.</li><li>Kötü bir vergi beyannamesi hazırlayıcısını IRS'e bildirebilirsiniz.</li><li><strong>Form 14157</strong>'yi kullanın.</li></ul>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Gelir belgelerimi, numaramı ve banka bilgilerimi hazırladım.</li><li>☐ Resmî vergi web sitesinden başladım.</li><li>Bir mesajdaki veya e-postadaki bağlantıdan değil.</li><li>☐ Vergi beyanımı ücretsiz verip veremeyeceğimi kontrol ettim.</li><li>Örneğin IRS Free File, VITA/TCE, MilTax veya HMRC online.</li><li>☐ Bana iade veya vergi indirimi borçlu olunup olunmadığını kontrol ettim.</li><li>Geçmiş yıllar dahil.</li><li>☐ Olası bir iadenin kendi banka hesabıma yatmasını sağladım.</li><li>☐ İademin bir kısmına dayalı bir ücret ödemedim.</li><li>☐ Takıldıysam veya endişelendiysem ücretsiz yardım aldım.</li><li>Örneğin VITA/TCE, bir LITC veya TaxAid.</li><li>☐ Her sahte vergi iadesi mesajını veya e-postasını bildirdim.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Vergi beyannamesi:</strong> vergi idaresine ne kazandığınızı bildiren bir form.</li><li><strong>Vergi iadesi:</strong> fazla vergi ödediyseniz size geri ödenen para.</li><li><strong>Vergi indirimi (tax credit):</strong> verginizi azaltan veya iadenizi artıran para.</li><li><strong>IRS:</strong> ABD vergi idaresi.</li><li><strong>HMRC:</strong> Birleşik Krallık vergi idaresi.</li><li><strong>Düzeltilmiş brüt gelir (adjusted gross income, AGI):</strong> gelirinizden bazı masraflar düşüldükten sonra kalan tutar. IRS, neler alabileceğinize karar vermek için bunu kullanır.</li><li><strong>Gönüllü:</strong> ücretsiz yardım eden kişi.</li><li><strong>Son tarih:</strong> bir şeyi yapabileceğiniz son gün.</li><li><strong>Self Assessment:</strong> HMRC'ye gelirinizi bildirmenin bir yolu. Vergi önceden kesilmediğinde kullanılır.</li><li><strong>Kaydolmak:</strong> kayıt yaptırmak.</li><li><strong>P800:</strong> HMRC'den gelen bir mektup. Fazla mı yoksa eksik mi vergi ödediğinizi söyler.</li><li><strong>Denetim:</strong> vergi idaresinin vergilerinizi yakından kontrol etmesi.</li><li><strong>Vergi hazırlayıcısı:</strong> başkaları için vergi beyannamesi hazırlayan kişi.</li><li><strong>PTIN:</strong> ABD'de vergi hazırlayıcısının kimlik numarası.</li><li><strong>Dolandırıcılık:</strong> paranızı veya bilgilerinizi çalmak için bir hile.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>IRS, IRS Free File: Vergilerinizi ücretsiz hazırlayın: <a href="https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free" rel="noopener noreferrer">https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free</a></li><li>IRS Tax Tip 2026-19, IRS Free File artık daha karmaşık beyannameleri de destekliyor: <a href="https://www.irs.gov/node/157451" rel="noopener noreferrer">https://www.irs.gov/node/157451</a></li><li>IRS, Uygun vergi mükellefleri için ücretsiz beyanname hazırlama (VITA/TCE): <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener noreferrer">https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers</a></li><li>IRS, Ücretsiz beyanname hazırlama için kontrol listesi: <a href="https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation" rel="noopener noreferrer">https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation</a></li><li>Military OneSource, MilTax: <a href="https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/" rel="noopener noreferrer">https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/</a></li><li>IRS, Earned Income Tax Credit (EITC): <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" rel="noopener noreferrer">https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc</a></li><li>Taxpayer Advocate Service, Low Income Taxpayer Clinics: <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/litc/</a></li><li>Taxpayer Advocate Service, Yardım alın: <a href="https://www.taxpayeradvocate.irs.gov/get-help/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/get-help/</a></li><li>IRS, Sahte IRS, Hazine veya vergiyle ilgili e-postaları ve mesajları bildirin: <a href="https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages" rel="noopener noreferrer">https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages</a></li><li>IRS, Sizi arayanın veya kapınızı çalanın gerçekten IRS olduğunu nasıl anlarsınız: <a href="https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door" rel="noopener noreferrer">https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door</a></li><li>IRS Tax Tip 2025-11, Vergi uzmanı seçmek için ipuçları: <a href="https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional" rel="noopener noreferrer">https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional</a></li><li>IRS Tax Tip 2026-27, Hayalet hazırlayıcılara ve vergi indirimi dolandırıcılıklarına kanmayın, bilgi sahibi olun: <a href="https://www.irs.gov/node/158246" rel="noopener noreferrer">https://www.irs.gov/node/158246</a></li><li>GOV.UK, Vergi iadesi talep edin: <a href="https://www.gov.uk/claim-tax-refund" rel="noopener noreferrer">https://www.gov.uk/claim-tax-refund</a></li><li>GOV.UK, Fazla ve eksik vergi ödemeleri: <a href="https://www.gov.uk/tax-overpayments-and-underpayments" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments</a></li><li>GOV.UK, Fazla ve eksik vergi ödemeleri: size iade borçlu olunuyorsa: <a href="https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund</a></li><li>GOV.UK, HMRC çağrısı: iş masrafları için vergi iadesini kaçırmayın (18 Mayıs 2023): <a href="https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges" rel="noopener noreferrer">https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges</a></li><li>GOV.UK, Self Assessment vergi beyannameleri: son tarihler: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns/deadlines</a></li><li>GOV.UK, Self Assessment vergi beyannamenizi çevrim içi verin: <a href="https://www.gov.uk/log-in-file-self-assessment-tax-return" rel="noopener noreferrer">https://www.gov.uk/log-in-file-self-assessment-tax-return</a></li><li>GOV.UK, Şüpheli HMRC e-postalarını, kısa mesajlarını ve telefon aramalarını bildirin: <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails" rel="noopener noreferrer">https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails</a></li><li>TaxAid: <a href="https://www.taxaid.org.uk/" rel="noopener noreferrer">https://www.taxaid.org.uk/</a></li><li>TaxAid, Vergi konusunda yardıma ihtiyacım var: <a href="https://www.taxaid.org.uk/i-need-help-with-tax" rel="noopener noreferrer">https://www.taxaid.org.uk/i-need-help-with-tax</a></li><li>Tax Help for Older People: <a href="https://www.taxvol.org.uk/" rel="noopener noreferrer">https://www.taxvol.org.uk/</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Vergi Beyannamesi İçin Ücretsiz Yardım: Ücretsiz Beyan Verin, İadeleri ve Vergi İndirimlerini Talep Edin, Vergi Dolandırıcılıklarından Korunun</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help Filing Taxes: File for Free, Claim Refunds and Credits, and Avoid Tax Scams English version: free-help/guides/easy-read-free-help-filing-taxes.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-filing-taxes.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

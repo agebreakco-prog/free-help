@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: ট্যাক্স রিটার্ন জমা দিতে বিনামূল্যে সাহায্য</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: ট্যাক্স রিটার্ন জমা দিতে বিনামূল্যে সাহায্য">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: ট্যাক্স রিটার্ন জমা দিতে বিনামূল্যে সাহায্য">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-filing-taxes-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-filing-taxes.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<h1 id="">সহজ ভাষা: ট্যাক্স রিটার্ন জমা দিতে বিনামূল্যে সাহায্য</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাজ্য, আয়ারল্যান্ড, যুক্তরাষ্ট্র, কানাডা ও অস্ট্রেলিয়ার সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">আপনার কি এখনই সাহায্য দরকার?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>কোনো টেক্সট বা ইমেইলে কি বলা হয়েছে যে আপনার রিফান্ড পাওনা আছে?</strong></p>
+<ul><li><strong>লিংকে ক্লিক করবেন না।</strong></li><li>HMRC বলে, তারা কখনোই টেক্সটের মাধ্যমে ট্যাক্স রিফান্ডের কথা জানায় না।</li><li>IRS বলে, আপনি রাজি হয়ে থাকলে তবেই তারা টেক্সট বা ইমেইল করে।</li><li>নিচে "ট্যাক্স প্রতারণা" অংশ দেখুন।</li></ul>
+<p><strong>ট্যাক্সের দেনা, কোনো বিল বা কোনো চিঠি নিয়ে কি চিন্তায় আছেন?</strong></p>
+<ul><li>বিনামূল্যে সাহায্য আছে।</li><li>নিচে যুক্তরাষ্ট্র ও যুক্তরাজ্যের অংশ দেখুন।</li></ul>
+<p><strong>আপনার কি সব আশা শেষ বলে মনে হচ্ছে?</strong></p>
+<p><strong>আপনার কি নিজের জীবন শেষ করার চিন্তা আসছে?</strong></p>
+<p>আপনি বিনামূল্যে কারও সঙ্গে কথা বলতে পারেন:</p>
+<ul><li><strong>যুক্তরাজ্য ও আয়ারল্যান্ড:</strong> Samaritans। <strong>116 123</strong> নম্বরে কল করুন।</li><li>এটি বিনামূল্যে।</li><li>আপনি দিনে বা রাতে কল করতে পারেন।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>988</strong>-এ কল বা টেক্সট করুন।</li><li>এটি বিনামূল্যে ও গোপনীয়।</li><li>এটি 24/7 খোলা।</li></ul>
+<p><strong>টাকার দুশ্চিন্তা কি জমে যাচ্ছে?</strong></p>
+<ul><li>আমাদের গাইড "জরুরি নগদ অনুদান ও সংকটকালীন পেমেন্ট" দেখুন।</li><li>এবং আমাদের গাইড "পাওনাদারদের সঙ্গে কীভাবে কথা বলবেন এবং কিস্তিতে পরিশোধের পরিকল্পনা করবেন" দেখুন।</li></ul>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>একটি সাধারণ ট্যাক্স রিটার্নের জন্য আপনাকে টাকা দিতে হবে না।</p>
+<p>ট্যাক্স রিফান্ড দাবি করতে আপনাকে টাকা দিতে হবে না।</p>
+<p>সরকার ও দাতব্য সংস্থাগুলোর আছে:</p>
+<ul><li>ট্যাক্সের কাজ করার বিনামূল্যের টুল</li><li>স্বেচ্ছাসেবকদের কাছ থেকে বিনামূল্যে সাহায্য</li><li>আপনার পাওনা টাকা দাবি করতে সাহায্য</li></ul>
+<p>এই গাইডে আছে:</p>
+<ul><li>যুক্তরাষ্ট্র</li><li>যুক্তরাজ্য</li><li>অন্য জায়গা</li></ul>
+<p>এতে আরও বলা আছে কীভাবে ট্যাক্স প্রতারণা চিনবেন।</p>
+<p><strong>সবচেয়ে গুরুত্বপূর্ণ পদক্ষেপ সব জায়গায় একই:</strong></p>
+<ul><li>আপনার ট্যাক্স অফিসের <strong>নিজস্ব ওয়েবসাইট</strong> থেকে শুরু করুন।</li><li>যুক্তরাষ্ট্রে এটি হলো IRS.gov।</li><li>যুক্তরাজ্যে এটি হলো GOV.UK।</li><li>ঠিকানাটি নিজে টাইপ করুন।</li><li>কোনো টেক্সট বা ইমেইলের লিংকে ক্লিক করবেন না।</li></ul>
+<p>নিয়ম, সীমা ও শেষ তারিখ প্রতি বছর বদলায়।</p>
+<p><strong>সবসময় সরকারি পেজ দেখে নিন।</strong></p>
+<p>কোনো সিদ্ধান্ত নেওয়ার আগে এটি করুন।</p>
+<h2 id="5">শুরু করার আগে: 5টি জিনিস যা সাহায্য করে</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>আপনার কাগজপত্র জোগাড় করুন।</strong></li><li>প্রতিটি চাকরি থেকে আপনি কত আয় করেছেন, তা দেখানোর কাগজ।</li><li>যুক্তরাষ্ট্রে: W-2 ও 1099 ফর্ম।</li><li>যুক্তরাজ্যে: আপনার P60 বা P800 চিঠি।</li><li>আপনি যে ভাতা পান, তার কাগজ।</li><li>গত বছরের ট্যাক্স রিটার্ন, যদি থাকে।</li><li>☐ <strong>আপনার নম্বর হাতের কাছে রাখুন।</strong></li><li>যুক্তরাষ্ট্র: আপনার Social Security number।</li><li>যুক্তরাজ্য: আপনার National Insurance number।</li><li>যুক্তরাজ্য: আপনার Unique Taxpayer Reference, যদি থাকে।</li><li>☐ <strong>আপনার ব্যাংকের তথ্য হাতের কাছে রাখুন।</strong></li><li>যাতে রিফান্ড <strong>আপনার নিজের</strong> ব্যাংক অ্যাকাউন্টে আসে।</li><li>☐ সরকারি ওয়েবসাইটে <strong>শেষ তারিখ দেখে নিন</strong>।</li><li>☐ <strong>ট্যাক্স ক্রেডিট সম্পর্কে জিজ্ঞেস করুন।</strong></li><li>আপনি খুব কম আয় করলেও হয়তো আপনার টাকা পাওনা আছে।</li></ul>
+<h2 id="">যুক্তরাষ্ট্র</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1-irs-free-file">1. IRS Free File</h3>
+<p>এটি ট্যাক্সের কাজ করার বিনামূল্যের সফটওয়্যার।</p>
+<ul><li><strong>ধাপে ধাপে গাইড করা সফটওয়্যার:</strong></li><li>আপনার আয় <strong>$95,000 বা তার কম</strong> হলে এটি বিনামূল্যে।</li><li>এই আয়কে বলা হয় "adjusted gross income" (অ্যাডজাস্টেড গ্রস ইনকাম) বা AGI।</li><li>এটি IRS.gov থেকে নেওয়া, 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li><li>2025 সালের ট্যাক্স রিটার্নের জন্য সীমা ছিল <strong>$89,000</strong>।</li><li>শুরু করার আগে আপনার ট্যাক্স বছরের সীমা দেখে নিন।</li><li><strong>Free File Fillable Forms:</strong></li><li>বিনামূল্যের ফর্ম, যা আপনি অনলাইনে পূরণ করেন।</li><li><strong>যেকোনো আয়ের</strong> জন্য।</li><li>নিজের ট্যাক্স নিজে করতে স্বচ্ছন্দ হলে এটি ভালো।</li><li><strong>কখন:</strong></li><li>IRS.gov বলে, Free File আপাতত বন্ধ আছে।</li><li>এতে <strong>জানুয়ারি 2027</strong>-এ আবার দেখতে বলা হয়েছে।</li><li>এটি 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li><li><strong>IRS.gov</strong>-এর IRS Free File পেজ থেকে শুরু করুন।</li><li>কোনো বিজ্ঞাপন বা সার্চের ফলাফল থেকে নয়।</li></ul>
+<h3 id="2-vita-tce">2. VITA ও TCE</h3>
+<p>এটি IRS-এর প্রশিক্ষণ পাওয়া স্বেচ্ছাসেবকদের কাছ থেকে বিনামূল্যে সাহায্য।</p>
+<p><strong>VITA</strong> যাঁদের জন্য:</p>
+<ul><li>যাঁরা <strong>প্রায় $70,244 বা তার কম</strong> আয় করেন</li><li>এটি 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li><li>সবার জন্য কোনো নির্দিষ্ট সীমা নেই।</li><li>আপনার স্থানীয় সাইটে জিজ্ঞেস করুন।</li><li>প্রতিবন্ধী মানুষ</li><li>যাঁরা বেশি ইংরেজি বলতে পারেন না</li></ul>
+<p><strong>TCE</strong> যাঁদের জন্য:</p>
+<ul><li><strong>60 বা তার বেশি বয়সী</strong> মানুষ</li><li>এটি সবচেয়ে বেশি সাহায্য করে পেনশন ও অবসর নিয়ে।</li><li>বেশিরভাগ TCE সাইট চালায় <strong>AARP Tax-Aide</strong>।</li></ul>
+<p><strong>একটি সাইট খুঁজুন:</strong></p>
+<ul><li>IRS.gov-এ VITA/TCE খোঁজার টুল ব্যবহার করুন।</li><li>অথবা <strong>800-906-9887</strong> নম্বরে কল করুন।</li><li>AARP Tax-Aide-এর জন্য <strong>888-227-7669</strong> নম্বরে কল করুন।</li><li>জানুয়ারি থেকে এপ্রিল।</li></ul>
+<p>কিছু সাইটে <strong>"Self-Prep"</strong> আছে।</p>
+<ul><li>আপনি নিজের ট্যাক্স নিজে করেন।</li><li>সাহায্য করার জন্য একজন স্বেচ্ছাসেবক সেখানে থাকেন।</li></ul>
+<h3 id="vita-tce">VITA বা TCE-তে কী নিয়ে যাবেন</h3>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<ul><li>আপনার ছবিসহ ID</li><li>এবং যৌথভাবে রিটার্ন জমা দিলে আপনার স্বামী বা স্ত্রীর ছবিসহ ID</li><li>রিটার্নে থাকা সবার Social Security card</li><li>রিটার্নে থাকা সবার জন্মতারিখ</li><li>আপনার সব চাকরির কাগজ (W-2, W-2G, 1099-R, 1099-MISC)</li><li>আপনার Social Security বিবরণী (SSA-1099), যদি থাকে</li><li>সুদ নিয়ে ব্যাংকের কাগজ (1099)</li><li>গত বছরের ট্যাক্স রিটার্ন, যদি থাকে</li><li>রিফান্ডের জন্য আপনার ব্যাংকের তথ্য</li><li>যেমন, একটি ফাঁকা চেক</li><li>শিশুযত্নের জন্য আপনি কত টাকা দিয়েছেন</li><li>এবং শিশুযত্ন সেবাদাতার ট্যাক্স ID নম্বর</li><li>Form 1095-A, যদি থাকে</li></ul>
+<p>আপনি কি বিবাহিত এবং যৌথভাবে রিটার্ন জমা দিচ্ছেন?</p>
+<ul><li>সই করার জন্য <strong>আপনাদের দুজনকেই সেখানে থাকতে হবে</strong>।</li></ul>
+<h3 id="3-miltax">3. MilTax</h3>
+<p>এটি সামরিক বাহিনীর সঙ্গে যুক্ত মানুষদের জন্য বিনামূল্যে।</p>
+<ul><li>বিনামূল্যের ট্যাক্স সফটওয়্যার।</li><li>ট্যাক্স বিশেষজ্ঞদের কাছ থেকে বিনামূল্যে সাহায্য।</li><li>এটি Military OneSource-এর।</li></ul>
+<p><strong>কারা এটি ব্যবহার করতে পারেন:</strong></p>
+<ul><li>যাঁরা এখন সামরিক বাহিনীতে কাজ করছেন</li><li>তাঁদের পরিবার, যদি তাঁরা যোগ্য হন</li><li>মৃত সেনাসদস্যদের জীবিত পরিবার (survivors)</li><li>প্রাক্তন সেনাসদস্য, বাহিনী ছাড়ার পর 365 দিন পর্যন্ত</li></ul>
+<p><strong>এটি কী কী কভার করে:</strong></p>
+<ul><li>আপনার ফেডারেল ট্যাক্স রিটার্ন</li><li><strong>সর্বোচ্চ 5টি স্টেট রিটার্ন</strong></li></ul>
+<p><strong>কখন:</strong></p>
+<ul><li>সফটওয়্যারটি <strong>জানুয়ারি 2027</strong>-এ পাওয়া যাবে।</li><li>এটি 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li></ul>
+<p><strong>ফোন:</strong> <strong>800-342-9647</strong>।</p>
+<h3 id="4">4. যে ট্যাক্স ক্রেডিটগুলো আপনি হয়তো হারাচ্ছেন</h3>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Earned Income Tax Credit (EITC)</strong> কর্মী ও পরিবারদের সাহায্য করে।</p>
+<p>এটি কম বা মাঝারি আয়ের মানুষদের জন্য।</p>
+<ul><li>এটি আপনার দেয় ট্যাক্স কমাতে পারে।</li><li>এটি হয়তো আপনার রিফান্ড বাড়াতে পারে।</li><li>আপনি কত পাবেন, তা এই রকম বিষয়ের ওপর নির্ভর করে:</li><li>আপনার আয়</li><li>আপনার সন্তান</li><li>বর্তমান পরিমাণ IRS.gov-এ দেখে নিন।</li></ul>
+<p>আগে কি এটি নিতে ভুলে গিয়েছিলেন?</p>
+<ul><li>IRS.gov-এ বলা আছে কীভাবে <strong>আগের বছরগুলোর জন্য</strong> এটি দাবি করবেন।</li><li>একজন VITA স্বেচ্ছাসেবককে জিজ্ঞেস করুন।</li></ul>
+<h3 id="5-irs">5. IRS নিয়ে সমস্যা</h3>
+<p><strong>Low Income Taxpayer Clinics (LITCs)</strong> এসব বিষয়ে সাহায্য করতে পারে:</p>
+<ul><li>IRS আপনার ট্যাক্স পরীক্ষা করলে (অডিট)</li><li>ট্যাক্সের দেনা</li><li>IRS-এর চিঠি</li></ul>
+<p>এগুলো <strong>বিনামূল্যে বা অল্প ফি-তে</strong> সাহায্য করে।</p>
+<ul><li>আপনার আয় যথেষ্ট কম কি না, তা প্রতিটি ক্লিনিক নিজে ঠিক করে।</li><li>যে টাকা নিয়ে বিরোধ, তা সাধারণত $50,000-এর কম।</li></ul>
+<p><strong>Taxpayer Advocate Service</strong> হলো IRS-এর একটি অংশ।</p>
+<ul><li>কিন্তু এটি স্বাধীনভাবে কাজ করে।</li><li>এটি মানুষকে IRS-এর সঙ্গে সমস্যা মেটাতে সাহায্য করে।</li><li>এটি আপনাকে সাহায্য করতে পারে কি না দেখতে এর অনলাইন টুল ব্যবহার করুন।</li></ul>
+<h2 id="">যুক্তরাজ্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<h3 id="1">1. নিজেই বিনামূল্যে ট্যাক্স রিফান্ড দাবি করুন</h3>
+<p>আপনি কি বেশি ট্যাক্স দিয়েছেন?</p>
+<p>আপনি হয়তো টাকা ফেরত পেতে পারেন।</p>
+<p>যেমন, এসবের ওপর:</p>
+<ul><li>চাকরির বেতন</li><li>আপনার চাকরির খরচ</li><li>যেমন বাড়ি থেকে কাজ, জ্বালানি, কাজের পোশাক বা যন্ত্রপাতি</li><li>চাকরি হারানোর সময় পাওয়া টাকা (redundancy)</li><li>সঞ্চয়ের সুদ</li><li>একটি Self Assessment ট্যাক্স রিটার্ন</li></ul>
+<p>GOV.UK-এ একটি বিনামূল্যের অনলাইন চেকার আছে:</p>
+<ul><li><strong>gov.uk/claim-tax-refund</strong></li></ul>
+<h3 id="p800">P800 চিঠি</h3>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>HMRC হয়তো আপনাকে একটি <strong>P800</strong> চিঠি পাঠাতে পারে।</p>
+<ul><li>এতে বলা থাকে আপনি খুব বেশি বা খুব কম ট্যাক্স দিয়েছেন কি না।</li><li>ট্যাক্স বছর শেষ হয় <strong>5 এপ্রিল</strong>।</li><li>চিঠিগুলো <strong>জুন থেকে নভেম্বরের</strong> মধ্যে পাঠানো হয়।</li><li>আপনি চাকরি করলে বা পেনশন পেলে তবেই একটি চিঠি পান।</li></ul>
+<p><strong>P800 থেকে আপনার রিফান্ড পাওয়া:</strong></p>
+<ul><li>অনলাইনে দাবি করুন।</li><li>আপনার চিঠির নম্বরটি লাগবে।</li><li>এবং আপনার National Insurance number লাগবে।</li><li>অথবা আপনার personal tax account বা HMRC app ব্যবহার করুন।</li><li>এর জন্য যুক্তরাজ্যের একটি ব্যাংক অ্যাকাউন্ট লাগবে।</li><li>অনলাইন দাবির টাকা <strong>5 কর্মদিবসের মধ্যে</strong> দেওয়া হয়।</li><li>আপনার চিঠিতে কি বলা আছে যে আপনি একটি চেক পাবেন?</li><li>তাহলে HMRC-র সঙ্গে যোগাযোগ করার দরকার নেই।</li></ul>
+<h3 id="2">2. আপনার রিফান্ডের অংশ অন্যকে দিয়ে দেবেন না</h3>
+<p>HMRC মে 2023-এ এটি বলেছিল:</p>
+<ul><li>GOV.UK-এ এর <strong>অনলাইন সেবায়</strong> নিজেই দাবি করুন।</li><li><strong>সব</strong> টাকা পাওয়া নিশ্চিত করার এটাই একমাত্র উপায়।</li><li>যে কোম্পানিগুলো আপনার হয়ে দাবি করে, তারা সবসময় চার্জ নেয়।</li><li>কিছু কোম্পানি আপনার রিফান্ডের <strong>অর্ধেক পর্যন্ত</strong> নিয়ে নেয়।</li></ul>
+<p>তবুও কি আপনি কোনো কোম্পানি ব্যবহার করতে চান?</p>
+<ul><li>আগে শর্তগুলো মনোযোগ দিয়ে পড়ুন।</li><li>তারা কত টাকা নেবে, দেখে নিন।</li></ul>
+<h3 id="3-self-assessment">3. Self Assessment ট্যাক্স রিটার্ন</h3>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>HMRC-র কাছে অনলাইনে জমা দিন।</strong></li><li>এটা কি আপনার প্রথমবার?</li><li>আগে আপনাকে অবশ্যই <strong>নিবন্ধন</strong> করতে হবে।</li><li>শেষ মুহূর্তের জন্য ফেলে রাখবেন না।</li></ul>
+<p><strong>2025 থেকে 2026 ট্যাক্স বছরের শেষ তারিখ</strong></p>
+<p>এগুলো GOV.UK থেকে নেওয়া, 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</p>
+<ul><li><strong>কাগজে রিটার্ন:</strong> শেষ তারিখ ছিল 31 অক্টোবর 2026। সেটি পার হয়ে গেছে।</li><li><strong>অনলাইন রিটার্ন:</strong> <strong>31 জানুয়ারি 2027 তারিখে 11:59pm</strong>-এর মধ্যে।</li><li><strong>দেয় ট্যাক্স পরিশোধ:</strong> <strong>31 জানুয়ারি 2027 তারিখে 11:59pm</strong>-এর মধ্যে।</li></ul>
+<h3 id="4-taxaid">4. একটি দাতব্য সংস্থা থেকে বিনামূল্যে ট্যাক্স পরামর্শ: TaxAid</h3>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>TaxAid</strong> একটি দাতব্য সংস্থা।</p>
+<ul><li>এটি বিনামূল্যে ট্যাক্স সাহায্য দেয়।</li><li>এটি তাঁদের জন্য, যাঁরা পরামর্শের জন্য টাকা দিতে পারেন না।</li><li>সাধারণত আপনার আয় বছরে <strong>£30,500-এর কম</strong> হতেই হবে।</li><li>এটি 25 ডিসেম্বর 2026 তারিখের তথ্য অনুযায়ী।</li></ul>
+<p><strong>Tax Help for Older People</strong> <strong>জুলাই 2025</strong>-এ TaxAid-এর সঙ্গে যুক্ত হয়েছে।</p>
+<ul><li>আপনি কি বয়স্ক এবং আপনার আয় কম?</li><li>TaxAid-এর সঙ্গে যোগাযোগ করুন।</li></ul>
+<p><strong>হেল্পলাইন:</strong> <strong>0345 120 3779</strong>।</p>
+<ul><li>TaxAid বলে, ছুটির সময় এটি বন্ধ থাকে।</li><li>এটি আবার খুলবে <strong>4 জানুয়ারি 9am</strong>-এ।</li></ul>
+<p>TaxAid অন্য দেশের ট্যাক্স নিয়ে সাহায্য করতে পারে না।</p>
+<h2 id="">অন্য যেকোনো জায়গায়</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>আপনার ট্যাক্স অফিসের নিজস্ব ওয়েবসাইট ব্যবহার করুন।</strong></li><li>ঠিকানাটি নিজে টাইপ করুন।</li><li>সেখানে বিনামূল্যে অনলাইনে জমা দেওয়ার সুবিধা বা বিনামূল্যের হেল্পলাইন আছে কি না জিজ্ঞেস করুন।</li><li><strong>স্বেচ্ছাসেবকদের বিনামূল্যের সাহায্য সম্পর্কে জিজ্ঞেস করুন।</strong></li><li>কিছু দাতব্য সংস্থা, কমিউনিটি গ্রুপ বা বিশ্ববিদ্যালয় বিনামূল্যে ট্যাক্স সাহায্য দেয়।</li><li><strong>ক্রেডিট ও রিফান্ড আছে কি না দেখুন।</strong></li><li>শুধু আপনার দেনা নয়।</li><li>হয়তো আপনার টাকা পাওনা আছে।</li><li>এগুলোর <strong>কপি রাখুন</strong>:</li><li>আপনার ট্যাক্স রিটার্ন</li><li>আপনার আয়ের কাগজপত্র</li><li>প্রতিটি চিঠি</li><li>কয়েক বছর পর্যন্ত এগুলো রাখুন।</li><li><strong>ফি নিয়ে সাবধান থাকুন।</strong></li><li>ফি কি আপনার রিফান্ডের একটি অংশ?</li><li>তাহলে টাকা দেওয়ার আগে শর্তগুলো পড়ুন।</li><li>নিশ্চিত করুন যে যেকোনো রিফান্ড আপনার নিজের ব্যাংক অ্যাকাউন্টে যায়।</li></ul>
+<h2 id="">ট্যাক্স প্রতারণা: কীভাবে চিনবেন</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<h3 id="">ভুয়া ট্যাক্স রিফান্ডের টেক্সট ও ইমেইল</h3>
+<p><strong>যুক্তরাজ্য:</strong></p>
+<p>HMRC বলে:</p>
+<ul><li>এটি কখনোই ট্যাক্স রিবেট নিয়ে টেক্সট পাঠায় না।</li><li>এটি কখনোই টেক্সটে ব্যক্তিগত তথ্য বা পেমেন্টের তথ্য চায় না।</li></ul>
+<ul><li>ভুয়া টেক্সট <strong>60599</strong> নম্বরে ফরোয়ার্ড করুন।</li><li>ভুয়া ইমেইল <strong>phishing@hmrc.gov.uk</strong>-এ ফরোয়ার্ড করুন।</li><li>তারপর সেগুলো মুছে ফেলুন।</li></ul>
+<p><strong>যুক্তরাষ্ট্র:</strong></p>
+<ul><li>IRS বলে, আপনি রাজি হয়ে থাকলে তবেই তারা টেক্সট বা ইমেইল করে।</li><li>তারা সাধারণত প্রথমে <strong>চিঠির মাধ্যমে</strong> যোগাযোগ করে।</li><li>তারা কখনোই ফোন করে এগুলো দিয়ে সঙ্গে সঙ্গে টাকা দিতে বাধ্য করবে না:</li><li>গিফট কার্ড</li><li>প্রিপেইড ডেবিট কার্ড</li><li>ওয়্যার ট্রান্সফার</li><li>তারা কখনোই আপনাকে গ্রেপ্তার করানোর হুমকি দেবে না।</li><li>ভুয়া IRS ইমেইল <strong>phishing@irs.gov</strong>-এ ফরোয়ার্ড করুন।</li><li>ভুয়া টেক্সট?</li><li>সাবজেক্টে "Text" লিখে <strong>phishing@irs.gov</strong>-এ ইমেইল করুন।</li><li>এবং টেক্সটটি <strong>7726</strong> নম্বরে ফরোয়ার্ড করুন।</li></ul>
+<p><strong>সব জায়গায়:</strong></p>
+<ul><li>লিংকে ক্লিক করবেন না।</li><li>অ্যাটাচমেন্ট খুলবেন না।</li><li>আপনার ট্যাক্স অফিসের নিজস্ব ওয়েবসাইটের তথ্য ব্যবহার করে তাদের সঙ্গে যোগাযোগ করুন।</li></ul>
+<h3 id="">যাঁরা টাকা নিয়ে আপনার ট্যাক্সের কাজ করে দেন</h3>
+<p>IRS সতর্ক করে:</p>
+<ul><li><strong>যাঁদের ফি আপনার রিফান্ডের একটি অংশ, তাঁদের এড়িয়ে চলুন।</strong></li><li><strong>নিশ্চিত করুন যে আপনার রিফান্ড আপনার নিজের ব্যাংক অ্যাকাউন্টে যায়।</strong></li><li>তাঁদের অ্যাকাউন্টে নয়।</li><li><strong>টাকা নেওয়া ট্যাক্স প্রিপেয়ারদের অবশ্যই আপনার রিটার্নে সই করতে হবে।</strong></li><li>তাঁদের অবশ্যই তাঁদের PTIN লিখতে হবে।</li><li>এটি তাঁদের ট্যাক্স প্রিপেয়ার নম্বর।</li><li>যিনি সই করবেন না, তিনি একজন "ghost preparer" (ভূতুড়ে প্রিপেয়ার)।</li><li>IRS বলে, এটি একটি বড় বিপদসংকেত।</li><li><strong>কখনোই ফাঁকা বা অর্ধেক পূরণ করা ট্যাক্স রিটার্নে সই করবেন না।</strong></li><li><strong>কেউ বড় রিফান্ডের প্রতিশ্রুতি দিলে সাবধান থাকুন।</strong></li><li>আপনার রিটার্নে যা আছে, তার দায় তবুও আপনার।</li><li>এমনকি অন্য কেউ এটি তৈরি করে দিলেও।</li><li>আপনি খারাপ ট্যাক্স প্রিপেয়ারের বিরুদ্ধে IRS-এর কাছে রিপোর্ট করতে পারেন।</li><li><strong>Form 14157</strong> ব্যবহার করুন।</li></ul>
+<h2 id="">চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ আমি আমার আয়ের কাগজপত্র, নম্বর ও ব্যাংকের তথ্য জোগাড় করে রেখেছি।</li><li>☐ আমি সরকারি ট্যাক্স ওয়েবসাইট থেকে শুরু করেছি।</li><li>কোনো টেক্সট বা ইমেইলের লিংক থেকে নয়।</li><li>☐ আমি বিনামূল্যে আমার ট্যাক্সের কাজ করতে পারি কি না দেখেছি।</li><li>যেমন, IRS Free File, VITA/TCE, MilTax বা HMRC অনলাইন।</li><li>☐ আমার রিফান্ড বা ক্রেডিট পাওনা আছে কি না দেখেছি।</li><li>আগের বছরগুলোর জন্যও।</li><li>☐ আমি নিশ্চিত করেছি যে যেকোনো রিফান্ড আমার নিজের ব্যাংক অ্যাকাউন্টে যায়।</li><li>☐ আমি আমার রিফান্ডের অংশের ভিত্তিতে কোনো ফি দিইনি।</li><li>☐ আটকে গেলে বা দুশ্চিন্তা হলে আমি বিনামূল্যে সাহায্য নিয়েছি।</li><li>যেমন, VITA/TCE, একটি LITC বা TaxAid।</li><li>☐ আমি যেকোনো ভুয়া ট্যাক্স রিফান্ডের টেক্সট বা ইমেইল রিপোর্ট করেছি।</li></ul>
+<h2 id="">কঠিন শব্দ</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>ট্যাক্স রিটার্ন:</strong> একটি ফর্ম, যাতে ট্যাক্স অফিসকে জানানো হয় আপনি কত আয় করেছেন।</li><li><strong>ট্যাক্স রিফান্ড:</strong> আপনি বেশি ট্যাক্স দিয়ে থাকলে যে টাকা ফেরত দেওয়া হয়।</li><li><strong>ট্যাক্স ক্রেডিট:</strong> এমন টাকা, যা আপনার ট্যাক্স কমায় বা আপনার রিফান্ড বাড়ায়।</li><li><strong>IRS:</strong> যুক্তরাষ্ট্রের ট্যাক্স অফিস।</li><li><strong>HMRC:</strong> যুক্তরাজ্যের ট্যাক্স অফিস।</li><li><strong>Adjusted gross income (AGI):</strong> আপনার আয় থেকে কিছু খরচ বাদ দিয়ে যা থাকে। আপনি কী পেতে পারেন, তা ঠিক করতে IRS এটি ব্যবহার করে।</li><li><strong>স্বেচ্ছাসেবক:</strong> যিনি বিনামূল্যে সাহায্য করেন।</li><li><strong>শেষ তারিখ:</strong> কোনো কাজ করার শেষ দিন।</li><li><strong>Self Assessment:</strong> HMRC-কে আপনার আয় জানানোর একটি উপায়। আগে থেকে ট্যাক্স কেটে নেওয়া না হলে আপনি এটি ব্যবহার করেন।</li><li><strong>নিবন্ধন:</strong> নাম লেখানো (সাইন আপ করা)।</li><li><strong>P800:</strong> HMRC-র একটি চিঠি। এতে বলা থাকে আপনি খুব বেশি বা খুব কম ট্যাক্স দিয়েছেন কি না।</li><li><strong>অডিট:</strong> যখন ট্যাক্স অফিস আপনার ট্যাক্স খুঁটিয়ে পরীক্ষা করে।</li><li><strong>ট্যাক্স প্রিপেয়ার:</strong> যিনি অন্যদের ট্যাক্স রিটার্ন তৈরি করে দেন।</li><li><strong>PTIN:</strong> যুক্তরাষ্ট্রে ট্যাক্স প্রিপেয়ারের ID নম্বর।</li><li><strong>প্রতারণা:</strong> আপনার টাকা বা তথ্য চুরি করার একটি কৌশল।</li></ul>
+<h2 id="">লিংক</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>IRS, IRS Free File: বিনামূল্যে আপনার ট্যাক্স করুন: <a href="https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free" rel="noopener noreferrer">https://www.irs.gov/filing/irs-free-file-do-your-taxes-for-free</a></li><li>IRS Tax Tip 2026-19, IRS Free File এখন আরও জটিল রিটার্নও সমর্থন করে: <a href="https://www.irs.gov/node/157451" rel="noopener noreferrer">https://www.irs.gov/node/157451</a></li><li>IRS, যোগ্য করদাতাদের জন্য বিনামূল্যে ট্যাক্স রিটার্ন তৈরি (VITA/TCE): <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" rel="noopener noreferrer">https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers</a></li><li>IRS, বিনামূল্যে ট্যাক্স রিটার্ন তৈরির চেকলিস্ট: <a href="https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation" rel="noopener noreferrer">https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation</a></li><li>Military OneSource, MilTax: <a href="https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/" rel="noopener noreferrer">https://www.militaryonesource.mil/financial-legal/taxes/miltax-military-tax-services/</a></li><li>IRS, Earned Income Tax Credit (EITC): <a href="https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" rel="noopener noreferrer">https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc</a></li><li>Taxpayer Advocate Service, Low Income Taxpayer Clinics: <a href="https://www.taxpayeradvocate.irs.gov/litc/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/litc/</a></li><li>Taxpayer Advocate Service, সাহায্য নিন: <a href="https://www.taxpayeradvocate.irs.gov/get-help/" rel="noopener noreferrer">https://www.taxpayeradvocate.irs.gov/get-help/</a></li><li>IRS, ভুয়া IRS, Treasury বা ট্যাক্স-সংক্রান্ত ইমেইল ও মেসেজ রিপোর্ট করুন: <a href="https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages" rel="noopener noreferrer">https://www.irs.gov/help/report-fraud/report-fake-irs-treasury-or-tax-related-emails-and-messages</a></li><li>IRS, কীভাবে বুঝবেন সত্যিই IRS ফোন করছে বা দরজায় এসেছে: <a href="https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door" rel="noopener noreferrer">https://www.irs.gov/newsroom/how-to-know-its-really-the-irs-calling-or-knocking-on-your-door</a></li><li>IRS Tax Tip 2025-11, ট্যাক্স পেশাদার বেছে নেওয়ার পরামর্শ: <a href="https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional" rel="noopener noreferrer">https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional</a></li><li>IRS Tax Tip 2026-27, ghost preparer ও ট্যাক্স ক্রেডিট প্রতারণা সম্পর্কে জানুন, প্রতারিত হবেন না: <a href="https://www.irs.gov/node/158246" rel="noopener noreferrer">https://www.irs.gov/node/158246</a></li><li>GOV.UK, ট্যাক্স রিফান্ড দাবি করুন: <a href="https://www.gov.uk/claim-tax-refund" rel="noopener noreferrer">https://www.gov.uk/claim-tax-refund</a></li><li>GOV.UK, বেশি বা কম ট্যাক্স দেওয়া: <a href="https://www.gov.uk/tax-overpayments-and-underpayments" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments</a></li><li>GOV.UK, বেশি বা কম ট্যাক্স দেওয়া: আপনার রিফান্ড পাওনা থাকলে: <a href="https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund" rel="noopener noreferrer">https://www.gov.uk/tax-overpayments-and-underpayments/if-youre-due-a-refund</a></li><li>GOV.UK, কাজের খরচের ট্যাক্স রিফান্ড হাতছাড়া করবেন না, HMRC-র আহ্বান (18 মে 2023): <a href="https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges" rel="noopener noreferrer">https://www.gov.uk/government/news/dont-miss-out-on-a-tax-refund-for-work-expenses-hmrc-urges</a></li><li>GOV.UK, Self Assessment ট্যাক্স রিটার্ন: শেষ তারিখ: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns/deadlines</a></li><li>GOV.UK, আপনার Self Assessment ট্যাক্স রিটার্ন অনলাইনে জমা দিন: <a href="https://www.gov.uk/log-in-file-self-assessment-tax-return" rel="noopener noreferrer">https://www.gov.uk/log-in-file-self-assessment-tax-return</a></li><li>GOV.UK, সন্দেহজনক HMRC ইমেইল, টেক্সট মেসেজ ও ফোনকল রিপোর্ট করুন: <a href="https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails" rel="noopener noreferrer">https://www.gov.uk/government/organisations/hm-revenue-customs/contact/reporting-fraudulent-emails</a></li><li>TaxAid: <a href="https://www.taxaid.org.uk/" rel="noopener noreferrer">https://www.taxaid.org.uk/</a></li><li>TaxAid, ট্যাক্স নিয়ে আমার সাহায্য দরকার: <a href="https://www.taxaid.org.uk/i-need-help-with-tax" rel="noopener noreferrer">https://www.taxaid.org.uk/i-need-help-with-tax</a></li><li>Tax Help for Older People: <a href="https://www.taxvol.org.uk/" rel="noopener noreferrer">https://www.taxvol.org.uk/</a></li><li>Samaritans (যুক্তরাজ্য ও আয়ারল্যান্ড): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (যুক্তরাষ্ট্র): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষা গাইডে শুধু পূর্ণ গাইডের তথ্য ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>অবাধে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: ট্যাক্স রিটার্ন জমা দিতে বিনামূল্যে সাহায্য: বিনামূল্যে রিটার্ন জমা দিন, রিফান্ড ও ক্রেডিট দাবি করুন, এবং ট্যাক্স প্রতারণা এড়িয়ে চলুন</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help Filing Taxes: File for Free, Claim Refunds and Credits, and Avoid Tax Scams English version: free-help/guides/easy-read-free-help-filing-taxes.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-filing-taxes.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
