@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Sunteți în vârstă și nu vă ajung banii?</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Sunteți în vârstă și nu vă ajung banii?">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Sunteți în vârstă și nu vă ajung banii?">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-older-people-benefits-you-might-be-missing.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-older-people-benefits-you-might-be-missing-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-older-people-benefits-you-might-be-missing.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-sunte-i-n-v-rst-i-nu-v-ajung-banii">Ușor de citit: Sunteți în vârstă și nu vă ajung banii?</h1>
+<p><strong>Notă:</strong> serviciile din Regatul Unit, Irlanda, SUA, Canada și Australia prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="ave-i-nevoie-de-ajutor-chiar-acum">Aveți nevoie de ajutor chiar acum?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Este cineva foarte bolnav sau rănit?</strong></p>
+<ul><li><strong>Regatul Unit:</strong> sunați la <strong>999</strong>.</li><li><strong>SUA:</strong> sunați la <strong>911</strong>.</li></ul>
+<p><strong>Aveți nevoie de consiliere gratuită? (Regatul Unit)</strong></p>
+<ul><li>Sunați la Age UK Advice Line, la <strong>0800 678 1602</strong>.</li><li>Apelul este gratuit.</li><li>Linia Age UK este deschisă de la 8am la 7pm.</li><li>Linia Age UK este deschisă în fiecare zi a anului.</li></ul>
+<p><strong>Aveți nevoie de ajutor în zona dumneavoastră? (SUA)</strong></p>
+<ul><li>Sunați la Eldercare Locator (un serviciu pentru persoanele în vârstă), la <strong>1-800-677-1116</strong>.</li></ul>
+<h2 id="v-este-foarte-greu-suflete-te">Vă este foarte greu sufletește?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Puteți vorbi gratuit cu cineva.</p>
+<ul><li><strong>Regatul Unit și Irlanda:</strong> Samaritans.</li><li>Sunați la <strong>116 123</strong>.</li><li>Puteți suna ziua sau noaptea.</li><li><strong>SUA:</strong> sunați sau trimiteți un SMS la <strong>988</strong>.</li><li>Serviciul 988 este gratuit și confidențial.</li><li>Serviciul 988 este disponibil 24/7.</li><li><strong>Alte țări:</strong> intrați pe findahelpline.com.</li></ul>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Acest ghid este pentru persoanele în vârstă cărora nu le ajung banii.</p>
+<p>Multe persoane în vârstă nu cer ajutorul pe care l-ar putea primi.</p>
+<ul><li>Unele cred că au prea multe bunuri.</li><li>Unele cred că pensia lor este prea mare.</li><li>Unele cred că economiile lor sunt prea mari.</li></ul>
+<p>Adesea, acest lucru nu este adevărat.</p>
+<p><strong>Cel mai important pas:</strong></p>
+<ul><li>Verificați ce puteți primi.</li><li>Verificați chiar dacă credeți că nu veți primi ajutorul.</li><li>Rugați un consilier gratuit să vă ajute.</li></ul>
+<p>Regulile se schimbă.</p>
+<p><strong>Verificați întotdeauna pagina oficială sau discutați cu un consilier gratuit.</strong></p>
+<h2 id="regatul-unit-pension-credit">Regatul Unit: Pension Credit</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Pension Credit</strong> (un supliment la pensie) înseamnă bani în plus pentru persoanele în vârstă.</p>
+<p>Pension Credit este pentru persoanele cu venituri mici.</p>
+<ul><li>Pension Credit nu este același lucru cu pensia dumneavoastră de stat (State Pension).</li><li>Puteți primi Pension Credit dacă locuința este a dumneavoastră.</li><li>Puteți primi Pension Credit dacă aveți ceva economii.</li><li>O persoană fără partener primește în total cel puțin <strong>£238</strong> pe săptămână.</li><li>Un cuplu primește în total cel puțin <strong>£363.25</strong> pe săptămână.</li></ul>
+<p>Pension Credit vă poate ajuta să primiți și alte lucruri.</p>
+<ul><li>Ajutor pentru chirie.</li><li>Ajutor pentru Council Tax (impozitul local).</li><li>Ajutor pentru încălzire.</li><li>O licență TV gratuită, dacă aveți 75 de ani sau mai mult.</li><li>Ajutor pentru tratamentul stomatologic și pentru ochelari, pentru unele persoane.</li></ul>
+<p><strong>Depuneți cererea cât mai curând.</strong></p>
+<ul><li>Pension Credit poate fi plătit retroactiv doar pentru <strong>3 luni</strong>.</li></ul>
+<p><strong>Cum depuneți cererea:</strong></p>
+<ul><li>Depuneți cererea online.</li><li>Sau sunați la <strong>0800 99 1234</strong>.</li><li>Linia este deschisă de luni până vineri, de la 8am la 6pm.</li><li>Un prieten sau un membru al familiei poate suna în locul dumneavoastră.</li><li>Sau depuneți cererea prin poștă.</li></ul>
+<p><strong>Irlanda de Nord:</strong> există și o linie telefonică gratuită.</p>
+<h2 id="regatul-unit-ajutor-dac-ave-i-nevoie-de-ngrijire">Regatul Unit: ajutor dacă aveți nevoie de îngrijire</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p><strong>Attendance Allowance (alocație pentru îngrijire)</strong></p>
+<ul><li>Attendance Allowance este pentru persoanele în vârstă care au nevoie de ajutor la îngrijire.</li><li>Trebuie să fi avut nevoie de ajutor timp de cel puțin <strong>6 luni</strong>.</li><li>Primiți <strong>£76.70</strong> sau <strong>£114.60</strong> pe săptămână.</li><li>Economiile dumneavoastră nu contează.</li><li>Nu este obligatoriu să aveți un îngrijitor.</li><li>Sunați la <strong>0800 731 0122</strong> pentru ajutor.</li><li><strong>Irlanda de Nord:</strong> acolo cererea se depune în alt mod.</li></ul>
+<p><strong>Scoția:</strong> depuneți în schimb cererea pentru <strong>Pension Age Disability Payment</strong> (plată pentru dizabilitate la vârsta de pensionare).</p>
+<h2 id="regatul-unit-ajutor-pentru-chirie-council-tax-i-nc-lzire">Regatul Unit: ajutor pentru chirie, Council Tax și încălzire</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p><strong>Chiria</strong></p>
+<ul><li>S-ar putea să primiți <strong>Housing Benefit</strong> (ajutor pentru chirie).</li><li>De obicei, economiile dumneavoastră trebuie să fie sub <strong>£16,000</strong>.</li></ul>
+<p><strong>Council Tax</strong></p>
+<ul><li>Cereți consiliului local (council) <strong>Council Tax Reduction</strong> (reducerea impozitului local).</li><li>Factura de Council Tax ar putea scădea mult.</li></ul>
+<p><strong>Încălzirea</strong></p>
+<ul><li>Multe persoane primesc <strong>Winter Fuel Payment</strong> (plată pentru încălzire iarna) fără să o ceară.</li><li>Venitul dumneavoastră este peste <strong>£35,000</strong>? Atunci trebuie să dați înapoi Winter Fuel Payment.</li><li>În Scoția, această plată este <strong>Pension Age Winter Heating Payment</strong> (plată pentru încălzire iarna, la vârsta de pensionare).</li><li>Se aplică aceeași regulă de <strong>£35,000</strong>.</li><li>Dacă primiți Pension Credit, s-ar putea să primiți <strong>£25</strong> în săptămânile foarte reci.</li><li>Această plată pentru vreme rece nu există în Scoția.</li><li>S-ar putea să primiți o reducere de <strong>£150</strong> la factura de electricitate.</li><li>Această reducere nu există în Irlanda de Nord.</li></ul>
+<h2 id="sua-ajutor-pentru-persoanele-n-v-rst">SUA: ajutor pentru persoanele în vârstă</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Aflați ce puteți primi</strong></p>
+<ul><li>Folosiți online <strong>BenefitsCheckUp</strong> (un instrument de verificare a prestațiilor).</li><li>BenefitsCheckUp este gratuit și confidențial.</li><li>Sau sunați la <strong>1-800-794-6559</strong>.</li></ul>
+<p><strong>SSI (Supplemental Security Income)</strong></p>
+<ul><li>SSI înseamnă bani pentru persoanele care au foarte puțini bani.</li><li>Trebuie să aveți <strong>65 de ani sau mai mult</strong> ori să aveți o dizabilitate.</li><li>Puteți depune cererea online, prin telefon sau în persoană.</li></ul>
+<p><strong>Ajutor pentru costurile Medicare (asigurarea de sănătate de stat)</strong></p>
+<ul><li>S-ar putea ca statul dumneavoastră să vă ajute să plătiți Medicare.</li><li>Întrebați despre <strong>Medicare Savings Programs</strong> (programe care ajută la plata Medicare).</li><li>Întrebați despre <strong>Extra Help</strong> (ajutor suplimentar) pentru medicamente.</li><li>Un consilier gratuit de la <strong>SHIP</strong> (programul local de consiliere) vă poate ajuta să depuneți cererea.</li><li>Puteți suna la Medicare, la <strong>1-800-633-4227</strong>.</li></ul>
+<p><strong>Alimente și încălzire</strong></p>
+<ul><li>Aveți <strong>60 de ani sau mai mult</strong>?</li><li>S-ar putea să primiți ajutor pentru alimente.</li><li>Întrebați și despre <strong>SNAP</strong> (food stamps, tichete pentru alimente).</li><li><strong>LIHEAP</strong> (ajutor pentru energie) vă poate ajuta să plătiți facturile la încălzire.</li><li>Sunați la <strong>1-866-674-6327</strong> ca să găsiți acest ajutor.</li></ul>
+<h2 id="alte-locuri">Alte locuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p><strong>Irlanda</strong></p>
+<ul><li>Întrebați despre <strong>State Pension (Non-Contributory)</strong> (pensia de stat necontributivă).</li><li>State Pension (Non-Contributory) este pentru persoanele care au <strong>66</strong> de ani sau mai mult.</li></ul>
+<p><strong>Alte țări</strong></p>
+<ul><li>Întrebați despre bani în plus la pensie pentru persoanele cu venituri mici.</li><li>Întrebați dacă există bani pentru persoanele în vârstă care au nevoie de îngrijire.</li><li>Cereți ajutor pentru chirie, încălzire și costuri de sănătate.</li><li>Un centru de consiliere gratuită vă poate ajuta cu formularele.</li></ul>
+<h2 id="aten-ie-la-n-el-torii">Atenție la înșelătorii</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>Nu este nevoie să plătiți pe nimeni ca să depuneți cererea.</li><li>Medicare nu vă va suna niciodată ca să vă vândă ceva.</li><li>Medicare nu va veni niciodată la dumneavoastră acasă.</li><li>Păstrați în siguranță numărul Medicare (Medicare Number).</li><li>V-a sunat cineva și v-a cerut datele bancare?</li><li>Închideți telefonul.</li><li>Sunați dumneavoastră la numărul oficial.</li></ul>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am verificat ce pot primi.</li><li>☐ Am cerut Pension Credit sau SSI.</li><li>☐ Am cerut ajutor, dacă am nevoie de îngrijire.</li><li>☐ Am cerut ajutor pentru chirie și încălzire.</li><li>☐ Am păstrat copii ale scrisorilor mele.</li><li>☐ Nu am plătit pe nimeni ca să depun cererea.</li></ul>
+<h2 id="alte-ghiduri">Alte ghiduri</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>„Ajutoare nerambursabile de urgență și plăți de criză: unde să cereți ajutor când rămâneți fără bani”</li><li>„Nu vă permiteți încălzirea? Ajutor pentru facturile la energie și cum să vă încălziți ieftin”</li><li>„Nu puteți plăti impozitul local (council tax) sau impozitul pe proprietate (property tax)? Ce să faceți”</li><li>„Siguranța online: un ghid pentru rudele în vârstă (și pentru cei care le ajută)”</li></ul>
+<h2 id="surse">Surse</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Pension Credit: <a href="https://www.gov.uk/pension-credit/print" rel="noopener noreferrer">https://www.gov.uk/pension-credit/print</a></li><li>nidirect, Applying for Pension Credit: <a href="https://www.nidirect.gov.uk/articles/applying-pension-credit" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/applying-pension-credit</a></li><li>GOV.UK, Attendance Allowance: <a href="https://www.gov.uk/attendance-allowance/print" rel="noopener noreferrer">https://www.gov.uk/attendance-allowance/print</a></li><li>nidirect, Attendance Allowance: <a href="https://www.nidirect.gov.uk/articles/attendance-allowance" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/attendance-allowance</a></li><li>mygov.scot, Pension Age Disability Payment: <a href="https://www.mygov.scot/pension-age-disability-payment" rel="noopener noreferrer">https://www.mygov.scot/pension-age-disability-payment</a></li><li>GOV.UK, Housing Benefit: <a href="https://www.gov.uk/housing-benefit/print" rel="noopener noreferrer">https://www.gov.uk/housing-benefit/print</a></li><li>nidirect, Housing Benefit and Rate Relief for tenants: <a href="https://www.nidirect.gov.uk/articles/housing-benefit-and-rate-relief-tenants" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/housing-benefit-and-rate-relief-tenants</a></li><li>GOV.UK, Apply for Council Tax Reduction: <a href="https://www.gov.uk/council-tax-reduction" rel="noopener noreferrer">https://www.gov.uk/council-tax-reduction</a></li><li>GOV.UK, Winter Fuel Payment: <a href="https://www.gov.uk/winter-fuel-payment/print" rel="noopener noreferrer">https://www.gov.uk/winter-fuel-payment/print</a></li><li>mygov.scot, Pension Age Winter Heating Payment: <a href="https://www.mygov.scot/pension-age-winter-heating-payment" rel="noopener noreferrer">https://www.mygov.scot/pension-age-winter-heating-payment</a></li><li>GOV.UK, Cold Weather Payment: <a href="https://www.gov.uk/cold-weather-payment/print" rel="noopener noreferrer">https://www.gov.uk/cold-weather-payment/print</a></li><li>GOV.UK, Warm Home Discount Scheme: <a href="https://www.gov.uk/the-warm-home-discount-scheme/print" rel="noopener noreferrer">https://www.gov.uk/the-warm-home-discount-scheme/print</a></li><li>Age UK, Age UK Advice Line: <a href="https://www.ageuk.org.uk/services/age-uk-advice-line/" rel="noopener noreferrer">https://www.ageuk.org.uk/services/age-uk-advice-line/</a></li><li>NCOA, What Is BenefitsCheckUp?: <a href="https://www.ncoa.org/article/what-is-benefitscheckup-and-how-does-it-help-people-find-benefits-assistance/" rel="noopener noreferrer">https://www.ncoa.org/article/what-is-benefitscheckup-and-how-does-it-help-people-find-benefits-assistance/</a></li><li>Eldercare Locator (Administration for Community Living): <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>USA.gov, SSDI and SSI benefits for people with disabilities: <a href="https://www.usa.gov/social-security-disability" rel="noopener noreferrer">https://www.usa.gov/social-security-disability</a></li><li>Medicare.gov, Medicare Savings Programs: <a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs" rel="noopener noreferrer">https://www.medicare.gov/basics/costs/help/medicare-savings-programs</a></li><li>Medicare.gov, Help with drug costs (Extra Help): <a href="https://www.medicare.gov/basics/costs/help/drug-costs" rel="noopener noreferrer">https://www.medicare.gov/basics/costs/help/drug-costs</a></li><li>Medicare.gov, Talk to someone: <a href="https://www.medicare.gov/talk-to-someone" rel="noopener noreferrer">https://www.medicare.gov/talk-to-someone</a></li><li>USA.gov, Food assistance programs for older adults: <a href="https://www.usa.gov/senior-food-programs" rel="noopener noreferrer">https://www.usa.gov/senior-food-programs</a></li><li>HHS Administration for Children and Families, LIHEAP: <a href="https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap" rel="noopener noreferrer">https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap</a></li><li>Medicare.gov, Reporting Medicare fraud and abuse: <a href="https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse" rel="noopener noreferrer">https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse</a></li><li>gov.ie, State Pension (Non-Contributory): <a href="https://www.gov.ie/SPNC" rel="noopener noreferrer">https://www.gov.ie/SPNC</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="sursa-acestor-informa-ii">Sursa acestor informații</h2>
+<p>Acest ghid Easy Read conține doar informații din ghidul complet.</p>
+<p>Ghidul respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile Inclusion Europe se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Aceasta este versiunea ușor de citit a ghidului: „Ați trecut de vârsta de pensionare (State Pension age) și nu vă ajung banii? Prestații sociale și ajutoare de care s-ar putea să nu beneficiați”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Over State Pension Age and Short of Money? Benefits and Help You Might Be Missing English version: free-help/guides/easy-read-older-people-benefits-you-might-be-missing.md</p>
+<p class="print-link"><strong>Fișă de o pagină pentru tipărit:</strong> <a href="../printables/easy-read-older-people-benefits-you-might-be-missing.html" lang="en" hreflang="en" dir="ltr">Older and Short of Money</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-older-people-benefits-you-might-be-missing.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
