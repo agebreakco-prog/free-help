@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pomoc z rachunkami za wodę: tańsze taryfy, plany spłaty i co zrobić z długiem za wodę</title>
+<meta name="description" content="Bez wody nie da się obejść. Jeśli twój rachunek za wodę jest za wysoki albo masz zaległości, pomocy jest często więcej, niż ludzie się spodziewają. Obejmuje to…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Pomoc z rachunkami za wodę: tańsze taryfy, plany spłaty i co zrobić z długiem za wodę">
+<meta property="og:description" content="Bez wody nie da się obejść. Jeśli twój rachunek za wodę jest za wysoki albo masz zaległości, pomocy jest często więcej, niż ludzie się spodziewają. Obejmuje to…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pomoc z rachunkami za wodę: tańsze taryfy, plany spłaty i co zrobić z długiem za wodę">
+<meta name="twitter:description" content="Bez wody nie da się obejść. Jeśli twój rachunek za wodę jest za wysoki albo masz zaległości, pomocy jest często więcej, niż ludzie się spodziewają. Obejmuje to…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/help-with-water-bills.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/help-with-water-bills-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/help-with-water-bills.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="pomoc-z-rachunkami-za-wod-ta-sze-taryfy-plany-sp-aty-i-co-zr">Pomoc z rachunkami za wodę: tańsze taryfy, plany spłaty i co zrobić z długiem za wodę</h1>
+<p>Bez wody nie da się obejść. Jeśli twój rachunek za wodę jest za wysoki albo masz zaległości, pomocy jest często więcej, niż ludzie się spodziewają. Obejmuje to tańsze „taryfy socjalne” (social tariffs), limity rachunków, przerwy w płatnościach, programy pomagające spłacić dług i granty. Ten poradnik opisuje Wielką Brytanię, Irlandię, USA, Kanadę i Australię oraz to, jak prosić o pomoc.</p>
+<p>Najważniejszy krok jest wszędzie taki sam: <strong>skontaktuj się z firmą wodociągową wcześnie</strong>, powiedz, że masz trudności, i zapytaj, jaką pomoc oferuje. Nie musisz czekać, aż pojawi się dług.</p>
+<p>Zasady i kwoty się zmieniają. Zawsze sprawdź oficjalną stronę albo zapytaj swoją firmę wodociągową, zanim cokolwiek zdecydujesz.</p>
+<h2 id="je-li-potrzebujesz-pomocy-teraz">Jeśli potrzebujesz pomocy teraz</h2>
+<ul><li><strong>Grozi ci niebezpieczeństwo albo ktoś jest ranny?</strong> Zadzwoń pod numer alarmowy: <strong>999</strong> (Wielka Brytania), <strong>112 lub 999</strong> (Irlandia), <strong>911</strong> (USA i Kanada), <strong>000</strong> (Australia).</li><li><strong>Czujesz beznadzieję albo masz myśli o odebraniu sobie życia?</strong> Możesz bezpłatnie z kimś porozmawiać:</li><li><strong>Wielka Brytania i Irlandia:</strong> Samaritans, zadzwoń pod <strong>116 123</strong>, bezpłatnie, w dzień i w nocy.</li><li><strong>USA:</strong> zadzwoń lub wyślij SMS pod <strong>988</strong>.</li><li><strong>Kanada:</strong> zadzwoń lub wyślij SMS pod <strong>988</strong>, 24 godziny na dobę, każdego dnia w roku.</li><li><strong>Australia:</strong> Lifeline, zadzwoń pod <strong>13 11 14</strong> (24/7) lub wyślij SMS pod <strong>0477 13 11 14</strong>.</li><li><strong>Narastają też inne rachunki?</strong> Zobacz nasze poradniki „Pilne dotacje pieniężne i świadczenia kryzysowe” oraz „Jak rozmawiać z wierzycielami i ustalić plan spłaty”.</li></ul>
+<h2 id="zanim-zadzwonisz-do-firmy-wodoci-gowej-5-rzeczy-kt-re-pomaga">Zanim zadzwonisz do firmy wodociągowej: 5 rzeczy, które pomagają</h2>
+<ul><li>☐ <strong>Miej rachunek przed sobą</strong>, razem z numerem konta klienta.</li><li>☐ <strong>Policz, na co naprawdę cię stać</strong> tygodniowo lub miesięcznie. Nie zgadzaj się na plan, którego nie dasz rady dotrzymać.</li><li>☐ <strong>Powiedz słowa „Mam trudności z płaceniem”</strong> i zapytaj: „Jakie macie programy, które mogą mi pomóc?”</li><li>☐ <strong>Wspomnij o wszystkim, co ma znaczenie</strong>: pobierane świadczenia, niski dochód, duża rodzina, niepełnosprawność lub choroba, przez którą zużywasz więcej wody, albo mieszkanie w pojedynkę.</li><li>☐ <strong>Sprawdź, czy rachunek jest poprawny.</strong> Nagły wysoki rachunek może oznaczać wyciek albo błędny odczyt wodomierza. Poproś firmę o sprawdzenie.</li></ul>
+<h2 id="anglia-i-walia">Anglia i Walia</h2>
+<p><strong>Woda w twoim domu nie może zostać odcięta.</strong> Citizens Advice podaje, że firma wodociągowa nie może odciąć ci wody. Ale jeśli nie płacisz albo nie uzgodnisz, jak spłacisz swój dług, firma może pozwać cię do sądu albo potrącać pieniądze z twoich świadczeń. Dlatego porozmawiaj z nią jak najszybciej.</p>
+<p>Consumer Council for Water (CCW) to bezpłatny, niezależny organ dla klientów firm wodociągowych. CCW podaje, że pomoc od firm wodociągowych może obejmować:</p>
+<ul><li><strong>Taryfy socjalne (tańsze rachunki):</strong> każda firma wodociągowa ma program taryfy socjalnej (social tariff), który może obniżyć twój rachunek, jeśli masz niski dochód. To, kto może z niego skorzystać i ile zaoszczędzisz, zależy od twojej firmy. Citizens Advice podaje, że wniosek może złożyć tylko główny posiadacz konta wskazany w umowie na dostawę wody.</li><li><strong>WaterSure (limit rachunku):</strong> ogranicza rachunek za wodę i kanalizację klientów, którzy pobierają świadczenia zależne od dochodu i mają wodomierz, a do tego albo dużą rodzinę, albo w domu kogoś z chorobą, przez którą zużywa dużo wody. Citizens Advice wymienia świadczenia, które akceptują wszystkie firmy: Universal Credit, Pension Credit, Housing Benefit, income-based Jobseeker's Allowance, Income Support oraz income-related Employment and Support Allowance. „Duża rodzina” („A large family”) oznacza <strong>3 lub więcej dzieci poniżej 19 lat</strong>, które uczą się w pełnym wymiarze i mieszkają z tobą. Twój rachunek jest ograniczony do wysokości średniego rachunku według wodomierza w obszarze działania twojej firmy.</li><li><strong>Zmiany w WaterSure:</strong> GOV.UK ogłosiło 6 marca 2026, że program WaterSure jest w trakcie zmian. Osoby pobierające Disability Living Allowance, Attendance Allowance lub Personal Independence Payment (PIP) będą mogły się zakwalifikować, jeśli dodatkowo zużywają dużo wody z powodów medycznych i mają dochód gospodarstwa domowego poniżej <strong>£25,745</strong> rocznie. GOV.UK podało, że te zmiany mają wejść w życie na <strong>początku 2027</strong> (według stanu na 25 grudnia 2026). W Anglii będą obowiązkowe. W Walii firmy wodociągowe mogą zdecydować się je stosować. Zapytaj swoją firmę wodociągową, co obowiązuje teraz.</li><li><strong>Przerwy w płatnościach i elastyczne plany:</strong> twoja firma może zaproponować płatności co tydzień, co dwa tygodnie lub co miesiąc, a w niektórych przypadkach przerwę w płatnościach, jeśli musisz na krótko zmniejszyć lub wstrzymać wpłaty.</li><li><strong>Programy wsparcia przy długach:</strong> mogą zmniejszyć twój dług, jeśli trzymasz się planu spłaty uzgodnionego z firmą wodociągową.</li><li><strong>Fundusze pomocy w trudnej sytuacji (hardship funds):</strong> niektóre firmy wodociągowe mają fundusze, które przyznają granty na pomoc w spłacie długu za wodę.</li><li><strong>Water Direct:</strong> jeśli masz już dług wobec swojej firmy wodociągowej, być może możesz płacić opłaty za wodę bezpośrednio ze swoich świadczeń.</li><li><strong>Wodomierz:</strong> kalkulator wodomierza CCW może pokazać, czy wodomierz mógłby obniżyć twój rachunek. Jeśli firma nie może go zainstalować, być może możesz dostać „assessed charge” (stałą opłatę ustaloną na podstawie twojego domu, a nie wodomierza). CCW podaje, że jeśli mieszkasz w pojedynkę, a firma nie może zainstalować wodomierza, musi zaproponować ci stałą taryfę dla osoby mieszkającej w pojedynkę (single occupier tariff).</li><li><strong>Usługi priorytetowe (priority services):</strong> bezpłatna dodatkowa pomoc, jeśli masz chorobę, niepełnosprawność lub barierę językową.</li></ul>
+<p><strong>W Walii</strong> dwie tamtejsze firmy wodociągowe prowadzą własne programy. Citizens Advice Wales podaje, że Dŵr Cymru Welsh Water ma program <strong>HelpU</strong> (musisz pobierać świadczenie zależne od dochodu (means-tested), na przykład Universal Credit, i mieć dochód gospodarstwa domowego poniżej określonego limitu), a Hafren Dyfrdwy ma <strong>Here2Help</strong>. Jest też <strong>WaterSure Wales</strong>.</p>
+<p><strong>Skontaktuj się z CCW</strong>, żeby uzyskać bezpłatną, niezależną poradę albo jeśli twoja firma wodociągowa ci nie pomaga: <strong>0300 034 2222</strong> (Anglia) lub <strong>0300 034 3333</strong> (Walia).</p>
+<h2 id="szkocja">Szkocja</h2>
+<p>Citizens Advice Scotland podaje, że jeśli nie masz wodomierza, opłaty za wodę i kanalizację są wliczone w <strong>podatek lokalny (council tax)</strong>.</p>
+<ul><li><strong>Jeśli dostajesz Council Tax Reduction</strong>, może ci przysługiwać do <strong>35% zniżki</strong> na opłaty za wodę i kanalizację (według stanu na 25 grudnia 2026), chyba że dostajesz inną zniżkę. Twój urząd lokalny (council) powinien zrobić to automatycznie, więc sprawdź swój rachunek.</li><li><strong>Zniżka dla osoby mieszkającej w pojedynkę (single person discount)</strong> na podatek lokalny dotyczy także opłat za wodę i kanalizację.</li><li><strong>Jeśli słyszysz, że masz zaległości w opłatach za wodę i kanalizację</strong> (nazywa się to arrears), najpierw sprawdź, czy rachunek jest poprawny, i sprawdź, czy możesz dostać pomoc w opłatach. Zapytaj swój urząd lokalny o Council Tax Reduction. Bezpłatne porady: Citizens Advice Scotland.</li></ul>
+<h2 id="irlandia-p-nocna">Irlandia Północna</h2>
+<p>Gospodarstwa domowe w Irlandii Północnej nie płacą opłat za wodę w swoich domach. NI Water podaje, że w 2025-26 nie wystawiała rachunków gospodarstwom domowym, ponieważ płaci za nie Department for Infrastructure (część rządu). Podaje też, że opłaty za domy są nadal odroczone („deferred”) na 2026/27 (według stanu na 25 grudnia 2026). Jeśli dostaniesz list w sprawie opłat za wodę w twoim domu, którego nie rozumiesz, skontaktuj się z NI Water, korzystając z danych kontaktowych na jej własnej stronie internetowej, zanim cokolwiek zapłacisz.</p>
+<h2 id="irlandia">Irlandia</h2>
+<p>Citizens Information podaje, że Uisce Éireann (krajowa firma wodociągowa) obecnie <strong>nie pobiera opłat od gospodarstw domowych</strong> za dostawę wody ani odprowadzanie ścieków (według stanu na 25 grudnia 2026). Opłata za nadmierne zużycie wody jest planowana w przyszłości, ale nie ma harmonogramu, kiedy zacznie obowiązywać.</p>
+<ul><li>Jeśli Uisce Éireann pisze do ciebie w sprawie wysokiego zużycia wody, może to oznaczać <strong>wyciek</strong>. Zleć jego sprawdzenie i naprawę.</li><li>Jeśli korzystasz z <strong>grupowego systemu wodociągowego (group water scheme)</strong> albo prywatnej studni, zasady są inne. Zapytaj w swoim systemie wodociągowym.</li><li><strong>Ponieważ gospodarstwa domowe korzystające z sieci publicznej nie płacą opłat,</strong> uważaj na każdy SMS lub telefon z prośbą o zapłatę „rachunku za wodę” („water bill”) za twój dom. Skontaktuj się z Uisce Éireann, korzystając z danych kontaktowych na jej własnej stronie internetowej.</li></ul>
+<h2 id="usa">USA</h2>
+<p>Rachunki za wodę wystawia lokalne przedsiębiorstwo wodociągowe. Zasady dotyczące planów spłaty i odcięć wody są różne w każdym stanie i mieście.</p>
+<ul><li><strong>Najpierw zadzwoń do swojego przedsiębiorstwa wodociągowego.</strong> Zapytaj o plany spłaty, zniżki dla osób o niskich dochodach albo „customer assistance program” (program pomocy dla klientów). Jeśli masz zawiadomienie o odcięciu wody, zadzwoń przed datą podaną w zawiadomieniu.</li><li><strong>Zadzwoń pod 211.</strong> 211 łączy cię z lokalną pomocą w sprawie mieszkania, rachunków za media, jedzenia i nie tylko. Rozmowy są poufne. 211.org.</li><li><strong>Zapytaj lokalnie:</strong> powiatowe służby socjalne (county social services), kościoły i lokalne organizacje pomocowe (community action agencies) czasem mają niewielkie fundusze na pilną pomoc przy rachunkach za media.</li><li><strong>Jeśli wynajmujesz mieszkanie</strong> i woda jest wliczona w czynsz, porozmawiaj z właścicielem mieszkania albo z biurem bezpłatnej pomocy prawnej (legal aid), jeśli odcięto ci wodę. Zobacz nasz poradnik „Jak znaleźć bezpłatną pomoc prawną”.</li></ul>
+<h2 id="kanada">Kanada</h2>
+<ul><li><strong>Skontaktuj się z tym, kto wystawia ci rachunki za wodę</strong> (często twoje miasto lub gmina, czasem właściciel mieszkania w ramach czynszu). Zapytaj o plany spłaty i wszelką pomoc dla osób o niskich dochodach.</li><li><strong>Zadzwoń lub wyślij SMS pod 211.</strong> 211 Canada podaje, że usługa jest bezpłatna i poufna, a w większości Kanady jest dostępna 24 godziny na dobę, w ponad 150 językach.</li><li><strong>W Ontario,</strong> jeśli jesteś w sytuacji kryzysowej i nie masz pieniędzy na jedzenie lub mieszkanie, zobacz część „Pilna pomoc” (emergency assistance) w naszym poradniku „Pilne dotacje pieniężne i świadczenia kryzysowe”. Ta pomoc może nie obejmować rachunków za wodę, więc zapytaj też tego, kto wystawia ci rachunki za wodę, o plan spłaty.</li></ul>
+<h2 id="australia">Australia</h2>
+<p>National Debt Helpline podaje, że twój dostawca mediów jest <strong>prawnie zobowiązany do udzielenia ci pomocy</strong>, jeśli masz trudności z płaceniem rachunków za prąd, gaz lub wodę. Twój dostawca może być w stanie zaproponować:</p>
+<ul><li><strong>plan spłaty w ratach (instalment payment plan)</strong> tego, co masz do zapłacenia</li><li>rozłożenie rocznego zużycia na regularne płatności</li><li>odroczenie płatności</li><li>sprawdzenie twoich zniżek, ulg (concessions) i grantów</li></ul>
+<p><strong>Poproś o rozmowę z „hardship department”</strong> (działem dla klientów w trudnej sytuacji), jeśli obsługa klienta nie pomaga. Dla osób w bardzo trudnej sytuacji finansowej niektórzy dostawcy mają „payment matching” (dopłatę do wpłat): dostawca również pokrywa część twojego rachunku przy każdej regularnej wpłacie, którą robisz.</p>
+<p><strong>Ulgi (concessions):</strong> rządy wszystkich stanów i terytoriów oferują zniżki, a czasem granty. Zapytaj swojego dostawcę wody o ulgi w twoim stanie.</p>
+<p><strong>Wiktoria, Utility Relief Grant:</strong> pomaga zapłacić zaległy rachunek za prąd z sieci, gaz lub wodę, spowodowany krótkotrwałym kryzysem finansowym.</p>
+<ul><li><strong>Kto może złożyć wniosek:</strong> osoby z Pensioner Concession Card, Health Care Card lub Veterans' Affairs Gold Card. Jeśli nie masz takiej karty, ale należysz do gospodarstwa domowego o niskich dochodach, być może również możesz złożyć wniosek.</li><li><strong>Musisz też wykazać</strong>, że nie masz jak zapłacić bez pomocy i że grozi ci odłączenie.</li><li><strong>Musi też być spełniony jeden z tych warunków:</strong></li><li>wobec ciebie lub kogoś z twojego domu doszło do przemocy w rodzinie</li><li>twój dochód niedawno spadł, na przykład z powodu utraty pracy</li><li>pojawiły się u ciebie wysokie, nieoczekiwane koszty niezbędnych rzeczy</li><li>koszty mieszkania wynoszą ponad 30% dochodu twojego gospodarstwa domowego</li><li><strong>Ile:</strong> do <strong>$650 na każdy rodzaj mediów w okresie dwóch lat</strong> (według stanu na 25 grudnia 2026). Kwota zależy od tego, ile masz do zapłacenia.</li><li><strong>Jak złożyć wniosek:</strong> <strong>zadzwoń do swojego sprzedawcy wody (water retailer) i poproś o formularz.</strong> Sprzedawca wstrzyma odłączenie na czas rozpatrywania twojego wniosku o grant. Ktoś z przyjaciół, pracownik wsparcia albo doradca finansowy może pomóc ci wypełnić formularz. Concessions Information Line: <strong>1800 658 521</strong>.</li></ul>
+<p><strong>Jeśli dostaniesz zawiadomienie o odłączeniu lub ograniczeniu dostaw:</strong> od razu skontaktuj się ze swoim dostawcą, powiedz, że jesteś w trudnej sytuacji finansowej, i poproś, żeby cię nie odłączał. Jeśli nie zechce pomóc, możesz bezpłatnie złożyć skargę do <strong>rzecznika ds. energii i wody (energy and water ombudsman)</strong> w twoim stanie lub terytorium, jeśli taki istnieje. Jeśli nie, zapytaj National Debt Helpline, gdzie złożyć skargę.</p>
+<p><strong>Bezpłatna pomoc:</strong> National Debt Helpline, <strong>1800 007 007</strong> (w dni robocze od 9:30 rano do 4:30 po południu, według stanu na 25 grudnia 2026) albo czat na żywo na ndh.org.au.</p>
+<h2 id="czego-unika">Czego unikać</h2>
+<ul><li><strong>Nie ignoruj listów.</strong> Dług może rosnąć i doprowadzić do sprawy w sądzie. Wczesny telefon daje ci więcej możliwości.</li><li><strong>Nie używaj karty kredytowej ani chwilówki (payday loan), żeby zapłacić rachunek za wodę.</strong> National Debt Helpline ostrzega, że to tylko powiększa twój dług. Zamiast tego poproś o plan dla osób w trudnej sytuacji (hardship plan).</li><li><strong>Nie zgadzaj się na plan spłaty, którego nie dasz rady dotrzymać.</strong> Możesz spokojnie powiedzieć: „Mogę zapłacić tyle i nie więcej.”</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Mam za sobą telefon do mojej firmy wodociągowej, w którym padło zdanie „Mam trudności z płaceniem”</li><li>☐ Mam za sobą pytanie o taryfę socjalną, limit rachunku, plan spłaty, przerwę w płatnościach i fundusz pomocy w trudnej sytuacji</li><li>☐ Sprawdzone, że rachunek jest poprawny i że nie ma wycieku</li><li>☐ Sprawdzone, czy wodomierz pozwoliłby mi zaoszczędzić (Anglia i Walia)</li><li>☐ Sprawdzone, czy moja zniżka Council Tax Reduction jest naliczona (Szkocja)</li><li>☐ Mam za sobą prośbę o kontakt z hardship department i pytanie o ulgi (Australia)</li><li>☐ Telefon pod 211 (USA i Kanada) albo do bezpłatnego doradcy ds. długów wykonany, jeśli narastają też inne rachunki</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>Citizens Advice, Sprawdź, czy możesz płacić mniej za wodę (Anglia): <a href="https://www.citizensadvice.org.uk/consumer/water/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/water/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/</a></li><li>Citizens Advice, Program WaterSure: <a href="https://www.citizensadvice.org.uk/consumer/water/water-supply/problems-with-paying-your-water-bill/watersure-scheme-help-with-paying-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/water/water-supply/problems-with-paying-your-water-bill/watersure-scheme-help-with-paying-water-bills/</a></li><li>Citizens Advice Wales, Pomoc w płaceniu rachunków za wodę: <a href="https://www.citizensadvice.org.uk/wales/consumer/water/water-supply/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/wales/consumer/water/water-supply/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/</a></li><li>CCW (Consumer Council for Water), Pomoc przy rachunkach: <a href="https://www.ccw.org.uk/help-with-bills/" rel="noopener noreferrer">https://www.ccw.org.uk/help-with-bills/</a></li><li>GOV.UK, Niższe rachunki dla około 300,000 gospodarstw domowych dzięki reformie WaterSure (6 marca 2026): <a href="https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform" rel="noopener noreferrer">https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform</a></li><li>Citizens Advice Scotland, Opłaty za wodę i kanalizację w Szkocji: <a href="https://www.citizensadvice.org.uk/scotland/consumer/water/water-and-sewerage-s/paying-for-water-and-sewerage-in-scotland-s/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/consumer/water/water-and-sewerage-s/paying-for-water-and-sewerage-in-scotland-s/</a></li><li>Department for Infrastructure (Irlandia Północna), Opłaty za wodę: <a href="https://www.infrastructure-ni.gov.uk/articles/water-charges" rel="noopener noreferrer">https://www.infrastructure-ni.gov.uk/articles/water-charges</a></li><li>NI Water, Taryfa opłat (Scheme of Charges) 2025-26: <a href="https://www.niwater.com/media/kkzjtiml/niwater2025-26schemeofcharges.pdf" rel="noopener noreferrer">https://www.niwater.com/media/kkzjtiml/niwater2025-26schemeofcharges.pdf</a></li><li>NI Water, NI Water ogłasza opłaty na 2026/27: <a href="https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges" rel="noopener noreferrer">https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges</a></li><li>Citizens Information (Irlandia), Opłata gospodarstw domowych za nadmierne zużycie wody: <a href="https://www.citizensinformation.ie/en/housing/water-and-coasts/water-charges/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/housing/water-and-coasts/water-charges/</a></li><li>211 (USA): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>National Debt Helpline (Australia), Rachunki za prąd, gaz i wodę: <a href="https://ndh.org.au/debt-problems/electricity-gas-and-water-bills/" rel="noopener noreferrer">https://ndh.org.au/debt-problems/electricity-gas-and-water-bills/</a></li><li>Victorian Government (DFFH), Program Utility Relief Grant: <a href="https://services.dffh.vic.gov.au/utility-relief-grant-scheme" rel="noopener noreferrer">https://services.dffh.vic.gov.au/utility-relief-grant-scheme</a></li><li>Samaritans (Wielka Brytania i Irlandia): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (USA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Kanada): <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia: <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlandia), Co robić w nagłym wypadku (zadzwoń pod 112 lub 999): <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/help-with-water-bills.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/help-with-water-bills.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

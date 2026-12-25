@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Aide pour les factures d&#x27;eau | Free Money Help</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Aide pour les factures d&#x27;eau">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Aide pour les factures d&#x27;eau">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-help-with-water-bills.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-help-with-water-bills-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-help-with-water-bills.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-aide-pour-les-factures-d-eau">FALC : Aide pour les factures d'eau</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est blessé ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>Irlande :</strong> 112 ou 999</li><li><strong>États-Unis et Canada :</strong> 911</li><li><strong>Australie :</strong> 000</li></ul>
+<p><strong>Vous vous sentez sans espoir ?</strong></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li><strong>Canada :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est ouvert 24 heures sur 24.</li><li>C'est ouvert tous les jours de l'année.</li><li><strong>Australie :</strong> Lifeline. Appelez le <strong>13 11 14</strong>.</li><li>Vous pouvez appeler 24 h/24 et 7 j/7.</li><li>Ou envoyez un SMS au <strong>0477 13 11 14</strong>.</li></ul>
+<p><strong>D'autres factures s'accumulent aussi ?</strong></p>
+<ul><li>Lisez notre guide « Subventions d'urgence et paiements de crise ».</li><li>Et lisez notre guide « Comment parler à vos créanciers et mettre en place un plan de paiement ».</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>On ne peut pas se passer d'eau.</p>
+<p>Votre facture d'eau est trop élevée ?</p>
+<p>Ou vous êtes en retard pour la payer ?</p>
+<p>Il y a souvent plus d'aide que les gens ne le pensent.</p>
+<p>Par exemple :</p>
+<ul><li>des factures moins chères, appelées <strong>tarifs sociaux</strong></li><li>des <strong>plafonds de facture</strong></li><li>des <strong>pauses de paiement</strong></li><li>des programmes pour effacer votre dette</li><li>des <strong>subventions</strong></li></ul>
+<p>Ce guide parle de l'aide :</p>
+<ul><li>au Royaume-Uni</li><li>en Irlande</li><li>aux États-Unis</li><li>au Canada</li><li>en Australie</li></ul>
+<p>Il explique aussi comment demander.</p>
+<p><strong>L'étape la plus importante est la même partout :</strong></p>
+<ul><li><strong>Contactez tôt votre compagnie des eaux.</strong></li><li>Dites-lui que vous avez des difficultés.</li><li>Demandez quelle aide elle propose.</li><li>Vous n'avez pas besoin d'attendre d'avoir une dette.</li></ul>
+<p>Les règles et les montants changent.</p>
+<p><strong>Vérifiez toujours la page officielle ou demandez à votre compagnie des eaux.</strong></p>
+<p>Faites-le avant de décider quoi que ce soit.</p>
+<h2 id="avant-d-appeler-votre-compagnie-des-eaux-5-choses-qui-aident">Avant d'appeler votre compagnie des eaux : 5 choses qui aident</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ <strong>Ayez votre facture sous les yeux.</strong></li><li>Ayez aussi votre numéro de compte.</li><li>☐ <strong>Calculez ce que vous pouvez vraiment payer.</strong></li><li>Chaque semaine ou chaque mois.</li><li>N'acceptez pas un plan que vous ne pourrez pas tenir.</li><li>☐ <strong>Dites les mots « J'ai du mal à payer ».</strong></li><li>Puis demandez : « Quels programmes avez-vous pour m'aider ? »</li><li>☐ <strong>Dites tout ce qui compte.</strong> Par exemple :</li><li>les prestations que vous touchez</li><li>un faible revenu</li><li>une famille nombreuse</li><li>un handicap ou un problème de santé qui vous fait utiliser plus d'eau</li><li>le fait de vivre sans personne d'autre chez vous</li><li>☐ <strong>Vérifiez que la facture est juste.</strong></li><li>Une facture soudain très élevée peut signifier une <strong>fuite</strong>.</li><li>Ou un mauvais relevé du compteur.</li><li>Demandez à la compagnie de vérifier.</li></ul>
+<h2 id="angleterre-et-pays-de-galles">Angleterre et pays de Galles</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p><strong>L'eau de votre domicile ne peut pas être coupée.</strong></p>
+<p>Selon Citizens Advice, la compagnie des eaux ne peut pas couper votre eau.</p>
+<p>Mais que se passe-t-il si vous ne payez pas ?</p>
+<p>Et si vous ne vous mettez pas d'accord sur la façon de rembourser ce que vous devez ?</p>
+<p>Alors elle peut quand même agir.</p>
+<ul><li>Elle peut vous poursuivre en justice.</li><li>Ou elle peut prélever de l'argent sur vos prestations.</li></ul>
+<p>Alors parlez-lui dès que possible.</p>
+<h3 id="l-aide-des-compagnies-des-eaux">L'aide des compagnies des eaux</h3>
+<p>Le Consumer Council for Water (CCW) est gratuit.</p>
+<p>Il est indépendant.</p>
+<p>Il est là pour les clients des services d'eau.</p>
+<p>Selon le CCW, l'aide des compagnies des eaux peut comprendre les choses ci-dessous.</p>
+<p><strong>Tarifs sociaux (factures moins chères)</strong></p>
+<ul><li>Chaque compagnie des eaux a un programme de tarif social.</li><li>Il peut réduire votre facture si vous avez un faible revenu.</li><li>Chaque compagnie décide :</li><li>qui peut en bénéficier</li><li>combien vous économisez</li><li>Selon Citizens Advice, seul le <strong>titulaire principal du compte</strong> peut faire la demande.</li><li>C'est la personne nommée sur le contrat d'eau.</li></ul>
+<p><strong>WaterSure (un plafond de facture)</strong></p>
+<p>WaterSure plafonne votre facture d'eau et d'assainissement.</p>
+<p>Vous devez remplir toutes ces conditions :</p>
+<ul><li>Vous touchez des <strong>prestations liées au revenu</strong>.</li><li>Vous avez un <strong>compteur d'eau</strong>.</li><li>Et l'une de ces situations :</li><li>une famille nombreuse</li><li>une personne du foyer avec un problème de santé qui lui fait utiliser beaucoup d'eau</li></ul>
+<p>Citizens Advice liste les prestations que toutes les compagnies acceptent :</p>
+<ul><li>Universal Credit</li><li>Pension Credit</li><li>Housing Benefit</li><li>income-based Jobseeker's Allowance</li><li>Income Support</li><li>income-related Employment and Support Allowance</li></ul>
+<p>« Une famille nombreuse » signifie <strong>3 enfants ou plus de moins de 19 ans</strong>.</p>
+<ul><li>Ils doivent vivre avec vous.</li><li>Ils doivent être scolarisés à temps plein.</li></ul>
+<p>Votre facture est plafonnée au montant moyen des factures avec compteur dans la zone de votre compagnie.</p>
+<p><strong>Changements de WaterSure</strong></p>
+<p>GOV.UK a annoncé le 6 mars 2026 que WaterSure est en train de changer.</p>
+<p>Les personnes qui touchent l'une de ces prestations pourront y avoir droit :</p>
+<ul><li>Disability Living Allowance</li><li>Attendance Allowance</li><li>Personal Independence Payment (PIP)</li></ul>
+<p>Elles doivent aussi remplir ces deux conditions :</p>
+<ul><li>une forte consommation d'eau pour une raison médicale</li><li>un revenu du foyer inférieur à <strong>£25,745</strong> par an</li></ul>
+<p>GOV.UK a indiqué que ces changements doivent commencer <strong>début 2027</strong>.</p>
+<ul><li>C'est la situation au 25 décembre 2026.</li><li>Ils seront obligatoires en Angleterre.</li><li>Au pays de Galles, les compagnies des eaux peuvent choisir de les appliquer.</li><li>Demandez à votre compagnie des eaux ce qui s'applique maintenant.</li></ul>
+<p><strong>Pauses de paiement et plans flexibles</strong></p>
+<ul><li>Votre compagnie peut vous laisser payer :</li><li>chaque semaine</li><li>toutes les 2 semaines</li><li>ou chaque mois</li><li>Dans certains cas, vous pouvez avoir une <strong>pause de paiement</strong>.</li><li>C'est si vous devez payer moins ou arrêter de payer pendant une courte période.</li></ul>
+<p><strong>Programmes d'aide pour les dettes</strong></p>
+<ul><li>Ils peuvent réduire votre dette.</li><li>Vous devez respecter un plan de paiement convenu avec votre compagnie des eaux.</li></ul>
+<p><strong>Fonds d'aide pour les personnes en difficulté (hardship funds)</strong></p>
+<ul><li>Certaines compagnies des eaux ont ces fonds.</li><li>Ils donnent des subventions pour aider à effacer les dettes d'eau.</li></ul>
+<p><strong>Water Direct</strong></p>
+<ul><li>C'est si vous avez déjà une dette envers votre compagnie des eaux.</li><li>Vous pourrez peut-être payer vos frais d'eau directement à partir de vos prestations.</li></ul>
+<p><strong>Un compteur d'eau</strong></p>
+<ul><li>Le CCW a un calculateur de compteur d'eau.</li><li>Il peut montrer si un compteur pourrait rendre votre facture moins chère.</li><li>Et si la compagnie ne peut pas installer de compteur ?</li><li>Vous pourrez peut-être avoir un <strong>montant fixe évalué (assessed charge)</strong>.</li><li>Vous êtes la seule personne dans votre logement ?</li><li>Et la compagnie ne peut pas installer de compteur ?</li><li>Selon le CCW, elle doit vous proposer un <strong>tarif fixe pour occupant unique</strong>.</li></ul>
+<p><strong>Services prioritaires</strong></p>
+<p>C'est une aide supplémentaire gratuite.</p>
+<p>Elle est pour les personnes qui ont :</p>
+<ul><li>une maladie</li><li>un handicap</li><li>ou des difficultés de langue</li></ul>
+<h3 id="pays-de-galles">Pays de Galles</h3>
+<p>Au pays de Galles, les 2 compagnies des eaux gèrent leurs propres programmes.</p>
+<p>Selon Citizens Advice Wales :</p>
+<ul><li><strong>Dŵr Cymru Welsh Water</strong> propose <strong>HelpU</strong>.</li><li>Vous devez toucher une prestation soumise à conditions de ressources, comme Universal Credit.</li><li>Et le revenu de votre foyer doit être inférieur à une limite fixée.</li><li><strong>Hafren Dyfrdwy</strong> propose <strong>Here2Help</strong>.</li><li>Il existe aussi <strong>WaterSure Wales</strong>.</li></ul>
+<h3 id="contactez-le-ccw">Contactez le CCW</h3>
+<p>Votre compagnie des eaux ne vous aide pas ?</p>
+<p>Ou vous voulez des conseils gratuits et indépendants ?</p>
+<p>Contactez le CCW :</p>
+<ul><li><strong>Angleterre :</strong> appelez le <strong>0300 034 2222</strong>.</li><li><strong>Pays de Galles :</strong> appelez le <strong>0300 034 3333</strong>.</li></ul>
+<h2 id="cosse">Écosse</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p>Voici ce que dit Citizens Advice Scotland.</p>
+<p>Vous n'avez pas de compteur d'eau ?</p>
+<p>Alors vos frais d'eau et d'assainissement font partie de votre <strong>council tax</strong> (taxe locale).</p>
+<p><strong>Vous bénéficiez de la Council Tax Reduction ?</strong></p>
+<ul><li>Vous pouvez avoir jusqu'à <strong>35% de réduction</strong> sur vos frais d'eau et d'assainissement.</li><li>C'est la situation au 25 décembre 2026.</li><li>Vous n'avez pas cette réduction si vous avez déjà une autre réduction.</li><li>Votre mairie (council) devrait le faire pour vous.</li><li>Vérifiez votre facture.</li></ul>
+<p><strong>Autres réductions</strong></p>
+<ul><li>Une <strong>réduction pour personne seule</strong> sur la council tax compte aussi pour les frais d'eau et d'assainissement.</li></ul>
+<p><strong>On vous dit que vous êtes en retard pour payer vos frais d'eau et d'assainissement ?</strong></p>
+<p>On appelle cela des <strong>arriérés</strong>.</p>
+<ul><li>Vérifiez d'abord que la facture est juste.</li><li>Vérifiez si vous pouvez avoir de l'aide pour ces frais.</li><li>Demandez la Council Tax Reduction à votre mairie.</li><li>Demandez des conseils gratuits à Citizens Advice Scotland.</li></ul>
+<h2 id="irlande-du-nord">Irlande du Nord</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>En Irlande du Nord, les foyers ne paient pas de frais d'eau.</p>
+<p>Selon NI Water, elle n'a pas facturé les foyers en 2025-26.</p>
+<p>C'est parce que le Department for Infrastructure paie ces frais.</p>
+<ul><li>Il fait partie du gouvernement.</li></ul>
+<p>Selon NI Water, les frais pour les foyers sont toujours remis à plus tard pour 2026/27.</p>
+<ul><li>On dit que ces frais sont <strong>reportés</strong> (deferred).</li><li>C'est la situation au 25 décembre 2026.</li></ul>
+<p>Vous avez reçu une lettre sur des frais d'eau pour votre logement ?</p>
+<p>Et vous ne la comprenez pas ?</p>
+<ul><li>Contactez NI Water avant de payer quoi que ce soit.</li><li>Utilisez les coordonnées sur son propre site web.</li></ul>
+<h2 id="irlande">Irlande</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p>Voici ce que dit Citizens Information.</p>
+<p>Uisce Éireann est la compagnie nationale des eaux.</p>
+<p>Pour l'instant, elle <strong>ne fait pas payer les foyers</strong> pour :</p>
+<ul><li>l'approvisionnement en eau</li><li>les services d'eaux usées</li></ul>
+<p>C'est la situation au 25 décembre 2026.</p>
+<p>Des frais pour une consommation d'eau trop forte sont prévus à l'avenir.</p>
+<p>Mais il n'y a pas de date de début.</p>
+<ul><li>Uisce Éireann vous a écrit au sujet d'une forte consommation d'eau ?</li><li>Cela peut vouloir dire que vous avez une <strong>fuite</strong>.</li><li>Faites-la vérifier et réparer.</li><li>Vous dépendez d'un <strong>réseau d'eau collectif (group water scheme)</strong> ou d'un puits privé ?</li><li>Les règles sont différentes.</li><li>Renseignez-vous auprès de votre réseau.</li></ul>
+<p><strong>Faites attention.</strong></p>
+<ul><li>Les foyers raccordés au réseau public ne paient pas.</li><li>Alors méfiez-vous de tout SMS ou appel qui vous demande de payer une « facture d'eau » (water bill) pour votre logement.</li><li>Contactez Uisce Éireann avec les coordonnées sur son propre site web.</li></ul>
+<h2 id="tats-unis">États-Unis</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Les factures d'eau viennent de votre compagnie des eaux locale.</p>
+<p>On l'appelle un <strong>service des eaux</strong> (water utility).</p>
+<p>Les règles sur les plans de paiement sont différentes dans chaque État et chaque ville.</p>
+<p>Les règles sur les <strong>coupures</strong> sont différentes aussi.</p>
+<ul><li><strong>Appelez d'abord votre service des eaux.</strong></li><li>Renseignez-vous sur les plans de paiement.</li><li>Renseignez-vous sur les réductions pour faibles revenus.</li><li>Renseignez-vous sur un « programme d'aide aux clients » (customer assistance program).</li><li>Vous avez reçu un avis de coupure ?</li><li>Appelez avant la date indiquée sur l'avis.</li><li><strong>Appelez le 211.</strong></li><li>Le 211 vous met en contact avec de l'aide locale.</li><li>Par exemple, de l'aide pour le logement, les factures de services publics, la nourriture et plus encore.</li><li>Les appels sont confidentiels.</li><li>211.org</li><li><strong>Renseignez-vous localement.</strong></li><li>Certains endroits ont parfois de petits fonds d'aide urgente pour les factures de services publics.</li><li>Par exemple :</li><li>les services sociaux du comté</li><li>les églises</li><li>les agences d'action communautaire</li><li><strong>Vous êtes locataire ?</strong></li><li>Et l'eau est comprise dans votre loyer ?</li><li>Et votre eau est coupée ?</li><li>Parlez à votre propriétaire.</li><li>Ou parlez à un bureau d'aide juridique gratuite.</li><li>Lisez notre guide « Comment trouver une aide juridique gratuite ».</li></ul>
+<h2 id="canada">Canada</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Contactez l'organisme qui vous facture l'eau.</strong></li><li>Souvent, c'est votre ville ou votre municipalité.</li><li>Parfois, c'est votre propriétaire, par votre loyer.</li><li>Renseignez-vous sur les plans de paiement.</li><li>Renseignez-vous sur toute aide pour les faibles revenus.</li><li><strong>Appelez le 211 ou envoyez-lui un SMS.</strong></li><li>Selon 211 Canada, le service est gratuit et confidentiel.</li><li>Dans la plus grande partie du Canada, il est ouvert 24 heures sur 24, dans plus de 150 langues.</li><li><strong>En Ontario :</strong></li><li>Vous êtes en situation de crise ?</li><li>Et vous ne pouvez pas payer la nourriture ou le logement ?</li><li>Lisez « Aide d'urgence (emergency assistance) » dans notre guide « Subventions d'urgence et paiements de crise ».</li><li>Cette aide peut ne pas couvrir les factures d'eau.</li><li>Alors demandez aussi un plan de paiement à l'organisme qui vous facture l'eau.</li></ul>
+<h2 id="australie">Australie</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Voici ce que dit la National Debt Helpline.</p>
+<p>Vous avez du mal à payer vos factures d'électricité, de gaz ou d'eau ?</p>
+<p>Votre fournisseur de services publics est <strong>légalement tenu de vous aider</strong>.</p>
+<p>Votre fournisseur pourra peut-être vous proposer :</p>
+<ul><li>un <strong>plan de paiement par échéances</strong> pour ce que vous devez</li><li>votre consommation de l'année répartie en paiements réguliers</li><li>une date plus tardive pour un paiement</li><li>une vérification de vos réductions, tarifs réduits et subventions</li></ul>
+<p><strong>Le service client ne vous aide pas ?</strong></p>
+<ul><li>Demandez à parler au <strong>« service des difficultés financières » (hardship department)</strong>.</li></ul>
+<p><strong>Vous êtes en grande difficulté ?</strong></p>
+<ul><li>Certains fournisseurs proposent le <strong>« payment matching »</strong> (contribution équivalente).</li><li>Vous faites des paiements réguliers.</li><li>Le fournisseur paie aussi une somme sur votre facture pour chacun de vos paiements.</li></ul>
+<h3 id="tarifs-r-duits-concessions">Tarifs réduits (concessions)</h3>
+<ul><li>Tous les gouvernements des États et territoires ont des réductions.</li><li>Parfois, ils ont aussi des subventions.</li><li>Demandez à votre fournisseur d'eau quels tarifs réduits existent dans votre État.</li></ul>
+<h3 id="victoria-utility-relief-grant">Victoria : Utility Relief Grant</h3>
+<p>Cette subvention aide à payer une facture en retard pour :</p>
+<ul><li>l'électricité du réseau</li><li>le gaz</li><li>ou l'eau</li></ul>
+<p>La facture doit venir d'un problème d'argent passager.</p>
+<p><strong>Qui peut faire la demande :</strong></p>
+<ul><li>Les personnes qui ont l'une de ces cartes :</li><li>Pensioner Concession Card</li><li>Health Care Card</li><li>Veterans' Affairs Gold Card</li><li>Vous n'avez pas de carte ?</li><li>Mais vous faites partie d'un foyer à faible revenu ?</li><li>Vous pourrez peut-être aussi faire la demande.</li></ul>
+<p><strong>Vous devez aussi montrer ces deux choses :</strong></p>
+<ul><li>Vous n'avez aucun moyen de payer sans aide.</li><li>Vous risquez une <strong>déconnexion</strong> de votre fourniture.</li></ul>
+<p><strong>Et l'une de ces situations doit être vraie :</strong></p>
+<ul><li>Vous ou une personne de votre foyer avez subi des violences familiales.</li><li>Votre revenu a baissé récemment.</li><li>Par exemple, vous avez perdu votre emploi.</li><li>Vous avez eu des frais élevés et imprévus pour des choses dont vous avez vraiment besoin.</li><li>Vos frais de logement représentent plus de 30% du revenu de votre foyer.</li></ul>
+<p><strong>Combien :</strong></p>
+<ul><li>Jusqu'à <strong>$650 pour chaque service sur une période de deux ans</strong>.</li><li>C'est la situation au 25 décembre 2026.</li><li>Le montant dépend de ce que vous devez.</li></ul>
+<p><strong>Comment faire la demande :</strong></p>
+<ul><li><strong>Appelez votre fournisseur d'eau et demandez le formulaire.</strong></li><li>Il suspendra la déconnexion pendant l'examen de votre demande de subvention.</li><li>Quelqu'un peut vous aider à le remplir. Par exemple :</li><li>une personne amie</li><li>une personne qui vous accompagne (support worker)</li><li>un conseiller financier (financial counsellor)</li><li>Concessions Information Line : <strong>1800 658 521</strong>.</li></ul>
+<h3 id="vous-avez-re-u-un-avis-de-d-connexion-ou-de-restriction">Vous avez reçu un avis de déconnexion ou de restriction ?</h3>
+<ul><li>Contactez votre fournisseur tout de suite.</li><li>Dites-lui que vous êtes en <strong>difficulté financière</strong>.</li><li>Demandez-lui de ne pas couper votre fourniture.</li><li>Il ne veut pas vous aider ?</li><li>Vous pouvez porter plainte gratuitement auprès du <strong>médiateur de l'énergie et de l'eau</strong> de votre État ou territoire.</li><li>C'est s'il en existe un.</li><li>Sinon, demandez à la National Debt Helpline où porter plainte.</li></ul>
+<h3 id="aide-gratuite">Aide gratuite</h3>
+<ul><li>National Debt Helpline : appelez le <strong>1800 007 007</strong>.</li><li>En semaine, de 9:30am à 4:30pm.</li><li>C'est la situation au 25 décembre 2026.</li><li>Ou utilisez le chat en direct sur ndh.org.au.</li></ul>
+<h2 id="ce-qu-il-faut-viter">Ce qu'il faut éviter</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>N'ignorez pas les lettres.</strong></li><li>La dette peut augmenter.</li><li>Elle peut mener à une action en justice.</li><li>Appeler tôt vous donne plus de choix.</li><li><strong>N'utilisez pas de carte de crédit ni de prêt sur salaire (payday loan) pour payer une facture d'eau.</strong></li><li>La National Debt Helpline avertit que cela ne fait qu'augmenter votre dette.</li><li>Demandez plutôt un plan pour les personnes en difficulté.</li><li><strong>N'acceptez pas un plan de paiement que vous ne pourrez pas tenir.</strong></li><li>Vous avez le droit de dire « Je peux payer ce montant, pas plus. »</li></ul>
+<h2 id="liste-cocher">Liste à cocher</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai appelé ma compagnie des eaux.</li><li>J'ai dit « J'ai du mal à payer ».</li><li>☐ J'ai posé des questions sur :</li><li>un tarif social</li><li>un plafond de facture</li><li>un plan de paiement</li><li>une pause de paiement</li><li>un fonds d'aide pour les personnes en difficulté</li><li>☐ J'ai vérifié que la facture est juste.</li><li>Et j'ai vérifié qu'il n'y a pas de fuite.</li><li>☐ J'ai vérifié si un compteur d'eau me ferait économiser de l'argent.</li><li>Angleterre et pays de Galles.</li><li>☐ J'ai vérifié que ma Council Tax Reduction est sur ma facture.</li><li>Écosse.</li><li>☐ J'ai demandé le service des difficultés financières et les tarifs réduits.</li><li>Australie.</li><li>☐ D'autres factures s'accumulent ?</li><li>J'ai appelé le 211 (États-Unis et Canada).</li><li>Ou j'ai appelé un conseiller en dettes gratuit.</li></ul>
+<h2 id="les-mots-difficiles">Les mots difficiles</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Tarif social :</strong> une facture d'eau moins chère pour les personnes qui ont un faible revenu.</li><li><strong>Plafond de facture :</strong> une limite au montant de votre facture.</li><li><strong>Pause de paiement :</strong> une courte période où vous payez moins ou arrêtez de payer.</li><li><strong>Subvention :</strong> de l'argent que vous recevez et que vous ne remboursez pas.</li><li><strong>Assainissement :</strong> l'évacuation de l'eau sale de votre logement.</li><li><strong>Prestations liées au revenu :</strong> des prestations que vous touchez parce que votre revenu est faible.</li><li><strong>Prestation soumise à conditions de ressources :</strong> une prestation qui dépend de l'argent que vous avez.</li><li><strong>Compteur d'eau :</strong> un appareil qui mesure combien d'eau vous utilisez.</li><li><strong>Montant fixe évalué (assessed charge) :</strong> un montant fixe basé sur votre logement, pas sur un compteur.</li><li><strong>Tarif fixe pour occupant unique :</strong> un montant fixe pour une personne qui vit seule.</li><li><strong>Arriérés :</strong> l'argent que vous devez parce que vous êtes en retard pour payer.</li><li><strong>Reporté :</strong> remis à plus tard.</li><li><strong>Service public (utility) :</strong> une entreprise qui vous fournit l'eau, le gaz ou l'électricité.</li><li><strong>Coupure :</strong> quand votre eau est arrêtée.</li><li><strong>Déconnexion :</strong> quand votre fourniture est coupée.</li><li><strong>Tarif réduit (concession) :</strong> une réduction sur une facture.</li><li><strong>Échéance :</strong> un des petits paiements que vous faites pour payer une facture.</li><li><strong>Difficulté financière :</strong> de graves problèmes d'argent.</li><li><strong>Ombudsman (médiateur) :</strong> un service gratuit qui examine les réclamations.</li></ul>
+<h2 id="liens">Liens</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Citizens Advice, Vérifier si vous pouvez payer moins sur vos factures d'eau (Angleterre) : <a href="https://www.citizensadvice.org.uk/consumer/water/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/water/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/</a></li><li>Citizens Advice, Programme WaterSure : <a href="https://www.citizensadvice.org.uk/consumer/water/water-supply/problems-with-paying-your-water-bill/watersure-scheme-help-with-paying-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/water/water-supply/problems-with-paying-your-water-bill/watersure-scheme-help-with-paying-water-bills/</a></li><li>Citizens Advice Wales, Aide pour payer vos factures d'eau : <a href="https://www.citizensadvice.org.uk/wales/consumer/water/water-supply/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/wales/consumer/water/water-supply/problems-with-paying-your-water-bill/help-with-paying-your-water-bills/</a></li><li>CCW (Consumer Council for Water), Aide pour les factures : <a href="https://www.ccw.org.uk/help-with-bills/" rel="noopener noreferrer">https://www.ccw.org.uk/help-with-bills/</a></li><li>GOV.UK, Factures réduites pour environ 300,000 foyers grâce à la réforme de WaterSure (6 mars 2026) : <a href="https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform" rel="noopener noreferrer">https://www.gov.uk/government/news/reduced-bills-for-around-300000-households-in-watersure-reform</a></li><li>Citizens Advice Scotland, Payer l'eau et l'assainissement en Écosse : <a href="https://www.citizensadvice.org.uk/scotland/consumer/water/water-and-sewerage-s/paying-for-water-and-sewerage-in-scotland-s/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/consumer/water/water-and-sewerage-s/paying-for-water-and-sewerage-in-scotland-s/</a></li><li>Department for Infrastructure (Irlande du Nord), Frais d'eau : <a href="https://www.infrastructure-ni.gov.uk/articles/water-charges" rel="noopener noreferrer">https://www.infrastructure-ni.gov.uk/articles/water-charges</a></li><li>NI Water, Barème des frais 2025-26 : <a href="https://www.niwater.com/media/kkzjtiml/niwater2025-26schemeofcharges.pdf" rel="noopener noreferrer">https://www.niwater.com/media/kkzjtiml/niwater2025-26schemeofcharges.pdf</a></li><li>NI Water, NI Water annonce les frais pour 2026/27 : <a href="https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges" rel="noopener noreferrer">https://www.niwater.com/about-us/news/ni-water-announce-2026-27-charges</a></li><li>Citizens Information (Irlande), Frais d'eau des foyers pour consommation excessive : <a href="https://www.citizensinformation.ie/en/housing/water-and-coasts/water-charges/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/housing/water-and-coasts/water-charges/</a></li><li>211 (États-Unis) : <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada : <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>National Debt Helpline (Australie), Factures d'électricité, de gaz et d'eau : <a href="https://ndh.org.au/debt-problems/electricity-gas-and-water-bills/" rel="noopener noreferrer">https://ndh.org.au/debt-problems/electricity-gas-and-water-bills/</a></li><li>Victorian Government (DFFH), Programme Utility relief grant : <a href="https://services.dffh.vic.gov.au/utility-relief-grant-scheme" rel="noopener noreferrer">https://services.dffh.vic.gov.au/utility-relief-grant-scheme</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>9-8-8 Suicide Crisis Helpline (Canada) : <a href="https://988.ca/" rel="noopener noreferrer">https://988.ca/</a></li><li>Lifeline Australia : <a href="https://www.lifeline.org.au/" rel="noopener noreferrer">https://www.lifeline.org.au/</a></li><li>HSE (Irlande), Que faire en cas d'urgence (appelez le 112 ou le 999) : <a href="https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/" rel="noopener noreferrer">https://www2.hse.ie/living-well/drugs/emergencies/what-to-do/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Aide pour les factures d'eau : tarifs moins chers, plans de paiement et que faire en cas de dette d'eau</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Help With Water Bills: Cheaper Tariffs, Payment Plans and What to Do About Water Debt English version: free-help/guides/easy-read-help-with-water-bills.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-help-with-water-bills.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
