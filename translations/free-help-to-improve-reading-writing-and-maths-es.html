@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayuda gratuita para mejorar la lectura, la escritura y las matemáticas</title>
+<meta name="description" content="A muchas personas adultas les cuesta leer, escribir o hacer cuentas. Quizá el colegio no fue bien, faltó a muchas clases, tiene dislexia o simplemente nunca…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ayuda gratuita para mejorar la lectura, la escritura y las matemáticas">
+<meta property="og:description" content="A muchas personas adultas les cuesta leer, escribir o hacer cuentas. Quizá el colegio no fue bien, faltó a muchas clases, tiene dislexia o simplemente nunca…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ayuda gratuita para mejorar la lectura, la escritura y las matemáticas">
+<meta name="twitter:description" content="A muchas personas adultas les cuesta leer, escribir o hacer cuentas. Quizá el colegio no fue bien, faltó a muchas clases, tiene dislexia o simplemente nunca…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="ayuda-gratuita-para-mejorar-la-lectura-la-escritura-y-las-ma">Ayuda gratuita para mejorar la lectura, la escritura y las matemáticas</h1>
+<p>A muchas personas adultas les cuesta leer, escribir o hacer cuentas. Quizá el colegio no fue bien, faltó a muchas clases, tiene dislexia o simplemente nunca tuvo la oportunidad. <strong>Nunca es tarde, y no es nada de lo que avergonzarse.</strong> En muchos países hay clases gratuitas para personas adultas, y quienes las imparten ayudan cada día a personas adultas como usted.</p>
+<p>Esta guía explica cómo empezar sin vergüenza, la ayuda gratuita en el Reino Unido y en EE. UU., las herramientas que leen el texto en voz alta, cómo arreglárselas con los formularios mientras aprende y qué hacer en cualquier otro lugar.</p>
+<p>Las normas y los servicios cambian. Consulte siempre la página oficial antes de tomar cualquier decisión.</p>
+<h2 id="si-necesita-ayuda-ahora-mismo">Si necesita ayuda ahora mismo</h2>
+<ul><li><strong>¿Está en peligro, o hay alguien herido?</strong> Llame a su número de emergencias: <strong>999</strong> (Reino Unido), <strong>911</strong> (EE. UU.).</li><li><strong>¿Tiene una carta o un formulario con un plazo y no puede leerlo?</strong> Pida hoy mismo a alguien de confianza que lo lea con usted. Consulte "Cómo arreglárselas con los formularios mientras aprende" más abajo.</li></ul>
+<h2 id="si-se-siente-sin-esperanza">Si se siente sin esperanza</h2>
+<p>Si tiene pensamientos de quitarse la vida, puede hablar con alguien de forma gratuita:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans, llame al <strong>116 123</strong>, gratis, a cualquier hora, de día o de noche.</li><li><strong>EE. UU.:</strong> llame o envíe un mensaje de texto al <strong>988</strong>, o chatee en chat.988lifeline.org. Gratuito y confidencial, 24/7.</li></ul>
+<h2 id="empezar-sin-verg-enza">Empezar sin vergüenza</h2>
+<ul><li><strong>No es la única persona.</strong> El informe de 2024 de The Reading Agency dice que 1 de cada 6 personas adultas en el Reino Unido (8,5 millones de personas) tiene dificultades para leer.</li><li><strong>Las clases para personas adultas son para personas adultas.</strong> En Irlanda del Norte, por ejemplo, el gobierno dice que las clases de Essential Skills son pequeñas e informales.</li><li><strong>Usted elige a quién se lo cuenta.</strong> No tiene que contárselo a su jefe, a su familia ni a sus amistades. Puede llamar por su cuenta a una línea de ayuda o a un centro de formación (college) y preguntar con discreción.</li><li><strong>Empiece con algo que quiera leer o calcular.</strong> Una receta, un mensaje del colegio de su hijo o hija, una nómina o un horario de autobuses. El programa Reading Ahead de The Reading Agency cuenta las revistas, las recetas y las cartas como "lecturas" ("reads"), no solo los libros.</li><li><strong>Palabras sencillas para cuando pregunte:</strong></li></ul>
+<blockquote><p>"Me gustaría mejorar mi lectura y mi escritura. ¿Tienen algún curso gratuito para personas adultas? ¿Cómo puedo empezar?"</p></blockquote>
+<blockquote><p>"Quiero repasar las matemáticas para el trabajo. ¿Puedo hacer una prueba corta para ver qué nivel es el adecuado para mí?"</p></blockquote>
+<ul><li><strong>¿Cree que podría tener dislexia?</strong> En el Reino Unido, la British Dyslexia Association tiene una línea de ayuda gratuita y confidencial (vea más abajo).</li></ul>
+<h2 id="reino-unido-ingl-s-y-matem-ticas-gratis-para-personas-adulta">Reino Unido: inglés y matemáticas gratis para personas adultas</h2>
+<h3 id="inglaterra">Inglaterra</h3>
+<ul><li><strong>Inglés y matemáticas gratis hasta el nivel GCSE.</strong> GOV.UK dice que si tiene más de 16 años y ya ha dejado la escuela, normalmente no tiene que pagar por inglés o matemáticas hasta el nivel GCSE. GOV.UK también dice que en la mayoría de los casos no tendrá que pagar los cursos de inglés y matemáticas de nivel 1 y 2.</li><li><strong>Es un derecho legal.</strong> Las normas del Adult Skills Fund del gobierno dan derecho legal a la financiación completa de inglés y matemáticas hasta el nivel 2 incluido para las personas de 19 años o más que no hayan obtenido un GCSE con nota 4 (C) o superior. Esto también incluye a las personas que tienen un GCSE pero cuyo nivel, según una evaluación, es inferior a la nota 4. Se aplican requisitos, incluidas normas sobre dónde vive, así que pregunte al centro de formación (college) o al proveedor.</li><li><strong>ESOL (inglés para hablantes de otras lenguas):</strong> GOV.UK dice que estos cursos normalmente tienen descuento o son gratuitos, según su situación laboral y cuánto tiempo lleve viviendo en Inglaterra.</li><li><strong>Dónde puede aprender:</strong> GOV.UK menciona los centros de formación continua (further education colleges), los centros de educación de adultos, algunas bibliotecas, los centros infantiles (children's centres) y otros espacios comunitarios, y otros proveedores de formación.</li><li><strong>Encuentre un curso:</strong> use el buscador de cursos del <strong>National Careers Service</strong> (nationalcareers.service.gov.uk). Si tiene 18 años o más y vive en Inglaterra, su página de ayuda dice que puede llamar al <strong>0800 072 0288</strong> para hablar con un orientador profesional del Department for Work and Pensions (DWP), de lunes a viernes, de 8am a 6pm (cerrado los fines de semana y los festivos, bank holidays).</li><li><strong>Skills for Life:</strong> la web Skills for Life del gobierno tiene páginas para personas adultas sobre opciones de formación y próximos pasos.</li><li><strong>¿Recibe prestaciones?</strong> GOV.UK dice que puede recibir formación gratuita si no tiene trabajo y cobra Jobseeker's Allowance, si está en el grupo de actividad relacionada con el trabajo (work-related activity group) de Employment and Support Allowance, o si tiene que hacer formación como parte de su solicitud de Universal Credit. Su asesor laboral (work coach) del Jobcentre le dirá qué formación puede hacer.</li><li><strong>Si hay que pagar</strong>, GOV.UK dice que es posible que pueda recibir <strong>Learner Support</strong> (ayuda para estudiantes).</li></ul>
+<h3 id="escocia-gales-e-irlanda-del-norte">Escocia, Gales e Irlanda del Norte</h3>
+<ul><li><strong>Escocia:</strong> GOV.UK remite a <strong>My World of Work</strong> para cursos y orientación sobre formación.</li><li><strong>Gales:</strong> GOV.UK remite a <strong>Careers Wales</strong>.</li><li><strong>Irlanda del Norte:</strong> nidirect dice que los cursos de Essential Skills son para personas mayores de 16 años, y <strong>todos los cursos de Essential Skills son gratuitos</strong>. Estos cursos abarcan lectura, escritura, matemáticas e informática (ICT). Puede hacerlos en un centro de formación (college), en el trabajo o con una organización comunitaria. Para encontrar una clase, contacte con el centro de formación continua (further education college) de su zona.</li></ul>
+<h3 id="bibliotecas-reading-ahead-y-quick-reads">Bibliotecas, Reading Ahead y Quick Reads</h3>
+<ul><li><strong>Bibliotecas:</strong> GOV.UK dice que su biblioteca local ofrece acceso gratuito a materiales de lectura y aprendizaje y acceso gratuito a internet. Muchas zonas tienen un servicio de biblioteca a domicilio o un bibliobús.</li><li><strong>Reading Ahead</strong> (The Reading Agency) es para jóvenes y personas adultas que tienen menos confianza al leer. Usted elige seis "lecturas" ("reads") (libros, revistas, recetas, cartas, lo que quiera), escribe una breve opinión sobre cada una en un diario de lectura y avanza hacia un certificado. Se ofrece en bibliotecas públicas, centros de formación (colleges), centros de aprendizaje para adultos, lugares de trabajo y prisiones. Pregunte en su biblioteca si lo ofrecen.</li><li><strong>Quick Reads</strong> son libros cortos de autores superventas, escritos en un estilo fácil de leer. Puede tomarlos prestados en su biblioteca local, y están disponibles en libro de bolsillo, libro electrónico y audiolibro.</li></ul>
+<h3 id="dislexia">Dislexia</h3>
+<ul><li><strong>Línea de ayuda de la British Dyslexia Association:</strong> gratuita y confidencial. Llame al <strong>0333 405 4567</strong>. El horario de atención es limitado. Cuando lo comprobamos en diciembre de 2026, estaba abierta los martes de 10am a 1pm, y los miércoles y jueves de 1pm a 3pm. Consulte primero el horario en su web.</li></ul>
+<h2 id="ee-uu-educaci-n-gratuita-para-personas-adultas">EE. UU.: educación gratuita para personas adultas</h2>
+<ul><li><strong>Encuentre un programa cerca de usted:</strong> el <strong>National Literacy Directory</strong> (nationalliteracydirectory.org) le permite buscar por lugar ayuda para leer y escribir mejor, mejorar sus matemáticas, aprender inglés o prepararse para un examen de equivalencia de secundaria (high school equivalency). ¿Necesita ayuda? El número de ayuda del directorio es el <strong>1-877-389-6874</strong>.</li><li><strong>Equivalencia de secundaria (HSE):</strong> dos exámenes que puede hacer son el <strong>GED</strong> y el <strong>HiSET</strong>. HiSET dice que los requisitos y las tarifas dependen de su estado; consulte su página "Requisitos estatales" ("State Requirements"), o ged.com para el GED. El National Literacy Directory también puede ayudarle a encontrar un programa de preparación y un centro de examen.</li><li><strong>Bibliotecas:</strong> la American Library Association dice que ayuda a las bibliotecas a apoyar la alfabetización de adultos (adult literacy) y a ayudar a las personas adultas a desarrollar habilidades, como la lectura y el uso de la tecnología. Pregunte en su biblioteca local qué ofrecen.</li><li><strong>Palabras sencillas que puede usar:</strong> "Me gustaría mejorar mi lectura. ¿Hay alguna clase gratuita para personas adultas cerca de aquí?"</li></ul>
+<h2 id="herramientas-que-leen-el-texto-en-voz-alta">Herramientas que leen el texto en voz alta</h2>
+<p>Vienen incluidas en muchos teléfonos y ordenadores. Pueden leerle una carta, una página web o un formulario.</p>
+<ul><li><strong>iPhone:</strong> vaya a <strong>Ajustes &gt; Accesibilidad &gt; Leer y hablar (Settings &gt; Accessibility &gt; Read &amp; Speak)</strong>. Active <strong>Leer selección (Speak Selection)</strong> para escuchar el texto que seleccione (selecciónelo y luego toque <strong>Leer (Speak)</strong>), o <strong>Leer pantalla (Speak Screen)</strong> para escuchar toda la pantalla (deslice dos dedos hacia abajo desde la parte superior de la pantalla).</li><li><strong>Android:</strong> abra <strong>Ajustes (Settings)</strong>, toque <strong>Accesibilidad (Accessibility)</strong>, luego <strong>Seleccionar para pronunciar (Select to Speak)</strong>, y active el <strong>acceso directo de Seleccionar para pronunciar (Select to Speak shortcut)</strong>. Para usarlo, deslice hacia arriba con 2 dedos (3 dedos si TalkBack está activado) o toque el botón de accesibilidad, y luego toque el texto o arrastre el dedo sobre él. Google dice que también puede apuntar con la cámara a un texto para escucharlo en voz alta.</li><li><strong>Microsoft Edge (navegador web):</strong> pulse <strong>F9</strong> para abrir el <strong>Modo de lectura (Reading mode)</strong> en una página web compatible y luego seleccione <strong>Leer en voz alta (Read aloud)</strong>. Puede hacer que la voz vaya más despacio o más rápido.</li></ul>
+<p>¿También está aprendiendo a usar el móvil o el ordenador? Consulte nuestra guía "Aprender a usar el ordenador y el móvil gratis".</p>
+<h2 id="c-mo-arregl-rselas-con-los-formularios-mientras-aprende">Cómo arreglárselas con los formularios mientras aprende</h2>
+<p>Puede seguir haciendo sus trámites mientras mejora sus habilidades.</p>
+<ul><li><strong>Pida ayuda. Es normal.</strong> Muchas personas reciben ayuda con los formularios oficiales. Pida ayuda en una biblioteca, a un servicio de asesoramiento, a una persona de apoyo (support worker) o a alguien de confianza.</li><li><strong>Pregunte a la organización.</strong> Llame a la oficina que le envió el formulario y diga: "Los formularios me resultan difíciles. ¿Pueden ayudarme a rellenarlo, o enviármelo de otra forma?"</li><li><strong>Haga una foto de la carta</strong> para poder escucharla con una herramienta de lectura en voz alta, o enseñársela más tarde a alguien que le ayude.</li><li><strong>Nunca firme algo que no entienda.</strong> Pida tiempo para conseguir ayuda primero.</li><li><strong>Proteja sus datos personales.</strong> Comparta sus datos bancarios, contraseñas o códigos solo con personas y servicios de confianza.</li><li><strong>Use herramientas gratuitas para escribir cartas.</strong> Consulte nuestra guía "Cómo usar herramientas gratuitas de IA y de oficina para escribir cartas y rellenar formularios".</li><li><strong>¿Necesita palabras para pedir ayuda?</strong> Consulte nuestra guía "Cómo pedir ayuda: qué decir a una organización benéfica, un trabajador social, la familia o el médico".</li></ul>
+<h2 id="en-cualquier-otro-lugar">En cualquier otro lugar</h2>
+<ul><li><strong>Pregunte en su biblioteca local.</strong> Muchas bibliotecas ayudan a las personas adultas que quieren leer mejor, o saben quién lo hace.</li><li><strong>Busque "educación de adultos", "alfabetización de adultos" o "competencias básicas"</strong> junto con el nombre de su ciudad o país. Dé preferencia a los servicios del gobierno, de centros de formación, de bibliotecas y de organizaciones benéficas.</li><li><strong>Pregunte en un centro de formación (college), una oficina de empleo o un centro comunitario</strong> por clases gratuitas de lectura, escritura y matemáticas para personas adultas.</li><li><strong>¿Está aprendiendo el idioma local?</strong> Pregunte por clases de idiomas gratuitas para recién llegados. Consulte nuestra guía "Recién llegados y refugiados: primeros pasos y ayuda internacional gratuita".</li><li><strong>Aprenda poco a poco y a menudo.</strong> Una sesión corta la mayoría de los días es más fácil que una sesión larga a la semana.</li><li><strong>¿Quiere aprender habilidades laborales después?</strong> Consulte nuestra guía "Formas gratuitas de aprender habilidades laborales por internet".</li></ul>
+<h2 id="lista-r-pida">Lista rápida</h2>
+<ul><li>☐ He elegido algo que quiero leer, escribir o calcular</li><li>☐ He contactado con un curso gratuito, una biblioteca o una línea de ayuda</li><li>☐ He pedido una prueba de nivel para empezar en el punto adecuado</li><li>☐ He activado una herramienta de lectura en voz alta en mi teléfono u ordenador</li><li>☐ He encontrado a alguien de confianza que me ayude mientras tanto con los formularios</li><li>☐ He tomado prestado un libro fácil (por ejemplo, un Quick Read) de la biblioteca</li></ul>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li>GOV.UK, mejore sus competencias de inglés, matemáticas e informática: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, cursos de formación continua y financiación: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, cursos de formación continua y financiación: ayuda económica: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult Skills Fund: normas de financiación y de gestión del rendimiento 2026 a 2027: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, competencias profesionales y formación: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, servicios de bibliotecas locales: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, ayuda y apoyo: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>Skills for Life (Department for Education): <a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, la lectura de las personas adultas en el país (The State of the Nation's Adult Reading), informe de 2024: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, contacto: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, web oficial: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, alfabetización: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, escuchar cómo el iPhone lee la pantalla, el texto seleccionado y lo que escribe: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, usar Seleccionar para pronunciar (Select to Speak) (ayuda de accesibilidad de Android): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, usar el modo de lectura en Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Reino Unido e Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (EE. UU.): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, página de inicio (disponible 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Hoja de una página para imprimir:</strong> <a href="../printables/es/reading-writing-maths-checklist.html">Lista: lectura, escritura y matemáticas</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

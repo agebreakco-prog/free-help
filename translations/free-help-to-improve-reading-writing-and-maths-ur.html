@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پڑھنے، لکھنے اور حساب کی مہارت بہتر بنانے کے لیے مفت مدد</title>
+<meta name="description" content="بہت سے بالغ افراد کو پڑھنا، لکھنا یا حساب مشکل لگتا ہے۔ ہو سکتا ہے اسکول میں حالات ٹھیک نہ رہے ہوں، آپ کا بہت سا اسکول چھوٹ گیا ہو، آپ کو ڈسلیکسیا ہو، یا بس آپ…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="پڑھنے، لکھنے اور حساب کی مہارت بہتر بنانے کے لیے مفت مدد">
+<meta property="og:description" content="بہت سے بالغ افراد کو پڑھنا، لکھنا یا حساب مشکل لگتا ہے۔ ہو سکتا ہے اسکول میں حالات ٹھیک نہ رہے ہوں، آپ کا بہت سا اسکول چھوٹ گیا ہو، آپ کو ڈسلیکسیا ہو، یا بس آپ…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<meta property="og:locale" content="ur">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="پڑھنے، لکھنے اور حساب کی مہارت بہتر بنانے کے لیے مفت مدد">
+<meta name="twitter:description" content="بہت سے بالغ افراد کو پڑھنا، لکھنا یا حساب مشکل لگتا ہے۔ ہو سکتا ہے اسکول میں حالات ٹھیک نہ رہے ہوں، آپ کا بہت سا اسکول چھوٹ گیا ہو، آپ کو ڈسلیکسیا ہو، یا بس آپ…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ur/index.html">اردو میں تمام صفحات</a></p>
+<h1 id="">پڑھنے، لکھنے اور حساب کی مہارت بہتر بنانے کے لیے مفت مدد</h1>
+<p>بہت سے بالغ افراد کو پڑھنا، لکھنا یا حساب مشکل لگتا ہے۔ ہو سکتا ہے اسکول میں حالات ٹھیک نہ رہے ہوں، آپ کا بہت سا اسکول چھوٹ گیا ہو، آپ کو ڈسلیکسیا ہو، یا بس آپ کو کبھی موقع ہی نہ ملا ہو۔ <strong>سیکھنے میں کبھی دیر نہیں ہوتی، اور اس میں شرمندگی کی کوئی بات نہیں۔</strong> بالغوں کے لیے مفت کلاسیں بہت سے ممالک میں موجود ہیں، اور انہیں چلانے والے لوگ ہر روز آپ جیسے بالغوں کی مدد کرتے ہیں۔</p>
+<p>یہ گائیڈ بتاتی ہے کہ بغیر جھجک کے آغاز کیسے کریں، برطانیہ اور امریکہ میں کون سی مفت مدد ملتی ہے، کون سے ٹولز تحریر کو اونچی آواز میں پڑھ کر سناتے ہیں، سیکھنے کے دوران فارموں سے کیسے نمٹیں، اور کسی اور جگہ کیا کریں۔</p>
+<p>قواعد اور خدمات بدلتی رہتی ہیں۔ کوئی بھی فیصلہ کرنے سے پہلے ہمیشہ سرکاری صفحہ چیک کریں۔</p>
+<h2 id="">اگر آپ کو ابھی مدد کی ضرورت ہے</h2>
+<ul><li><strong>خطرے میں ہیں، یا کوئی زخمی ہے؟</strong> اپنے ایمرجنسی نمبر پر کال کریں: <strong><bdi>999</bdi></strong> (برطانیہ)، <strong><bdi>911</bdi></strong> (امریکہ)۔</li><li><strong>کوئی خط یا فارم جس کی آخری تاریخ ہے اور آپ اسے پڑھ نہیں سکتے؟</strong> آج ہی کسی ایسے شخص سے کہیں جس پر آپ بھروسہ کرتے ہیں کہ وہ اسے آپ کے ساتھ پڑھے۔ نیچے "سیکھنے کے دوران فارموں سے نمٹنا" دیکھیں۔</li></ul>
+<h2 id="">اگر آپ ناامیدی محسوس کر رہے ہیں</h2>
+<p>اگر آپ کو اپنی زندگی ختم کرنے کے خیالات آ رہے ہیں، تو آپ مفت میں کسی سے بات کر سکتے ہیں:</p>
+<ul><li><strong>برطانیہ اور آئرلینڈ:</strong> <bdi>Samaritans</bdi>، <strong><bdi>116 123</bdi></strong> پر کال کریں، مفت، کسی بھی وقت، دن ہو یا رات۔</li><li><strong>امریکہ:</strong> <strong><bdi>988</bdi></strong> پر کال یا میسج کریں، یا <bdi>chat.988lifeline.org</bdi> پر چیٹ کریں۔ مفت اور رازدارانہ، <bdi>24/7</bdi>۔</li></ul>
+<h2 id="">بغیر جھجک کے آغاز</h2>
+<ul><li><strong>ایسا صرف آپ کے ساتھ نہیں ہے۔</strong> <bdi>The Reading Agency</bdi> کی <bdi>2024</bdi> کی رپورٹ کہتی ہے کہ برطانیہ میں ہر <bdi>6</bdi> میں سے <bdi>1</bdi> بالغ (<bdi>8.5</bdi> ملین افراد) کو پڑھنے میں ہی مشکل پیش آتی ہے۔</li><li><strong>بالغوں کی کلاسیں بالغوں کے لیے بنی ہوتی ہیں۔</strong> مثال کے طور پر، شمالی آئرلینڈ میں حکومت کہتی ہے کہ <bdi>Essential Skills</bdi> کی کلاسیں چھوٹی اور غیر رسمی ہوتی ہیں۔</li><li><strong>آپ خود طے کرتے ہیں کہ کسے بتانا ہے۔</strong> اپنے باس، خاندان یا دوستوں کو بتانا ضروری نہیں۔ آپ خود کسی ہیلپ لائن یا کالج کو فون کر کے چپکے سے پوچھ سکتے ہیں۔</li><li><strong>کسی ایسی چیز سے شروع کریں جسے آپ پڑھنا یا جس کا حساب لگانا چاہتے ہیں۔</strong> کھانے کی کوئی ترکیب، آپ کے بچے کے اسکول کا میسج، تنخواہ کی پرچی یا بس کا ٹائم ٹیبل۔ <bdi>The Reading Agency</bdi> کی <bdi>Reading Ahead</bdi> اسکیم صرف کتابوں کو ہی نہیں، بلکہ رسالوں، ترکیبوں اور خطوں کو بھی "<bdi>reads</bdi>" (پڑھی گئی چیزیں) شمار کرتی ہے۔</li><li><strong>پوچھتے وقت بولنے کے لیے آسان الفاظ:</strong></li></ul>
+<blockquote><p>"مجھے اپنی پڑھائی اور لکھائی بہتر کرنی ہے۔ کیا آپ کے پاس بالغوں کے لیے کوئی مفت کورس ہے، اور میں کیسے شروع کروں؟"</p></blockquote>
+<blockquote><p>"مجھے کام کے لیے اپنا حساب پھر سے تازہ کرنا ہے۔ کیا میرا ایک مختصر ٹیسٹ ہو سکتا ہے تاکہ پتا چلے کہ میرے لیے کون سا لیول ٹھیک ہے؟"</p></blockquote>
+<ul><li><strong>لگتا ہے کہ شاید آپ کو ڈسلیکسیا ہو؟</strong> برطانیہ میں <bdi>British Dyslexia Association</bdi> ایک مفت، رازدارانہ ہیلپ لائن چلاتی ہے (نیچے دیکھیں)۔</li></ul>
+<h2 id="">برطانیہ: بالغوں کے لیے مفت انگریزی اور حساب</h2>
+<h3 id="">انگلینڈ</h3>
+<ul><li><strong><bdi>GCSE</bdi> لیول تک مفت انگریزی اور حساب۔</strong> <bdi>GOV.UK</bdi> کہتا ہے کہ اگر آپ کی عمر <bdi>16</bdi> سال سے زیادہ ہے اور آپ اسکول چھوڑ چکے ہیں، تو عام طور پر آپ کو <bdi>GCSE</bdi> لیول تک انگریزی یا حساب کے لیے پیسے دینے کی ضرورت نہیں ہوتی۔ <bdi>GOV.UK</bdi> یہ بھی کہتا ہے کہ زیادہ تر صورتوں میں آپ کو لیول <bdi>1</bdi> اور <bdi>2</bdi> کے انگریزی اور حساب کے کورسز کے لیے پیسے دینے کی ضرورت نہیں ہو گی۔</li><li><strong>یہ ایک قانونی حق ہے۔</strong> حکومت کے <bdi>Adult Skills Fund</bdi> کے قواعد <bdi>19</bdi> سال اور اس سے زیادہ عمر کے ان لوگوں کو، جن کے پاس گریڈ <bdi>4 (C)</bdi> یا اس سے اوپر کا <bdi>GCSE</bdi> نہیں ہے، لیول <bdi>2</bdi> تک اور اس سمیت انگریزی اور حساب کے لیے مکمل فنڈنگ کا قانونی حق دیتے ہیں۔ یہ ان لوگوں پر بھی لاگو ہوتا ہے جن کے پاس <bdi>GCSE</bdi> تو ہے لیکن جانچ میں ان کی مہارت کا لیول گریڈ <bdi>4</bdi> سے کم پایا گیا ہے۔ اہلیت کے قواعد لاگو ہوتے ہیں، جن میں آپ کی رہائش کی جگہ سے متعلق قواعد بھی شامل ہیں، اس لیے کالج یا تربیت دینے والے ادارے سے پوچھیں۔</li><li><strong><bdi>ESOL</bdi> (دوسری زبانیں بولنے والوں کے لیے انگریزی):</strong> <bdi>GOV.UK</bdi> کہتا ہے کہ یہ کورسز عام طور پر رعایتی یا مفت ہوتے ہیں، جو آپ کی ملازمت کی صورتحال اور اس بات پر منحصر ہے کہ آپ کتنے عرصے سے انگلینڈ میں رہ رہے ہیں۔</li><li><strong>آپ کہاں سیکھ سکتے ہیں:</strong> <bdi>GOV.UK</bdi> ان جگہوں کی فہرست دیتا ہے: فرتھر ایجوکیشن کالج، بالغوں کی تعلیم کے مراکز، کچھ لائبریریاں، بچوں کے مراکز اور دیگر کمیونٹی مقامات، اور دیگر تربیتی ادارے۔</li><li><strong>کورس تلاش کریں:</strong> <strong><bdi>National Careers Service</bdi></strong> کا کورس فائنڈر (<bdi>nationalcareers.service.gov.uk</bdi>) استعمال کریں۔ اگر آپ کی عمر <bdi>18</bdi> سال یا اس سے زیادہ ہے اور آپ انگلینڈ میں رہتے ہیں، تو اس کا مدد کا صفحہ کہتا ہے کہ آپ <bdi>Department for Work and Pensions (DWP)</bdi> کے کیریئر ایڈوائزر سے بات کرنے کے لیے <strong><bdi>0800 072 0288</bdi></strong> پر کال کر سکتے ہیں، پیر سے جمعہ، <bdi>8am</bdi> سے <bdi>6pm</bdi> تک (ہفتہ، اتوار اور بینک کی چھٹیوں پر بند)۔</li><li><strong><bdi>Skills for Life</bdi>:</strong> حکومت کی <bdi>Skills for Life</bdi> ویب سائٹ پر بالغوں کے لیے تربیت کے اختیارات اور اگلے قدموں کے بارے میں صفحات موجود ہیں۔</li><li><strong>سرکاری امداد لے رہے ہیں؟</strong> <bdi>GOV.UK</bdi> کہتا ہے کہ آپ کو مفت تربیت مل سکتی ہے اگر آپ بے روزگار ہیں اور <bdi>Jobseeker's Allowance</bdi> کا دعویٰ کر رہے ہیں، یا <bdi>Employment and Support Allowance</bdi> کے کام سے متعلق سرگرمی والے گروپ (<bdi>work-related activity group</bdi>) میں ہیں، یا آپ کے لیے اپنے <bdi>Universal Credit</bdi> کے دعوے کے حصے کے طور پر تربیت کرنا لازمی ہے۔ آپ کا <bdi>Jobcentre</bdi> ورک کوچ آپ کو بتائے گا کہ آپ کون سی تربیت کر سکتے ہیں۔</li><li><strong>اگر کوئی فیس ہو</strong>، تو <bdi>GOV.UK</bdi> کہتا ہے کہ شاید آپ کو <strong><bdi>Learner Support</bdi></strong> مل سکے۔</li></ul>
+<h3 id="">اسکاٹ لینڈ، ویلز اور شمالی آئرلینڈ</h3>
+<ul><li><strong>اسکاٹ لینڈ:</strong> کورسز اور تربیت کے مشورے کے لیے <bdi>GOV.UK</bdi> <strong><bdi>My World of Work</bdi></strong> کی طرف رہنمائی کرتا ہے۔</li><li><strong>ویلز:</strong> <bdi>GOV.UK</bdi> <strong><bdi>Careers Wales</bdi></strong> کی طرف رہنمائی کرتا ہے۔</li><li><strong>شمالی آئرلینڈ:</strong> <bdi>nidirect</bdi> کہتا ہے کہ <bdi>Essential Skills</bdi> کورسز <bdi>16</bdi> سال سے زیادہ عمر کے لوگوں کے لیے ہیں، اور <strong>تمام <bdi>Essential Skills</bdi> کورسز مفت ہیں</strong>۔ ان میں پڑھنے، لکھنے، حساب اور کمپیوٹر (<bdi>ICT</bdi>) کی مہارتیں شامل ہیں۔ آپ یہ کورسز کالج میں، کام کی جگہ پر یا کسی کمیونٹی تنظیم کے ساتھ کر سکتے ہیں۔ کلاس تلاش کرنے کے لیے اپنے علاقے کے فرتھر ایجوکیشن کالج سے رابطہ کریں۔</li></ul>
+<h3 id="bdi-reading-ahead-bdi-bdi-quick-reads-bdi">لائبریریاں، <bdi>Reading Ahead</bdi> اور <bdi>Quick Reads</bdi></h3>
+<ul><li><strong>لائبریریاں:</strong> <bdi>GOV.UK</bdi> کہتا ہے کہ آپ کی مقامی لائبریری پڑھنے اور سیکھنے کے مواد تک مفت رسائی اور مفت انٹرنیٹ دیتی ہے۔ بہت سے علاقوں میں گھر پر لائبریری کی سروس یا موبائل لائبریری موجود ہے۔</li><li><strong><bdi>Reading Ahead</bdi></strong> (<bdi>The Reading Agency</bdi>) ان نوجوانوں اور بالغوں کے لیے ہے جنہیں پڑھنے پر کم اعتماد ہے۔ آپ چھ "<bdi>reads</bdi>" (پڑھنے کی چیزیں: کتابیں، رسالے، ترکیبیں، خطوط، کچھ بھی) چنتے ہیں، ہر ایک پر ریڈنگ ڈائری میں ایک مختصر رائے لکھتے ہیں، اور ایک سرٹیفکیٹ کی طرف قدم بڑھاتے ہیں۔ یہ پبلک لائبریریوں، کالجوں، بالغوں کی تعلیم کے مراکز، کام کی جگہوں اور جیلوں میں چلتی ہے۔ اپنی لائبریری سے پوچھیں کہ کیا وہ اسے چلاتی ہے۔</li><li><strong><bdi>Quick Reads</bdi></strong> مشہور (بیسٹ سیلنگ) مصنفین کی مختصر کتابیں ہیں، جو آسانی سے پڑھے جانے والے انداز میں لکھی گئی ہیں۔ آپ انہیں اپنی مقامی لائبریری سے ادھار لے سکتے ہیں، اور یہ پیپر بیک، ای بک اور آڈیو بک کی شکل میں ملتی ہیں۔</li></ul>
+<h3 id="">ڈسلیکسیا</h3>
+<ul><li><strong><bdi>British Dyslexia Association</bdi> کی ہیلپ لائن:</strong> مفت اور رازدارانہ۔ <strong><bdi>0333 405 4567</bdi></strong> پر کال کریں۔ کھلنے کے اوقات محدود ہیں۔ دسمبر <bdi>2026</bdi> میں جب ہم نے چیک کیا، تو یہ منگل کو <bdi>10am</bdi> سے <bdi>1pm</bdi> تک، اور بدھ اور جمعرات کو <bdi>1pm</bdi> سے <bdi>3pm</bdi> تک کھلی تھی۔ پہلے اس کی ویب سائٹ پر اوقات چیک کر لیں۔</li></ul>
+<h2 id="">امریکہ: بالغوں کے لیے مفت تعلیم</h2>
+<ul><li><strong>اپنے قریب کوئی پروگرام تلاش کریں:</strong> <strong><bdi>National Literacy Directory</bdi></strong> (<bdi>nationalliteracydirectory.org</bdi>) پر آپ جگہ کے لحاظ سے ایسی مدد تلاش کر سکتے ہیں جو بہتر پڑھنے اور لکھنے، حساب بہتر کرنے، انگریزی سیکھنے، یا ہائی اسکول کے مساوی امتحان (<bdi>high school equivalency</bdi>) کی تیاری میں مدد دے۔ مدد چاہیے؟ ڈائریکٹری کا مدد کا نمبر <strong><bdi>1-877-389-6874</bdi></strong> ہے۔</li><li><strong>ہائی اسکول کے مساوی سرٹیفکیٹ (<bdi>HSE</bdi>):</strong> دو امتحان جو آپ دے سکتے ہیں، <strong><bdi>GED</bdi></strong> اور <strong><bdi>HiSET</bdi></strong> ہیں۔ <bdi>HiSET</bdi> کہتا ہے کہ شرائط اور فیسیں آپ کی ریاست پر منحصر ہیں؛ اس کا "ریاستی شرائط" (<bdi>State Requirements</bdi>) والا صفحہ دیکھیں، یا <bdi>GED</bdi> کے لیے <bdi>ged.com</bdi> دیکھیں۔ <bdi>National Literacy Directory</bdi> امتحان کی تیاری کا پروگرام اور ٹیسٹنگ سینٹر تلاش کرنے میں بھی آپ کی مدد کر سکتی ہے۔</li><li><strong>لائبریریاں:</strong> <bdi>American Library Association</bdi> کہتی ہے کہ وہ لائبریریوں کی مدد کرتی ہے تاکہ وہ بالغوں کی خواندگی میں ساتھ دیں اور بالغوں کو مہارتیں بڑھانے میں مدد کریں، جن میں پڑھنا اور ٹیکنالوجی کا استعمال شامل ہے۔ اپنی مقامی لائبریری میں پوچھیں کہ وہ کیا پیش کرتی ہے۔</li><li><strong>بولنے کے لیے آسان الفاظ:</strong> "مجھے اپنی پڑھائی بہتر کرنی ہے۔ کیا یہاں قریب بالغوں کی تعلیم کی کوئی مفت کلاس ہے؟"</li></ul>
+<h2 id="">ایسے ٹولز جو تحریر اونچی آواز میں پڑھ کر سناتے ہیں</h2>
+<p>یہ بہت سے فونز اور کمپیوٹرز میں پہلے سے موجود ہوتے ہیں۔ یہ آپ کو کوئی خط، ویب پیج یا فارم پڑھ کر سنا سکتے ہیں۔</p>
+<ul><li><strong><bdi>iPhone</bdi>:</strong> <strong><bdi>Settings &gt; Accessibility &gt; Read &amp; Speak</bdi> (سیٹنگز &gt; رسائی &gt; پڑھیں اور بولیں)</strong> پر جائیں۔ منتخب کی ہوئی تحریر سننے کے لیے <strong><bdi>Speak Selection</bdi> (منتخب حصہ سنائیں)</strong> آن کریں (تحریر منتخب کریں، پھر <strong><bdi>Speak</bdi> (بولیں)</strong> پر ٹیپ کریں)، یا پوری اسکرین سننے کے لیے <strong><bdi>Speak Screen</bdi> (اسکرین سنائیں)</strong> آن کریں (اسکرین کے اوپر سے دو انگلیوں سے نیچے کی طرف سوائپ کریں)۔</li><li><strong><bdi>Android</bdi>:</strong> <strong><bdi>Settings</bdi> (سیٹنگز)</strong> کھولیں، <strong><bdi>Accessibility</bdi> (رسائی)</strong> پر ٹیپ کریں، پھر <strong><bdi>Select to Speak</bdi> (بولنے کے لیے منتخب کریں)</strong> پر، اور <strong><bdi>Select to Speak shortcut</bdi> (شارٹ کٹ)</strong> آن کریں۔ اسے استعمال کرنے کے لیے <bdi>2</bdi> انگلیوں سے اوپر کی طرف سوائپ کریں (اگر <bdi>TalkBack</bdi> آن ہے تو <bdi>3</bdi> انگلیوں سے) یا <bdi>Accessibility</bdi> بٹن پر ٹیپ کریں، پھر تحریر پر ٹیپ کریں یا اس پر انگلی پھیریں۔ <bdi>Google</bdi> کہتا ہے کہ آپ اپنا کیمرہ تحریر کی طرف کر کے بھی اسے اونچی آواز میں پڑھا ہوا سن سکتے ہیں۔</li><li><strong><bdi>Microsoft Edge</bdi> (ویب براؤزر):</strong> کسی سپورٹ شدہ ویب پیج پر <strong><bdi>Reading mode</bdi> (پڑھنے کا موڈ)</strong> کھولنے کے لیے <strong><bdi>F9</bdi></strong> دبائیں، پھر <strong><bdi>Read aloud</bdi> (اونچی آواز میں پڑھیں)</strong> منتخب کریں۔ آپ آواز کو آہستہ یا تیز کر سکتے ہیں۔</li></ul>
+<p>اپنا فون یا کمپیوٹر استعمال کرنا بھی سیکھ رہے ہیں؟ ہماری گائیڈ "کمپیوٹر اور اسمارٹ فون کا استعمال مفت سیکھیں" دیکھیں۔</p>
+<h2 id="">سیکھنے کے دوران فارموں سے نمٹنا</h2>
+<p>مہارتیں بڑھاتے ہوئے بھی آپ اپنے کام نمٹا سکتے ہیں۔</p>
+<ul><li><strong>مدد مانگیں۔ یہ بالکل عام بات ہے۔</strong> بہت سے لوگوں کو سرکاری فارموں میں مدد ملتی ہے۔ کسی لائبریری، مشورہ دینے والی سروس، سپورٹ ورکر یا کسی بھروسے مند شخص سے پوچھیں۔</li><li><strong>ادارے سے پوچھیں۔</strong> جس دفتر نے فارم بھیجا ہے، اسے فون کریں اور کہیں: "مجھے فارم مشکل لگتے ہیں۔ کیا آپ اسے بھرنے میں میری مدد کر سکتے ہیں، یا اسے کسی اور طریقے سے بھیج سکتے ہیں؟"</li><li><strong>خط کی تصویر لے لیں</strong> تاکہ آپ اسے پڑھ کر سنانے والے ٹول سے سن سکیں، یا بعد میں کسی مددگار کو دکھا سکیں۔</li><li><strong>کبھی کسی ایسی چیز پر دستخط نہ کریں جو آپ کو سمجھ نہ آئے۔</strong> پہلے مدد حاصل کرنے کے لیے وقت مانگیں۔</li><li><strong>اپنی نجی معلومات محفوظ رکھیں۔</strong> بینک کی تفصیلات، پاس ورڈ یا کوڈ صرف ان لوگوں اور سروسز کو بتائیں جن پر آپ بھروسہ کرتے ہیں۔</li><li><strong>خطوط کے لیے مفت ٹولز استعمال کریں۔</strong> ہماری گائیڈ "خطوط لکھنے اور فارم بھرنے کے لیے مفت <bdi>AI</bdi> اور آفس ٹولز کا استعمال" دیکھیں۔</li><li><strong>پوچھنے کے لیے الفاظ چاہئیں؟</strong> ہماری گائیڈ "مدد کیسے مانگیں: خیراتی ادارے، سوشل ورکر، خاندان یا ڈاکٹر سے کیا کہیں" دیکھیں۔</li></ul>
+<h2 id="">کسی اور جگہ</h2>
+<ul><li><strong>اپنی مقامی لائبریری سے پوچھیں۔</strong> بہت سی لائبریریاں ان بالغوں کی مدد کرتی ہیں جو بہتر پڑھنا چاہتے ہیں، یا جانتی ہیں کہ یہ مدد کون دیتا ہے۔</li><li><strong>"بالغوں کی تعلیم" (<bdi>adult education</bdi>)، "بالغوں کی خواندگی" (<bdi>adult literacy</bdi>) یا "بنیادی مہارتیں" (<bdi>basic skills</bdi>) تلاش کریں</strong>، ساتھ اپنے شہر یا ملک کا نام لکھیں۔ سرکاری، کالج، لائبریری اور خیراتی اداروں کی سروسز کو ترجیح دیں۔</li><li><strong>کسی کالج، جاب سینٹر یا کمیونٹی سینٹر سے پوچھیں</strong> کہ کیا بالغوں کے لیے پڑھنے، لکھنے اور حساب کی مفت کلاسیں ہیں۔</li><li><strong>مقامی زبان سیکھ رہے ہیں؟</strong> نئے آنے والوں کے لیے زبان کی مفت کلاسوں کے بارے میں پوچھیں۔ ہماری گائیڈ "نئے آنے والے اور پناہ گزین: پہلے قدم اور مفت بین الاقوامی مدد" دیکھیں۔</li><li><strong>تھوڑا تھوڑا اور باقاعدگی سے سیکھیں۔</strong> زیادہ تر دنوں میں ایک مختصر سیشن، ہفتے میں ایک لمبے سیشن سے زیادہ آسان ہے۔</li><li><strong>آگے نوکری کی مہارتیں سیکھنا چاہتے ہیں؟</strong> ہماری گائیڈ "آن لائن مفت میں نوکری کی مہارتیں سیکھنے کے طریقے" دیکھیں۔</li></ul>
+<h2 id="">فوری چیک لسٹ</h2>
+<ul><li>☐ ایک ایسی چیز چنی جسے میں پڑھنا، لکھنا یا حل کرنا چاہوں</li><li>☐ کسی مفت کورس، لائبریری یا ہیلپ لائن سے رابطہ کیا</li><li>☐ لیول چیک کی درخواست کی تاکہ صحیح جگہ سے شروع کروں</li><li>☐ اپنے فون یا کمپیوٹر پر پڑھ کر سنانے والا ٹول آن کیا</li><li>☐ اس دوران فارموں میں مدد کے لیے کسی بھروسے مند شخص کو ڈھونڈ لیا</li><li>☐ لائبریری سے ایک آسان کتاب (مثلاً کوئی <bdi>Quick Read</bdi>) ادھار لی</li></ul>
+<h2 id="">ذرائع</h2>
+<ul><li><bdi>GOV.UK</bdi>، اپنی انگریزی، حساب اور <bdi>IT</bdi> کی مہارتیں بہتر بنائیں: <bdi><a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></bdi></li><li><bdi>GOV.UK</bdi>، فرتھر ایجوکیشن کورسز اور فنڈنگ: <bdi><a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></bdi></li><li><bdi>GOV.UK</bdi>، فرتھر ایجوکیشن کورسز اور فنڈنگ: مالی مدد: <bdi><a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></bdi></li><li><bdi>GOV.UK</bdi>، <bdi>Adult Skills Fund</bdi>: فنڈنگ اور کارکردگی کے انتظام کے قواعد <bdi>2026</bdi> سے <bdi>2027</bdi>: <bdi><a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></bdi></li><li><bdi>GOV.UK</bdi>، کیریئر کی مہارتیں اور تربیت: <bdi><a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></bdi></li><li><bdi>GOV.UK</bdi>، مقامی لائبریری سروسز: <bdi><a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></bdi></li><li><bdi>National Careers Service</bdi>، مدد اور سپورٹ: <bdi><a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></bdi></li><li><bdi>Skills for Life (Department for Education)</bdi>: <bdi><a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></bdi></li><li><bdi>nidirect</bdi>، <bdi>Essential Skills</bdi>: <bdi><a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></bdi></li><li><bdi>The Reading Agency</bdi>، <bdi>The State of the Nation's Adult Reading: 2024 Report</bdi>: <bdi><a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></bdi></li><li><bdi>The Reading Agency</bdi>، <bdi>Reading Ahead</bdi>: <bdi><a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></bdi></li><li><bdi>The Reading Agency</bdi>، <bdi>Quick Reads</bdi>: <bdi><a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></bdi></li><li><bdi>British Dyslexia Association</bdi>، رابطہ: <bdi><a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></bdi></li><li><bdi>National Literacy Directory</bdi>: <bdi><a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></bdi></li><li><bdi>HiSET</bdi>، سرکاری ویب سائٹ: <bdi><a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></bdi></li><li><bdi>GED Testing Service</bdi>: <bdi><a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></bdi></li><li><bdi>American Library Association</bdi>، خواندگی: <bdi><a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></bdi></li><li><bdi>Apple Support</bdi>، <bdi>iPhone</bdi> پر اسکرین، منتخب تحریر اور ٹائپنگ کی آواز سنیں: <bdi><a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></bdi></li><li><bdi>Google</bdi>، <bdi>Select to Speak</bdi> استعمال کریں (<bdi>Android Accessibility Help</bdi>): <bdi><a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></bdi></li><li><bdi>Microsoft Support</bdi>، <bdi>Microsoft Edge</bdi> میں <bdi>Reading mode</bdi> استعمال کریں: <bdi><a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></bdi></li><li><bdi>Samaritans</bdi> (برطانیہ اور آئرلینڈ): <bdi><a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></bdi></li><li><bdi>988 Suicide and Crisis Lifeline</bdi> (امریکہ): <bdi><a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></bdi></li><li><bdi>988 Suicide and Crisis Lifeline</bdi>، ہوم پیج (<bdi>24/7/365</bdi> دستیاب): <bdi><a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></bdi></li></ul>
+<hr>
+<p>شیئر کرنے کی مکمل اجازت (CC0)۔ یہ Mick Paja کی ہدایت پر AI (Claude) نے تیار کیا ہے۔ عمومی معلومات، پیشہ ورانہ مشورہ نہیں۔</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>پرنٹ کرنے کے لیے ایک صفحے کی شیٹ:</strong> <a href="../printables/ur/reading-writing-maths-checklist.html">پڑھنے، لکھنے اور حساب کی چیک لسٹ</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ur/index.html">اردو میں تمام صفحات</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

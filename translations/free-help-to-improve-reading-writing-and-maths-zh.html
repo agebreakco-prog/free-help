@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费帮助您提高阅读、写作和数学能力 | Free Money Help</title>
+<meta name="description" content="很多成年人觉得阅读、写作或数学很难。也许是在学校时不顺利，也许是错过了很多课，也许是您有阅读障碍（dyslexia），也许只是从来没有过机会。什么时候开始都不晚，这也没有什么可羞耻的。 许多国家都有面向成年人的免费课程，开办课程的人每天都在帮助像您一样的成年人。">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="免费帮助您提高阅读、写作和数学能力">
+<meta property="og:description" content="很多成年人觉得阅读、写作或数学很难。也许是在学校时不顺利，也许是错过了很多课，也许是您有阅读障碍（dyslexia），也许只是从来没有过机会。什么时候开始都不晚，这也没有什么可羞耻的。 许多国家都有面向成年人的免费课程，开办课程的人每天都在帮助像您一样的成年人。">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="免费帮助您提高阅读、写作和数学能力">
+<meta name="twitter:description" content="很多成年人觉得阅读、写作或数学很难。也许是在学校时不顺利，也许是错过了很多课，也许是您有阅读障碍（dyslexia），也许只是从来没有过机会。什么时候开始都不晚，这也没有什么可羞耻的。 许多国家都有面向成年人的免费课程，开办课程的人每天都在帮助像您一样的成年人。">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/zh/index.html">所有中文页面</a></p>
+<h1 id="">免费帮助您提高阅读、写作和数学能力</h1>
+<p>很多成年人觉得阅读、写作或数学很难。也许是在学校时不顺利，也许是错过了很多课，也许是您有阅读障碍（dyslexia），也许只是从来没有过机会。<strong>什么时候开始都不晚，这也没有什么可羞耻的。</strong> 许多国家都有面向成年人的免费课程，开办课程的人每天都在帮助像您一样的成年人。</p>
+<p>本指南介绍如何不尴尬地开始、英国和美国的免费帮助、能把文字读出来的工具、学习期间如何应对各种表格，以及在其他地方可以怎么做。</p>
+<p>规定和服务会变化。在做任何决定之前，请务必查看官方页面。</p>
+<h2 id="">如果您现在就需要帮助</h2>
+<ul><li><strong>身处危险，或有人受伤？</strong> 请拨打紧急电话：<strong>999</strong>（英国）、<strong>911</strong>（美国）。</li><li><strong>有一封信或一张表格有截止日期，但您看不懂？</strong> 请今天就请一位您信任的人和您一起读。请看下面的"边学边应对各种表格"。</li></ul>
+<h2 id="">如果您感到绝望</h2>
+<p>如果您有结束自己生命的念头，您可以免费找人倾诉：</p>
+<ul><li><strong>英国和爱尔兰：</strong> Samaritans，拨打 <strong>116 123</strong>，免费，任何时间，日夜开放。</li><li><strong>美国：</strong> 拨打或发短信至 <strong>988</strong>，或在 chat.988lifeline.org 在线聊天。免费且保密，24/7。</li></ul>
+<h2 id="">不尴尬地开始</h2>
+<ul><li><strong>您并不是唯一一个。</strong> The Reading Agency 的 2024 年报告指出，在英国，每 6 名成年人中就有 1 名（8.5 百万人）阅读有困难。</li><li><strong>成人课程是为成年人开设的。</strong> 例如在北爱尔兰，政府表示 Essential Skills 课程人数少，气氛轻松、不拘形式。</li><li><strong>告诉谁由您决定。</strong> 您不必告诉您的老板、家人或朋友。您可以自己给求助热线或学院（college）打电话，悄悄地询问。</li><li><strong>从您想读或想算的东西开始。</strong> 一份食谱、孩子学校发来的短信、一张工资单或一张公交时刻表都可以。The Reading Agency 的 Reading Ahead 项目把杂志、食谱和信件都算作"读物"（reads），不只是书。</li><li><strong>询问时可以用的简单说法：</strong></li></ul>
+<blockquote><p>"我想提高我的阅读和写作能力。你们有面向成年人的免费课程吗？我要怎么开始？"</p></blockquote>
+<blockquote><p>"我想为了工作把数学再练一练。我可以做一个简短的测试，看看哪个级别适合我吗？"</p></blockquote>
+<ul><li><strong>觉得自己可能有阅读障碍？</strong> 在英国，British Dyslexia Association（英国阅读障碍协会）开设免费、保密的求助热线（见下文）。</li></ul>
+<h2 id="">英国：面向成年人的免费英语和数学课程</h2>
+<h3 id="">英格兰</h3>
+<ul><li><strong>免费学习英语和数学，最高到 GCSE 水平。</strong> GOV.UK 表示，如果您超过 16 岁并且已经离开学校，学习最高到 GCSE 水平的英语或数学通常不需要付费。GOV.UK 还表示，在大多数情况下，1 级和 2 级英语和数学课程您不需要付费。</li><li><strong>这是法定权利。</strong> 政府的 Adult Skills Fund 规则规定，19 岁及以上、尚未取得 GCSE 4 级（C）或以上成绩的人，依法有权获得英语和数学课程（最高到并包括 2 级）的全额资助。已经有 GCSE 成绩、但经评估技能水平低于 4 级的人也包括在内。需要符合资格规定，包括关于您居住地的规定，所以请询问学院或培训机构。</li><li><strong>ESOL（为母语不是英语的人开设的英语课程）：</strong> GOV.UK 表示，这些课程通常有折扣或免费，取决于您的就业状况以及您在英格兰居住了多长时间。</li><li><strong>可以在哪里学习：</strong> GOV.UK 列出了继续教育学院、成人教育中心、一些图书馆、儿童中心和其他社区场所，以及其他培训机构。</li><li><strong>查找课程：</strong> 使用 <strong>National Careers Service</strong>（国家职业服务）的课程查找工具（nationalcareers.service.gov.uk）。它的帮助页面表示，如果您年满 18 岁并且住在英格兰，可以拨打 <strong>0800 072 0288</strong>，与 Department for Work and Pensions（DWP）的职业顾问交谈，时间为周一至周五 8am 至 6pm（周末和银行假日不开放）。</li><li><strong>Skills for Life：</strong> 政府的 Skills for Life 网站有面向成年人的页面，介绍培训选择和下一步。</li><li><strong>在领取福利？</strong> GOV.UK 表示，如果您失业并在领取 Jobseeker's Allowance，或者属于 Employment and Support Allowance 的"工作相关活动组"（work-related activity group），或者必须参加培训作为您 Universal Credit 申领的一部分，您可以获得免费培训。您在 Jobcentre 的就业辅导员（work coach）会告诉您可以参加哪些培训。</li><li><strong>如果需要付费</strong>，GOV.UK 表示，您也许可以获得 <strong>Learner Support</strong>（学习者资助）。</li></ul>
+<h3 id="">苏格兰、威尔士和北爱尔兰</h3>
+<ul><li><strong>苏格兰：</strong> GOV.UK 推荐使用 <strong>My World of Work</strong> 获取课程和培训建议。</li><li><strong>威尔士：</strong> GOV.UK 推荐 <strong>Careers Wales</strong>。</li><li><strong>北爱尔兰：</strong> nidirect 表示，Essential Skills 课程面向 16 岁以上的人，而且<strong>所有 Essential Skills 课程都是免费的</strong>。这些课程包括阅读、写作、数学和电脑（ICT）技能。您可以在学院、在工作单位或通过社区组织学习。要找课程，请联系您所在地区的继续教育学院。</li></ul>
+<h3 id="reading-ahead-quick-reads">图书馆、Reading Ahead 和 Quick Reads</h3>
+<ul><li><strong>图书馆：</strong> GOV.UK 表示，您当地的图书馆免费提供阅读和学习资料，以及免费上网。许多地区有送书上门服务或流动图书馆。</li><li><strong>Reading Ahead</strong>（The Reading Agency）面向对阅读还不太有信心的年轻人和成年人。您选六份"读物"（reads）（书、杂志、食谱、信件，什么都可以），在阅读日记里为每一份写一段简短的读后感，一步步争取获得证书。这个项目在公共图书馆、学院、成人学习中心、工作场所和监狱开展。请问问您的图书馆有没有这个项目。</li><li><strong>Quick Reads</strong> 是畅销书作者写的短篇图书，文字浅显易读。您可以从当地图书馆借阅，有平装书、电子书和有声书。</li></ul>
+<h3 id="">阅读障碍</h3>
+<ul><li><strong>British Dyslexia Association 求助热线：</strong> 免费且保密。拨打 <strong>0333 405 4567</strong>。开放时间有限。我们在 2026 年 12 月查询时，开放时间为周二 10am 至 1pm，以及周三和周四 1pm 至 3pm。请先在它的网站上查看开放时间。</li></ul>
+<h2 id="">美国：免费的成人教育</h2>
+<ul><li><strong>查找您附近的项目：</strong> 在 <strong>National Literacy Directory</strong>（nationalliteracydirectory.org）上，您可以按地点搜索帮助：提高读写能力、提高数学、学习英语，或准备高中同等学力考试。需要帮助？该目录的帮助电话是 <strong>1-877-389-6874</strong>。</li><li><strong>高中同等学力（HSE）：</strong> 您可以参加的两种考试是 <strong>GED</strong> 和 <strong>HiSET</strong>。HiSET 表示，要求和费用取决于您所在的州；请查看它的"各州要求"（State Requirements）页面，GED 请查看 ged.com。National Literacy Directory 也可以帮您找到备考项目和考试中心。</li><li><strong>图书馆：</strong> American Library Association（美国图书馆协会）表示，它帮助图书馆支持成人读写教育，帮助成年人提高技能，包括阅读和使用科技产品。请问问您当地的图书馆提供哪些帮助。</li><li><strong>可以用的简单说法：</strong> "我想提高我的阅读能力。这附近有免费的成人教育课程吗？"</li></ul>
+<h2 id="">能把文字读出来的工具</h2>
+<p>许多手机和电脑都内置了这些功能。它们可以把信件、网页或表格读给您听。</p>
+<ul><li><strong>iPhone：</strong> 前往 <strong>设置 &gt; 辅助功能 &gt; 朗读与说话（Settings &gt; Accessibility &gt; Read &amp; Speak）</strong>。打开 <strong>朗读所选项（Speak Selection）</strong> 可以听您选中的文字（先选中文字，再轻点 <strong>朗读（Speak）</strong>），或打开 <strong>朗读屏幕（Speak Screen）</strong> 听整个屏幕的内容（用两根手指从屏幕顶部向下轻扫）。</li><li><strong>Android：</strong> 打开 <strong>设置（Settings）</strong>，轻点 <strong>无障碍（Accessibility）</strong>，然后轻点 <strong>随选朗读（Select to Speak）</strong>，并打开 <strong>随选朗读快捷方式（Select to Speak shortcut）</strong>。使用时，用 2 根手指向上滑动（如果 TalkBack 已开启，用 3 根手指），或轻点无障碍按钮，然后轻点或拖过要听的文字。Google 表示，您也可以把摄像头对准文字，听它被朗读出来。</li><li><strong>Microsoft Edge（网页浏览器）：</strong> 在支持的网页上按 <strong>F9</strong> 打开 <strong>阅读模式（Reading mode）</strong>，然后选择 <strong>大声朗读（Read aloud）</strong>。您可以把声音调慢或调快。</li></ul>
+<p>还想学习使用手机或电脑？请看我们的指南"免费学习使用电脑和智能手机"。</p>
+<h2 id="">边学边应对各种表格</h2>
+<p>在提高技能的同时，您仍然可以把事情办好。</p>
+<ul><li><strong>请人帮忙。这很正常。</strong> 很多人在填写官方表格时都会得到别人的帮助。您可以请图书馆、咨询服务机构、支援工作者或您信任的人帮忙。</li><li><strong>直接问发表格的机构。</strong> 给寄表格的办公室打电话，说："我觉得表格很难填。你们能帮我填吗？或者能用别的方式寄给我吗？"</li><li><strong>给信件拍张照片</strong>，这样您可以用朗读工具来听，或者以后拿给帮您的人看。</li><li><strong>绝不要签您看不懂的东西。</strong> 先要求给您一些时间去获得帮助。</li><li><strong>保护好您的个人信息。</strong> 只把银行信息、密码或验证码告诉您信任的人和服务。</li><li><strong>用免费工具写信。</strong> 请看我们的指南"用免费的 AI 和办公工具写信、填表"。</li><li><strong>不知道求助时该怎么说？</strong> 请看我们的指南"如何开口求助：对慈善机构、社工、家人或医生该说什么"。</li></ul>
+<h2 id="">在其他地方</h2>
+<ul><li><strong>问问您当地的图书馆。</strong> 许多图书馆会帮助想提高阅读能力的成年人，或者知道谁能帮忙。</li><li><strong>搜索"成人教育"（adult education）、"成人读写"（adult literacy）或"基本技能"（basic skills）</strong>，再加上您所在城镇或国家的名称。优先选择政府、学院、图书馆和慈善机构的服务。</li><li><strong>问问学院、就业中心或社区中心</strong>有没有面向成年人的免费阅读、写作和数学课程。</li><li><strong>在学当地语言？</strong> 问问有没有为新移民开设的免费语言课。请看我们的指南"新移民和难民：第一步与免费的国际援助"。</li><li><strong>少量多次地学。</strong> 大多数日子学一小会儿，比每周一次长时间学习更容易。</li><li><strong>接下来想学职业技能？</strong> 请看我们的指南"在网上免费学习职业技能的方法"。</li></ul>
+<h2 id="">快速检查清单</h2>
+<ul><li>☐ 已选好一件我想读、想写或想算的事</li><li>☐ 已联系一个免费课程、图书馆或求助热线</li><li>☐ 已要求做水平测试，好从适合我的级别开始</li><li>☐ 已在手机或电脑上打开朗读工具</li><li>☐ 已找到一位我信任的人，在此期间帮我填表格</li><li>☐ 已从图书馆借了一本容易读的书（例如一本 Quick Read）</li></ul>
+<h2 id="">资料来源</h2>
+<ul><li>GOV.UK，提高您的英语、数学和 IT 技能：<a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK，继续教育课程和资助：<a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK，继续教育课程和资助：经济帮助：<a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK，Adult Skills Fund：2026 至 2027 年资助和绩效管理规则：<a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK，职业技能和培训：<a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK，当地图书馆服务：<a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service，帮助和支持：<a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>Skills for Life（Department for Education）：<a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></li><li>nidirect，Essential Skills：<a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency，全国成人阅读状况：2024 年报告：<a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency，Reading Ahead：<a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency，Quick Reads：<a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association，联系方式：<a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory：<a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET，官方网站：<a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service：<a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association，读写能力：<a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple 支持，让 iPhone 朗读屏幕、所选文字和键入反馈：<a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google，使用随选朗读（Select to Speak）（Android 无障碍帮助）：<a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft 支持，在 Microsoft Edge 中使用阅读模式：<a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans（英国和爱尔兰）：<a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline（美国）：<a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline，主页（24/7/365 开放）：<a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<hr>
+<p>可自由分享（CC0）。由 AI（Claude）在 Mick Paja 的指导下创作。仅为一般信息，不构成专业建议。</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>可打印的单页资料:</strong> <a href="../printables/zh/reading-writing-maths-checklist.html">阅读、写作和数学清单</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/zh/index.html">所有中文页面</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

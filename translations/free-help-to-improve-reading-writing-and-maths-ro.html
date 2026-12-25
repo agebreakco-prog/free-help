@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajutor gratuit pentru a citi, a scrie și a calcula mai bine</title>
+<meta name="description" content="Multor adulți li se par grele cititul, scrisul sau matematica. Poate că școala nu a mers bine, ați lipsit mult, aveți dislexie sau pur și simplu nu ați avut…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ajutor gratuit pentru a citi, a scrie și a calcula mai bine">
+<meta property="og:description" content="Multor adulți li se par grele cititul, scrisul sau matematica. Poate că școala nu a mers bine, ați lipsit mult, aveți dislexie sau pur și simplu nu ați avut…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ajutor gratuit pentru a citi, a scrie și a calcula mai bine">
+<meta name="twitter:description" content="Multor adulți li se par grele cititul, scrisul sau matematica. Poate că școala nu a mers bine, ați lipsit mult, aveți dislexie sau pur și simplu nu ați avut…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="ajutor-gratuit-pentru-a-citi-a-scrie-i-a-calcula-mai-bine">Ajutor gratuit pentru a citi, a scrie și a calcula mai bine</h1>
+<p>Multor adulți li se par grele cititul, scrisul sau matematica. Poate că școala nu a mers bine, ați lipsit mult, aveți dislexie sau pur și simplu nu ați avut niciodată ocazia. <strong>Nu este niciodată prea târziu și nu este nimic de care să vă fie rușine.</strong> Cursuri gratuite pentru adulți există în multe țări, iar oamenii care le organizează ajută în fiecare zi adulți ca dumneavoastră.</p>
+<p>Acest ghid arată cum să începeți fără jenă, ce ajutor gratuit există în Regatul Unit și în SUA, ce instrumente citesc textul cu voce tare, cum să vă descurcați cu formularele cât timp învățați și ce puteți face în orice alt loc.</p>
+<p>Regulile și serviciile se schimbă. Verificați întotdeauna pagina oficială înainte de a lua orice decizie.</p>
+<h2 id="dac-ave-i-nevoie-de-ajutor-chiar-acum">Dacă aveți nevoie de ajutor chiar acum</h2>
+<ul><li><strong>Sunteți în pericol sau cineva este rănit?</strong> Sunați la numărul de urgență: <strong>999</strong> (Regatul Unit), <strong>911</strong> (SUA).</li><li><strong>Aveți o scrisoare sau un formular cu un termen-limită și nu îl puteți citi?</strong> Rugați o persoană în care aveți încredere să îl citească împreună cu dumneavoastră astăzi. Consultați „Cum vă descurcați cu formularele cât timp învățați” mai jos.</li></ul>
+<h2 id="dac-v-sim-i-i-f-r-speran">Dacă vă simțiți fără speranță</h2>
+<p>Dacă aveți gânduri de a vă pune capăt vieții, puteți vorbi gratuit cu cineva:</p>
+<ul><li><strong>Regatul Unit și Irlanda:</strong> Samaritans, sunați la <strong>116 123</strong>, gratuit, oricând, zi și noapte.</li><li><strong>SUA:</strong> sunați sau trimiteți un SMS la <strong>988</strong> sau scrieți pe chat la chat.988lifeline.org. Gratuit și confidențial, 24/7.</li></ul>
+<h2 id="cum-s-ncepe-i-f-r-jen">Cum să începeți fără jenă</h2>
+<ul><li><strong>Nu doar dumneavoastră treceți prin asta.</strong> Raportul din 2024 al The Reading Agency arată că 1 din 6 adulți din Regatul Unit (8,5 milioane de oameni) au greutăți chiar și cu cititul.</li><li><strong>Cursurile pentru adulți sunt făcute pentru adulți.</strong> În Irlanda de Nord, de exemplu, guvernul spune că grupele de la cursurile Essential Skills sunt mici și informale.</li><li><strong>Dumneavoastră alegeți cui spuneți.</strong> Nu este obligatoriu să le spuneți șefului, familiei sau prietenilor. Puteți suna chiar dumneavoastră la o linie de asistență sau la un colegiu (college) și puteți întreba discret.</li><li><strong>Începeți cu ceva ce vreți să citiți sau să calculați.</strong> O rețetă, un mesaj de la școala copilului, un fluturaș de salariu sau un orar de autobuz. Programul Reading Ahead al The Reading Agency consideră revistele, rețetele și scrisorile „lecturi” („reads”), nu doar cărțile.</li><li><strong>Cuvinte simple pe care le puteți folosi când întrebați:</strong></li></ul>
+<blockquote><p>„Aș dori să citesc și să scriu mai bine. Aveți un curs gratuit pentru adulți și cum pot să încep?”</p></blockquote>
+<blockquote><p>„Aș dori să-mi îmbunătățesc matematica pentru serviciu. Pot să fac o scurtă evaluare ca să văd ce nivel mi se potrivește?”</p></blockquote>
+<ul><li><strong>Credeți că s-ar putea să aveți dislexie?</strong> În Regatul Unit, British Dyslexia Association are o linie de asistență gratuită și confidențială (vedeți mai jos).</li></ul>
+<h2 id="regatul-unit-englez-i-matematic-gratuite-pentru-adul-i">Regatul Unit: engleză și matematică gratuite pentru adulți</h2>
+<h3 id="anglia">Anglia</h3>
+<ul><li><strong>Engleză și matematică gratuite până la nivelul GCSE.</strong> GOV.UK spune că, dacă aveți peste 16 ani și ați terminat școala, în mod normal nu este obligatoriu să plătiți pentru engleză sau matematică până la nivelul GCSE. GOV.UK mai spune că, în majoritatea cazurilor, nu va fi nevoie să plătiți pentru cursurile de engleză și matematică de nivel 1 și 2.</li><li><strong>Este un drept prevăzut de lege.</strong> Regulile Adult Skills Fund ale guvernului dau dreptul legal la finanțare completă a cursurilor de engleză și matematică până la nivelul 2 inclusiv pentru persoanele de 19 ani și peste care nu au obținut un GCSE cu nota 4 (C) sau mai mare. Acest drept îi include și pe cei care au un GCSE, dar la evaluare au un nivel al competențelor mai mic decât nota 4. Se aplică reguli de eligibilitate, inclusiv reguli despre locul în care locuiți, așa că întrebați colegiul sau furnizorul de cursuri.</li><li><strong>ESOL (engleză pentru vorbitorii altor limbi):</strong> GOV.UK spune că aceste cursuri sunt în mod normal cu reducere sau gratuite, în funcție de situația dumneavoastră profesională și de cât timp locuiți în Anglia.</li><li><strong>Unde puteți învăța:</strong> GOV.UK menționează colegiile de educație continuă (further education colleges), centrele de educație pentru adulți, unele biblioteci, centrele pentru copii și alte spații comunitare, precum și alți furnizori de cursuri.</li><li><strong>Găsiți un curs:</strong> folosiți motorul de căutare a cursurilor de la <strong>National Careers Service</strong> (nationalcareers.service.gov.uk). Dacă aveți 18 ani sau mai mult și locuiți în Anglia, pagina sa de ajutor spune că puteți suna la <strong>0800 072 0288</strong> ca să vorbiți cu un consilier de carieră al Department for Work and Pensions (DWP), de luni până vineri, de la 8 dimineața la 6 seara (închis în weekend și în zilele de sărbătoare legală).</li><li><strong>Skills for Life:</strong> site-ul guvernamental Skills for Life are pagini pentru adulți despre opțiunile de formare și pașii următori.</li><li><strong>Primiți prestații sociale?</strong> GOV.UK spune că puteți primi formare gratuită dacă sunteți fără loc de muncă și primiți Jobseeker's Allowance, dacă faceți parte din grupul pentru activități legate de muncă (work-related activity group) al Employment and Support Allowance sau dacă trebuie să urmați o formare ca parte a solicitării dumneavoastră de Universal Credit. Consilierul dumneavoastră (work coach) de la Jobcentre vă va spune ce formare puteți urma.</li><li><strong>Dacă există o taxă</strong>, GOV.UK spune că este posibil să puteți primi <strong>Learner Support</strong>.</li></ul>
+<h3 id="sco-ia-ara-galilor-i-irlanda-de-nord">Scoția, Țara Galilor și Irlanda de Nord</h3>
+<ul><li><strong>Scoția:</strong> GOV.UK trimite la <strong>My World of Work</strong> pentru cursuri și sfaturi despre formare.</li><li><strong>Țara Galilor:</strong> GOV.UK trimite la <strong>Careers Wales</strong>.</li><li><strong>Irlanda de Nord:</strong> nidirect spune că cursurile Essential Skills sunt pentru persoanele de peste 16 ani și că <strong>toate cursurile Essential Skills sunt gratuite</strong>. Acestea acoperă cititul, scrisul, matematica și competențele de calculator (ICT). Le puteți urma la un colegiu, la locul de muncă sau la o organizație comunitară. Ca să găsiți un curs, contactați colegiul de educație continuă (further education college) din zona dumneavoastră.</li></ul>
+<h3 id="biblioteci-reading-ahead-i-quick-reads">Biblioteci, Reading Ahead și Quick Reads</h3>
+<ul><li><strong>Bibliotecile:</strong> GOV.UK spune că biblioteca locală vă oferă acces gratuit la materiale de citit și de învățat și acces gratuit la internet. În multe zone există un serviciu de bibliotecă la domiciliu sau o bibliotecă mobilă.</li><li><strong>Reading Ahead</strong> (The Reading Agency) este pentru tineri și adulți care au mai puțină încredere când citesc. Alegeți șase „lecturi” („reads”) (cărți, reviste, rețete, scrisori, orice), scrieți despre fiecare o scurtă părere într-un jurnal de lectură și lucrați pentru a obține un certificat. Programul are loc în biblioteci publice, colegii, centre de educație pentru adulți, la locuri de muncă și în penitenciare. Întrebați la bibliotecă dacă îl organizează.</li><li><strong>Quick Reads</strong> sunt cărți scurte scrise de autori de succes, într-un stil ușor de citit. Le puteți împrumuta de la biblioteca locală și există ca carte tipărită (paperback), carte electronică și audiobook.</li></ul>
+<h3 id="dislexia">Dislexia</h3>
+<ul><li><strong>Linia de asistență British Dyslexia Association:</strong> gratuită și confidențială. Sunați la <strong>0333 405 4567</strong>. Programul este limitat. Când am verificat noi, în decembrie 2026, linia era deschisă marți de la 10 dimineața la 1 după-amiaza, iar miercuri și joi de la 1 la 3 după-amiaza. Verificați mai întâi programul pe site-ul său.</li></ul>
+<h2 id="sua-educa-ie-gratuit-pentru-adul-i">SUA: educație gratuită pentru adulți</h2>
+<ul><li><strong>Găsiți un program aproape de dumneavoastră:</strong> <strong>National Literacy Directory</strong> (nationalliteracydirectory.org) vă permite să căutați după localitate ajutor pentru a citi și a scrie mai bine, a vă îmbunătăți matematica, a învăța engleza sau a vă pregăti pentru un examen echivalent cu liceul (high school equivalency). Aveți nevoie de ajutor? Numărul de asistență al directorului este <strong>1-877-389-6874</strong>.</li><li><strong>Echivalarea liceului (high school equivalency, HSE):</strong> două examene pe care le puteți susține sunt <strong>GED</strong> și <strong>HiSET</strong>. HiSET spune că cerințele și taxele depind de statul în care locuiți; consultați pagina sa „Cerințe pe state” („State Requirements”) sau ged.com pentru GED. National Literacy Directory vă poate ajuta și să găsiți un program de pregătire și un centru de examinare.</li><li><strong>Bibliotecile:</strong> American Library Association spune că ajută bibliotecile să sprijine alfabetizarea adulților și să îi ajute pe adulți să își dezvolte competențele, inclusiv cititul și folosirea tehnologiei. Întrebați la biblioteca locală ce oferă.</li><li><strong>Cuvinte simple pe care le puteți folosi:</strong> „Aș dori să citesc mai bine. Există pe aici, în apropiere, un curs gratuit de educație pentru adulți?”</li></ul>
+<h2 id="instrumente-care-citesc-textul-cu-voce-tare">Instrumente care citesc textul cu voce tare</h2>
+<p>Acestea sunt integrate în multe telefoane și computere. Vă pot citi o scrisoare, o pagină web sau un formular.</p>
+<ul><li><strong>iPhone:</strong> intrați în <strong>Setări &gt; Accesibilitate &gt; Citire și vorbire (Settings &gt; Accessibility &gt; Read &amp; Speak)</strong>. Activați <strong>Rostire selecție (Speak Selection)</strong> ca să auziți textul pe care îl selectați (îl selectați, apoi atingeți <strong>Rostește (Speak)</strong>) sau <strong>Rostire ecran (Speak Screen)</strong> ca să auziți tot ecranul (glisați în jos cu două degete din partea de sus a ecranului).</li><li><strong>Android:</strong> deschideți <strong>Setări (Settings)</strong>, atingeți <strong>Accesibilitate (Accessibility)</strong>, apoi <strong>Selectează pentru a rosti (Select to Speak)</strong> și activați <strong>comanda rapidă Selectează pentru a rosti (Select to Speak shortcut)</strong>. Ca să o folosiți, glisați în sus cu 2 degete (3 degete dacă TalkBack este activat) sau atingeți butonul Accesibilitate, apoi atingeți textul sau trageți degetul peste el. Google spune că puteți și să îndreptați camera spre un text ca să îl auziți citit cu voce tare.</li><li><strong>Microsoft Edge (browser web):</strong> apăsați <strong>F9</strong> ca să deschideți <strong>Modul de citire (Reading mode)</strong> pe o pagină web compatibilă, apoi selectați <strong>Citește cu voce tare (Read aloud)</strong>. Puteți încetini sau accelera vocea.</li></ul>
+<p>Vreți să învățați și cum să folosiți telefonul sau computerul? Consultați ghidul nostru „Cum să învățați gratuit să folosiți un computer și un smartphone”.</p>
+<h2 id="cum-v-descurca-i-cu-formularele-c-t-timp-nv-a-i">Cum vă descurcați cu formularele cât timp învățați</h2>
+<p>Puteți să vă rezolvați treburile și în timp ce vă dezvoltați competențele.</p>
+<ul><li><strong>Cereți ajutor. Este normal.</strong> Mulți oameni primesc ajutor cu formularele oficiale. Cereți ajutor la o bibliotecă, la un serviciu de consiliere, unui lucrător de sprijin (support worker) sau unei persoane în care aveți încredere.</li><li><strong>Întrebați organizația.</strong> Sunați la biroul care v-a trimis formularul și spuneți: „Mi-e greu cu formularele. Mă puteți ajuta să îl completez sau mi-l puteți trimite în alt mod?”</li><li><strong>Faceți o fotografie scrisorii</strong> ca să o puteți asculta cu un instrument de citire cu voce tare sau ca să o arătați mai târziu cuiva care vă ajută.</li><li><strong>Nu semnați niciodată ceva ce nu înțelegeți.</strong> Cereți mai întâi timp ca să primiți ajutor.</li><li><strong>Păstrați-vă datele personale în siguranță.</strong> Împărtășiți datele bancare, parolele sau codurile doar cu persoane și servicii în care aveți încredere.</li><li><strong>Folosiți instrumente gratuite pentru scrisori.</strong> Consultați ghidul nostru „Cum folosiți instrumente gratuite de AI și de birou pentru a scrie scrisori și a completa formulare”.</li><li><strong>Aveți nevoie de cuvinte pentru a cere ajutor?</strong> Consultați ghidul nostru „Cum să cereți ajutor: ce să spuneți unei organizații caritabile, unui asistent social, familiei sau medicului”.</li></ul>
+<h2 id="n-orice-alt-loc">În orice alt loc</h2>
+<ul><li><strong>Întrebați la biblioteca locală.</strong> Multe biblioteci îi ajută pe adulții care vor să citească mai bine sau știu cine face asta.</li><li><strong>Căutați „educația adulților” („adult education”), „alfabetizarea adulților” („adult literacy”) sau „competențe de bază” („basic skills”)</strong> împreună cu numele orașului sau al țării dumneavoastră. Preferați serviciile guvernamentale, ale colegiilor, ale bibliotecilor și ale organizațiilor caritabile.</li><li><strong>Întrebați la un colegiu, la un centru de ocupare a forței de muncă (job centre) sau la un centru comunitar</strong> despre cursuri gratuite de citit, scris și matematică pentru adulți.</li><li><strong>Învățați limba locală?</strong> Întrebați despre cursuri gratuite de limbă pentru nou-veniți. Consultați ghidul nostru „Nou-veniți și refugiați: primii pași și ajutor internațional gratuit”.</li><li><strong>Învățați puțin și des.</strong> O sesiune scurtă în majoritatea zilelor este mai ușoară decât o sesiune lungă pe săptămână.</li><li><strong>Vreți apoi să învățați competențe pentru un loc de muncă?</strong> Consultați ghidul nostru „Modalități gratuite de a învăța online competențe pentru un loc de muncă”.</li></ul>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ Am ales un lucru pe care vreau să îl citesc, să îl scriu sau să îl calculez</li><li>☐ Am contactat un curs gratuit, o bibliotecă sau o linie de asistență</li><li>☐ Am cerut o evaluare a nivelului, ca să încep de unde trebuie</li><li>☐ Am activat un instrument de citire cu voce tare pe telefon sau pe computer</li><li>☐ Am găsit o persoană de încredere care să mă ajute între timp cu formularele</li><li>☐ Am împrumutat de la bibliotecă o carte ușoară (de exemplu, o carte Quick Reads)</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>GOV.UK, Improve your English, maths and IT skills: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, Further education courses and funding: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, Further education courses and funding: financial help: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult skills fund: funding and performance management rules 2026 to 2027: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Career skills and training: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Local library services: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Help and support: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>Skills for Life (Department for Education): <a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, The State of the Nation's Adult Reading: 2024 Report: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, Contact: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, official website: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Literacy: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, Hear iPhone speak the screen, selected text, and typing feedback: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Use Select to Speak (Android Accessibility Help): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, Use Reading mode in Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Regatul Unit și Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (SUA): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, home page (disponibilă 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Fișă de o pagină pentru tipărit:</strong> <a href="../printables/ro/reading-writing-maths-checklist.html">Listă: citit, scris și matematică</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

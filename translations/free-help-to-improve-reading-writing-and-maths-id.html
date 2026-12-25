@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bantuan Gratis untuk Meningkatkan Kemampuan Membaca, Menulis, dan Berhitung</title>
+<meta name="description" content="Banyak orang dewasa merasa membaca, menulis, atau berhitung itu sulit. Mungkin dulu sekolah tidak berjalan lancar, Anda sering tidak masuk sekolah, Anda punya…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Bantuan Gratis untuk Meningkatkan Kemampuan Membaca, Menulis, dan Berhitung">
+<meta property="og:description" content="Banyak orang dewasa merasa membaca, menulis, atau berhitung itu sulit. Mungkin dulu sekolah tidak berjalan lancar, Anda sering tidak masuk sekolah, Anda punya…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<meta property="og:locale" content="id">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bantuan Gratis untuk Meningkatkan Kemampuan Membaca, Menulis, dan Berhitung">
+<meta name="twitter:description" content="Banyak orang dewasa merasa membaca, menulis, atau berhitung itu sulit. Mungkin dulu sekolah tidak berjalan lancar, Anda sering tidak masuk sekolah, Anda punya…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/id/index.html">Semua halaman dalam Bahasa Indonesia</a></p>
+<h1 id="bantuan-gratis-untuk-meningkatkan-kemampuan-membaca-menulis-">Bantuan Gratis untuk Meningkatkan Kemampuan Membaca, Menulis, dan Berhitung</h1>
+<p>Banyak orang dewasa merasa membaca, menulis, atau berhitung itu sulit. Mungkin dulu sekolah tidak berjalan lancar, Anda sering tidak masuk sekolah, Anda punya disleksia, atau Anda memang tidak pernah mendapat kesempatan. <strong>Tidak pernah ada kata terlambat, dan ini sama sekali bukan hal yang memalukan.</strong> Kelas gratis untuk orang dewasa ada di banyak negara, dan orang-orang yang mengelolanya membantu orang dewasa seperti Anda setiap hari.</p>
+<p>Panduan ini membahas cara memulai tanpa rasa malu, bantuan gratis di Inggris Raya dan Amerika Serikat, alat yang membacakan teks dengan suara keras, cara menghadapi formulir sambil Anda belajar, dan apa yang bisa dilakukan di tempat lain.</p>
+<p>Aturan dan layanan bisa berubah. Selalu periksa halaman resmi sebelum Anda memutuskan apa pun.</p>
+<h2 id="jika-anda-butuh-bantuan-sekarang-juga">Jika Anda butuh bantuan sekarang juga</h2>
+<ul><li><strong>Dalam bahaya, atau ada yang terluka?</strong> Hubungi nomor darurat: <strong>999</strong> (Inggris Raya), <strong>911</strong> (Amerika Serikat).</li><li><strong>Ada surat atau formulir dengan batas waktu yang tidak bisa Anda baca?</strong> Mintalah orang yang Anda percayai untuk membacanya bersama Anda hari ini. Lihat "Menghadapi formulir sambil belajar" di bawah.</li></ul>
+<h2 id="jika-anda-merasa-putus-asa">Jika Anda merasa putus asa</h2>
+<p>Jika Anda punya pikiran untuk mengakhiri hidup, Anda bisa bicara dengan seseorang secara gratis:</p>
+<ul><li><strong>Inggris Raya dan Irlandia:</strong> Samaritans, telepon <strong>116 123</strong>, gratis, kapan saja, siang atau malam.</li><li><strong>Amerika Serikat:</strong> telepon atau kirim SMS ke <strong>988</strong>, atau chat di chat.988lifeline.org. Gratis dan rahasia, 24/7.</li></ul>
+<h2 id="memulai-tanpa-rasa-malu">Memulai tanpa rasa malu</h2>
+<ul><li><strong>Anda tidak sendirian.</strong> Laporan tahun 2024 dari The Reading Agency menyatakan 1 dari 6 orang dewasa di Inggris Raya (8,5 juta orang) kesulitan membaca.</li><li><strong>Kelas dewasa memang untuk orang dewasa.</strong> Di Northern Ireland (Irlandia Utara), misalnya, pemerintah menyatakan kelas Essential Skills berukuran kecil dan santai.</li><li><strong>Anda yang memilih siapa yang diberi tahu.</strong> Anda tidak harus memberi tahu atasan, keluarga, atau teman. Anda bisa menelepon layanan bantuan atau college (lembaga pendidikan lanjutan) sendiri dan bertanya diam-diam.</li><li><strong>Mulailah dari sesuatu yang ingin Anda baca atau hitung.</strong> Resep masakan, pesan dari sekolah anak Anda, slip gaji, atau jadwal bus. Program Reading Ahead dari The Reading Agency menghitung majalah, resep, dan surat sebagai "bacaan" ("reads"), bukan hanya buku.</li><li><strong>Kata-kata mudah yang bisa Anda pakai saat bertanya:</strong></li></ul>
+<blockquote><p>"Saya ingin meningkatkan kemampuan membaca dan menulis saya. Apakah ada kursus gratis untuk orang dewasa, dan bagaimana cara saya memulainya?"</p></blockquote>
+<blockquote><p>"Saya ingin mengasah lagi kemampuan berhitung saya untuk pekerjaan. Bisakah saya ikut tes singkat untuk melihat tingkat mana yang cocok untuk saya?"</p></blockquote>
+<ul><li><strong>Merasa mungkin punya disleksia?</strong> Di Inggris Raya, British Dyslexia Association menyediakan layanan bantuan yang gratis dan rahasia (lihat di bawah).</li></ul>
+<h2 id="inggris-raya-pelajaran-bahasa-inggris-dan-matematika-gratis-">Inggris Raya: pelajaran bahasa Inggris dan matematika gratis untuk orang dewasa</h2>
+<h3 id="england-inggris">England (Inggris)</h3>
+<ul><li><strong>Bahasa Inggris dan matematika gratis sampai tingkat GCSE.</strong> GOV.UK menyatakan bahwa jika Anda berusia di atas 16 tahun dan sudah tidak bersekolah, biasanya Anda tidak perlu membayar pelajaran bahasa Inggris atau matematika sampai tingkat GCSE. GOV.UK juga menyatakan bahwa dalam sebagian besar kasus Anda tidak perlu membayar kursus bahasa Inggris dan matematika level 1 dan 2.</li><li><strong>Ini adalah hak menurut hukum.</strong> Aturan Adult Skills Fund dari pemerintah memberikan hak menurut hukum atas pendanaan penuh untuk bahasa Inggris dan matematika sampai dengan level 2 bagi orang berusia 19 tahun ke atas yang belum punya GCSE dengan nilai grade 4 (C) atau lebih tinggi. Hak ini juga berlaku bagi orang yang sudah punya GCSE tetapi dinilai memiliki tingkat kemampuan di bawah grade 4. Ada aturan syarat, termasuk aturan tentang tempat Anda tinggal, jadi tanyakan kepada college atau penyelenggara kursus.</li><li><strong>ESOL (bahasa Inggris untuk penutur bahasa lain):</strong> GOV.UK menyatakan kursus ini biasanya diberi potongan harga atau gratis, tergantung status pekerjaan Anda dan berapa lama Anda sudah tinggal di England (Inggris).</li><li><strong>Tempat Anda bisa belajar:</strong> GOV.UK mencantumkan college pendidikan lanjutan (further education college), pusat pendidikan orang dewasa, sebagian perpustakaan, pusat layanan anak (children's centre) dan tempat kegiatan masyarakat lainnya, serta penyelenggara pelatihan lainnya.</li><li><strong>Cari kursus:</strong> gunakan pencari kursus dari <strong>National Careers Service</strong> (nationalcareers.service.gov.uk). Jika Anda berusia 18 tahun atau lebih dan tinggal di England (Inggris), halaman bantuannya menyatakan Anda bisa menelepon <strong>0800 072 0288</strong> untuk bicara dengan penasihat karier dari Department for Work and Pensions (DWP), Senin sampai Jumat, 8am sampai 6pm (tutup pada akhir pekan dan hari libur nasional (bank holiday)).</li><li><strong>Skills for Life:</strong> situs web Skills for Life dari pemerintah punya halaman untuk orang dewasa tentang pilihan pelatihan dan langkah selanjutnya.</li><li><strong>Menerima tunjangan?</strong> GOV.UK menyatakan Anda bisa mendapat pelatihan gratis jika Anda menganggur dan menerima Jobseeker's Allowance, termasuk dalam kelompok kegiatan terkait pekerjaan (work-related activity group) Employment and Support Allowance, atau wajib mengikuti pelatihan sebagai bagian dari klaim Universal Credit Anda. Pendamping kerja (work coach) Anda di Jobcentre akan memberi tahu pelatihan apa yang bisa Anda ikuti.</li><li><strong>Jika ada biaya</strong>, GOV.UK menyatakan Anda mungkin bisa mendapat <strong>Learner Support</strong> (bantuan biaya belajar).</li></ul>
+<h3 id="scotland-skotlandia-wales-dan-northern-ireland-irlandia-utar">Scotland (Skotlandia), Wales, dan Northern Ireland (Irlandia Utara)</h3>
+<ul><li><strong>Scotland (Skotlandia):</strong> GOV.UK mengarahkan ke <strong>My World of Work</strong> untuk saran tentang kursus dan pelatihan.</li><li><strong>Wales:</strong> GOV.UK mengarahkan ke <strong>Careers Wales</strong>.</li><li><strong>Northern Ireland (Irlandia Utara):</strong> nidirect menyatakan kursus Essential Skills ditujukan bagi orang berusia di atas 16 tahun, dan <strong>semua kursus Essential Skills gratis</strong>. Kursus ini mencakup membaca, menulis, matematika, dan keterampilan komputer (ICT). Anda bisa mengikutinya di college, di tempat kerja, atau di organisasi masyarakat. Untuk menemukan kelas, hubungi college pendidikan lanjutan (further education college) di daerah Anda.</li></ul>
+<h3 id="perpustakaan-reading-ahead-dan-quick-reads">Perpustakaan, Reading Ahead, dan Quick Reads</h3>
+<ul><li><strong>Perpustakaan:</strong> GOV.UK menyatakan perpustakaan setempat memberi akses gratis ke bahan bacaan dan bahan belajar, serta akses internet gratis. Banyak daerah punya layanan perpustakaan antar ke rumah atau perpustakaan keliling.</li><li><strong>Reading Ahead</strong> (The Reading Agency) ditujukan bagi anak muda dan orang dewasa yang belum terlalu percaya diri membaca. Anda memilih enam "bacaan" ("reads") (buku, majalah, resep, surat, apa saja), menulis ulasan singkat tentang masing-masing di buku harian membaca, dan berusaha mendapatkan sertifikat. Program ini berjalan di perpustakaan umum, college, pusat belajar orang dewasa, tempat kerja, dan penjara. Tanyakan kepada perpustakaan Anda apakah mereka mengadakannya.</li><li><strong>Quick Reads</strong> adalah buku-buku pendek karya penulis buku laris, ditulis dengan gaya yang mudah dibaca. Anda bisa meminjamnya dari perpustakaan setempat, dan buku ini tersedia dalam bentuk buku cetak (paperback), e-book, dan buku audio.</li></ul>
+<h3 id="disleksia">Disleksia</h3>
+<ul><li><strong>Layanan bantuan British Dyslexia Association:</strong> gratis dan rahasia. Telepon <strong>0333 405 4567</strong>. Jam bukanya terbatas. Saat kami memeriksa pada Desember 2026, layanan ini buka hari Selasa 10am sampai 1pm, serta Rabu dan Kamis 1pm sampai 3pm. Periksa dulu jam bukanya di situs webnya.</li></ul>
+<h2 id="amerika-serikat-pendidikan-orang-dewasa-gratis">Amerika Serikat: pendidikan orang dewasa gratis</h2>
+<ul><li><strong>Cari program di dekat Anda:</strong> <strong>National Literacy Directory</strong> (nationalliteracydirectory.org) memungkinkan Anda mencari berdasarkan lokasi bantuan untuk membaca dan menulis lebih baik, meningkatkan kemampuan matematika, belajar bahasa Inggris, atau belajar untuk ujian kesetaraan SMA (high school equivalency). Butuh bantuan? Nomor bantuan direktori ini adalah <strong>1-877-389-6874</strong>.</li><li><strong>Kesetaraan SMA (high school equivalency, HSE):</strong> dua ujian yang bisa Anda ikuti adalah <strong>GED</strong> dan <strong>HiSET</strong>. HiSET menyatakan persyaratan dan biayanya tergantung negara bagian Anda; periksa halaman "Persyaratan Negara Bagian" ("State Requirements") di situsnya, atau ged.com untuk GED. National Literacy Directory juga bisa membantu Anda menemukan program persiapan dan tempat ujian.</li><li><strong>Perpustakaan:</strong> American Library Association menyatakan bahwa mereka membantu perpustakaan mendukung literasi orang dewasa dan membantu orang dewasa mengembangkan keterampilan, termasuk membaca dan menggunakan teknologi. Tanyakan di perpustakaan setempat apa saja yang mereka tawarkan.</li><li><strong>Kata-kata mudah yang bisa dipakai:</strong> "Saya ingin meningkatkan kemampuan membaca saya. Apakah ada kelas pendidikan orang dewasa gratis di dekat sini?"</li></ul>
+<h2 id="alat-yang-membacakan-teks-dengan-suara-keras">Alat yang membacakan teks dengan suara keras</h2>
+<p>Alat-alat ini sudah ada di banyak ponsel dan komputer. Alat ini bisa membacakan surat, halaman web, atau formulir untuk Anda.</p>
+<ul><li><strong>iPhone:</strong> buka <strong>Pengaturan &gt; Aksesibilitas &gt; Baca &amp; Ucapkan (Settings &gt; Accessibility &gt; Read &amp; Speak)</strong>. Nyalakan <strong>Ucapkan Pilihan (Speak Selection)</strong> untuk mendengar teks yang Anda pilih (pilih teksnya, lalu ketuk <strong>Ucapkan (Speak)</strong>), atau <strong>Ucapkan Layar (Speak Screen)</strong> untuk mendengar seluruh layar (usap ke bawah dengan dua jari dari bagian atas layar).</li><li><strong>Android:</strong> buka <strong>Setelan (Settings)</strong>, ketuk <strong>Aksesibilitas (Accessibility)</strong>, lalu <strong>Pilih untuk Diucapkan (Select to Speak)</strong>, dan nyalakan <strong>pintasan Pilih untuk Diucapkan (Select to Speak shortcut)</strong>. Untuk memakainya, usap ke atas dengan 2 jari (3 jari jika TalkBack menyala) atau ketuk tombol Aksesibilitas, lalu ketuk atau seret jari di atas teks. Google menyatakan Anda juga bisa mengarahkan kamera ke teks untuk mendengarnya dibacakan.</li><li><strong>Microsoft Edge (browser web):</strong> tekan <strong>F9</strong> untuk membuka <strong>Mode baca (Reading mode)</strong> di halaman web yang didukung, lalu pilih <strong>Baca dengan suara keras (Read aloud)</strong>. Anda bisa memperlambat atau mempercepat suaranya.</li></ul>
+<p>Ingin sekalian belajar memakai ponsel atau komputer? Lihat panduan kami "Belajar Menggunakan Komputer dan Ponsel Pintar Secara Gratis".</p>
+<h2 id="menghadapi-formulir-sambil-belajar">Menghadapi formulir sambil belajar</h2>
+<p>Anda tetap bisa menyelesaikan urusan sambil membangun keterampilan Anda.</p>
+<ul><li><strong>Mintalah bantuan. Itu hal yang biasa.</strong> Banyak orang mendapat bantuan untuk mengisi formulir resmi. Mintalah bantuan di perpustakaan, layanan konsultasi, pendamping (support worker), atau orang yang Anda percayai.</li><li><strong>Tanyakan kepada lembaganya.</strong> Telepon kantor yang mengirim formulir itu dan katakan: "Formulir terasa sulit bagi saya. Bisakah Anda membantu saya mengisinya, atau mengirimkannya dengan cara lain?"</li><li><strong>Foto surat itu</strong> supaya Anda bisa mendengarkannya dengan alat pembaca suara, atau menunjukkannya kepada orang yang membantu nanti.</li><li><strong>Jangan pernah menandatangani sesuatu yang tidak Anda pahami.</strong> Mintalah waktu agar bisa mendapat bantuan lebih dulu.</li><li><strong>Jaga keamanan data pribadi Anda.</strong> Berikan data bank, kata sandi, atau kode hanya kepada orang dan layanan yang Anda percayai.</li><li><strong>Gunakan alat gratis untuk menulis surat.</strong> Lihat panduan kami "Menggunakan Alat AI dan Perkantoran Gratis untuk Menulis Surat dan Mengisi Formulir".</li><li><strong>Butuh kata-kata untuk meminta bantuan?</strong> Lihat panduan kami "Cara Meminta Bantuan: Apa yang Dikatakan kepada Lembaga Amal, Pekerja Sosial, Keluarga, atau Dokter".</li></ul>
+<h2 id="di-tempat-lain">Di tempat lain</h2>
+<ul><li><strong>Tanyakan di perpustakaan setempat.</strong> Banyak perpustakaan membantu orang dewasa yang ingin membaca lebih baik, atau tahu siapa yang bisa membantu.</li><li><strong>Cari "pendidikan orang dewasa", "literasi orang dewasa", atau "keterampilan dasar"</strong> ditambah nama kota atau negara Anda. Utamakan layanan dari pemerintah, college, perpustakaan, dan lembaga amal.</li><li><strong>Tanyakan kepada college, kantor layanan kerja, atau pusat kegiatan masyarakat</strong> tentang kelas membaca, menulis, dan berhitung gratis untuk orang dewasa.</li><li><strong>Sedang belajar bahasa setempat?</strong> Tanyakan tentang kelas bahasa gratis untuk pendatang baru. Lihat panduan kami "Pendatang Baru dan Pengungsi: Langkah Pertama dan Bantuan Internasional Gratis".</li><li><strong>Belajar sedikit-sedikit tetapi sering.</strong> Sesi singkat hampir setiap hari lebih mudah daripada satu sesi panjang seminggu sekali.</li><li><strong>Ingin belajar keterampilan kerja berikutnya?</strong> Lihat panduan kami "Cara Gratis Belajar Keterampilan Kerja Secara Online".</li></ul>
+<h2 id="daftar-periksa-singkat">Daftar periksa singkat</h2>
+<ul><li>☐ Memilih satu hal yang ingin saya baca, tulis, atau hitung</li><li>☐ Menghubungi kursus gratis, perpustakaan, atau layanan bantuan</li><li>☐ Meminta tes tingkat kemampuan agar saya mulai dari tingkat yang tepat</li><li>☐ Menyalakan alat pembaca suara di ponsel atau komputer saya</li><li>☐ Menemukan orang yang saya percayai untuk membantu mengisi formulir sementara ini</li><li>☐ Meminjam buku yang mudah dibaca (misalnya, Quick Read) dari perpustakaan</li></ul>
+<h2 id="sumber">Sumber</h2>
+<ul><li>GOV.UK, Tingkatkan keterampilan bahasa Inggris, matematika, dan TI Anda: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, Kursus dan pendanaan pendidikan lanjutan: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, Kursus dan pendanaan pendidikan lanjutan: bantuan keuangan: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult Skills Fund: aturan pendanaan dan manajemen kinerja 2026 sampai 2027: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Keterampilan karier dan pelatihan: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Layanan perpustakaan setempat: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Bantuan dan dukungan: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>Skills for Life (Department for Education): <a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, The State of the Nation's Adult Reading: Laporan 2024: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, Kontak: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, situs web resmi: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Literasi: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, Dengarkan iPhone mengucapkan layar, teks yang dipilih, dan umpan balik pengetikan: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Menggunakan Pilih untuk Diucapkan (Bantuan Aksesibilitas Android): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, Menggunakan Mode baca di Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Inggris Raya dan Irlandia): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (Amerika Serikat): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, halaman utama (tersedia 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<hr>
+<p>Bebas dibagikan (CC0). Dibuat oleh AI (Claude) atas arahan Mick Paja. Informasi umum, bukan nasihat profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Lembar satu halaman untuk dicetak:</strong> <a href="../printables/id/reading-writing-maths-checklist.html">Daftar Periksa Membaca, Menulis, dan Berhitung</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/id/index.html">Semua halaman dalam Bahasa Indonesia</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

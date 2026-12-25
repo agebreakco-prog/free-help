@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Msaada wa Bure wa Kuboresha Kusoma, Kuandika na Hesabu Zako</title>
+<meta name="description" content="Watu wazima wengi huona kusoma, kuandika au hesabu kuwa vigumu. Huenda mambo hayakwenda vizuri shuleni, ulikosa sehemu kubwa ya masomo, una disleksia…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Msaada wa Bure wa Kuboresha Kusoma, Kuandika na Hesabu Zako">
+<meta property="og:description" content="Watu wazima wengi huona kusoma, kuandika au hesabu kuwa vigumu. Huenda mambo hayakwenda vizuri shuleni, ulikosa sehemu kubwa ya masomo, una disleksia…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<meta property="og:locale" content="sw">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Msaada wa Bure wa Kuboresha Kusoma, Kuandika na Hesabu Zako">
+<meta name="twitter:description" content="Watu wazima wengi huona kusoma, kuandika au hesabu kuwa vigumu. Huenda mambo hayakwenda vizuri shuleni, ulikosa sehemu kubwa ya masomo, una disleksia…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/sw/index.html">Kurasa zote za Kiswahili</a></p>
+<h1 id="msaada-wa-bure-wa-kuboresha-kusoma-kuandika-na-hesabu-zako">Msaada wa Bure wa Kuboresha Kusoma, Kuandika na Hesabu Zako</h1>
+<p>Watu wazima wengi huona kusoma, kuandika au hesabu kuwa vigumu. Huenda mambo hayakwenda vizuri shuleni, ulikosa sehemu kubwa ya masomo, una disleksia (dyslexia), au hukuwahi kupata nafasi tu. <strong>Kamwe hujachelewa, na si jambo la kuona aibu.</strong> Madarasa ya bure kwa watu wazima yapo katika nchi nyingi, na watu wanaoyaendesha huwasaidia watu wazima kama wewe kila siku.</p>
+<p>Mwongozo huu unaeleza jinsi ya kuanza bila kuona aibu, msaada wa bure nchini Uingereza na Marekani, zana zinazosoma maandishi kwa sauti, jinsi ya kushughulikia fomu wakati unajifunza, na nini cha kufanya mahali pengine popote.</p>
+<p>Sheria na huduma hubadilika. Kila mara kagua ukurasa rasmi kabla ya kuamua jambo lolote.</p>
+<h2 id="ikiwa-unahitaji-msaada-sasa-hivi">Ikiwa unahitaji msaada sasa hivi</h2>
+<ul><li><strong>Uko hatarini, au mtu ameumia?</strong> Piga namba yako ya dharura: <strong>999</strong> (Uingereza), <strong>911</strong> (Marekani).</li><li><strong>Una barua au fomu yenye tarehe ya mwisho ambayo huwezi kuisoma?</strong> Mwombe mtu unayemwamini aisome pamoja nawe leo. Angalia "Kushughulikia fomu wakati unajifunza" hapa chini.</li></ul>
+<h2 id="ikiwa-unajisikia-kukosa-matumaini">Ikiwa unajisikia kukosa matumaini</h2>
+<p>Ikiwa una mawazo ya kujiua, unaweza kuzungumza na mtu bure:</p>
+<ul><li><strong>Uingereza na Ayalandi:</strong> Samaritans, piga <strong>116 123</strong>, bure, wakati wowote, mchana au usiku.</li><li><strong>Marekani:</strong> piga simu au tuma ujumbe mfupi kwa <strong>988</strong>, au tumia gumzo kwenye chat.988lifeline.org. Bure na ya siri, 24/7.</li></ul>
+<h2 id="kuanza-bila-kuona-aibu">Kuanza bila kuona aibu</h2>
+<ul><li><strong>Wewe si peke yako.</strong> Ripoti ya 2024 ya The Reading Agency inasema mtu mzima 1 kati ya 6 nchini Uingereza (watu milioni 8.5) anatatizika hata kusoma.</li><li><strong>Madarasa ya watu wazima ni kwa ajili ya watu wazima.</strong> Kwa mfano, katika Ireland ya Kaskazini, serikali inasema madarasa ya Essential Skills ni madogo na si rasmi.</li><li><strong>Wewe ndiye unayechagua umwambie nani.</strong> Si lazima uwaambie bosi wako, familia au marafiki. Unaweza kupiga simu ya msaada au chuo (college) wewe mwenyewe na kuuliza kwa faragha.</li><li><strong>Anza na kitu unachotaka kusoma au kufanyia hesabu.</strong> Mapishi, ujumbe kutoka shule ya mtoto wako, hati ya mshahara au ratiba ya basi. Mpango wa Reading Ahead wa The Reading Agency unahesabu magazeti, mapishi na barua kama "vitu vya kusoma" ("reads"), si vitabu pekee.</li><li><strong>Maneno rahisi ya kutumia unapouliza:</strong></li></ul>
+<blockquote><p>"Ningependa kuboresha kusoma na kuandika kwangu. Je, mna kozi ya bure kwa watu wazima, na ninaanzaje?"</p></blockquote>
+<blockquote><p>"Ninataka kuimarisha hesabu zangu kwa ajili ya kazi. Je, naweza kufanya kipimo kifupi ili kuona kiwango kipi kinanifaa?"</p></blockquote>
+<ul><li><strong>Unadhani huenda una disleksia?</strong> Nchini Uingereza, British Dyslexia Association inaendesha simu ya msaada ya bure na ya siri (angalia hapa chini).</li></ul>
+<h2 id="uingereza-kiingereza-na-hesabu-bure-kwa-watu-wazima">Uingereza: Kiingereza na hesabu bure kwa watu wazima</h2>
+<h3 id="england">England</h3>
+<ul><li><strong>Kiingereza na hesabu bure hadi kiwango cha GCSE.</strong> GOV.UK inasema kwamba ikiwa una umri wa zaidi ya miaka 16 na umeacha shule, kwa kawaida si lazima ulipe kwa ajili ya Kiingereza au hesabu hadi kiwango cha GCSE. GOV.UK pia inasema kwamba katika hali nyingi hutalazimika kulipa kwa ajili ya kozi za Kiingereza na hesabu za kiwango cha 1 na 2 (level 1 and 2).</li><li><strong>Ni haki ya kisheria.</strong> Kanuni za Adult Skills Fund za serikali zinatoa haki ya kisheria ya ufadhili kamili wa Kiingereza na hesabu hadi na pamoja na kiwango cha 2 (level 2) kwa watu wenye umri wa miaka 19 na zaidi ambao hawana GCSE ya daraja la 4 (C) au zaidi. Hii pia inawahusu watu wenye GCSE lakini waliopimwa kuwa na kiwango cha ujuzi chini ya daraja la 4. Kuna kanuni za kustahili, zikiwemo kanuni kuhusu mahali unapoishi, kwa hiyo uliza chuo au mtoa mafunzo.</li><li><strong>ESOL (Kiingereza kwa wazungumzaji wa lugha nyingine):</strong> GOV.UK inasema kozi hizi kwa kawaida zina punguzo au ni bure, kulingana na hali yako ya ajira na muda ambao umeishi England.</li><li><strong>Mahali unapoweza kujifunza:</strong> GOV.UK inaorodhesha vyuo vya elimu endelevu (further education colleges), vituo vya elimu ya watu wazima, baadhi ya maktaba, vituo vya watoto (children's centres) na maeneo mengine ya jamii, na watoa mafunzo wengine.</li><li><strong>Tafuta kozi:</strong> tumia zana ya kutafuta kozi ya <strong>National Careers Service</strong> (nationalcareers.service.gov.uk). Ikiwa una umri wa miaka 18 au zaidi na unaishi England, ukurasa wake wa msaada unasema unaweza kupiga <strong>0800 072 0288</strong> ili kuzungumza na mshauri wa kazi wa Department for Work and Pensions (DWP), Jumatatu hadi Ijumaa, 8am hadi 6pm (imefungwa wikendi na sikukuu za benki).</li><li><strong>Skills for Life:</strong> tovuti ya serikali ya Skills for Life ina kurasa kwa watu wazima kuhusu chaguo za mafunzo na hatua zinazofuata.</li><li><strong>Unapokea mafao?</strong> GOV.UK inasema unaweza kupata mafunzo bure ikiwa huna ajira na unadai Jobseeker's Allowance, uko katika kundi la shughuli zinazohusiana na kazi (work-related activity group) la Employment and Support Allowance, au lazima ufanye mafunzo kama sehemu ya dai lako la Universal Credit. Mshauri wako wa kazi (work coach) wa Jobcentre atakuambia mafunzo gani unaweza kufanya.</li><li><strong>Ikiwa kuna ada</strong>, GOV.UK inasema huenda ukaweza kupata <strong>Learner Support</strong>.</li></ul>
+<h3 id="scotland-wales-na-ireland-ya-kaskazini">Scotland, Wales na Ireland ya Kaskazini</h3>
+<ul><li><strong>Scotland:</strong> GOV.UK inaelekeza kwa <strong>My World of Work</strong> kwa kozi na ushauri kuhusu mafunzo.</li><li><strong>Wales:</strong> GOV.UK inaelekeza kwa <strong>Careers Wales</strong>.</li><li><strong>Ireland ya Kaskazini:</strong> nidirect inasema kozi za Essential Skills ni kwa watu wenye umri wa zaidi ya miaka 16, na <strong>kozi zote za Essential Skills ni bure</strong>. Zinahusu kusoma, kuandika, hesabu na ujuzi wa kompyuta (ICT). Unaweza kuzifanya chuoni, kazini au na shirika la jamii. Ili kupata darasa, wasiliana na chuo cha elimu endelevu (further education college) katika eneo lako.</li></ul>
+<h3 id="maktaba-reading-ahead-na-quick-reads">Maktaba, Reading Ahead na Quick Reads</h3>
+<ul><li><strong>Maktaba:</strong> GOV.UK inasema maktaba ya eneo lako inatoa nafasi ya bure ya kutumia vifaa vya kusoma na kujifunzia, na intaneti bure. Maeneo mengi yana huduma ya maktaba ya nyumbani au maktaba inayotembea.</li><li><strong>Reading Ahead</strong> (The Reading Agency) ni kwa vijana na watu wazima ambao hawajiamini sana katika kusoma. Unachagua "vitu vya kusoma" ("reads") sita (vitabu, magazeti, mapishi, barua, chochote), unaandika maoni mafupi kuhusu kila kimoja katika shajara ya kusoma, na unajitahidi kupata cheti. Unaendeshwa katika maktaba za umma, vyuo, vituo vya elimu ya watu wazima, mahali pa kazi na magereza. Uliza maktaba yako kama wanauendesha.</li><li><strong>Quick Reads</strong> ni vitabu vifupi vya waandishi maarufu sana, vilivyoandikwa kwa mtindo rahisi kusoma. Unaweza kuviazima kutoka maktaba ya eneo lako, na vinapatikana kama kitabu cha karatasi, kitabu pepe (ebook) na kitabu cha sauti (audiobook).</li></ul>
+<h3 id="disleksia-dyslexia">Disleksia (dyslexia)</h3>
+<ul><li><strong>Simu ya msaada ya British Dyslexia Association:</strong> bure na ya siri. Piga <strong>0333 405 4567</strong>. Saa za kufunguliwa ni chache. Tulipokagua mwezi Desemba 2026, ilikuwa wazi Jumanne 10am hadi 1pm, na Jumatano na Alhamisi 1pm hadi 3pm. Kagua saa hizo kwenye tovuti yake kwanza.</li></ul>
+<h2 id="marekani-elimu-ya-bure-kwa-watu-wazima">Marekani: elimu ya bure kwa watu wazima</h2>
+<ul><li><strong>Tafuta programu karibu nawe:</strong> <strong>National Literacy Directory</strong> (nationalliteracydirectory.org) inakuruhusu kutafuta kwa mahali msaada wa kusoma na kuandika vizuri zaidi, kuboresha hesabu zako, kujifunza Kiingereza, au kujiandaa kwa mtihani unaolingana na kumaliza shule ya sekondari ya juu (high school equivalency). Unahitaji msaada? Namba ya msaada ya saraka hiyo ni <strong>1-877-389-6874</strong>.</li><li><strong>Mtihani unaolingana na kumaliza shule ya sekondari ya juu (high school equivalency, HSE):</strong> mitihani miwili unayoweza kufanya ni <strong>GED</strong> na <strong>HiSET</strong>. HiSET inasema mahitaji na ada hutegemea jimbo lako; kagua ukurasa wake wa "Mahitaji ya Majimbo" ("State Requirements"), au ged.com kwa GED. National Literacy Directory pia inaweza kukusaidia kupata programu ya maandalizi na kituo cha mtihani.</li><li><strong>Maktaba:</strong> American Library Association inasema inasaidia maktaba kuunga mkono ujuzi wa kusoma na kuandika wa watu wazima na kuwasaidia watu wazima kukuza ujuzi, ikiwemo kusoma na kutumia teknolojia. Uliza maktaba ya eneo lako wanatoa nini.</li><li><strong>Maneno rahisi ya kutumia:</strong> "Ningependa kuboresha kusoma kwangu. Je, kuna darasa la bure la elimu ya watu wazima karibu na hapa?"</li></ul>
+<h2 id="zana-zinazosoma-maandishi-kwa-sauti">Zana zinazosoma maandishi kwa sauti</h2>
+<p>Zana hizi zimejengwa ndani ya simu na kompyuta nyingi. Zinaweza kukusomea barua, ukurasa wa wavuti au fomu.</p>
+<ul><li><strong>iPhone:</strong> nenda kwenye <strong>Settings &gt; Accessibility &gt; Read &amp; Speak (Mipangilio &gt; Ufikivu &gt; Soma na Ongea)</strong>. Washa <strong>Speak Selection (Tamka Ulichochagua)</strong> ili kusikia maandishi unayochagua (yachague, kisha gusa <strong>Speak (Tamka)</strong>), au <strong>Speak Screen (Tamka Skrini)</strong> ili kusikia skrini nzima (telezesha chini kwa vidole viwili kutoka juu ya skrini).</li><li><strong>Android:</strong> fungua <strong>Settings (Mipangilio)</strong>, gusa <strong>Accessibility (Ufikivu)</strong>, kisha <strong>Select to Speak (Chagua ili Isomwe)</strong>, na uwashe <strong>Select to Speak shortcut (njia ya mkato ya Select to Speak)</strong>. Ili kuitumia, telezesha juu kwa vidole 2 (vidole 3 ikiwa TalkBack imewashwa) au gusa kitufe cha Accessibility (Ufikivu), kisha gusa au buruta kidole juu ya maandishi. Google inasema unaweza pia kuelekeza kamera yako kwenye maandishi ili kuyasikia yakisomwa kwa sauti.</li><li><strong>Microsoft Edge (kivinjari cha wavuti):</strong> bonyeza <strong>F9</strong> ili kufungua <strong>Reading mode (hali ya kusoma)</strong> kwenye ukurasa wa wavuti unaoweza kutumia kipengele hiki, kisha chagua <strong>Read aloud (Soma kwa sauti)</strong>. Unaweza kupunguza au kuongeza kasi ya sauti.</li></ul>
+<p>Unajifunza pia kutumia simu au kompyuta yako? Angalia mwongozo wetu "Kujifunza Kutumia Kompyuta na Simu Janja Bure".</p>
+<h2 id="kushughulikia-fomu-wakati-unajifunza">Kushughulikia fomu wakati unajifunza</h2>
+<p>Bado unaweza kukamilisha mambo yako wakati unajenga ujuzi wako.</p>
+<ul><li><strong>Omba msaada. Ni jambo la kawaida.</strong> Watu wengi hupata msaada kuhusu fomu rasmi. Uliza maktaba, huduma ya ushauri, mfanyakazi wa msaada (support worker) au mtu unayemwamini.</li><li><strong>Uliza shirika husika.</strong> Piga simu ofisi iliyotuma fomu na useme: "Ninaona fomu kuwa ngumu. Je, mnaweza kunisaidia kuijaza, au kunitumia kwa njia nyingine?"</li><li><strong>Piga picha ya barua</strong> ili uweze kuisikiliza kwa zana ya kusoma kwa sauti, au umwonyeshe msaidizi baadaye.</li><li><strong>Kamwe usitie sahihi kitu usichokielewa.</strong> Omba muda wa kupata msaada kwanza.</li><li><strong>Linda taarifa zako binafsi.</strong> Shiriki taarifa za benki, nywila au misimbo tu na watu na huduma unazoziamini.</li><li><strong>Tumia zana za bure kwa barua.</strong> Angalia mwongozo wetu "Kutumia Zana za Bure za AI na za Ofisi Kuandika Barua na Kujaza Fomu".</li><li><strong>Unahitaji maneno ya kuomba msaada?</strong> Angalia mwongozo wetu "Jinsi ya Kuomba Msaada: Nini cha Kusema kwa Shirika la Misaada, Mfanyakazi wa Ustawi wa Jamii, Familia au Daktari".</li></ul>
+<h2 id="mahali-pengine-popote">Mahali pengine popote</h2>
+<ul><li><strong>Uliza maktaba ya eneo lako.</strong> Maktaba nyingi huwasaidia watu wazima wanaotaka kusoma vizuri zaidi, au zinajua nani anafanya hivyo.</li><li><strong>Tafuta "elimu ya watu wazima", "kusoma na kuandika kwa watu wazima" au "ujuzi wa msingi"</strong> pamoja na jina la mji au nchi yako. Pendelea huduma za serikali, vyuo, maktaba na mashirika ya hisani.</li><li><strong>Uliza chuo, ofisi ya ajira au kituo cha jamii</strong> kuhusu madarasa ya bure ya kusoma, kuandika na hesabu kwa watu wazima.</li><li><strong>Unajifunza lugha ya mahali hapo?</strong> Uliza kuhusu madarasa ya bure ya lugha kwa wageni. Angalia mwongozo wetu "Wageni na Wakimbizi: Hatua za Kwanza na Msaada wa Bure wa Kimataifa".</li><li><strong>Jifunze kidogo kidogo mara kwa mara.</strong> Kipindi kifupi siku nyingi ni rahisi kuliko kipindi kimoja kirefu kwa wiki.</li><li><strong>Unataka ujuzi wa kazi baadaye?</strong> Angalia mwongozo wetu "Njia za Bure za Kujifunza Ujuzi wa Kazi Mtandaoni".</li></ul>
+<h2 id="orodha-fupi-ya-ukaguzi">Orodha fupi ya ukaguzi</h2>
+<ul><li>☐ Nimechagua kitu kimoja ninachotaka kusoma, kuandika au kufanyia hesabu</li><li>☐ Nimewasiliana na kozi ya bure, maktaba au simu ya msaada</li><li>☐ Nimeomba kipimo cha kiwango ili nianze mahali sahihi</li><li>☐ Nimewasha zana ya kusoma kwa sauti kwenye simu au kompyuta yangu</li><li>☐ Nimempata mtu ninayemwamini wa kunisaidia na fomu kwa sasa</li><li>☐ Nimeazima kitabu rahisi (kwa mfano, Quick Read) kutoka maktaba</li></ul>
+<h2 id="vyanzo">Vyanzo</h2>
+<ul><li>GOV.UK, Improve your English, maths and IT skills: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, Further education courses and funding: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, Further education courses and funding: financial help: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult skills fund: funding and performance management rules 2026 to 2027: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Career skills and training: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Local library services: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Help and support: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>Skills for Life (Department for Education): <a href="https://skillsforlife.campaign.gov.uk/" rel="noopener noreferrer">https://skillsforlife.campaign.gov.uk/</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, The State of the Nation's Adult Reading: 2024 Report: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, Contact: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, official website: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Literacy: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, Hear iPhone speak the screen, selected text, and typing feedback: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Use Select to Speak (Android Accessibility Help): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, Use Reading mode in Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (US): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, home page (available 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<hr>
+<p>Unaweza kushiriki kwa uhuru (CC0). Imeundwa na AI (Claude) kwa maelekezo ya Mick Paja. Taarifa za jumla, si ushauri wa kitaalamu.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Karatasi ya ukurasa mmoja ya kuchapisha:</strong> <a href="../printables/sw/reading-writing-maths-checklist.html">Orodha ya Kusoma, Kuandika na Hesabu</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/sw/index.html">Kurasa zote za Kiswahili</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
