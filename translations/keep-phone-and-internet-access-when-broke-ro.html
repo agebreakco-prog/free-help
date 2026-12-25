@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cum să păstrați telefonul și accesul la internet când rămâneți fără bani</title>
+<meta name="description" content="Fără telefon sau internet, este greu să aplicați pentru locuri de muncă, să solicitați prestații sociale, să mergeți la medic sau să păstrați legătura cu…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Cum să păstrați telefonul și accesul la internet când rămâneți fără bani">
+<meta property="og:description" content="Fără telefon sau internet, este greu să aplicați pentru locuri de muncă, să solicitați prestații sociale, să mergeți la medic sau să păstrați legătura cu…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cum să păstrați telefonul și accesul la internet când rămâneți fără bani">
+<meta name="twitter:description" content="Fără telefon sau internet, este greu să aplicați pentru locuri de muncă, să solicitați prestații sociale, să mergeți la medic sau să păstrați legătura cu…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/keep-phone-and-internet-access-when-broke-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/keep-phone-and-internet-access-when-broke.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="cum-s-p-stra-i-telefonul-i-accesul-la-internet-c-nd-r-m-ne-i">Cum să păstrați telefonul și accesul la internet când rămâneți fără bani</h1>
+<p>Fără telefon sau internet, este greu să aplicați pentru locuri de muncă, să solicitați prestații sociale, să mergeți la medic sau să păstrați legătura cu ceilalți. Acest ghid este despre cum <strong>rămâneți conectați</strong> când banii se termină. Pentru modalități de a reduce o factură existentă, consultați ghidul nostru „Cum să reduceți costurile pentru telefon și internet”.</p>
+<h2 id="pasul-1-proteja-i-v-num-rul-de-telefon">Pasul 1: Protejați-vă numărul de telefon</h2>
+<p>Numărul dumneavoastră este legat de bancă, de prestațiile sociale, de medic și de cererile de angajare. Pierderea lui creează probleme.</p>
+<ul><li>☐ <strong>Treceți la cea mai ieftină opțiune preplătită (pay-as-you-go)</strong> înainte să vă fie întrerupt abonamentul. Mulți furnizori vă permit să păstrați același număr atunci când schimbați opțiunea.</li><li>☐ <strong>Aflați cât timp rămâne activ un număr preplătit</strong> fără reîncărcări. Unii furnizori închid numerele după mai multe luni fără utilizare. Întrebați furnizorul și reîncărcați suma minimă înainte de termenul-limită.</li><li>☐ <strong>Dacă aveți restanțe la plăți</strong>, sunați din timp la furnizor și cereți un plan pentru situații de dificultate financiară (hardship plan) sau un abonament mai ieftin. Este mai ușor înainte de deconectare.</li><li>☐ <strong>Notați pe hârtie numărul și datele de conectare importante</strong>, pentru cazul în care telefonul se strică sau se pierde. Păstrați hârtia într-un loc sigur acasă, nu în portofel sau în husa telefonului.</li></ul>
+<h2 id="pasul-2-folosi-i-wi-fi-gratuit-n-siguran">Pasul 2: Folosiți Wi-Fi gratuit în siguranță</h2>
+<p><strong>Bibliotecile publice</strong> sunt cea mai bună opțiune gratuită în multe țări. Majoritatea oferă Wi-Fi gratuit, iar multe au și calculatoare gratuite, ajutor la printare și personal care vă poate ajuta să intrați online. De obicei, aveți nevoie doar de un permis de bibliotecă gratuit.</p>
+<ul><li><strong>Anglia și Țara Galilor:</strong> GOV.UK are un serviciu „Find your local library”. Acesta menționează că bibliotecile oferă acces gratuit la internet.</li><li><strong>Oriunde:</strong> instrumentul de căutare a bibliotecilor de pe WorldCat vă poate ajuta să găsiți biblioteci în apropiere.</li></ul>
+<p>Alte locuri cu Wi-Fi gratuit:</p>
+<ul><li>Centrele comunitare și centrele pentru locuri de muncă (job centres)</li><li>Unele cafenele, localuri fast-food și centre comerciale</li><li>Unele mijloace de transport public și centre ale orașelor</li></ul>
+<p><strong>Siguranța pe rețelele Wi-Fi publice:</strong></p>
+<ul><li>Folosiți doar site-uri care încep cu „https”</li><li>Evitați, dacă puteți, serviciile bancare online pe rețele deschise; folosiți datele mobile pentru asta</li><li>Deconectați-vă din cont când terminați pe un calculator folosit în comun</li><li>Nu salvați niciodată parole pe un calculator public</li></ul>
+<h2 id="pasul-3-face-i-ca-telefonul-s-func-ioneze-doar-pe-wi-fi">Pasul 3: Faceți ca telefonul să funcționeze doar pe Wi-Fi</h2>
+<p>Chiar și fără credit, un smartphone conectat la Wi-Fi poate face încă multe lucruri:</p>
+<ul><li><strong>Apeluri și mesaje:</strong> WhatsApp, Signal, Messenger, FaceTime și aplicații similare funcționează gratuit prin Wi-Fi.</li><li><strong>Apeluri prin Wi-Fi (Wi-Fi calling):</strong> Dacă abonamentul dumneavoastră permite acest lucru, apelurile obișnuite pot fi făcute prin Wi-Fi. Verificați setările telefonului.</li><li><strong>E-mailul și aplicațiile pentru locuri de muncă</strong> funcționează pe Wi-Fi.</li><li><strong>Descărcați pe Wi-Fi:</strong> hărți, orare de autobuz și documente de care veți avea nevoie mai târziu.</li></ul>
+<p><strong>Sfat:</strong> Întrebați banca, medicul și biroul de prestații sociale dacă vă pot contacta prin e-mail sau prin aplicație, nu doar prin SMS.</p>
+<h2 id="pasul-4-ob-ine-i-date-mobile-gratuite-o-cartel-sim-gratuit-s">Pasul 4: Obțineți date mobile gratuite, o cartelă SIM gratuită sau un dispozitiv</h2>
+<p>Unele programe oferă date mobile sau dispozitive gratuite. Majoritatea funcționează prin organizații locale, nu direct.</p>
+<h3 id="regatul-unit">Regatul Unit</h3>
+<ul><li><strong>National Databank (Good Things Foundation):</strong> date mobile gratuite pe cartele SIM pentru persoanele de 18+ ani din gospodării cu venituri mici care nu se pot conecta la internet sau nu își permit reîncărcarea. Le primiți de la un centru comunitar local (community hub). Folosiți harta „Find support near you”.</li><li><strong>National Device Bank (Good Things Foundation):</strong> laptopuri, telefoane și tablete recondiționate pentru persoanele fără un dispozitiv potrivit, distribuite tot prin centrele locale. Cererea este mare, așa că nu este garantat că veți primi un dispozitiv.</li></ul>
+<h3 id="statele-unite">Statele Unite</h3>
+<ul><li><strong>Lifeline:</strong> o reducere lunară de până la $9.25 la telefon sau internet (până la $34.25 pe teritoriile tribale) dacă venitul dumneavoastră este la nivelul sau sub 135% din pragurile federale de sărăcie (federal poverty guidelines) sau dacă participați la programe precum SNAP sau Medicaid.</li><li><strong>EveryoneOn:</strong> introduceți codul ZIP pentru a găsi în apropiere internet la prețuri accesibile, calculatoare ieftine și cursuri de competențe digitale.</li></ul>
+<h3 id="alte-ri">Alte țări</h3>
+<ul><li>Întrebați la biblioteca locală, la centrul pentru locuri de muncă, la biroul de servicii sociale sau la o organizație caritabilă pentru incluziune digitală: „Aveți cartele SIM, date mobile sau dispozitive gratuite?”</li><li>Căutați: „[țara dumneavoastră] free SIM card low income” sau „[țara dumneavoastră] digital inclusion”.</li><li>Verificați site-ul autorității naționale de reglementare în telecomunicații pentru scheme oficiale destinate persoanelor cu venituri mici.</li></ul>
+<h2 id="pasul-5-modalit-i-ieftine-de-a-ob-ine-un-telefon">Pasul 5: Modalități ieftine de a obține un telefon</h2>
+<ul><li>Cereți prietenilor sau familiei un telefon vechi pe care nu îl mai folosesc. Un telefon vechi de câțiva ani este bun pentru apeluri, mesaje și aplicații pentru locuri de muncă.</li><li>Verificați grupurile gratuite de reutilizare (Freecycle, Buy Nothing, Freegle). Consultați ghidul nostru despre obținerea gratuită de obiecte folosite.</li><li>Cumpărați un telefon recondiționat sau second-hand de la un vânzător care oferă o garanție scurtă.</li><li>Înainte să folosiți un telefon second-hand, verificați că nu este blocat pe altă rețea sau pe alt cont și resetați-l la setările din fabrică.</li></ul>
+<h2 id="pasul-6-c-nd-nu-ave-i-deloc-telefon">Pasul 6: Când nu aveți deloc telefon</h2>
+<ul><li><strong>Bibliotecile și centrele comunitare</strong> vă permit să folosiți calculatoare pentru e-mail și formulare.</li><li><strong>Centrele pentru locuri de muncă și serviciile de consiliere</strong> vă pot permite adesea să faceți apeluri esențiale.</li><li><strong>Creați-vă un cont de e-mail gratuit.</strong> Este un punct de contact care funcționează de pe orice calculator.</li><li><strong>Spuneți serviciilor că nu aveți telefon.</strong> Cereți-le să vă scrie prin poștă sau prin e-mail.</li><li><strong>Urgență:</strong> În UE, <strong>112</strong> este numărul de urgență gratuit. Aflați numărul local de urgență și unde se află cel mai apropiat telefon pe care l-ați putea folosi.</li></ul>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ Trecere la cea mai ieftină opțiune preplătită, cu păstrarea numărului</li><li>☐ Perioada în care numărul rămâne activ fără reîncărcare, aflată</li><li>☐ Permis de bibliotecă gratuit obținut și locurile cu Wi-Fi gratuit cunoscute</li><li>☐ Aplicații de apeluri gratuite și apelurile prin Wi-Fi configurate</li><li>☐ Informații despre cartele SIM, date mobile sau dispozitive gratuite, cerute la nivel local</li><li>☐ Numărul și datele de conectare principale notate pe hârtie</li><li>☐ Serviciile rugate să ofere contact și prin e-mail</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>GOV.UK, Find your local library (Anglia și Țara Galilor): <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>WorldCat, Find a library: <a href="https://search.worldcat.org/libraries" rel="noopener noreferrer">https://search.worldcat.org/libraries</a></li><li>Good Things Foundation, National Databank (Regatul Unit): <a href="https://www.goodthingsfoundation.org/our-services/national-databank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-databank/</a></li><li>Good Things Foundation, National Device Bank (Regatul Unit): <a href="https://www.goodthingsfoundation.org/our-services/national-device-bank/" rel="noopener noreferrer">https://www.goodthingsfoundation.org/our-services/national-device-bank/</a></li><li>Good Things Foundation, Find support near you (hartă): <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>USAC, Lifeline (SUA): <a href="https://www.usac.org/lifeline/" rel="noopener noreferrer">https://www.usac.org/lifeline/</a></li><li>EveryoneOn (SUA): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li><li>European Commission, 112 emergency number: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/keep-phone-and-internet-access-when-broke.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/keep-phone-and-internet-access-when-broke.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

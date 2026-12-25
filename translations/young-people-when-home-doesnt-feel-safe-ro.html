@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pentru tineri: când acasă nu vă simțiți în siguranță</title>
+<meta name="description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Pentru tineri: când acasă nu vă simțiți în siguranță">
+<meta property="og:description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pentru tineri: când acasă nu vă simțiți în siguranță">
+<meta name="twitter:description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/young-people-when-home-doesnt-feel-safe.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/young-people-when-home-doesnt-feel-safe-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/young-people-when-home-doesnt-feel-safe.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="pentru-tineri-c-nd-acas-nu-v-sim-i-i-n-siguran">Pentru tineri: când acasă nu vă simțiți în siguranță</h1>
+<p><strong>Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență.</strong></p>
+<ul><li>Europa: <strong>112</strong> (gratuit de pe orice telefon din UE)</li><li>SUA și Canada: <strong>911</strong></li><li>Regatul Unit: <strong>999</strong> sau <strong>112</strong></li><li>Australia: <strong>000</strong></li></ul>
+<p>Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați <strong>55</strong> când vi se cere.</p>
+<p>Acest ghid este pentru dumneavoastră dacă aveți sub 18 ani sau sunteți la începutul vârstei adulte, iar acasă vă este frică sau nu vă simțiți în siguranță. Nu doar dumneavoastră treceți prin asta. Mulți tineri se simt așa. Ajutorul este gratuit și puteți să îl cereți.</p>
+<h2 id="1-nu-este-vina-dumneavoastr">1. Nu este vina dumneavoastră</h2>
+<p>Nimic din ce ați făcut nu face să fie în regulă ca cineva să vă rănească. Nici notele dumneavoastră. Nici cuvintele dumneavoastră. Nici greșelile dumneavoastră. Adulții sunt responsabili pentru felul în care se poartă cu dumneavoastră.</p>
+<p>Este normal să vă simțiți în confuzie. Este posibil să țineți în continuare la acea persoană. Puteți ține la cineva și totuși să aveți nevoie să fiți în siguranță față de acea persoană.</p>
+<h2 id="2-ce-nseamn-abuz">2. Ce înseamnă abuz?</h2>
+<p>Abuzul înseamnă că cineva vă rănește intenționat sau nu are grijă de dumneavoastră. Se poate întâmpla în multe feluri:</p>
+<ul><li><strong>Abuz fizic:</strong> lovituri, șuturi, scuturare, arsuri sau orice fel de rănire a corpului dumneavoastră.</li><li><strong>Abuz emoțional:</strong> cineva țipă la dumneavoastră, vă jignește, vă amenință sau vă face să vă simțiți fără valoare tot timpul.</li><li><strong>Abuz sexual:</strong> oricine vă atinge în mod sexual sau vă obligă să faceți lucruri sexuale. Acest lucru nu este niciodată în regulă.</li><li><strong>Neglijare:</strong> nu primiți destulă mâncare, haine, un loc sigur unde să dormiți sau îngrijire medicală.</li><li><strong>Comportament de control:</strong> cineva vă izolează de prieteni, vă supraveghează tot timpul sau vă face să vă temeți de ce se va întâmpla.</li></ul>
+<p>Nu este obligatoriu să aveți certitudinea că este „destul de grav”. Dacă nu vă simțiți în siguranță, acesta este un motiv suficient să cereți ajutor.</p>
+<h2 id="3-vorbi-i-cu-un-adult-de-ncredere">3. Vorbiți cu un adult de încredere</h2>
+<p>Un adult de încredere este cineva care vă ascultă și vrea să fiți în siguranță. Poate fi:</p>
+<ul><li>Un consilier școlar sau asistenta medicală a școlii</li><li>Un profesor sau un antrenor care vă place</li><li>Un medic</li><li>Părintele unui prieten</li><li>O rudă, cum ar fi o mătușă, un unchi sau un bunic ori o bunică</li><li>Un lucrător de tineret</li></ul>
+<p>Puteți începe cu pași mici. Încercați să spuneți:</p>
+<blockquote><p>„Acasă lucrurile sunt foarte grele. Pot să vorbesc cu dumneavoastră despre asta?”</p></blockquote>
+<p>Sau puteți scrie un bilet și să i-l dați. Dacă primul adult nu vă ajută, încercați cu altul. Continuați până când cineva vă ascultă.</p>
+<p><strong>Bine de știut:</strong> Este posibil ca profesorii, consilierii și medicii să fie nevoiți să spună altcuiva ce le spuneți, ca să vă protejeze. Puteți să îi întrebați mai întâi: „Cui ați spune?”</p>
+<h2 id="4-suna-i-sau-scrie-i-pe-chat-la-o-linie-de-asisten-pentru-co">4. Sunați sau scrieți pe chat la o linie de asistență pentru copii (gratuită și confidențială)</h2>
+<p>O linie de asistență pentru copii este un serviciu gratuit pentru copii și tineri. Puteți vorbi despre orice. Multe linii de asistență oferă telefon, chat sau mesaje text. Unele sunt deschise zi și noapte.</p>
+<p><strong>Găsiți linia de asistență din țara dumneavoastră:</strong></p>
+<ul><li><strong>Child Helpline International</strong> are o casetă de căutare. Scrieți numele țării dumneavoastră ca să vedeți liniile de asistență. Liniile sale de asistență îi sprijină pe tineri până la vârsta de 25 de ani. <a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li><li><strong>Find A Helpline</strong> listează linii de asistență gratuite în 175+ de țări. Puteți alege un subiect, cum ar fi abuzul sau familia. <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li><strong>În multe țări europene,</strong> numărul liniei de asistență pentru copii este <strong>116 111</strong>. Este folosit în aproximativ 30 de țări europene. Verificați țara dumneavoastră în directorul de mai sus.</li></ul>
+<p><strong>Câteva linii de asistență naționale (fiecare este doar pentru țara respectivă):</strong></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="4. Sunați sau scrieți pe chat la o linie de asistență pentru copii (gratuită și confidențială)"><table><thead><tr><th scope="col">Țara</th><th scope="col">Linia de asistență</th></tr></thead><tbody><tr><td>Regatul Unit</td><td><strong>Childline</strong>: sunați gratuit la <strong>0800 1111</strong>. Apelurile nu apar pe majoritatea facturilor de telefon. <a href="https://www.childline.org.uk/" rel="noopener noreferrer">https://www.childline.org.uk/</a></td></tr><tr><td>SUA</td><td><strong>Childhelp National Child Abuse Hotline</strong>: sunați sau trimiteți un mesaj text la <strong>1-800-422-4453</strong>. <a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></td></tr><tr><td>SUA</td><td><strong>1-800-RUNAWAY</strong> (National Runaway Safeline), pentru tinerii care se gândesc să plece de acasă: sunați la <strong>1-800-786-2929</strong>. <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></td></tr><tr><td>Canada</td><td><strong>Kids Help Phone</strong>: sunați la <strong>1-800-668-6868</strong> sau trimiteți textul <strong>CONNECT</strong> la <strong>686868</strong>. <a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></td></tr><tr><td>Australia</td><td><strong>Kids Helpline</strong>: sunați la <strong>1800 55 1800</strong>, 24/7. <a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></td></tr></tbody></table></div>
+<p><strong>Ce se întâmplă când sunați?</strong> O persoană instruită vă ascultă. Puteți să tăceți pentru o clipă. Puteți închide oricând. De obicei, nu este obligatoriu să vă spuneți numele. Vă pot ajuta să vă gândiți ce să faceți mai departe.</p>
+<h2 id="5-face-i-un-mic-plan-de-siguran">5. Faceți un mic plan de siguranță</h2>
+<p>Un plan de siguranță este o listă simplă cu ce să faceți dacă lucrurile se înrăutățesc. Childline are un ghid: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></p>
+<p>Dacă puteți, faceți planul împreună cu un adult în care aveți încredere.</p>
+<p>Idei pentru planul dumneavoastră:</p>
+<ul><li><strong>Un loc sigur.</strong> Unde puteți merge dacă trebuie să ieșiți din cameră sau din casă? La un prieten, la un vecin, la o rudă?</li><li><strong>Un cuvânt de siguranță.</strong> Alegeți un cuvânt împreună cu un prieten de încredere. Dacă îl trimiteți prin mesaj sau îl spuneți, prietenul știe că aveți nevoie de ajutor. Stabiliți ce va face, de exemplu să sune un adult sau serviciile de urgență.</li><li><strong>Numere importante.</strong> Învățați pe de rost unul sau două numere. Scrieți-le pe celelalte pe hârtie și păstrați hârtia într-un loc sigur.</li><li><strong>Telefonul dumneavoastră.</strong> Încercați să îl țineți încărcat atunci când puteți.</li><li><strong>Cui să spuneți.</strong> Alegeți un adult din afara casei care știe ce se întâmplă.</li></ul>
+<h2 id="6-siguran-a-online-c-nd-dispozitivele-sunt-folosite-n-comun-">6. Siguranța online când dispozitivele sunt folosite în comun sau supravegheate</h2>
+<p>Uneori, un părinte vă poate vedea telefonul, calculatorul sau conturile. Asta poate face dificil să cereți ajutor. Iată câteva idei de bază pentru siguranță:</p>
+<ul><li><strong>Folosiți un dispozitiv în care aveți încredere.</strong> Un calculator de la școală, un calculator de la bibliotecă sau telefonul unui prieten de încredere pot fi mai sigure.</li><li><strong>Navigarea privată ajută puțin, dar nu complet.</strong> Modul privat sau incognito împiedică browserul să salveze istoricul pe acel dispozitiv. Nu ascunde totul.</li><li><strong>Căutați butonul de ieșire rapidă.</strong> Multe site-uri de ajutor au unul. Închide pagina rapid dacă intră cineva.</li><li><strong>Aflați mai multe de la Childline.</strong> Pagina sa „Cover your tracks” vă explică în cuvinte simple confidențialitatea online. <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li><strong>Cereți ajutor pentru conturi.</strong> Dacă un părinte vă controlează telefonul sau conturile, nu încercați să spargeți sau să eliminați controalele. Acest lucru ar putea fi observat. În schimb, spuneți-i unui consilier sau sunați la o linie de asistență. Vă pot ajuta să vă gândiți în siguranță la opțiunile pe care le aveți.</li></ul>
+<p>Siguranța dumneavoastră este pe primul loc. Dacă folosirea unui dispozitiv vi se pare riscantă, așteptați și cereți ajutor unui adult de încredere, față în față.</p>
+<h2 id="7-dac-v-g-ndi-i-s-fugi-i-de-acas">7. Dacă vă gândiți să fugiți de acasă</h2>
+<p>Să plecați brusc de acasă poate fi riscant. S-ar putea să nu aveți un loc sigur unde să dormiți. Înainte să plecați, vă rugăm să vorbiți cu cineva:</p>
+<ul><li>O linie de asistență pentru copii din secțiunea 4</li><li>Un consilier școlar sau un adult de încredere</li><li>În SUA, 1-800-RUNAWAY (1-800-786-2929)</li><li>În Regatul Unit, Childline are o pagină despre fuga de acasă: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li></ul>
+<p>Vă pot ajuta să găsiți un plan mai sigur. Dacă ați plecat deja, tot vă pot ajuta.</p>
+<h2 id="8-ave-i-grij-de-dumneavoastr">8. Aveți grijă de dumneavoastră</h2>
+<p>Ce se întâmplă nu este vina dumneavoastră. Sentimentele dumneavoastră au sens. Lucrurile mici pot ajuta puțin:</p>
+<ul><li>Scrieți-vă sentimentele într-un caiet sau într-o aplicație de notițe.</li><li>Petreceți timp cu prieteni care sunt buni cu dumneavoastră.</li><li>Respirați încet: inspirați timp de 4, țineți aerul timp de 4, expirați timp de 4.</li><li>Mișcați-vă corpul, de exemplu printr-o plimbare sau pe muzică.</li></ul>
+<p><strong>Dacă vă gândiți vreodată să vă faceți rău, vă rugăm să cereți ajutor acum.</strong> Folosiți o linie de asistență din secțiunea 4 sau sunați la numărul de urgență. Dumneavoastră contați.</p>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ Numărul de urgență cunoscut</li><li>☐ Linia de asistență pentru copii din țara mea găsită</li><li>☐ Un adult de încredere ales, cu care să vorbesc</li><li>☐ Un loc sigur și un cuvânt de siguranță stabilite cu un prieten</li><li>☐ Un dispozitiv mai sigur, pe care îl pot folosi ca să cer ajutor, identificat</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>Child Helpline International, Find a Child Helpline: <a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li><li>Child Helpline International, „116 111: Same number, same service”: <a href="https://childhelplineinternational.org/116-111-same-number-same-service/" rel="noopener noreferrer">https://childhelplineinternational.org/116-111-same-number-same-service/</a></li><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Comisia Europeană, numărul de urgență 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (Regatul Unit), Silent Solution (apăsați 55): <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>Childline (Regatul Unit), What is abuse?: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/what-is-abuse/</a></li><li>Childline (Regatul Unit), Making a safety plan: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/abuse-safety/making-a-safety-plan/</a></li><li>Childline (Regatul Unit), Cover your tracks: <a href="https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/cover-tracks/</a></li><li>Childline (Regatul Unit), Running away: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/running-away/</a></li><li>Childhelp National Child Abuse Hotline (SUA): <a href="https://childhelphotline.org/" rel="noopener noreferrer">https://childhelphotline.org/</a></li><li>1-800-RUNAWAY, National Runaway Safeline (SUA): <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li>Kids Help Phone (Canada): <a href="https://kidshelpphone.ca/" rel="noopener noreferrer">https://kidshelpphone.ca/</a></li><li>Kids Helpline (Australia): <a href="https://kidshelpline.com.au/" rel="noopener noreferrer">https://kidshelpline.com.au/</a></li><li>WHO, Child maltreatment fact sheet: <a href="https://www.who.int/news-room/fact-sheets/detail/child-maltreatment" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/child-maltreatment</a></li><li>UNICEF, Violence against children: <a href="https://www.unicef.org/protection/violence-against-children" rel="noopener noreferrer">https://www.unicef.org/protection/violence-against-children</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Dacă sunteți în pericol, sunați acum la numărul local de urgență.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/young-people-when-home-doesnt-feel-safe.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/young-people-when-home-doesnt-feel-safe.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
