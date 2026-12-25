@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Düşük Gelirle Ev Uyarlamaları ve Onarımlar</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Düşük Gelirle Ev Uyarlamaları ve Onarımlar">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Düşük Gelirle Ev Uyarlamaları ve Onarımlar">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-d-k-gelirle-ev-uyarlamalar-ve-onar-mlar">Kolay Okunur: Düşük Gelirle Ev Uyarlamaları ve Onarımlar</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Karbon monoksit alarmınız mı çalıyor?</strong></p>
+<ul><li>Herkesi hemen <strong>dışarı</strong> çıkarın.</li><li><strong>Büyük Britanya:</strong> gaz sızıyor olabilirse <strong>0800 111 999</strong>'u arayın.</li><li>Bu gaz hattı ücretsizdir.</li><li>Bu gaz hattı günde 24 saat açıktır.</li><li><strong>ABD:</strong> <strong>911</strong>'i arayın.</li><li>Size güvenli olduğu söylenene kadar içeri geri girmeyin.</li></ul>
+<p><strong>Biri nefes almakta zorlanıyor mu?</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> <strong>999</strong>'u arayın.</li><li><strong>ABD:</strong> <strong>911</strong>'i arayın.</li></ul>
+<h2 id="kendinizi-ok-mutsuz-mu-hissediyorsunuz">Kendinizi çok mutsuz mu hissediyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Biriyle ücretsiz konuşabilirsiniz.</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans.</li><li><strong>116 123</strong>'ü arayın.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>Bu hat ücretsiz ve gizlidir.</li><li>Bu hat 24/7 açıktır.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bu rehber şu kişiler içindir:</p>
+<ul><li>yaşlı veya engelli olan kişiler</li><li>evlerinin bazı bölümlerini zor veya güvensiz bulan kişiler</li><li>onarımların parasını ödeyemeyen kişiler</li></ul>
+<p>Şunlar gibi şeylerin parasını ödemek için çoğu zaman yardım vardır:</p>
+<ul><li>tutunma barları</li><li>rampalar</li><li>bir merdiven asansörü</li><li>düz girişli bir duş (walk-in shower)</li></ul>
+<p><strong>En önemli adım:</strong></p>
+<ul><li>Herhangi bir iş başlamadan <strong>önce</strong> yardım isteyin.</li><li>Bir ustaya önceden para ödemeyin.</li></ul>
+<p>Kurallar değişir.</p>
+<p><strong>Her zaman resmî sayfayı kontrol edin veya ücretsiz bir danışmana sorun.</strong></p>
+<h2 id="birle-ik-krall-k-cretsiz-bir-ev-de-erlendirmesi-isteyin">Birleşik Krallık: ücretsiz bir ev değerlendirmesi isteyin</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Belediyenizle</strong> (council) iletişime geçin.</li><li><strong>Kuzey İrlanda:</strong> aile hekiminize (GP) veya ergoterapi (occupational therapy) hizmetine sorun.</li><li>Bir ev <strong>değerlendirmesi</strong> isteyin.</li><li>Ev değerlendirmesi <strong>ücretsizdir</strong>.</li></ul>
+<p>Bir uzman sizi ziyaret edecek.</p>
+<p><strong>Uzmana zorlandığınız her şeyi söyleyin.</strong></p>
+<p>Küçük şeyleri bile.</p>
+<p>Bir arkadaşınızdan yanınızda olmasını isteyebilirsiniz.</p>
+<p>İngiltere'de (England) belediyenin <strong>£1,000</strong>'den az tutan küçük değişikliklerin parasını ödemesi beklenir.</p>
+<h2 id="birle-ik-krall-k-daha-b-y-k-de-i-iklikler-i-in-hibeler">Birleşik Krallık: daha büyük değişiklikler için hibeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>İngiltere (England), Galler ve Kuzey İrlanda:</strong></p>
+<ul><li><strong>Disabled Facilities Grant</strong> (Engelli Tesisleri Hibesi) hakkında sorun.</li><li>Bu hibe daha büyük değişikliklerin parasını ödeyebilir.</li><li>Bu hibe sosyal yardımlarınızı değiştirmez.</li></ul>
+<p><strong>İskoçya:</strong></p>
+<ul><li>Belediyenize, belediyenin <strong>Scheme of Assistance</strong>'ı (Yardım Programı) hakkında sorun.</li><li>Belirli sosyal yardımları alıyorsanız, hibe onaylanan masrafın <strong>tamamını</strong> ödeyebilir.</li></ul>
+<p><strong>Herhangi bir iş başlamadan önce onay gelmesini bekleyin.</strong></p>
+<p>Çok erken başlarsanız hiçbir şey alamayabilirsiniz.</p>
+<h2 id="birle-ik-krall-k-cretsiz-dan-manl-k">Birleşik Krallık: ücretsiz danışmanlık</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>Age UK Advice Line:</strong> <strong>0800 678 1602</strong></p>
+<ul><li>Bu danışma hattı ücretsizdir.</li><li>Bu hat 8am ile 7pm arası açıktır.</li><li>Bu hat yılın her günü açıktır.</li></ul>
+<h2 id="abd-eviniz-i-in-yard-m">ABD: eviniz için yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p><strong>Weatherization Assistance Program</strong></p>
+<ul><li>Bu program enerji masraflarınızı azaltmaya yardım eder.</li><li>Bu program düşük gelirli kişiler içindir.</li><li>Belki beklemeniz gerekebilir.</li></ul>
+<p><strong>LIHEAP</strong></p>
+<ul><li>LIHEAP enerji faturalarını ödemeye yardım edebilir.</li><li>LIHEAP ısıtmayı onarmaya yardım edebilir.</li><li><strong>energyhelp.us</strong> adresine gidin.</li><li>Veya <strong>1-866-674-6327</strong>'yi arayın.</li></ul>
+<p><strong>Yaşlı kişiler</strong></p>
+<ul><li>Eldercare Locator'ı arayın.</li><li>Eldercare Locator'ın numarası <strong>1-800-677-1116</strong>.</li></ul>
+<p><strong>Gaziler</strong></p>
+<ul><li>VA'ya ev hibeleri hakkında sorun.</li></ul>
+<h2 id="ba-ka-yerler">Başka yerler</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Belediyenizden bir ev değerlendirmesi isteyin.</li><li>Hibeler hakkında sorun.</li><li>İş başlamadan önce onay gelmesini bekleyin.</li><li>Yerel hayır kurumlarından yardım isteyin.</li></ul>
+<h2 id="doland-r-c-l-klara-dikkat-edin">Dolandırıcılıklara dikkat edin</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p>Şu ustalara karşı dikkatli olun:</p>
+<ul><li>kapınıza gelen</li><li><strong>hemen</strong> karar vermeniz gerektiğini söyleyen</li><li>paranın <strong>tamamını</strong> önceden isteyen</li><li>yalnızca <strong>nakit</strong> isteyen</li></ul>
+<p><strong>Her zaman:</strong></p>
+<ul><li>fiyatı yazılı olarak alın</li><li>yazılı bir sözleşme alın</li><li>son kısmı yalnızca iş bittiğinde ödeyin</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Ücretsiz bir ev değerlendirmesi istedim.</li><li>☐ Uzmana zorlandığım her şeyi söyledim.</li><li>☐ Bir hibe için başvurdum.</li><li>☐ Onay gelmesini bekledim.</li><li>☐ Yazılı bir sözleşme aldım.</li><li>☐ Her şeyi önceden ödemedim.</li></ul>
+<h2 id="daha-fazla-rehber">Daha fazla rehber</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>"Kiralık Evde Rutubet, Küf ve Onarımlar: Ev Sahibinizin Sorunu Gidermesini Nasıl Sağlarsınız"</li><li>"Isınmaya Gücünüz Yetmiyor mu? Enerji Faturalarına Yardım ve Ucuza Sıcak Kalma"</li><li>"Engellilikle Yaşamak: Destek ve Ücretsiz Yardımcı Teknoloji Bulmak"</li><li>"Gaziler ve Aileleri İçin Ücretsiz Yardım"</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Disabled Facilities Grants: <a href="https://www.gov.uk/disabled-facilities-grants/print" rel="noopener noreferrer">https://www.gov.uk/disabled-facilities-grants/print</a></li><li>NHS, Ev uyarlamaları: <a href="https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/</a></li><li>Citizens Advice Scotland, Ev onarımları ve uyarlamaları için scheme of assistance: <a href="https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/</a></li><li>Age UK, Evinizi uyarlamak: <a href="https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/</a></li><li>NHS, Karbon monoksit zehirlenmesi: <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/" rel="noopener noreferrer">https://www.nhs.uk/conditions/carbon-monoxide-poisoning/</a></li><li>CPSC, Karbon monoksit bilgi notu: <a href="https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" rel="noopener noreferrer">https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet</a></li><li>Department of Energy, Weatherization yardımına nasıl başvurulur: <a href="https://www.energy.gov/scep/wap/how-apply-weatherization-assistance" rel="noopener noreferrer">https://www.energy.gov/scep/wap/how-apply-weatherization-assistance</a></li><li>HHS Administration for Children and Families, LIHEAP: <a href="https://www.acf.gov/ocs/programs/liheap" rel="noopener noreferrer">https://www.acf.gov/ocs/programs/liheap</a></li><li>Eldercare Locator: <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>VA, Gaziler için engellilik konut hibeleri: <a href="https://www.va.gov/housing-assistance/disability-housing-grants/" rel="noopener noreferrer">https://www.va.gov/housing-assistance/disability-housing-grants/</a></li><li>FTC, Ev tadilatı dolandırıcılığından nasıl kaçınılır: <a href="https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam" rel="noopener noreferrer">https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p>Bu rehber, <strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Bu kuralların adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Düşük Gelirle Ev Uyarlamaları ve Onarımlar: Yaşlı ve Engelli Kişiler İçin Ücretsiz Yardım</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Home Adaptations and Repairs on a Low Income: Free Help for Older and Disabled People English version: free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en" dir="ltr">Home Adaptations Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

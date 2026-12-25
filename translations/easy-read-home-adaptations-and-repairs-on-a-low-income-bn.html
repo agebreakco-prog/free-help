@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>সহজ ভাষা: কম আয়ে বাড়ির প্রয়োজনীয় পরিবর্তন (adaptations) ও মেরামত</title>
+<meta name="description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-bn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="সহজ ভাষা: কম আয়ে বাড়ির প্রয়োজনীয় পরিবর্তন (adaptations) ও মেরামত">
+<meta property="og:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-bn.html">
+<meta property="og:locale" content="bn">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="সহজ ভাষা: কম আয়ে বাড়ির প্রয়োজনীয় পরিবর্তন (adaptations) ও মেরামত">
+<meta name="twitter:description" content="আপনার দেশের সরকারি সেবা খুঁজুন।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<h1 id="adaptations">সহজ ভাষা: কম আয়ে বাড়ির প্রয়োজনীয় পরিবর্তন (adaptations) ও মেরামত</h1>
+<p><strong>নোট:</strong> এই গাইডে যুক্তরাজ্য, আয়ারল্যান্ড, যুক্তরাষ্ট্র, কানাডা ও অস্ট্রেলিয়ার সেবাগুলো শুধু উদাহরণ।</p>
+<p>আপনার দেশের সরকারি সেবা খুঁজুন।</p>
+<h2 id="">আপনার কি এখনই সাহায্য দরকার?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>আপনার কার্বন মনোক্সাইড অ্যালার্ম কি বাজছে?</strong></p>
+<ul><li>সবাইকে এখনই <strong>বাইরে</strong> নিয়ে যান।</li><li><strong>গ্রেট ব্রিটেন:</strong> গ্যাস হয়তো লিক হচ্ছে, এমন হলে <strong>0800 111 999</strong> নম্বরে কল করুন।</li><li>এই গ্যাস লাইনটি বিনামূল্যে।</li><li>এই গ্যাস লাইনটি দিনে 24 ঘণ্টা খোলা থাকে।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>911</strong> নম্বরে কল করুন।</li><li>যতক্ষণ না আপনাকে বলা হয় যে এখন নিরাপদ, ততক্ষণ আবার ভেতরে যাবেন না।</li></ul>
+<p><strong>কারও কি শ্বাস নিতে কষ্ট হচ্ছে?</strong></p>
+<ul><li><strong>যুক্তরাজ্য:</strong> <strong>999</strong> নম্বরে কল করুন।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>911</strong> নম্বরে কল করুন।</li></ul>
+<h2 id="">আপনার কি খুব মন খারাপ লাগছে?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>আপনি বিনামূল্যে কারও সঙ্গে কথা বলতে পারেন।</p>
+<ul><li><strong>যুক্তরাজ্য ও আয়ারল্যান্ড:</strong> Samaritans।</li><li><strong>116 123</strong> নম্বরে কল করুন।</li><li>দিনে হোক বা রাতে, আপনি কল করতে পারেন।</li><li><strong>যুক্তরাষ্ট্র:</strong> <strong>988</strong> নম্বরে কল বা টেক্সট করুন।</li><li>988 লাইনটি বিনামূল্যে ও গোপনীয়।</li><li>988 লাইনটি 24/7 খোলা থাকে।</li></ul>
+<h2 id="">এই গাইড কীসের জন্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>এই গাইড তাঁদের জন্য, যাঁরা:</p>
+<ul><li>প্রবীণ, বা যাঁদের প্রতিবন্ধিতা আছে</li><li>নিজের বাড়ির কিছু অংশ ব্যবহার করা কঠিন বা অনিরাপদ মনে করেন</li><li>মেরামতের খরচ দিতে পারেন না</li></ul>
+<p>প্রায়ই এ ধরনের জিনিসের খরচে সাহায্য পাওয়া যায়:</p>
+<ul><li>ধরে রাখার রেলিং (grab rails)</li><li>র‍্যাম্প</li><li>একটি সিঁড়ির লিফট (stairlift)</li><li>সহজে ঢোকা যায় এমন একটি শাওয়ার (walk-in shower)</li></ul>
+<p><strong>সবচেয়ে গুরুত্বপূর্ণ ধাপ:</strong></p>
+<ul><li>কোনো কাজ শুরু হওয়ার <strong>আগে</strong> সাহায্য চান।</li><li>কোনো মিস্ত্রিকে আগে টাকা দেবেন না।</li></ul>
+<p>নিয়ম বদলায়।</p>
+<p><strong>সবসময় অফিশিয়াল পেজ দেখে বা কোনো বিনামূল্যের পরামর্শদাতার কাছে যাচাই করে নিন।</strong></p>
+<h2 id="">যুক্তরাজ্য: বিনামূল্যে বাড়ির পরীক্ষা চান</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<ul><li>আপনার <strong>কাউন্সিলের</strong> সঙ্গে যোগাযোগ করুন।</li><li><strong>উত্তর আয়ারল্যান্ড:</strong> আপনার GP বা অকুপেশনাল থেরাপি সেবাকে জিজ্ঞেস করুন।</li><li>বাড়ির একটি <strong>মূল্যায়ন (assessment)</strong> চান।</li><li>বাড়ির মূল্যায়ন <strong>বিনামূল্যে</strong> হয়।</li></ul>
+<p>একজন বিশেষজ্ঞ আপনার কাছে আসবেন।</p>
+<p><strong>যা কিছু আপনার কঠিন লাগে, তার সবকিছু বিশেষজ্ঞকে বলুন।</strong></p>
+<p>এমনকি ছোট বিষয়গুলোও।</p>
+<p>আপনি কোনো বন্ধুকে আপনার পাশে থাকতে বলতে পারেন।</p>
+<p>ইংল্যান্ডে <strong>£1,000</strong>-এর কম খরচের ছোট পরিবর্তনের টাকা কাউন্সিলের দেওয়া উচিত।</p>
+<h2 id="">যুক্তরাজ্য: বড় পরিবর্তনের জন্য অনুদান</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>ইংল্যান্ড, ওয়েলস ও উত্তর আয়ারল্যান্ড:</strong></p>
+<ul><li><strong>Disabled Facilities Grant</strong> সম্পর্কে জিজ্ঞেস করুন।</li><li>এই অনুদান বড় পরিবর্তনের খরচ দিতে পারে।</li><li>এই অনুদান আপনার ভাতা বদলায় না।</li></ul>
+<p><strong>স্কটল্যান্ড:</strong></p>
+<ul><li>আপনার কাউন্সিলকে সেই কাউন্সিলের <strong>Scheme of Assistance</strong> সম্পর্কে জিজ্ঞেস করুন।</li><li>আপনি নির্দিষ্ট কিছু ভাতা পেলে, অনুদান অনুমোদিত খরচের <strong>পুরোটাই</strong> দিতে পারে।</li></ul>
+<p><strong>কোনো কাজ শুরুর আগে অনুমোদন পাওয়া পর্যন্ত অপেক্ষা করুন।</strong></p>
+<p>খুব আগে কাজ শুরু করলে আপনি হয়তো কিছুই পাবেন না।</p>
+<h2 id="">যুক্তরাজ্য: বিনামূল্যে পরামর্শ</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>Age UK Advice Line:</strong> নম্বর <strong>0800 678 1602</strong></p>
+<ul><li>Age UK Advice Line বিনামূল্যে।</li><li>এই লাইনটি 8am থেকে 7pm খোলা থাকে।</li><li>এই লাইনটি বছরের প্রতিটি দিন খোলা থাকে।</li></ul>
+<h2 id="">যুক্তরাষ্ট্র: আপনার বাড়ির জন্য সাহায্য</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p><strong>Weatherization Assistance Program</strong></p>
+<ul><li>এই প্রোগ্রাম আপনার জ্বালানির খরচ কমাতে সাহায্য করে।</li><li>এই প্রোগ্রাম কম আয়ের মানুষদের জন্য।</li><li>হয়তো আপনাকে অপেক্ষা করতে হতে পারে।</li></ul>
+<p><strong>LIHEAP</strong></p>
+<ul><li>LIHEAP জ্বালানির বিল দিতে সাহায্য করতে পারে।</li><li>LIHEAP হিটিং মেরামতে সাহায্য করতে পারে।</li><li><strong>energyhelp.us</strong>-এ যান।</li><li>অথবা <strong>1-866-674-6327</strong> নম্বরে কল করুন।</li></ul>
+<p><strong>প্রবীণ মানুষ</strong></p>
+<ul><li>Eldercare Locator-এ কল করুন।</li><li>নম্বরটি হলো <strong>1-800-677-1116</strong>।</li></ul>
+<p><strong>প্রাক্তন সেনাসদস্য (ভেটেরান)</strong></p>
+<ul><li>বাড়ির জন্য অনুদান সম্পর্কে VA-কে জিজ্ঞেস করুন।</li></ul>
+<h2 id="">অন্য জায়গা</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>বাড়ির পরীক্ষার জন্য আপনার কাউন্সিলের কাছে অনুরোধ করুন।</li><li>অনুদান সম্পর্কে জিজ্ঞেস করুন।</li><li>কাজ শুরুর আগে অনুমোদন পাওয়া পর্যন্ত অপেক্ষা করুন।</li><li>স্থানীয় দাতব্য সংস্থার কাছে সাহায্য চান।</li></ul>
+<h2 id="">প্রতারণা থেকে সাবধান</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p>এমন মিস্ত্রিদের থেকে সাবধান থাকুন, যারা:</p>
+<ul><li>আপনার দরজায় আসে</li><li>বলে যে আপনাকে অবশ্যই <strong>এখনই</strong> সিদ্ধান্ত নিতে হবে</li><li>আগেই <strong>সব</strong> টাকা চায়</li><li>শুধু <strong>নগদ</strong> টাকা চায়</li></ul>
+<p><strong>সবসময়:</strong></p>
+<ul><li>দাম লিখিতভাবে নিন</li><li>একটি লিখিত চুক্তি নিন</li><li>কাজ শেষ হলে তবেই শেষ অংশের টাকা দিন</li></ul>
+<h2 id="">দ্রুত চেকলিস্ট</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ আমি বিনামূল্যে বাড়ির পরীক্ষার জন্য অনুরোধ করেছি।</li><li>☐ যা কিছু আমার কঠিন লাগে, তার সবকিছু আমি বিশেষজ্ঞকে বলেছি।</li><li>☐ আমি একটি অনুদানের জন্য আবেদন করেছি।</li><li>☐ আমি অনুমোদন পাওয়া পর্যন্ত অপেক্ষা করেছি।</li><li>☐ আমি একটি লিখিত চুক্তি পেয়েছি।</li><li>☐ আমি আগেই সব টাকা দিইনি।</li></ul>
+<h2 id="">আরও গাইড</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>"ভাড়া বাড়িতে স্যাঁতসেঁতে ভাব, ছত্রাক ও মেরামত: বাড়িওয়ালাকে দিয়ে কীভাবে ঠিক করাবেন"</li><li>"ঘর গরম রাখার খরচ জোগাতে পারছেন না? বিদ্যুৎ-গ্যাসের বিলে সাহায্য এবং কম খরচে উষ্ণ থাকার উপায়"</li><li>"প্রতিবন্ধিতা নিয়ে জীবনযাপন: সহায়তা ও বিনামূল্যের সহায়ক প্রযুক্তি খুঁজে পাওয়া"</li><li>"প্রাক্তন সেনাসদস্য (ভেটেরান) ও তাঁদের পরিবারের জন্য বিনামূল্যে সাহায্য"</li></ul>
+<h2 id="">তথ্যসূত্র</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Disabled Facilities Grants: <a href="https://www.gov.uk/disabled-facilities-grants/print" rel="noopener noreferrer">https://www.gov.uk/disabled-facilities-grants/print</a></li><li>NHS, বাড়ির প্রয়োজনীয় পরিবর্তন: <a href="https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/</a></li><li>Citizens Advice Scotland, বাড়ি মেরামত ও পরিবর্তনের জন্য scheme of assistance: <a href="https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/</a></li><li>Age UK, আপনার বাড়িতে প্রয়োজনীয় পরিবর্তন: <a href="https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/</a></li><li>NHS, কার্বন মনোক্সাইড বিষক্রিয়া: <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/" rel="noopener noreferrer">https://www.nhs.uk/conditions/carbon-monoxide-poisoning/</a></li><li>CPSC, কার্বন মনোক্সাইড তথ্যপত্র: <a href="https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" rel="noopener noreferrer">https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet</a></li><li>Department of Energy, Weatherization Assistance-এর জন্য কীভাবে আবেদন করবেন: <a href="https://www.energy.gov/scep/wap/how-apply-weatherization-assistance" rel="noopener noreferrer">https://www.energy.gov/scep/wap/how-apply-weatherization-assistance</a></li><li>HHS Administration for Children and Families, LIHEAP: <a href="https://www.acf.gov/ocs/programs/liheap" rel="noopener noreferrer">https://www.acf.gov/ocs/programs/liheap</a></li><li>Eldercare Locator: <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>VA, ভেটেরানদের জন্য প্রতিবন্ধিতা-সংক্রান্ত আবাসন অনুদান: <a href="https://www.va.gov/housing-assistance/disability-housing-grants/" rel="noopener noreferrer">https://www.va.gov/housing-assistance/disability-housing-grants/</a></li><li>FTC, বাড়ি সংস্কারের প্রতারণা কীভাবে এড়াবেন: <a href="https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam" rel="noopener noreferrer">https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<h2 id="">এই তথ্য কোথা থেকে এসেছে</h2>
+<p>এই সহজ ভাষার গাইডে শুধু পূর্ণ গাইডের তথ্যই ব্যবহার করা হয়েছে।</p>
+<p>এটি <strong>Inclusion Europe</strong>-এর সহজ ভাষার নিয়ম মেনে চলে।</p>
+<p>তাদের নিয়মের নাম "Information for all" (সবার জন্য তথ্য)।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>অবাধে শেয়ার করা যাবে (CC0)। Mick Paja-র নির্দেশনায় AI (Claude) দ্বারা তৈরি। সাধারণ তথ্য, পেশাদার পরামর্শ নয়। এটি এর সহজ ভাষার সংস্করণ: কম আয়ে বাড়ির প্রয়োজনীয় পরিবর্তন (adaptations) ও মেরামত: প্রবীণ ও প্রতিবন্ধী মানুষদের জন্য বিনামূল্যে সাহায্য</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Home Adaptations and Repairs on a Low Income: Free Help for Older and Disabled People English version: free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.md</p>
+<p class="print-link"><strong>প্রিন্ট করার জন্য এক পাতার শিট:</strong> <a href="../printables/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en" dir="ltr">Home Adaptations Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/bn/index.html">বাংলায় সব পৃষ্ঠা</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

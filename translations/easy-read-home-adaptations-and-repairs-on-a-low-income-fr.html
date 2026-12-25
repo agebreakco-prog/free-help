@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Adaptations et réparations du logement avec de faibles revenus</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Adaptations et réparations du logement avec de faibles revenus">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Adaptations et réparations du logement avec de faibles revenus">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-home-adaptations-and-repairs-on-a-low-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-adaptations-et-r-parations-du-logement-avec-de-faibles-">FALC : Adaptations et réparations du logement avec de faibles revenus</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Votre détecteur de monoxyde de carbone sonne ?</strong></p>
+<ul><li>Faites sortir tout le monde <strong>dehors</strong> maintenant.</li><li><strong>Grande-Bretagne :</strong> s'il y a peut-être une fuite de gaz, appelez le <strong>0800 111 999</strong>.</li><li>Cette ligne pour le gaz est gratuite.</li><li>Cette ligne pour le gaz est ouverte 24 heures par jour.</li><li><strong>États-Unis :</strong> appelez le <strong>911</strong>.</li><li>Ne retournez pas à l'intérieur tant qu'on ne vous a pas dit que c'est sans danger.</li></ul>
+<p><strong>Quelqu'un a du mal à respirer ?</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> appelez le <strong>999</strong>.</li><li><strong>États-Unis :</strong> appelez le <strong>911</strong>.</li></ul>
+<h2 id="avez-vous-le-moral-tr-s-bas">Avez-vous le moral très bas ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Vous pouvez parler gratuitement à quelqu'un.</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans.</li><li>Appelez le <strong>116 123</strong>.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>Cette ligne est gratuite et confidentielle.</li><li>Cette ligne est ouverte 24/7.</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Ce guide est pour les personnes qui :</p>
+<ul><li>sont âgées ou handicapées</li><li>trouvent certaines parties de leur logement difficiles ou dangereuses</li><li>ne peuvent pas payer les réparations</li></ul>
+<p>Il existe souvent de l'aide pour payer des choses comme :</p>
+<ul><li>des barres d'appui</li><li>des rampes</li><li>un monte-escalier</li><li>une douche de plain-pied</li></ul>
+<p><strong>L'étape la plus importante :</strong></p>
+<ul><li>Demandez de l'aide <strong>avant</strong> le début de tout travail.</li><li>Ne payez pas un artisan d'abord.</li></ul>
+<p>Les règles changent.</p>
+<p><strong>Vérifiez toujours auprès de la page officielle ou d'un conseiller gratuit.</strong></p>
+<h2 id="royaume-uni-demandez-une-valuation-gratuite-du-logement">Royaume-Uni : demandez une évaluation gratuite du logement</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<ul><li>Contactez votre <strong>autorité locale (council)</strong>.</li><li><strong>Irlande du Nord :</strong> demandez à votre médecin généraliste (GP) ou au service d'ergothérapie.</li><li>Demandez une <strong>évaluation</strong> du logement.</li><li>L'évaluation est <strong>gratuite</strong>.</li></ul>
+<p>Une personne spécialisée viendra chez vous.</p>
+<p><strong>Dites à cette personne tout ce que vous trouvez difficile.</strong></p>
+<p>Même les petites choses.</p>
+<p>Vous pouvez demander à un ami d'être avec vous.</p>
+<p>En Angleterre, l'autorité locale devrait payer les petits changements qui coûtent moins de <strong>£1,000</strong>.</p>
+<h2 id="royaume-uni-subventions-pour-les-changements-plus-importants">Royaume-Uni : subventions pour les changements plus importants</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Angleterre, pays de Galles et Irlande du Nord :</strong></p>
+<ul><li>Posez des questions sur le <strong>Disabled Facilities Grant</strong> (subvention pour adapter le logement d'une personne handicapée).</li><li>Cette subvention peut payer des changements plus importants.</li><li>Cette subvention ne change pas vos prestations.</li></ul>
+<p><strong>Écosse :</strong></p>
+<ul><li>Posez des questions à votre autorité locale sur son <strong>Scheme of Assistance</strong> (dispositif d'aide).</li><li>Si vous recevez certaines prestations, la subvention peut payer <strong>tout</strong> le coût approuvé.</li></ul>
+<p><strong>Attendez un « oui » avant le début de tout travail.</strong></p>
+<p>Si vous commencez trop tôt, vous pourriez ne rien recevoir.</p>
+<h2 id="royaume-uni-conseils-gratuits">Royaume-Uni : conseils gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>Age UK Advice Line :</strong> <strong>0800 678 1602</strong></p>
+<ul><li>Cette ligne de conseil est gratuite.</li><li>Cette ligne est ouverte de 8am à 7pm.</li><li>Cette ligne est ouverte tous les jours de l'année.</li></ul>
+<h2 id="tats-unis-aide-pour-votre-logement">États-Unis : aide pour votre logement</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p><strong>Weatherization Assistance Program</strong></p>
+<ul><li>Ce programme aide à réduire vos dépenses d'énergie.</li><li>Ce programme est pour les personnes qui ont de faibles revenus.</li><li>Vous devrez peut-être attendre.</li></ul>
+<p><strong>LIHEAP</strong></p>
+<ul><li>LIHEAP peut aider à payer les factures d'énergie.</li><li>LIHEAP peut aider à réparer le chauffage.</li><li>Allez sur <strong>energyhelp.us</strong>.</li><li>Ou appelez le <strong>1-866-674-6327</strong>.</li></ul>
+<p><strong>Personnes âgées</strong></p>
+<ul><li>Appelez l'Eldercare Locator.</li><li>Le numéro est le <strong>1-800-677-1116</strong>.</li></ul>
+<p><strong>Anciens combattants</strong></p>
+<ul><li>Posez des questions au VA sur les subventions pour le logement.</li></ul>
+<h2 id="autres-endroits">Autres endroits</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Demandez une évaluation du logement à votre autorité locale.</li><li>Posez des questions sur les subventions.</li><li>Attendez un « oui » avant le début des travaux.</li><li>Demandez de l'aide aux associations locales.</li></ul>
+<h2 id="attention-aux-arnaques">Attention aux arnaques</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p>Méfiez-vous des artisans qui :</p>
+<ul><li>viennent à votre porte</li><li>disent que vous devez décider <strong>maintenant</strong></li><li>veulent <strong>tout</strong> l'argent d'abord</li><li>veulent seulement des <strong>espèces</strong></li></ul>
+<p><strong>Toujours :</strong></p>
+<ul><li>obtenir le prix par écrit</li><li>obtenir un contrat écrit</li><li>payer la dernière partie seulement quand les travaux sont terminés</li></ul>
+<h2 id="liste-cocher-rapide">Liste à cocher rapide</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai demandé une évaluation gratuite du logement.</li><li>☐ J'ai dit à la personne spécialisée tout ce que je trouve difficile.</li><li>☐ J'ai fait une demande de subvention.</li><li>☐ J'ai attendu un « oui ».</li><li>☐ J'ai obtenu un contrat écrit.</li><li>☐ Je n'ai pas tout payé d'avance.</li></ul>
+<h2 id="autres-guides">Autres guides</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>« Humidité, moisissure et réparations dans un logement loué : comment obtenir que votre propriétaire règle le problème »</li><li>« Vous ne pouvez pas payer le chauffage ? Aide pour les factures d'énergie et se chauffer à moindre coût »</li><li>« Vivre avec un handicap : trouver du soutien et des aides techniques gratuites »</li><li>« Aide gratuite pour les anciens combattants et leurs familles »</li></ul>
+<h2 id="sources">Sources</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Disabled Facilities Grants : <a href="https://www.gov.uk/disabled-facilities-grants/print" rel="noopener noreferrer">https://www.gov.uk/disabled-facilities-grants/print</a></li><li>NHS, Adaptations du logement : <a href="https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/home-adaptations/</a></li><li>Citizens Advice Scotland, Le scheme of assistance pour les réparations et les adaptations du logement : <a href="https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/scotland/housing/home-repairs-improvements-and-adaptations-s/housing-grants-and-loans-s/</a></li><li>Age UK, Adapter votre logement : <a href="https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/care/housing-options/adapting-home/</a></li><li>NHS, Intoxication au monoxyde de carbone : <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/" rel="noopener noreferrer">https://www.nhs.uk/conditions/carbon-monoxide-poisoning/</a></li><li>CPSC, Fiche d'information sur le monoxyde de carbone : <a href="https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" rel="noopener noreferrer">https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet</a></li><li>Department of Energy, Comment demander la Weatherization Assistance : <a href="https://www.energy.gov/scep/wap/how-apply-weatherization-assistance" rel="noopener noreferrer">https://www.energy.gov/scep/wap/how-apply-weatherization-assistance</a></li><li>HHS Administration for Children and Families, LIHEAP : <a href="https://www.acf.gov/ocs/programs/liheap" rel="noopener noreferrer">https://www.acf.gov/ocs/programs/liheap</a></li><li>Eldercare Locator : <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>VA, Subventions au logement pour les anciens combattants (Veterans) handicapés : <a href="https://www.va.gov/housing-assistance/disability-housing-grants/" rel="noopener noreferrer">https://www.va.gov/housing-assistance/disability-housing-grants/</a></li><li>FTC, Comment éviter une arnaque aux travaux de rénovation : <a href="https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam" rel="noopener noreferrer">https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam</a></li><li>Samaritans (UK and Ireland) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline : <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Adaptations et réparations du logement avec de faibles revenus : aide gratuite pour les personnes âgées et les personnes handicapées</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Home Adaptations and Repairs on a Low Income: Free Help for Older and Disabled People English version: free-help/guides/easy-read-home-adaptations-and-repairs-on-a-low-income.md</p>
+<p class="print-link"><strong>Fiche d&#x27;une page à imprimer:</strong> <a href="../printables/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en" dir="ltr">Home Adaptations Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-home-adaptations-and-repairs-on-a-low-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
