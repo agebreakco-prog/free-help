@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personas cuidadoras jóvenes: ayuda si cuidas de alguien de tu familia</title>
+<meta name="description" content="¿Ayudas a cuidar de uno de tus padres, de un hermano, de una hermana o de otra persona en casa porque está enferma, tiene una discapacidad, tiene un problema…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Personas cuidadoras jóvenes: ayuda si cuidas de alguien de tu familia">
+<meta property="og:description" content="¿Ayudas a cuidar de uno de tus padres, de un hermano, de una hermana o de otra persona en casa porque está enferma, tiene una discapacidad, tiene un problema…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Personas cuidadoras jóvenes: ayuda si cuidas de alguien de tu familia">
+<meta name="twitter:description" content="¿Ayudas a cuidar de uno de tus padres, de un hermano, de una hermana o de otra persona en casa porque está enferma, tiene una discapacidad, tiene un problema…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/young-carers-help-if-you-look-after-someone-at-home.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/young-carers-help-if-you-look-after-someone-at-home.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="personas-cuidadoras-j-venes-ayuda-si-cuidas-de-alguien-de-tu">Personas cuidadoras jóvenes: ayuda si cuidas de alguien de tu familia</h1>
+<p>¿Ayudas a cuidar de uno de tus padres, de un hermano, de una hermana o de otra persona en casa porque está enferma, tiene una discapacidad, tiene un problema de salud mental o tiene un problema con las drogas o el alcohol? Si tienes menos de 18 años, eres una <strong>persona cuidadora joven</strong> (young carer) (NHS). Sigues siendo una persona cuidadora joven aunque otra persona también ayude con los cuidados (Childline). En Escocia, también puedes ser una persona cuidadora joven si tienes 18 años y todavía vas al colegio (mygov.scot).</p>
+<p>Esta guía está escrita para jóvenes de unos 13 a 17 años. Explica la ayuda gratuita a la que tienes derecho en el Reino Unido, lo que existe en EE. UU. y qué hacer en cualquier otro lugar. También puedes enseñársela a un profesor o profesora o a otra persona adulta de confianza.</p>
+<p>Las normas cambian. Comprueba siempre la página oficial, o pregunta a un servicio para personas cuidadoras jóvenes, antes de decidir nada.</p>
+<h2 id="si-necesitas-ayuda-ahora-mismo">Si necesitas ayuda ahora mismo</h2>
+<ul><li><strong>Reino Unido, alguien con quien hablar sobre ser una persona cuidadora joven:</strong> envía un mensaje de texto a un coach de Sidekick al <strong>07888 868 059</strong> o escribe a sidekick@actionforchildren.org.uk. Sidekick lo gestiona la organización benéfica Action for Children para jóvenes de 13 a 18 años en el Reino Unido. No está abierto todo el tiempo, así que si necesitas hablar con alguien enseguida, llama gratis a Childline al <strong>0800 1111</strong>. Enviar mensajes de texto a Sidekick es gratis si tu tarifa de móvil incluye mensajes gratis (Action for Children).</li><li><strong>Inglaterra, consejos sobre los cuidados:</strong> la línea de ayuda NHS Carers Direct es el <strong>0300 123 1053</strong> (NHS).</li><li><strong>EE. UU.:</strong> llama al <strong>211</strong> para que te pongan en contacto con ayuda local. Todas las llamadas son confidenciales (211).</li></ul>
+<h2 id="apoyo-en-caso-de-crisis">Apoyo en caso de crisis</h2>
+<p>Si no te sientes a salvo, te sientes muy mal o no puedes más, puedes hablar con alguien gratis:</p>
+<ul><li><strong>Reino Unido, menores de 19 años:</strong> llama gratis a <strong>Childline</strong> al <strong>0800 1111</strong>, o usa el chat 1-2-1 (uno a uno) en la web de Childline. Está abierto las 24 horas del día, los 7 días de la semana. Las llamadas no aparecen en tu factura de teléfono, y puedes llamar aunque no tengas saldo en el móvil (Childline; Action for Children).</li><li><strong>Reino Unido, por mensaje de texto:</strong> envía la palabra <strong>SHOUT</strong> al <strong>85258</strong> para recibir apoyo gratuito (Action for Children).</li><li><strong>Reino Unido e Irlanda:</strong> Samaritans, llama al <strong>116 123</strong>, gratis, a cualquier hora (Samaritans).</li><li><strong>Reino Unido, preocupación por un niño o una niña:</strong> una persona adulta puede llamar a la línea de ayuda de la NSPCC al <strong>0808 800 5000</strong>, de 10am a 4pm, de lunes a viernes (NSPCC).</li><li><strong>Si hay un peligro inmediato para ti o para otra persona en el Reino Unido, llama al número de emergencias 999</strong> (Action for Children).</li><li><strong>EE. UU.:</strong> llama o envía un mensaje de texto al <strong>988</strong>, o chatea en chat.988lifeline.org. Gratis y confidencial, 24/7 (988 Lifeline).</li><li><strong>EE. UU., si alguien te hace daño o no te sientes a salvo en casa:</strong> la Childhelp National Child Abuse Hotline (línea de ayuda contra el maltrato infantil): llama al <strong>1-800-422-4453</strong>, envía <strong>GO</strong> por mensaje de texto al 1-800-422-4453 o chatea en línea (Childhelp).</li><li><strong>En cualquier otro lugar:</strong> encuentra una línea de ayuda gratuita en tu país en findahelpline.com (Find A Helpline).</li></ul>
+<h2 id="primero-algunas-cosas-que-deber-as-saber">Primero, algunas cosas que deberías saber</h2>
+<ul><li><strong>Está bien pedir ayuda.</strong> Nunca le fallas a nadie por hablar de tu situación (Childline).</li><li><strong>No deberías hacer las mismas cosas que una persona cuidadora adulta,</strong> ni pasar tanto tiempo cuidando que eso interfiera con el colegio y con ver a tus amigos (NHS).</li><li><strong>En Inglaterra, las personas adultas con discapacidad tienen derecho a apoyo de su ayuntamiento (council),</strong> según sus necesidades, así que no deberían tener que depender de sus hijos para que les cuiden (NHS).</li><li><strong>Que te acosen por ser una persona cuidadora no está bien,</strong> y nunca es culpa tuya (Childline).</li></ul>
+<h2 id="reino-unido-tu-derecho-a-una-young-carer-s-assessment-valora">Reino Unido: tu derecho a una young carer's assessment (valoración para personas cuidadoras jóvenes)</h2>
+<p>Una valoración es una charla con una persona profesional sobre lo que haces en casa y cómo te afecta. <strong>No es un examen</strong> para ver si lo estás haciendo bien, ni sobre lo bien que te cuidan los adultos de tu casa (Childline). Es tu manera de conseguir apoyo.</p>
+<p><strong>Inglaterra:</strong></p>
+<ul><li>Si tú o tus padres la piden, tu ayuntamiento <strong>debe</strong> organizar una <strong>young carer's assessment</strong> (NHS).</li><li>Si tienes 17 años o menos, tienes derecho a una <strong>sin importar cuánto tiempo dediques a cuidar</strong> (Action for Children).</li><li>Quienes hacen la valoración deben tener en cuenta tus estudios, tu formación, tu tiempo libre y lo que piensas sobre tu futuro, y preguntarte qué quieres (NHS).</li><li>Tú, tus padres y cualquier otra persona implicada deberían recibir un <strong>registro por escrito</strong>. Debería indicar qué puedes hacer si no estás de acuerdo (NHS).</li><li>Si las cosas cambian, puedes pedir una nueva valoración (NHS).</li></ul>
+<p><strong>Cómo pedirla:</strong></p>
+<ul><li>Pide a una persona adulta de confianza, como un profesor o profesora, tu médico de cabecera (GP) o tu padre o tu madre, que te derive. Podrías decir: "Cuido de alguien. ¿Me puede ayudar a conseguir una young carer assessment?" (Action for Children)</li><li>O pídela tú. Esto se llama autoderivación (self-referral). Puedes hacerlo sin el permiso de una persona adulta, pero tus padres tendrán que participar más adelante (Action for Children).</li><li>Puede que tengas que esperar unas semanas. La valoración puede hacerse en casa, en línea o en un centro para personas cuidadoras jóvenes. Puedes decir qué prefieres (Action for Children).</li><li>Si prefieres hablar en el colegio en vez de en casa, puedes pedirlo (Childline).</li></ul>
+<p><strong>Escocia:</strong> tienes derecho a una <strong>Young Carer Statement</strong> (declaración de persona cuidadora joven). Puedes elegir compartirla con tu colegio. Cuando tu colegio sepa que cuidas de alguien, <strong>debe apoyarte</strong> para que sigas en el colegio y alcances tus metas (mygov.scot).</p>
+<p><strong>Gales:</strong> las personas cuidadoras jóvenes tienen derecho a una valoración de sus necesidades como cuidadoras según la ley galesa (Welsh Government). Todos los ayuntamientos de Gales tienen un programa de <strong>Young Carers ID card</strong> (tarjeta de identificación para personas cuidadoras jóvenes), para que puedas mostrar rápidamente a profesores, farmacéuticos, médicos de cabecera y personal de tiendas que cuidas de alguien (Welsh Government). Pregunta a tu ayuntamiento o a tu servicio local para personas cuidadoras jóvenes cómo conseguir una (Action for Children).</p>
+<p><strong>Irlanda del Norte:</strong> tienes derecho a una <strong>valoración de tus necesidades como persona cuidadora joven</strong> (young carer's needs assessment). La hace tu Health and Social Care Trust (organismo de salud y servicios sociales) local o el Regional Young Carers Service. Deberías recibir una copia por escrito, y que te digan qué hacer si no estás de acuerdo (nidirect).</p>
+<h2 id="reino-unido-ayuda-en-el-colegio-o-en-el-centro-de-estudios-c">Reino Unido: ayuda en el colegio o en el centro de estudios (college)</h2>
+<p>Intenta decirle al menos a <strong>un profesor o profesora de confianza</strong> que eres una persona cuidadora. Si te cuesta decirlo, alguien de tu familia podría escribir al colegio (NHS). Muchos colegios tienen un <strong>referente para personas cuidadoras jóvenes</strong> (young carers champion) con quien puedes hablar (Childline).</p>
+<p>Es posible que tu colegio pueda:</p>
+<ul><li>darte <strong>más tiempo</strong> para los deberes o los trabajos de clase cuando necesites dedicar más tiempo a cuidar (NHS; Childline)</li><li>dejarte <strong>usar el móvil</strong> en el recreo y a la hora de comer para ver cómo está la persona que cuidas (NHS; nidirect)</li><li>hablar contigo en privado sobre tu vida en casa, y asegurarse de que los profesores no hablen de ello delante de otras personas (NHS; Childline)</li><li>ponerte en contacto con tu <strong>servicio local para personas cuidadoras jóvenes</strong>, u organizar un grupo a la hora de comer o un grupo de deberes para personas cuidadoras jóvenes (NHS; nidirect)</li><li>si te ponen un castigo (detention), podrías pedir cumplirlo a la hora de comer en vez de después de clase (NHS)</li></ul>
+<p><strong>¿Piensas ir a la universidad?</strong> Si das cuidados sin cobrar, es posible que puedas conseguir apoyo extra durante tus estudios. UCAS (el servicio de admisiones a la universidad) tiene una página para estudiantes que son personas cuidadoras (UCAS).</p>
+<h2 id="reino-unido-servicios-para-personas-cuidadoras-j-venes-desca">Reino Unido: servicios para personas cuidadoras jóvenes, descansos y diversión</h2>
+<ul><li>Los <strong>servicios locales para personas cuidadoras jóvenes</strong> pueden darte un descanso de casa, con clubes por la tarde, salidas de un día y viajes, y la oportunidad de conocer a otras personas cuidadoras jóvenes (NHS).</li><li>Encuentra el tuyo preguntando a tu ayuntamiento o a tu colegio, o busca en internet "[tu zona] young carer service" (Action for Children). The Children's Society también puede ayudarte a encontrar un grupo para personas cuidadoras jóvenes cerca de ti (NHS).</li><li><strong>Tu propia salud también importa.</strong> Puedes hablar con la enfermera o el enfermero del colegio o con tu médico de cabecera. Pide a tu médico que anote que eres una persona cuidadora joven (Childline).</li></ul>
+<h2 id="reino-unido-dinero-si-tienes-16-a-os-o-m-s">Reino Unido: dinero si tienes 16 años o más</h2>
+<ul><li><strong>Escocia, Young Carer Grant (ayuda para personas cuidadoras jóvenes):</strong> un pago anual de <strong>£405.10</strong> para personas cuidadoras jóvenes de <strong>16 a 19</strong> años que viven en Escocia. Tienes que haber cuidado de 1, 2 o 3 personas una media de <strong>16 horas a la semana</strong> durante al menos los últimos <strong>3 meses</strong>, y la persona que cuidas tiene que haber estado recibiendo ciertas prestaciones por discapacidad (como PIP daily living, Child Disability Payment o Attendance Allowance) durante al menos los últimos 3 meses. Puedes solicitarlo una vez al año, pero no si ya recibes Carer Support Payment o Carer's Allowance. Tú decides en qué gastarlo (mygov.scot). Solicítalo en línea, con un formulario en papel o llamando gratis a Social Security Scotland al <strong>0800 182 2222</strong>, de lunes a viernes, de 8am a 5pm (mygov.scot).</li><li><strong>Escocia, Young Scot Young Carers Package:</strong> si eres una persona cuidadora joven de <strong>11 a 18</strong> años, puedes añadir un paquete gratuito a tu tarjeta Young Scot para conseguir más descuentos, vales y premios (mygov.scot).</li><li><strong>Inglaterra y Gales, Carer's Allowance (subsidio para personas cuidadoras):</strong> podrías recibir <strong>£86.45 a la semana</strong> si cuidas de alguien al menos <strong>35 horas a la semana</strong> y esa persona recibe ciertas prestaciones por discapacidad (GOV.UK). Debes tener <strong>16 años o más</strong> y <strong>no estar estudiando a tiempo completo</strong>, y tus ingresos deben ser de <strong>£204 a la semana o menos</strong> después de impuestos, National Insurance (cotizaciones sociales) y gastos (GOV.UK). En Escocia, <strong>Carer Support Payment</strong> ha sustituido a Carer's Allowance (mygov.scot). Irlanda del Norte tiene su propio Carer's Allowance, con la misma cantidad semanal y normas parecidas (16 años o más, 35 horas a la semana, ingresos de £204 a la semana o menos). Consulta nidirect (nidirect).</li></ul>
+<h2 id="ee-uu-ayuda-para-j-venes-que-cuidan-de-un-familiar">EE. UU.: ayuda para jóvenes que cuidan de un familiar</h2>
+<p>En EE. UU., a las personas cuidadoras jóvenes a menudo se les llama <strong>jóvenes que cuidan</strong> (caregiving youth). Más de 5.4 millones de niños, niñas y adolescentes menores de 18 años ayudan a cuidar de un familiar (American Association of Caregiving Youth).</p>
+<ul><li><strong>American Association of Caregiving Youth (AACY):</strong> una organización sin ánimo de lucro que apoya a jóvenes que cuidan y trabaja con colegios. Su programa principal, el Caregiving Youth Project, está en el condado de Palm Beach, Florida. Teléfono <strong>561-391-7401</strong> (AACY).</li><li><strong>Ayuda para la persona que cuidas:</strong> si es una persona mayor, el <strong>Eldercare Locator</strong> del gobierno puede poner a tu familia en contacto con servicios locales para personas mayores y sus familias. Llama al <strong>1-800-677-1116</strong> (Eldercare Locator, U.S. Administration for Community Living).</li><li><strong>211:</strong> llama al 211 para encontrar ayuda local con cosas como la vivienda, la comida y las facturas. Las llamadas son confidenciales (211).</li><li><strong>Habla con alguien:</strong> llama o envía un mensaje de texto al <strong>988</strong> en cualquier momento (988 Lifeline).</li></ul>
+<h2 id="en-cualquier-otro-lugar">En cualquier otro lugar</h2>
+<p>Haz estas preguntas:</p>
+<ol><li><strong>¿Con quién puedo hablar en el colegio?</strong> Un profesor o profesora, la enfermera o el enfermero del colegio o un orientador u orientadora a menudo pueden ayudar, aunque tu país no tenga normas especiales para personas cuidadoras jóvenes.</li><li><strong>¿Hay en mi zona un grupo para personas cuidadoras jóvenes o una organización de personas cuidadoras?</strong> Busca "young carers" (personas cuidadoras jóvenes) y el nombre de tu país o ciudad.</li><li><strong>¿Puede recibir más ayuda la persona adulta a la que cuido?</strong> Un médico o un trabajador social que la atienda quizá pueda organizar más apoyo en casa, para que tú puedas centrarte en el colegio (NHS).</li><li><strong>¿Te sientes mal o no te sientes a salvo?</strong> Encuentra una línea de ayuda gratuita en findahelpline.com (Find A Helpline).</li></ol>
+<h2 id="lista-r-pida">Lista rápida</h2>
+<ul><li>☐ Le he contado a un profesor o profesora de confianza que soy una persona cuidadora</li><li>☐ He pedido una young carer's assessment (o una Young Carer Statement en Escocia)</li><li>☐ He encontrado mi servicio o grupo local para personas cuidadoras jóvenes</li><li>☐ He pedido a mi médico que anote que soy una persona cuidadora joven</li><li>☐ He guardado el número de Childline (Reino Unido) o el 988 (EE. UU.)</li><li>☐ Tengo algo de tiempo para mí cada semana</li><li>☐ 16 años o más: he comprobado si puedo recibir Young Carer Grant (Escocia) o Carer's Allowance</li></ul>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li>NHS, ser una persona cuidadora joven: tus derechos: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/</a></li><li>NHS, ayuda para personas cuidadoras jóvenes: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/help-for-young-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/help-for-young-carers/</a></li><li>Childline, personas cuidadoras jóvenes: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/young-carers/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/young-carers/</a></li><li>Childline, cómo contactar con Childline: <a href="https://www.childline.org.uk/get-support/contacting-childline/" rel="noopener noreferrer">https://www.childline.org.uk/get-support/contacting-childline/</a></li><li>NSPCC Helpline: <a href="https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/" rel="noopener noreferrer">https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/</a></li><li>Action for Children, Sidekick: <a href="https://sidekick.actionforchildren.org.uk/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/</a></li><li>Action for Children, Sidekick: qué es una young carer assessment: <a href="https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-assessment/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-assessment/</a></li><li>Action for Children, Sidekick: qué es una tarjeta de persona cuidadora joven: <a href="https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-card/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-card/</a></li><li>mygov.scot, Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant</a></li><li>mygov.scot, cómo solicitar Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant/how-to-apply" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant/how-to-apply</a></li><li>mygov.scot, apoyo extra para personas cuidadoras jóvenes: <a href="https://www.mygov.scot/young-carers" rel="noopener noreferrer">https://www.mygov.scot/young-carers</a></li><li>Welsh Government, se presenta la tarjeta de identificación para personas cuidadoras jóvenes en una jornada de acción: <a href="https://gov.wales/young-carers-id-card-launched-day-action" rel="noopener noreferrer">https://gov.wales/young-carers-id-card-launched-day-action</a></li><li>Welsh Government, el reconocimiento en los colegios es vital para ayudar a las personas cuidadoras jóvenes a prosperar: <a href="https://www.gov.wales/recognition-schools-vital-help-young-carers-thrive" rel="noopener noreferrer">https://www.gov.wales/recognition-schools-vital-help-young-carers-thrive</a></li><li>nidirect, personas cuidadoras jóvenes: <a href="https://www.nidirect.gov.uk/articles/young-carers" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/young-carers</a></li><li>GOV.UK, Carer's Allowance: <a href="https://www.gov.uk/carers-allowance" rel="noopener noreferrer">https://www.gov.uk/carers-allowance</a></li><li>GOV.UK, requisitos de Carer's Allowance: <a href="https://www.gov.uk/carers-allowance/eligibility" rel="noopener noreferrer">https://www.gov.uk/carers-allowance/eligibility</a></li><li>nidirect, Carer's Allowance: <a href="https://www.nidirect.gov.uk/articles/carers-allowance" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/carers-allowance</a></li><li>mygov.scot, quién debería solicitar Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant/who-should-apply" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant/who-should-apply</a></li><li>UCAS, estudiantes con responsabilidades de cuidado: <a href="https://www.ucas.com/node/202996" rel="noopener noreferrer">https://www.ucas.com/node/202996</a></li><li>The Children's Society, apoyo a las personas cuidadoras jóvenes: <a href="https://www.childrenssociety.org.uk/what-we-do/our-work/supporting-young-carers" rel="noopener noreferrer">https://www.childrenssociety.org.uk/what-we-do/our-work/supporting-young-carers</a></li><li>American Association of Caregiving Youth: <a href="https://www.aacy.org/" rel="noopener noreferrer">https://www.aacy.org/</a></li><li>Eldercare Locator (U.S. Administration for Community Living): <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>211 (United Way), sobre nosotros: <a href="https://www.211.org/about-us" rel="noopener noreferrer">https://www.211.org/about-us</a></li><li>Childhelp National Child Abuse Hotline: <a href="https://www.childhelphotline.org/" rel="noopener noreferrer">https://www.childhelphotline.org/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/young-carers-help-if-you-look-after-someone-at-home.md</p>
+<p class="print-link"><strong>Hoja de una página para imprimir:</strong> <a href="../printables/young-carers-checklist.html" lang="en" hreflang="en" dir="ltr">Young Carers Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/young-carers-help-if-you-look-after-someone-at-home.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

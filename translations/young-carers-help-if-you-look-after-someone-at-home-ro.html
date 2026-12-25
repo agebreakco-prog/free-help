@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tinerii îngrijitori: ajutor dacă aveți grijă de cineva din familie</title>
+<meta name="description" content="Ajutați la îngrijirea unui părinte, a unui frate, a unei surori sau a altcuiva de acasă, pentru că persoana respectivă este bolnavă, are o dizabilitate, are o…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Tinerii îngrijitori: ajutor dacă aveți grijă de cineva din familie">
+<meta property="og:description" content="Ajutați la îngrijirea unui părinte, a unui frate, a unei surori sau a altcuiva de acasă, pentru că persoana respectivă este bolnavă, are o dizabilitate, are o…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tinerii îngrijitori: ajutor dacă aveți grijă de cineva din familie">
+<meta name="twitter:description" content="Ajutați la îngrijirea unui părinte, a unui frate, a unei surori sau a altcuiva de acasă, pentru că persoana respectivă este bolnavă, are o dizabilitate, are o…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/young-carers-help-if-you-look-after-someone-at-home.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/young-carers-help-if-you-look-after-someone-at-home-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/young-carers-help-if-you-look-after-someone-at-home.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="tinerii-ngrijitori-ajutor-dac-ave-i-grij-de-cineva-din-famil">Tinerii îngrijitori: ajutor dacă aveți grijă de cineva din familie</h1>
+<p>Ajutați la îngrijirea unui părinte, a unui frate, a unei surori sau a altcuiva de acasă, pentru că persoana respectivă este bolnavă, are o dizabilitate, are o problemă de sănătate mintală sau o problemă cu drogurile ori cu alcoolul? Dacă aveți sub 18 ani, faceți parte dintre <strong>tinerii îngrijitori (young carers)</strong> (NHS). Faceți parte dintre tinerii îngrijitori chiar dacă și altcineva ajută la îngrijire (Childline). În Scoția, puteți face parte dintre tinerii îngrijitori și dacă aveți 18 ani și încă mergeți la școală (mygov.scot).</p>
+<p>Acest ghid este scris pentru tineri cu vârste de aproximativ 13 până la 17 ani. Ghidul explică ajutorul gratuit la care aveți dreptul în Regatul Unit, ce există în SUA și ce puteți face oriunde altundeva. Puteți să îl arătați și unui profesor sau altui adult în care aveți încredere.</p>
+<p>Regulile se schimbă. Verificați întotdeauna pagina oficială sau întrebați un serviciu pentru tineri îngrijitori înainte de a lua orice decizie.</p>
+<h2 id="dac-ave-i-nevoie-de-ajutor-chiar-acum">Dacă aveți nevoie de ajutor chiar acum</h2>
+<ul><li><strong>Regatul Unit, cineva cu care să vorbiți despre rolul de tânăr îngrijitor:</strong> trimiteți un SMS unui coach Sidekick la <strong>07888 868 059</strong> sau un e-mail la sidekick@actionforchildren.org.uk. Sidekick este administrat de organizația caritabilă Action for Children pentru tineri cu vârste între 13 și 18 ani din Regatul Unit. Sidekick nu este deschis tot timpul, așa că, dacă aveți nevoie să vorbiți imediat cu cineva, sunați gratuit la Childline la <strong>0800 1111</strong>. SMS-urile către Sidekick sunt gratuite dacă abonamentul dumneavoastră de telefon include SMS-uri gratuite (Action for Children).</li><li><strong>Anglia, sfaturi despre îngrijire:</strong> linia de asistență NHS Carers Direct este <strong>0300 123 1053</strong> (NHS).</li><li><strong>SUA:</strong> sunați la <strong>211</strong>, iar cei de acolo vă pun în legătură cu ajutor local. Fiecare apel este confidențial (211).</li></ul>
+<h2 id="sprijin-n-situa-ii-de-criz">Sprijin în situații de criză</h2>
+<p>Dacă nu vă simțiți în siguranță, dacă vă este foarte greu sufletește sau dacă nu mai faceți față, puteți vorbi gratuit cu cineva:</p>
+<ul><li><strong>Regatul Unit, sub 19 ani:</strong> sunați gratuit la <strong>Childline</strong> la <strong>0800 1111</strong> sau folosiți chatul 1-2-1 de pe site-ul Childline. Childline este deschis 24 de ore pe zi, 7 zile pe săptămână. Apelurile nu apar pe factura de telefon și puteți suna chiar dacă nu mai aveți credit pe cartela telefonului (Childline; Action for Children).</li><li><strong>Regatul Unit, prin SMS:</strong> trimiteți cuvântul <strong>SHOUT</strong> la <strong>85258</strong> pentru sprijin gratuit (Action for Children).</li><li><strong>Regatul Unit și Irlanda:</strong> Samaritans, sunați la <strong>116 123</strong>, gratuit, oricând (Samaritans).</li><li><strong>Regatul Unit, îngrijorare legată de un copil:</strong> un adult poate suna la linia de asistență NSPCC la <strong>0808 800 5000</strong>, de la 10 dimineața la 4 după-amiaza, de luni până vineri (NSPCC).</li><li><strong>Dacă dumneavoastră sau altă persoană sunteți în pericol imediat în Regatul Unit, sunați la numărul de urgență 999</strong> (Action for Children).</li><li><strong>SUA:</strong> sunați sau trimiteți un SMS la <strong>988</strong> sau folosiți chatul de pe chat.988lifeline.org. Gratuit și confidențial, 24/7 (988 Lifeline).</li><li><strong>SUA, dacă cineva vă rănește sau nu vă simțiți în siguranță acasă:</strong> linia de asistență Childhelp National Child Abuse Hotline: sunați la <strong>1-800-422-4453</strong>, trimiteți cuvântul <strong>GO</strong> prin SMS la 1-800-422-4453 sau folosiți chatul online (Childhelp).</li><li><strong>Oriunde altundeva:</strong> găsiți o linie de asistență gratuită din țara dumneavoastră pe findahelpline.com (Find A Helpline).</li></ul>
+<h2 id="mai-nt-i-c-teva-lucruri-pe-care-ar-trebui-s-le-ti-i">Mai întâi, câteva lucruri pe care ar trebui să le știți</h2>
+<ul><li><strong>Este în regulă să cereți ajutor.</strong> Nu dezamăgiți niciodată pe nimeni atunci când vorbiți despre situația de acasă (Childline).</li><li><strong>Nu ar trebui să faceți aceleași lucruri ca un îngrijitor adult,</strong> nici să petreceți atât de mult timp cu îngrijirea încât aceasta să vă încurce la școală și în întâlnirile cu prietenii (NHS).</li><li><strong>În Anglia, adulții cu dizabilități au dreptul la sprijin din partea consiliului local (council),</strong> în funcție de nevoile lor, așa că nu ar trebui să fie nevoiți să se bazeze pe copiii lor pentru îngrijire (NHS).</li><li><strong>Hărțuirea (bullying) pentru că aveți grijă de cineva nu este în regulă,</strong> iar vina nu este niciodată a dumneavoastră (Childline).</li></ul>
+<h2 id="regatul-unit-dreptul-dumneavoastr-la-un-young-carer-s-assess">Regatul Unit: dreptul dumneavoastră la un young carer's assessment (evaluare pentru tinerii îngrijitori)</h2>
+<p>O evaluare este o discuție cu un specialist despre ce faceți acasă și cum vă afectează acest lucru. <strong>Nu este un test</strong> care verifică dacă faceți o treabă bună sau cât de bine au grijă de dumneavoastră adulții de acasă (Childline). Evaluarea este calea dumneavoastră de a obține sprijin.</p>
+<p><strong>Anglia:</strong></p>
+<ul><li>Dacă dumneavoastră sau părinții dumneavoastră o cereți, consiliul local <strong>trebuie</strong> să organizeze un <strong>young carer's assessment</strong> (NHS).</li><li>Dacă aveți 17 ani sau mai puțin, aveți dreptul la o astfel de evaluare <strong>indiferent cât timp petreceți cu îngrijirea</strong> (Action for Children).</li><li>Cei care fac evaluarea trebuie să țină cont de educația dumneavoastră, de formarea profesională, de timpul liber și de părerile dumneavoastră despre viitor și trebuie să vă întrebe ce vă doriți (NHS).</li><li>Dumneavoastră, părinții dumneavoastră și orice altă persoană implicată ar trebui să primiți un <strong>document scris</strong>. Documentul ar trebui să spună ce puteți face dacă nu sunteți de acord (NHS).</li><li>Dacă lucrurile se schimbă, puteți cere o nouă evaluare (NHS).</li></ul>
+<p><strong>Cum cereți o evaluare:</strong></p>
+<ul><li>Rugați un adult de încredere, de exemplu un profesor, medicul de familie (GP) sau un părinte, să vă trimită spre evaluare. Puteți spune: „Am grijă de cineva. Mă puteți ajuta să obțin un young carer assessment?” (Action for Children)</li><li>Sau cereți evaluarea chiar dumneavoastră. Aceasta se numește autotrimitere (self-referral). Puteți face acest lucru fără permisiunea unui adult, dar părinții dumneavoastră vor trebui să fie implicați mai târziu (Action for Children).</li><li>S-ar putea să trebuiască să așteptați câteva săptămâni. Evaluarea poate avea loc acasă, online sau la un centru pentru tineri îngrijitori. Puteți spune ce variantă preferați (Action for Children).</li><li>Dacă preferați să vorbiți la școală în loc de acasă, puteți cere acest lucru (Childline).</li></ul>
+<p><strong>Scoția:</strong> aveți dreptul la un <strong>Young Carer Statement</strong> (declarație pentru tinerii îngrijitori). Puteți alege să îl împărtășiți cu școala. După ce școala află că aveți grijă de cineva, școala <strong>trebuie să vă sprijine</strong> să rămâneți la școală și să vă atingeți obiectivele (mygov.scot).</p>
+<p><strong>Țara Galilor:</strong> tinerii îngrijitori au dreptul la o evaluare a nevoilor îngrijitorului (carer's needs assessment) conform legislației din Țara Galilor (Welsh Government). Fiecare consiliu local din Țara Galilor are un program <strong>Young Carers ID card</strong> (card de identificare pentru tinerii îngrijitori), astfel încât să le puteți arăta rapid profesorilor, farmaciștilor, medicilor de familie și personalului din magazine că aveți grijă de cineva (Welsh Government). Întrebați consiliul local sau serviciul local pentru tineri îngrijitori cum puteți obține un astfel de card (Action for Children).</p>
+<p><strong>Irlanda de Nord:</strong> aveți dreptul la o <strong>evaluare a nevoilor tânărului îngrijitor</strong>. Evaluarea este făcută de Health and Social Care Trust din zona dumneavoastră sau de Regional Young Carers Service. Ar trebui să primiți o copie scrisă a evaluării și să vi se spună ce puteți face dacă nu sunteți de acord (nidirect).</p>
+<h2 id="regatul-unit-ajutor-la-coal-sau-la-colegiu">Regatul Unit: ajutor la școală sau la colegiu</h2>
+<p>Încercați să îi spuneți cel puțin <strong>unui profesor în care aveți încredere</strong> că aveți grijă de cineva. Dacă vă este greu să spuneți acest lucru, cineva din familia dumneavoastră ar putea scrie școlii (NHS). Multe școli au un <strong>responsabil pentru tinerii îngrijitori</strong> (young carers champion) cu care puteți vorbi (Childline).</p>
+<p>Școala dumneavoastră ar putea să:</p>
+<ul><li>vă dea <strong>timp suplimentar</strong> pentru teme sau pentru proiectele școlare (coursework) atunci când trebuie să acordați mai multă îngrijire (NHS; Childline)</li><li>vă permită să <strong>folosiți telefonul</strong> în pauze și la prânz ca să verificați cum se simte persoana de care aveți grijă (NHS; nidirect)</li><li>vorbească cu dumneavoastră în privat despre viața de acasă și să se asigure că profesorii nu vorbesc despre asta în fața altora (NHS; Childline)</li><li>vă pună în legătură cu <strong>serviciul local pentru tineri îngrijitori</strong> sau să organizeze pentru tinerii îngrijitori un grup la prânz ori un grup pentru teme (NHS; nidirect)</li><li>dacă primiți o pedeapsă de rămânere la școală (detention), ați putea cere să o faceți la prânz în loc de după ore (NHS)</li></ul>
+<p><strong>Vă gândiți la universitate?</strong> Dacă oferiți îngrijire neplătită, s-ar putea să puteți obține sprijin suplimentar în timpul studiilor. UCAS are o pagină pentru studenții care sunt și îngrijitori (UCAS).</p>
+<h2 id="regatul-unit-servicii-pentru-tineri-ngrijitori-pauze-i-distr">Regatul Unit: servicii pentru tineri îngrijitori, pauze și distracție</h2>
+<ul><li><strong>Serviciile locale pentru tineri îngrijitori</strong> vă pot oferi o pauză de la viața de acasă, cu cluburi seara, ieșiri de o zi și excursii, precum și ocazia de a cunoaște alți tineri îngrijitori (NHS).</li><li>Găsiți serviciul din zona dumneavoastră întrebând consiliul local sau școala ori căutând online „[zona dumneavoastră] young carer service” (Action for Children). The Children's Society vă poate ajuta, de asemenea, să găsiți un grup pentru tineri îngrijitori aproape de dumneavoastră (NHS).</li><li><strong>Contează și sănătatea dumneavoastră.</strong> Puteți vorbi cu asistenta medicală a școlii sau cu medicul de familie. Rugați medicul să noteze că faceți parte dintre tinerii îngrijitori (Childline).</li></ul>
+<h2 id="regatul-unit-bani-dac-ave-i-16-ani-sau-mai-mult">Regatul Unit: bani dacă aveți 16 ani sau mai mult</h2>
+<ul><li><strong>Scoția, Young Carer Grant (ajutor pentru tinerii îngrijitori):</strong> o plată anuală de <strong>£405.10</strong> pentru tinerii îngrijitori cu vârste între <strong>16 și 19 ani</strong> care locuiesc în Scoția. Trebuie să fi îngrijit 1, 2 sau 3 persoane în medie <strong>16 ore pe săptămână</strong> în cel puțin ultimele <strong>3 luni</strong>, iar persoana de care aveți grijă trebuie să fi primit anumite prestații sociale pentru dizabilitate (cum ar fi PIP daily living, Child Disability Payment sau Attendance Allowance) în cel puțin ultimele 3 luni. Puteți depune cererea o dată pe an și nu o puteți depune dacă primiți deja Carer Support Payment sau Carer's Allowance (indemnizația pentru îngrijitori). Dumneavoastră decideți cum cheltuiți banii (mygov.scot). Depuneți cererea online, pe un formular tipărit sau sunând gratuit la Social Security Scotland la <strong>0800 182 2222</strong>, de luni până vineri, de la 8 dimineața la 5 după-amiaza (mygov.scot).</li><li><strong>Scoția, Young Scot Young Carers Package:</strong> dacă faceți parte dintre tinerii îngrijitori și aveți între <strong>11 și 18 ani</strong>, puteți adăuga un pachet gratuit pe cardul Young Scot, pentru reduceri, vouchere și premii suplimentare (mygov.scot).</li><li><strong>Anglia și Țara Galilor, Carer's Allowance:</strong> ați putea primi <strong>£86.45 pe săptămână</strong> dacă aveți grijă de cineva cel puțin <strong>35 de ore pe săptămână</strong> și persoana respectivă primește anumite prestații sociale pentru dizabilitate (GOV.UK). Trebuie să aveți <strong>16 ani sau mai mult</strong>, <strong>să nu fiți în învățământul cu normă întreagă</strong>, iar câștigurile dumneavoastră trebuie să fie de <strong>£204 pe săptămână sau mai puțin</strong> după taxe, National Insurance (contribuțiile sociale) și cheltuieli (GOV.UK). În Scoția, <strong>Carer Support Payment</strong> a înlocuit Carer's Allowance (mygov.scot). Irlanda de Nord are propriul Carer's Allowance, cu aceeași sumă săptămânală și reguli asemănătoare (16 ani sau mai mult, 35 de ore pe săptămână, câștiguri de £204 pe săptămână sau mai puțin). Verificați nidirect (nidirect).</li></ul>
+<h2 id="sua-ajutor-pentru-tinerii-care-au-grij-de-cineva">SUA: ajutor pentru tinerii care au grijă de cineva</h2>
+<p>În SUA, tinerii îngrijitori sunt adesea numiți <strong>tineri care oferă îngrijire (caregiving youth)</strong>. Mai mult de 5.4 milioane de copii și adolescenți sub 18 ani ajută la îngrijirea unui membru al familiei (American Association of Caregiving Youth).</p>
+<ul><li><strong>American Association of Caregiving Youth (AACY):</strong> o organizație non-profit care sprijină tinerii care oferă îngrijire și colaborează cu școlile. Principalul său program, Caregiving Youth Project, se desfășoară în Palm Beach County, Florida. Telefon <strong>561-391-7401</strong> (AACY).</li><li><strong>Ajutor pentru persoana de care aveți grijă:</strong> dacă este o persoană în vârstă, serviciul guvernamental <strong>Eldercare Locator</strong> vă poate pune familia în legătură cu servicii locale pentru adulții în vârstă și familiile lor. Sunați la <strong>1-800-677-1116</strong> (Eldercare Locator, U.S. Administration for Community Living).</li><li><strong>211:</strong> sunați la 211 ca să găsiți ajutor local pentru lucruri precum locuința, mâncarea și facturile. Apelurile sunt confidențiale (211).</li><li><strong>Vorbiți cu cineva:</strong> sunați sau trimiteți un SMS la <strong>988</strong>, oricând (988 Lifeline).</li></ul>
+<h2 id="oriunde-altundeva">Oriunde altundeva</h2>
+<p>Puneți aceste întrebări:</p>
+<ol><li><strong>Cu cine pot vorbi la școală?</strong> Un profesor, asistenta medicală a școlii sau un consilier școlar vă pot ajuta adesea, chiar dacă în țara dumneavoastră nu există reguli speciale pentru tinerii îngrijitori.</li><li><strong>Există în zona mea un grup pentru tineri îngrijitori sau o organizație pentru îngrijitori?</strong> Căutați „young carers” (tineri îngrijitori) și numele țării sau al orașului dumneavoastră.</li><li><strong>Poate primi mai mult ajutor adultul de care am grijă?</strong> Un medic sau un asistent social care se ocupă de această persoană s-ar putea să poată organiza mai mult sprijin acasă, ca să vă puteți concentra pe școală (NHS).</li><li><strong>Vă este greu sufletește sau nu vă simțiți în siguranță?</strong> Găsiți o linie de asistență gratuită pe findahelpline.com (Find A Helpline).</li></ol>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ I-am spus unui profesor în care am încredere că am grijă de cineva</li><li>☐ Am cerut un young carer's assessment (sau un Young Carer Statement în Scoția)</li><li>☐ Am găsit serviciul sau grupul local pentru tineri îngrijitori</li><li>☐ Am rugat medicul să noteze că fac parte dintre tinerii îngrijitori</li><li>☐ Am salvat numărul Childline (Regatul Unit) sau 988 (SUA)</li><li>☐ Am puțin timp pentru mine în fiecare săptămână</li><li>☐ Vârsta de 16 ani sau mai mult: am verificat dacă pot obține Young Carer Grant (Scoția) sau Carer's Allowance</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>NHS, Being a young carer: your rights: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/being-a-young-carer-your-rights/</a></li><li>NHS, Help for young carers: <a href="https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/help-for-young-carers/" rel="noopener noreferrer">https://www.nhs.uk/social-care-and-support/support-and-benefits-for-carers/help-for-young-carers/</a></li><li>Childline, Young carers: <a href="https://www.childline.org.uk/info-advice/home-families/family-relationships/young-carers/" rel="noopener noreferrer">https://www.childline.org.uk/info-advice/home-families/family-relationships/young-carers/</a></li><li>Childline, Contacting Childline: <a href="https://www.childline.org.uk/get-support/contacting-childline/" rel="noopener noreferrer">https://www.childline.org.uk/get-support/contacting-childline/</a></li><li>NSPCC Helpline: <a href="https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/" rel="noopener noreferrer">https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/</a></li><li>Action for Children, Sidekick: <a href="https://sidekick.actionforchildren.org.uk/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/</a></li><li>Action for Children, Sidekick: What is a young carer assessment: <a href="https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-assessment/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-assessment/</a></li><li>Action for Children, Sidekick: What is a young carer card: <a href="https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-card/" rel="noopener noreferrer">https://sidekick.actionforchildren.org.uk/advice-for-young-carers/young-carer-card/</a></li><li>mygov.scot, Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant</a></li><li>mygov.scot, How to apply for Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant/how-to-apply" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant/how-to-apply</a></li><li>mygov.scot, Extra support for young carers: <a href="https://www.mygov.scot/young-carers" rel="noopener noreferrer">https://www.mygov.scot/young-carers</a></li><li>Welsh Government, Young carers' ID card launched on day of action: <a href="https://gov.wales/young-carers-id-card-launched-day-action" rel="noopener noreferrer">https://gov.wales/young-carers-id-card-launched-day-action</a></li><li>Welsh Government, Recognition in schools vital to help young carers thrive: <a href="https://www.gov.wales/recognition-schools-vital-help-young-carers-thrive" rel="noopener noreferrer">https://www.gov.wales/recognition-schools-vital-help-young-carers-thrive</a></li><li>nidirect, Young carers: <a href="https://www.nidirect.gov.uk/articles/young-carers" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/young-carers</a></li><li>GOV.UK, Carer's Allowance: <a href="https://www.gov.uk/carers-allowance" rel="noopener noreferrer">https://www.gov.uk/carers-allowance</a></li><li>GOV.UK, Carer's Allowance eligibility: <a href="https://www.gov.uk/carers-allowance/eligibility" rel="noopener noreferrer">https://www.gov.uk/carers-allowance/eligibility</a></li><li>nidirect, Carer's Allowance: <a href="https://www.nidirect.gov.uk/articles/carers-allowance" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/carers-allowance</a></li><li>mygov.scot, Who should apply for Young Carer Grant: <a href="https://www.mygov.scot/young-carer-grant/who-should-apply" rel="noopener noreferrer">https://www.mygov.scot/young-carer-grant/who-should-apply</a></li><li>UCAS, Students with caring responsibilities: <a href="https://www.ucas.com/node/202996" rel="noopener noreferrer">https://www.ucas.com/node/202996</a></li><li>The Children's Society, Supporting young carers: <a href="https://www.childrenssociety.org.uk/what-we-do/our-work/supporting-young-carers" rel="noopener noreferrer">https://www.childrenssociety.org.uk/what-we-do/our-work/supporting-young-carers</a></li><li>American Association of Caregiving Youth: <a href="https://www.aacy.org/" rel="noopener noreferrer">https://www.aacy.org/</a></li><li>Eldercare Locator (U.S. Administration for Community Living): <a href="https://eldercare.acl.gov/" rel="noopener noreferrer">https://eldercare.acl.gov/</a></li><li>211 (United Way), About us: <a href="https://www.211.org/about-us" rel="noopener noreferrer">https://www.211.org/about-us</a></li><li>Childhelp National Child Abuse Hotline: <a href="https://www.childhelphotline.org/" rel="noopener noreferrer">https://www.childhelphotline.org/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/young-carers-help-if-you-look-after-someone-at-home.md</p>
+<p class="print-link"><strong>Fișă de o pagină pentru tipărit:</strong> <a href="../printables/young-carers-checklist.html" lang="en" hreflang="en" dir="ltr">Young Carers Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/young-carers-help-if-you-look-after-someone-at-home.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
