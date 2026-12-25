@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Kira Borcunuz mu Var? Şimdi Ne Yapmalısınız</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Kira Borcunuz mu Var? Şimdi Ne Yapmalısınız">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Kira Borcunuz mu Var? Şimdi Ne Yapmalısınız">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-behind-on-rent-what-to-do-now.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-behind-on-rent-what-to-do-now-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-behind-on-rent-what-to-do-now.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-kira-borcunuz-mu-var-imdi-ne-yapmal-s-n-z">Kolay Okunur: Kira Borcunuz mu Var? Şimdi Ne Yapmalısınız</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Tehlikede misiniz?</strong></p>
+<p><strong>Ya da biri yaralandı mı?</strong></p>
+<p><strong>Acil durum numaranızı arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>ABD:</strong> 911</li></ul>
+<p><strong>Bu gece uyuyacak yeriniz yok mu?</strong></p>
+<ul><li>"Bu Gece Uyuyacak Yer Yok: İlk Adımlar" rehberimize bakın.</li></ul>
+<p><strong>Tahliye ihtarı veya mahkeme evrakı mı aldınız?</strong></p>
+<ul><li>“Tahliye Mektubu veya "Evi Boşaltma İhtarı" mı Aldınız? Şimdi Ne Yapmalısınız” rehberimize bakın.</li><li>Mahkeme evrakını görmezden gelmeyin.</li></ul>
+<h2 id="umutsuz-mu-hissediyorsunuz">Umutsuz mu hissediyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Para endişeleri insana çok ağır gelebilir.</p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong>'ü arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>chat.988lifeline.org adresinden sohbet de edebilirsiniz.</li><li>Ücretsiz ve gizlidir.</li><li>7/24 açıktır.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bu rehber, kirasını ödeyemeyen kişiler içindir.</p>
+<p>Şunu söylüyor:</p>
+<ul><li>ev sahibinizle nasıl konuşacağınızı</li><li>kirayı geri ödemek için nasıl plan yapacağınızı</li><li>kirayı ödemek için nereden yardım alabileceğinizi</li><li>ücretsiz danışmanlığı nereden alabileceğinizi</li></ul>
+<p>Şunlar hakkındadır:</p>
+<ul><li>Birleşik Krallık</li><li>ABD</li><li>başka yerler</li></ul>
+<p><strong>En önemli adım her yerde aynıdır:</strong></p>
+<ul><li>Bunu görmezden gelmeyin.</li><li>Ev sahibinizle erkenden konuşun.</li><li>Bunu <strong>yazılı olarak</strong> yapın.</li><li>Ücretsiz danışmanlık alın.</li></ul>
+<p>Kurallar değişir.</p>
+<p><strong>Her zaman resmî sayfayı kontrol edin veya ücretsiz bir danışmana sorun.</strong></p>
+<h2 id="ad-m-1-ne-kadar-borcunuz-oldu-unu-kontrol-edin">Adım 1: Ne kadar borcunuz olduğunu kontrol edin</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="" width="48" height="48"></p>
+<ul><li>Ödediğiniz tutarları toplayın.</li><li>Bunu ev sahibinizin söylediği tutarla karşılaştırın.</li><li>Tutar yanlış mı?</li><li>Ev sahibinize söyleyin.</li><li>Başka biriyle birlikte mi yaşıyorsunuz?</li><li>Borcun tamamından sorumlu olmayabilirsiniz.</li><li>Bir danışmana sorun.</li><li>Hiç kaydınız yok mu?</li><li>Ev sahibinizden ödediklerinizin bir listesini isteyin.</li></ul>
+<h2 id="ad-m-2-ev-sahibinizle-erkenden-konu-un">Adım 2: Ev sahibinizle erkenden konuşun</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p><strong>Ev sahibinizle olabildiğince çabuk konuşun.</strong></p>
+<p>Ev sahibinizin sizinle iletişime geçmesini beklemeyin.</p>
+<p>Ev sahibinize şunları söyleyin:</p>
+<ul><li>ödemeyi neden kaçırdığınızı</li><li>bu konuda ne yaptığınızı</li><li>yeni bir iş gibi büyük değişiklikleri</li><li>geri ödeme planını ne zaman göndereceğinizi</li></ul>
+<p><strong>Bunu yazılı olarak yapın.</strong></p>
+<ul><li>E-posta, mesaj veya mektup uygundur.</li><li>Bir kopyasını saklayın.</li><li>Tüm mektupları tek bir klasörde bir arada tutun.</li></ul>
+<p><strong>Örnek mesaj:</strong></p>
+<blockquote><p>Borçlu olduğum kira hakkında yazıyorum. Bu ay kiramın tamamını ödeyemediğim için üzgünüm. Danışmanlık alıyorum. En geç [tarih] tarihine kadar size bir plan göndereceğim.</p></blockquote>
+<h2 id="ad-m-3-bir-geri-deme-plan-yap-n">Adım 3: Bir geri ödeme planı yapın</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p><strong>Geri ödeme planı</strong> şu demektir:</p>
+<ul><li>Normal kiranızı ödersiniz.</li><li>Ayrıca küçük bir ek tutar da ödersiniz.</li><li>Bunu, borçlu olduğunuz kira ödenene kadar yaparsınız.</li></ul>
+<p><strong>İpuçları:</strong></p>
+<ul><li><strong>Önce bir bütçe yapın.</strong></li><li>Bütçe, gerçekten ne kadar ödeyebileceğinizi gösterir.</li><li>Ücretsiz bir borç danışmanı yardımcı olabilir.</li><li><strong>Ödeyebileceğinizden fazlasını teklif etmeyin.</strong></li><li>Shelter'a göre bu, durumu daha da kötüleştirebilir.</li><li><strong>Ödeyebildiğiniz kadarını ödeyin.</strong></li><li>Küçük bir tutar bile işe yarar.</li><li><strong>Planı yazılı olarak alın.</strong></li><li>Planı imzalayın.</li><li>Ev sahibinizden de imzalamasını isteyin.</li><li>Ev sahibiniz kabul etmek zorunda değildir.</li><li>Her ödeme yaptığınızda <strong>makbuz alın</strong>.</li><li><strong>Önce kira gelir.</strong></li><li>Kirayı kredi kartlarından veya maaş günü kredilerinden (payday loans) önce ödeyin.</li><li>"Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır" rehberimize bakın.</li></ul>
+<h2 id="birle-ik-krall-k-kiray-demek-i-in-yard-m">Birleşik Krallık: kirayı ödemek için yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<h3 id="kira-i-in-sosyal-yard-mlar">Kira için sosyal yardımlar</h3>
+<ul><li><strong>Universal Credit</strong> size kira için ek para verebilir.</li><li>Durumunuz değişti mi?</li><li>Universal Credit'e bildirin. Bu, ödemenizi değiştirebilir.</li><li>Bazı kişiler bunun yerine <strong>Housing Benefit</strong> alır.</li><li>Örneğin bir sığınma evinde kalan kişiler.</li><li><strong>Kira için Housing Benefit veya Universal Credit mi alıyorsunuz?</strong></li><li>Kira borcunun sosyal yardımınızdan ödenmesini isteyebilirsiniz.</li><li>Sosyal yardımınızın bir kısmı ev sahibinize gidebilir.</li><li>Genellikle en az 8 haftalık kira borcunuz olması gerekir.</li><li>Universal Credit'te bu, ödemenin %10 ile %20'sidir.</li><li><strong>İskoçya:</strong></li><li>Kira için Universal Credit doğrudan ev sahibinize ödenebilir.</li><li><strong>Neler alabileceğinizden emin değil misiniz?</strong></li><li>Ücretsiz bir danışman sizin için kontrol edebilir.</li></ul>
+<h3 id="i-ngiltere-england-crisis-and-resilience-fund">İngiltere (England): Crisis and Resilience Fund</h3>
+<ul><li>Eski fonun adı <strong>Discretionary Housing Payments</strong> (isteğe bağlı konut ödemeleri) idi.</li><li>Bu fon 31 Mart 2026'da sona erdi.</li><li>Yeni fonun adı <strong>Crisis and Resilience Fund</strong> (Kriz ve Dayanıklılık Fonu).</li><li>Bu fon 31 Mart 2029'a kadar sürer.</li></ul>
+<p>Bu fondan yapılan <strong>Housing Payments</strong> (konut ödemeleri) şunlara yardımcı olabilir:</p>
+<ul><li>sosyal yardımınız ile kiranız arasındaki farka</li><li>depozitoya</li><li>peşin kiraya</li><li>taşınma masraflarına</li></ul>
+<p>Bunlardan birini almanız gerekir:</p>
+<ul><li>Housing Benefit</li><li>kira için Universal Credit</li></ul>
+<p><strong>Kira borcunuz mu var?</strong></p>
+<ul><li>Shelter'a göre bir Housing Payment yardımcı olabilir.</li><li>Ama yalnızca o sırada sosyal yardımınız kiranızı karşılamadıysa.</li><li>Aynı fondan bir <strong>Crisis Payment</strong> (kriz ödemesi) de belki yardımcı olabilir.</li><li>Belediyenize neler sunabileceğini sorun.</li></ul>
+<p><strong>Nasıl başvurulur:</strong></p>
+<ul><li>Belediyenizle iletişime geçin.</li><li>Çoğu belediyenin çevrim içi bir formu vardır.</li><li>Sizin adınıza başka biri de başvurabilir.</li><li>Örneğin bir arkadaşınız veya akrabanız.</li></ul>
+<p><strong>Belediyenizin bir evsizliği önleme fonu da olabilir.</strong></p>
+<ul><li>Bu fon kira borcuna yardımcı olabilir.</li><li>Evinizi kaybetmek üzere olmanız gerekmez.</li></ul>
+<h3 id="i-sko-ya">İskoçya</h3>
+<ul><li>Bir <strong>Discretionary Housing Payment</strong> alabilmeniz mümkün olabilir.</li><li>Bunlardan birini almanız gerekir:</li><li>Housing Benefit</li><li>kira için Universal Credit</li><li>Sosyal yardımınız kiranızı karşılamadığında yardımcı olabilir.</li><li>Bazen kira borcuna da yardımcı olabilir.</li><li>Belediyenize başvurun.</li><li><strong>Evinizi kaybetme riski mi var?</strong></li><li>Belediyeden bir <strong>konut seçenekleri görüşmesi (housing options interview)</strong> isteyin.</li><li>Ev sahibiniz, kira borcunuz olduğu için sizi evden çıkmaya zorlayamaz.</li><li>Ev sahibiniz yasal adımlara uymak zorundadır.</li></ul>
+<h3 id="galler">Galler</h3>
+<ul><li>Bir <strong>Discretionary Housing Payment</strong> için başvurabilirsiniz.</li><li>Bunlardan birini almanız gerekir:</li><li>Housing Benefit</li><li>kira için Universal Credit</li><li>Belediyenize başvurun.</li><li>Bu ödeme belediye vergisini (council tax) karşılayamaz.</li></ul>
+<h3 id="kuzey-i-rlanda">Kuzey İrlanda</h3>
+<ul><li>Ev sahibinizle erkenden konuşun.</li><li>Ödeyebildiğiniz kadar ödeyin.</li><li>Karşılayabileceğiniz bir planda anlaşın.</li><li>Bir <strong>Discretionary Housing Payment</strong> için başvurabilirsiniz.</li><li>Housing Executive'in web sitesi üzerinden başvurun.</li><li>Neden yardıma ihtiyacınız olduğunu açıklayın.</li><li>Ne kadar borcunuz olduğunu söyleyin.</li></ul>
+<h3 id="breathing-space-i-ngiltere-england-ve-galler">Breathing Space (İngiltere [England] ve Galler)</h3>
+<p><strong>Breathing Space</strong> (Nefes Alma Süresi) size <strong>60 güne</strong> kadar koruma sağlar.</p>
+<ul><li>Borçlu olduğunuz kişi ve kurumların çoğu sizinle iletişime geçmeyi durdurmak zorundadır.</li><li>Ek ücretlerin çoğu durur.</li><li>Bunu bir <strong>borç danışmanı</strong> aracılığıyla alırsınız.</li><li>12 ay içinde tekrar alamazsınız.</li><li>Ruh sağlığı krizi için özel bir türü de vardır.</li></ul>
+<h3 id="cretsiz-dan-manl-k-hatlar-birle-ik-krall-k">Ücretsiz danışmanlık hatları (Birleşik Krallık)</h3>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Shelter (yalnızca İngiltere [England]):</strong> <strong>0808 800 4444</strong></li><li>Pazartesiden Cumaya, 8am ile 5pm arası.</li><li>Yakında evini kaybetme riski olan kişiler için.</li><li><strong>Citizens Advice (İngiltere [England]):</strong> <strong>0800 144 8848</strong></li><li>Genellikle Pazartesiden Cumaya, 9am ile 5pm arası.</li><li>Ücretsizdir.</li><li><strong>National Debtline:</strong> <strong>0808 808 4000</strong></li><li>İngiltere (England), Galler ve İskoçya için.</li><li>Pazartesiden Cumaya, 9am ile 8pm arası.</li><li>Cumartesi, 9:30am ile 1pm arası.</li><li>Ücretsizdir.</li><li><strong>StepChange:</strong> <strong>0800 138 1111</strong></li><li>Pazartesiden Cumaya, 8am ile 8pm arası.</li><li>Cumartesi, 9am ile 2pm arası.</li><li>Ücretsizdir.</li><li><strong>Housing Rights (Kuzey İrlanda):</strong> <strong>028 9024 5640</strong></li><li>Pazartesiden Cumaya, 9:30am ile 4:30pm arası.</li></ul>
+<h2 id="abd-kiray-demek-i-in-yard-m">ABD: kirayı ödemek için yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Önce ev sahibinizle konuşun.</strong></li><li>Bir geri ödeme planı hakkında sorun.</li><li><strong>211'i arayın.</strong></li><li>211, kirayı ödemenin yollarını bulmanıza yardımcı olabilir.</li><li>Eviniz ve geliriniz hakkında konuşmaya hazır olun.</li><li>211.org'da da arama yapabilirsiniz.</li><li><strong>Yerel yardım arayın.</strong></li><li>Şehrinizde kira yardımı için internette arama yapın.</li><li>İlçenizi (county) ve eyaletinizi de arayın.</li><li><strong>Büyük federal kira yardımı programı sona erdi.</strong></li><li>Bazı yerel programlar belki hâlâ yardımcı olabilir.</li><li><strong>Yardım birkaç hafta sürebilir.</strong></li><li>Bu yüzden erken başvurun.</li><li><strong>Kamu konutları:</strong></li><li>Yerel kamu konut kurumunuzla (public housing agency) iletişime geçin.</li><li><strong>Ücretsiz konut danışmanlığı:</strong></li><li><strong>800-569-4287</strong> numarasını arayın.</li><li>Bu numara HUD onaylı konut danışmanları içindir.</li><li><strong>Ücretsiz hukuki yardım:</strong></li><li>Legal Services Corporation (LSC) yakınınızda adli yardım bulabilir.</li><li>LawHelp.org da yardımcı olabilir.</li><li>"Ücretsiz Hukuki Yardım Nasıl Bulunur" rehberimize bakın.</li><li><strong>Tahliye için mahkeme evrakı mı aldınız?</strong></li><li>Mahkemeye yazılı bir cevap gönderebilirsiniz.</li><li>Olabildiğince çabuk bir avukatla konuşun.</li><li>Askerî personel misiniz?</li><li>Tahliyenin 90 güne kadar geçici olarak durdurulmasını isteyebilirsiniz.</li><li><strong>Enerji faturaları da mı var?</strong></li><li><strong>(866) 674-6327</strong> numarasını arayın.</li></ul>
+<h2 id="ba-ka-her-yerde">Başka her yerde</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Ev sahibinizle erkenden, yazılı olarak konuşun.</strong></li><li>Kopyalarını saklayın.</li><li><strong>Bir bütçe yapın.</strong></li><li><strong>Sürdürebileceğiniz bir plan teklif edin.</strong></li><li><strong>Ödeyebildiğiniz kadarını ödeyin.</strong></li><li>Her seferinde makbuz alın.</li><li>Kira yardımı hakkında <strong>yerel belediyenize veya şehrinize sorun</strong>.</li><li><strong>Ücretsiz danışmanlık bulun.</strong> Örneğin:</li><li>bir kiracı sendikası</li><li>bir adli yardım ofisi</li><li>bir konut yardım kuruluşu</li><li>ücretsiz bir borç danışmanlığı hizmeti</li><li><strong>Yaşadığınız yerdeki tahliye kurallarını öğrenin.</strong></li><li><strong>Acil para yardımını sorun.</strong></li><li>"Acil Nakit Hibeleri ve Kriz Ödemeleri" rehberimize bakın.</li></ul>
+<h2 id="neler-yapilmamali">Neler YAPILMAMALI</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Bunu görmezden gelmeyin.</strong></li><li>Ev sahibinizle konuşmaya devam edin.</li><li><strong>Mektupları veya duruşma tarihlerini görmezden gelmeyin.</strong></li><li>Duruşma tarihlerinde her zaman mahkemeye gidin.</li><li><strong>Ödeyebileceğinizden fazlasını ödemeyi kabul etmeyin.</strong></li><li>Danışmanlık almadan önce <strong>evinizden ayrılmayın</strong>.</li><li>Ev sahibiniz yasal adımlara uymak zorundadır.</li><li>Size evden çıkmanızı söylemek taciz olabilir.</li><li><strong>Tefeciden borç almayın.</strong></li><li>Tefeciler yasa dışı borç verenlerdir.</li><li>İngiltere'de (England) onları <strong>0300 555 2222</strong> numarasından bildirin.</li><li><strong>"Garantili" kira yardımı vaat eden kişilere para ödemeyin.</strong></li><li>Dolandırıcılar kira yardımı arayan kişileri hedef alır.</li></ul>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Ne kadar borcum olduğunu kontrol ettim.</li><li>☐ Ev sahibime yazılı olarak bildirdim.</li><li>Bir kopyasını sakladım.</li><li>☐ Bir bütçe yaptım.</li><li>☐ Karşılayabileceğim bir plan teklif ettim.</li><li>☐ Kira için alabileceğim sosyal yardımları kontrol ettim.</li><li>☐ Belediyemden yardım istedim (Birleşik Krallık).</li><li>Ya da 211'i aradım (ABD).</li><li>☐ Ücretsiz bir danışmanla konuştum.</li><li>☐ Makbuzları sakladım.</li></ul>
+<h2 id="zor-kelimeler">Zor kelimeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Ev sahibi:</strong> evinizi kiraladığınız kişi veya şirket.</li><li><strong>Kira borcu (rent arrears):</strong> geçmişten kalan, borçlu olduğunuz kira.</li><li><strong>Geri ödeme planı:</strong> parayı azar azar geri ödemek için bir plan.</li><li><strong>Bütçe:</strong> gelen ve giden paranın listesi.</li><li><strong>Makbuz:</strong> ödeme yaptığınızı kanıtlayan bir kâğıt.</li><li><strong>Sosyal yardım:</strong> yaşamanıza yardımcı olmak için devletten gelen para.</li><li><strong>Universal Credit:</strong> düşük gelirli kişiler için bir Birleşik Krallık sosyal yardımı.</li><li><strong>Housing Benefit:</strong> kirayı ödemeye yardımcı olan bir Birleşik Krallık sosyal yardımı.</li><li><strong>Belediye (council):</strong> yerel yönetiminiz.</li><li><strong>Borç danışmanı:</strong> borçlu olduğunuz parayla ilgili yardım eden kişi.</li><li><strong>Tahliye:</strong> evinizden çıkmaya zorlanmanız.</li><li><strong>Adli yardım (legal aid):</strong> düşük gelirli kişiler için ücretsiz hukuki yardım.</li><li><strong>Tefeci (loan shark):</strong> yasa dışı olarak borç para veren kişi.</li></ul>
+<h2 id="ba-lant-lar">Bağlantılar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>Shelter England, Özel kiracılıkta kira borçları: <a href="https://england.shelter.org.uk/housing_advice/eviction/rent_arrears_private_tenancy" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/eviction/rent_arrears_private_tenancy</a></li><li>Shelter England, Konut ödemeleri (eski adıyla discretionary housing payments): <a href="https://england.shelter.org.uk/housing_advice/benefits/discretionary_housing_payment_dhp" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/benefits/discretionary_housing_payment_dhp</a></li><li>Shelter England, Acil yardım hattı: <a href="https://england.shelter.org.uk/get_help/helpline" rel="noopener noreferrer">https://england.shelter.org.uk/get_help/helpline</a></li><li>Citizens Advice, Kira borçlarıyla başa çıkmak (özel kiracılıklar, İngiltere [England]): <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-rent-arrears-private-tenancies/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-rent-arrears-private-tenancies/</a></li><li>Citizens Advice, Bize ulaşın: <a href="https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/about-us/contact-us/contact-us/contact-us/</a></li><li>GOV.UK, Konut masrafları ve Universal Credit: <a href="https://www.gov.uk/housing-and-universal-credit" rel="noopener noreferrer">https://www.gov.uk/housing-and-universal-credit</a></li><li>GOV.UK, Discretionary Housing Payment başvurusu (Galler; İngiltere [England]'de yerini başka bir program aldı): <a href="https://www.gov.uk/government/publications/claiming-discretionary-housing-payments/claiming-discretionary-housing-payments" rel="noopener noreferrer">https://www.gov.uk/government/publications/claiming-discretionary-housing-payments/claiming-discretionary-housing-payments</a></li><li>GOV.UK, Crisis and Resilience Fund: İngiltere'deki (England) yerel yönetimler için kılavuz (1 Nisan 2026 - 31 Mart 2029): <a href="https://www.gov.uk/government/publications/crisis-and-resilience-fund-guidance-for-local-authorities-in-england-1-april-2026-to-31-march-2029/the-crisis-and-resilience-fund-guidance-for-local-authorities-in-england-1-april-2026-to-31-march-2029" rel="noopener noreferrer">https://www.gov.uk/government/publications/crisis-and-resilience-fund-guidance-for-local-authorities-in-england-1-april-2026-to-31-march-2029/the-crisis-and-resilience-fund-guidance-for-local-authorities-in-england-1-april-2026-to-31-march-2029</a></li><li>GOV.UK, Alacaklılar için Debt Respite Scheme (Breathing Space) kılavuzu: <a href="https://www.gov.uk/government/publications/debt-respite-scheme-breathing-space-guidance/debt-respite-scheme-breathing-space-guidance-for-creditors" rel="noopener noreferrer">https://www.gov.uk/government/publications/debt-respite-scheme-breathing-space-guidance/debt-respite-scheme-breathing-space-guidance-for-creditors</a></li><li>GOV.UK, Bir tefeciyi bildirin: <a href="https://www.gov.uk/report-loan-shark" rel="noopener noreferrer">https://www.gov.uk/report-loan-shark</a></li><li>mygov.scot, Discretionary Housing Payment başvurusu: <a href="https://www.mygov.scot/discretionary-housing-payment" rel="noopener noreferrer">https://www.mygov.scot/discretionary-housing-payment</a></li><li>Shelter Scotland, Kira borçlarıyla nasıl başa çıkılır: <a href="https://scotland.shelter.org.uk/housing_advice/money_help/rent_arrears" rel="noopener noreferrer">https://scotland.shelter.org.uk/housing_advice/money_help/rent_arrears</a></li><li>Housing Rights (Kuzey İrlanda), Kira borçları: <a href="https://www.housingrights.org.uk/housing-advice/eviction/rent-arrears" rel="noopener noreferrer">https://www.housingrights.org.uk/housing-advice/eviction/rent-arrears</a></li><li>National Debtline, Bize ulaşın: <a href="https://www.nationaldebtline.org/contact-us/" rel="noopener noreferrer">https://www.nationaldebtline.org/contact-us/</a></li><li>StepChange, Bize ulaşın: <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>CFPB, Kiracılar için yardım: <a href="https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/" rel="noopener noreferrer">https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/</a></li><li>CFPB, Kira ve faturaları ödemek için yardım alın: <a href="https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/get-help-paying-rent-and-bills/" rel="noopener noreferrer">https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/get-help-paying-rent-and-bills/</a></li><li>CFPB, Kira geri ödemesi hakkında bir konuşma başlatın: <a href="https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/start-a-conversation-about-rent-repayment/" rel="noopener noreferrer">https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/start-a-conversation-about-rent-repayment/</a></li><li>CFPB, Tahliyeyle karşı karşıyaysanız ne yapmalısınız: <a href="https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/" rel="noopener noreferrer">https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/</a></li><li>US Treasury, Emergency Rental Assistance SSS ("Kira yardımı mı arıyorsunuz?"): <a href="https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/emergency-rental-assistance-program/faqs" rel="noopener noreferrer">https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/emergency-rental-assistance-program/faqs</a></li><li>211, Konut masraflarına yardım: <a href="https://www.211.org/get-help/housing-expenses" rel="noopener noreferrer">https://www.211.org/get-help/housing-expenses</a></li><li>Legal Services Corporation, Hukuki yardım alın: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Kira Borcunuz mu Var? Şimdi Ne Yapmalısınız</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Behind on Rent? What to Do Now English version: free-help/guides/easy-read-behind-on-rent-what-to-do-now.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/easy-read-behind-on-rent.html" lang="en" hreflang="en" dir="ltr">Behind on Rent Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-behind-on-rent-what-to-do-now.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
