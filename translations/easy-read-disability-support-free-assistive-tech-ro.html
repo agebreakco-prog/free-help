@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Sprijin pentru persoanele cu dizabilități și tehnologie de asistență gratuită</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Sprijin pentru persoanele cu dizabilități și tehnologie de asistență gratuită">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Sprijin pentru persoanele cu dizabilități și tehnologie de asistență gratuită">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-disability-support-free-assistive-tech-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-disability-support-free-assistive-tech.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-sprijin-pentru-persoanele-cu-dizabilit-i-i-teh">Ușor de citit: Sprijin pentru persoanele cu dizabilități și tehnologie de asistență gratuită</h1>
+<p><strong>Notă:</strong> serviciile din diferite țări prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="v-sim-i-i-n-singur-tate-sau-cu-moralul-sc-zut">Vă simțiți în singurătate sau cu moralul scăzut?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Vă simțiți <strong>în izolare</strong> sau cu moralul scăzut?</p>
+<p>Găsiți aici o <strong>linie de asistență</strong> gratuită:</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Aproximativ 1,3 miliarde de oameni trăiesc cu o <strong>dizabilitate semnificativă</strong>.</p>
+<p>Asta înseamnă 1 din 6 oameni din lume.</p>
+<p>Aceste date provin de la <strong>Organizația Mondială a Sănătății (WHO)</strong>.</p>
+<p>Peste 2,5 miliarde de oameni au nevoie de un <strong>produs de asistență</strong>.</p>
+<p>Au nevoie de cel puțin 1.</p>
+<p>De exemplu:</p>
+<ul><li>ochelari</li><li>un aparat auditiv</li><li>un scaun rulant</li><li>un program software</li></ul>
+<p>Multe instrumente utile sunt gratuite.</p>
+<p>Multe se află deja pe telefonul sau pe computerul dumneavoastră.</p>
+<p>Acest ghid vă arată de unde să începeți.</p>
+<p>Fiecare țară are propriile reguli despre <strong>prestațiile sociale</strong> și <strong>drepturile</strong> persoanelor cu dizabilități.</p>
+<p>Verificați site-ul oficial al guvernului din țara dumneavoastră.</p>
+<h2 id="1-instrumente-gratuite-aflate-deja-pe-dispozitivele-dumneavo">1. Instrumente gratuite aflate deja pe dispozitivele dumneavoastră</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<p>Nu este nevoie să cumpărați nimic pentru a le încerca.</p>
+<p><strong>Windows</strong></p>
+<ul><li><strong>Narrator</strong> este <strong>cititorul de ecran</strong> integrat în Windows.</li><li>Citește textul cu voce tare.</li><li>Vă ajută să folosiți computerul fără ecran.</li><li>Ghidul complet de la Microsoft: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Alte funcții integrate în Windows:</li><li>Magnifier (lupă)</li><li>contrast ridicat</li><li>subtitrări live</li><li>tastare vocală</li></ul>
+<p><strong>Apple (iPhone, iPad, Mac)</strong></p>
+<ul><li><strong>VoiceOver</strong> este cititorul de ecran integrat de la Apple.</li><li>Cum îl activați și cum exersați: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Apple mai are:</li><li>Zoom</li><li>Magnifier (lupă)</li><li>Speak Screen (rostirea ecranului)</li><li>Voice Control (control vocal)</li><li>suport pentru dispozitive auditive</li><li>Asistență Apple pentru <strong>accesibilitate</strong>: <a href="https://support.apple.com/accessibility" rel="noopener noreferrer">https://support.apple.com/accessibility</a></li></ul>
+<p><strong>Android</strong></p>
+<ul><li><strong>TalkBack</strong> este cititorul de ecran integrat în Android.</li><li><a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>Ajutor Google pentru accesibilitate pentru toate produsele sale:</li><li><a href="https://support.google.com/accessibility/" rel="noopener noreferrer">https://support.google.com/accessibility/</a></li></ul>
+<p><strong>Linux</strong></p>
+<ul><li><strong>Orca</strong> este un cititor de ecran gratuit.</li><li>Este pentru mediul desktop GNOME.</li><li><a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li></ul>
+<p><strong>Sfat:</strong></p>
+<ol><li>Intrați în Setări.</li><li>Căutați „Accessibility” (Accesibilitate).</li><li>Încercați câte 1 funcție pe rând.</li></ol>
+<h2 id="2-cititor-de-ecran-gratuit-pentru-windows-nvda">2. Cititor de ecran gratuit pentru Windows: NVDA</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<p><strong>NVDA</strong> înseamnă NonVisual Desktop Access.</p>
+<p>Este un cititor de ecran gratuit pentru Windows.</p>
+<p>Funcționează pe Windows 10 și pe versiunile ulterioare.</p>
+<p>Este <strong>open-source</strong>.</p>
+<p>Oricine îl poate descărca gratuit.</p>
+<p>Site-ul cere o <strong>donație</strong>.</p>
+<p>Dar există și opțiunea de a nu face nicio donație.</p>
+<ul><li>Descărcare: <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Despre NVDA: <a href="https://www.nvaccess.org/about-nvda/" rel="noopener noreferrer">https://www.nvaccess.org/about-nvda/</a></li></ul>
+<h2 id="3-aplica-ii-gratuite-pentru-telefon-pentru-persoanele-nev-z-">3. Aplicații gratuite pentru telefon pentru persoanele nevăzătoare sau cu vedere slabă</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Be My Eyes</strong></li><li>Vă pune în legătură, prin apel video, cu <strong>voluntari văzători</strong>.</li><li>Voluntarii sunt din întreaga lume.</li><li>Apelurile sunt gratuite.</li><li>Puteți face câte apeluri doriți.</li><li><a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li><strong>Seeing AI</strong></li><li>Este o aplicație gratuită de la Microsoft.</li><li>Folosește camera telefonului dumneavoastră.</li><li>Vă descrie lumea din jurul dumneavoastră.</li><li>De exemplu: texte și obiecte.</li><li><a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li></ul>
+<h2 id="4-cum-g-si-i-sprijin-acolo-unde-locui-i">4. Cum găsiți sprijin acolo unde locuiți</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p><strong>Europa</strong></p>
+<ul><li><strong>European Disability Forum</strong></li><li>Este <strong>organizația-umbrelă</strong> a organizațiilor persoanelor cu dizabilități din Europa.</li><li>Vă poate îndruma către organizațiile sale membre din diferite țări.</li><li><a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li><strong>European Disability Card</strong></li><li>Acest card a fost creat printr-o lege a UE.</li><li>Legea a fost adoptată în 2024.</li><li>Legea a creat și un <strong>European Parking Card</strong> îmbunătățit.</li><li>Cardurile vă ajută când călătoriți în alte țări din UE.</li><li>Ele vă ajută să vă fie recunoscut acolo <strong>statutul de persoană cu dizabilități</strong>.</li><li>De exemplu: pentru <strong>reduceri</strong> sau pentru <strong>acces</strong>.</li><li>Verificați când începe țara dumneavoastră să elibereze cardurile.</li><li><a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li></ul>
+<p><strong>SUA</strong></p>
+<ul><li>USAGov prezintă servicii pentru persoanele cu dizabilități.</li><li>Prezintă și prestații sociale și ajutor pentru locuință.</li><li><a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov explică drepturile dumneavoastră.</li><li>Acestea sunt drepturile conform <strong>Americans with Disabilities Act</strong>.</li><li><a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li></ul>
+<p><strong>Regatul Unit</strong></p>
+<ul><li><strong>Scope</strong> oferă informații și sprijin gratuite.</li><li><a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li><strong>Disability Rights UK</strong> are ghiduri despre prestații sociale și drepturi.</li><li><a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<p><strong>În restul lumii</strong></p>
+<ul><li>Căutați „[țara dumneavoastră] disability services”.</li><li>Căutați pe site-urile oficiale ale guvernului.</li><li>Acestea se termină adesea în .gov.</li><li>Sau se termină în <strong>domeniul</strong> guvernamental al țării dumneavoastră.</li><li>Cereți medicului dumneavoastră sau unui <strong>asistent social</strong> o <strong>trimitere</strong>.</li></ul>
+<h2 id="5-cum-ob-ine-i-produse-de-asisten-gratuit-sau-ieftin">5. Cum obțineți produse de asistență gratuit sau ieftin</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="" width="48" height="48"></p>
+<p><strong>Listă de verificare:</strong></p>
+<ul><li>☐ Întrebați medicul sau serviciul de sănătate.</li><li>Multe țări plătesc pentru scaune rulante, aparate auditive sau <strong>dispozitive de comunicare</strong>.</li><li>☐ Întrebați școala, colegiul sau angajatorul.</li><li>Unele sunt obligate prin lege să facă <strong>„reasonable adjustments” (adaptări rezonabile)</strong> sau să ofere <strong>facilități</strong>.</li><li>☐ Contactați o <strong>organizație caritabilă</strong> pentru persoanele cu dizabilități.</li><li>Unele împrumută sau dăruiesc echipamente.</li><li>☐ Căutați programe de <strong>reciclare a echipamentelor</strong> sau <strong>programe de împrumut</strong> din zona dumneavoastră.</li><li>☐ Încercați programele gratuite și funcțiile integrate înainte să cumpărați.</li></ul>
+<h2 id="6-cunoa-te-i-v-drepturile-la-locul-de-munc-i-la-coal">6. Cunoașteți-vă drepturile la locul de muncă și la școală</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="" width="48" height="48"></p>
+<p>În multe țări:</p>
+<ul><li>Angajatorii trebuie să facă schimbări rezonabile, astfel încât să vă puteți face treaba.</li><li>Școlile și universitățile trebuie să sprijine studenții cu dizabilități.</li><li>De obicei, nu este obligatoriu să dezvăluiți detalii medicale.</li><li>Doar ceea ce este necesar.</li></ul>
+<p><strong>Păstrați o evidență:</strong></p>
+<ol><li>Notați ce cereți.</li><li>Notați răspunsurile.</li><li>Păstrați copii ale e-mailurilor.</li></ol>
+<p>Ați primit un refuz?</p>
+<p>Atunci cereți ajutor unei organizații pentru persoanele cu dizabilități.</p>
+<p>Sau cereți ajutor unui <strong>serviciu juridic</strong> gratuit.</p>
+<h2 id="7-s-n-tate-i-bun-stare">7. Sănătate și bunăstare</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>WHO spune că persoanele cu dizabilități se confruntă cu multe <strong>inechități în domeniul sănătății</strong>.</p>
+<p>Ele au un risc mai mare pentru unele afecțiuni.</p>
+<p><strong>Controalele medicale</strong> regulate contează.</p>
+<ul><li>☐ Cereți <strong>programări accesibile</strong>.</li><li>De exemplu: un timp mai lung.</li><li>Sau un <strong>interpret de limbaj mimico-gestual</strong>.</li><li>Sau scrisori <strong>ușor de citit</strong>.</li><li>☐ Veniți cu o persoană de încredere, dacă vă ajută.</li><li>☐ Vă simțiți în izolare sau cu moralul scăzut?</li><li>Găsiți o linie de asistență gratuită: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am încercat setările de accesibilitate de pe dispozitivele mele.</li><li>☐ Folosesc Windows și am nevoie de un cititor de ecran?</li><li>Atunci am instalat NVDA.</li><li>☐ Am găsit organizația pentru persoanele cu dizabilități din țara mea.</li><li>☐ Am cerut informații despre echipamentele <strong>finanțate</strong>.</li><li>☐ Mi-am aflat drepturile la locul de muncă sau la școală.</li></ul>
+<h2 id="cuvinte-grele">Cuvinte grele</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>În izolare:</strong> fără legătură cu alți oameni.</li><li><strong>Linie de asistență:</strong> un serviciu pe care îl puteți contacta ca să vorbiți sau să primiți ajutor.</li><li><strong>Dizabilitate semnificativă:</strong> o dizabilitate care are un efect mare asupra vieții.</li><li><strong>Organizația Mondială a Sănătății (WHO):</strong> o organizație mondială care se ocupă de sănătate.</li><li><strong>Produs de asistență:</strong> un lucru care ajută o persoană să facă activitățile de zi cu zi.</li><li><strong>Prestații sociale:</strong> plăți sau ajutor pe care s-ar putea să le puteți primi.</li><li><strong>Drepturi:</strong> ceea ce legea spune că vi se cuvine.</li><li><strong>Cititor de ecran:</strong> un program care citește cu voce tare ce este pe ecran.</li><li><strong>Accesibilitate:</strong> lucruri făcute ușor de folosit.</li><li><strong>Open-source:</strong> codul său este distribuit în mod deschis.</li><li><strong>Donație:</strong> bani pe care îi dați ca să ajutați.</li><li><strong>Văzători:</strong> oameni care pot vedea.</li><li><strong>Voluntar:</strong> o persoană care alege să îi ajute pe alții.</li><li><strong>Organizație-umbrelă:</strong> o organizație formată din multe alte organizații.</li><li><strong>Statutul de persoană cu dizabilități:</strong> faptul că vi se recunoaște oficial dizabilitatea.</li><li><strong>Reducere:</strong> un preț mai mic.</li><li><strong>Acces:</strong> posibilitatea de a intra undeva sau de a folosi ceva.</li><li><strong>Americans with Disabilities Act (ADA):</strong> o lege din SUA despre drepturile persoanelor cu dizabilități.</li><li><strong>Domeniu:</strong> partea de la final a adresei unui site.</li><li><strong>Asistent social:</strong> o persoană a cărei meserie este să ajute oamenii cu probleme.</li><li><strong>Trimitere:</strong> atunci când cineva vă trimite la un alt serviciu.</li><li><strong>Dispozitiv de comunicare:</strong> un aparat care vă ajută să vorbiți cu alții.</li><li><strong>„Reasonable adjustments” (adaptări rezonabile)</strong> sau <strong>facilități:</strong> schimbări care ajută o persoană cu dizabilități.</li><li><strong>Organizație caritabilă:</strong> o organizație care ajută oamenii.</li><li><strong>Finanțat:</strong> plătit de altcineva.</li><li><strong>Reciclarea echipamentelor:</strong> echipamentele folosite sunt date mai departe altcuiva.</li><li><strong>Program de împrumut:</strong> un serviciu care vă împrumută lucruri.</li><li><strong>Serviciu juridic:</strong> un loc unde primiți ajutor cu probleme legate de lege.</li><li><strong>Inechități în domeniul sănătății:</strong> diferențe nedrepte în ceea ce privește sănătatea.</li><li><strong>Control medical:</strong> o vizită pentru verificarea sănătății dumneavoastră.</li><li><strong>Programare accesibilă:</strong> o vizită medicală organizată potrivit nevoilor dumneavoastră.</li><li><strong>Interpret de limbaj mimico-gestual:</strong> o persoană care transformă vorbirea în limbaj mimico-gestual.</li><li>Și limbajul mimico-gestual în vorbire.</li><li><strong>Ușor de citit:</strong> scris cu cuvinte simple.</li></ul>
+<h2 id="linkuri">Linkuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>WHO fact sheet, Disability: <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/disability-and-health</a></li><li>WHO fact sheet, Assistive technology: <a href="https://www.who.int/news-room/fact-sheets/detail/assistive-technology" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/assistive-technology</a></li><li>NV Access (NVDA): <a href="https://www.nvaccess.org/download/" rel="noopener noreferrer">https://www.nvaccess.org/download/</a></li><li>Microsoft, Complete guide to Narrator: <a href="https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator" rel="noopener noreferrer">https://support.microsoft.com/en-us/accessibility/windows/narrator/complete-guide-to-narrator</a></li><li>Apple Support, VoiceOver: <a href="https://support.apple.com/guide/iphone/iph3e2e415f/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/iph3e2e415f/ios</a></li><li>Google, TalkBack: <a href="https://support.google.com/accessibility/android/answer/6283677" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/6283677</a></li><li>GNOME, Orca: <a href="https://help.gnome.org/orca/" rel="noopener noreferrer">https://help.gnome.org/orca/</a></li><li>Be My Eyes: <a href="https://www.bemyeyes.com/" rel="noopener noreferrer">https://www.bemyeyes.com/</a></li><li>Seeing AI: <a href="https://www.seeingai.com/" rel="noopener noreferrer">https://www.seeingai.com/</a></li><li>European Disability Forum: <a href="https://www.edf-feph.org/" rel="noopener noreferrer">https://www.edf-feph.org/</a></li><li>European Commission, European Disability Card: <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en" rel="noopener noreferrer">https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-disability-card-and-european-parking-card-persons-disabilities_en</a></li><li>USAGov, Disability services: <a href="https://www.usa.gov/disability-services" rel="noopener noreferrer">https://www.usa.gov/disability-services</a></li><li>ADA.gov: <a href="https://www.ada.gov/" rel="noopener noreferrer">https://www.ada.gov/</a></li><li>Scope: <a href="https://www.scope.org.uk/" rel="noopener noreferrer">https://www.scope.org.uk/</a></li><li>Disability Rights UK: <a href="https://www.disabilityrightsuk.org/" rel="noopener noreferrer">https://www.disabilityrightsuk.org/</a></li></ul>
+<h2 id="de-unde-provin-aceste-informa-ii">De unde provin aceste informații</h2>
+<p>Acest ghid Easy Read folosește doar informații din ghidul complet.</p>
+<p>Respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile lor se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Aceasta este versiunea ușor de citit a ghidului: „Viața cu o dizabilitate: cum găsiți sprijin și tehnologie de asistență gratuită”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Living With a Disability: Finding Support and Free Assistive Technology English version: free-help/guides/easy-read-disability-support-free-assistive-tech.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-disability-support-free-assistive-tech.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

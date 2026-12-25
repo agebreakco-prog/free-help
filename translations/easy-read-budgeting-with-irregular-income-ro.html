@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Bugetul când venitul dumneavoastră se schimbă</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Bugetul când venitul dumneavoastră se schimbă">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Bugetul când venitul dumneavoastră se schimbă">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-budgeting-with-irregular-income.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-budgeting-with-irregular-income-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-budgeting-with-irregular-income.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-bugetul-c-nd-venitul-dumneavoastr-se-schimb">Ușor de citit: Bugetul când venitul dumneavoastră se schimbă</h1>
+<p><strong>Notă:</strong> serviciile din diferite țări prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Plata dumneavoastră se schimbă în fiecare săptămână sau lună?</p>
+<p>De exemplu, în munca prin <strong>platforme</strong>, munca <strong>sezonieră</strong> sau munca <strong>freelance</strong>.</p>
+<p>Atunci sfaturile obișnuite despre <strong>buget</strong> nu se potrivesc.</p>
+<p>O lună este bună.</p>
+<p>Luna următoare este goală.</p>
+<p>Acest ghid vă arată o metodă simplă de a face venitul mai stabil.</p>
+<h2 id="1-afla-i-v-suma-minim-necesar">1. Aflați-vă suma „minimă necesară”</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="" width="48" height="48"></p>
+<p>Suma dumneavoastră <strong>minimă necesară</strong> este cea mai mică sumă de bani de care aveți nevoie.</p>
+<p>Este cea mai mică sumă de care aveți nevoie pentru 1 lună.</p>
+<p>Notați doar lucrurile pe care trebuie să le plătiți:</p>
+<ul><li>☐ Chiria sau rata la <strong>credit ipotecar</strong></li><li>☐ Energia și apa</li><li>☐ Mâncarea</li><li>Cumpărături de bază, nu <strong>mâncare la pachet</strong>.</li><li>☐ Transportul până la locul de muncă</li><li>☐ Telefonul</li><li>☐ Plățile minime pe care trebuie să le faceți pentru datorii</li><li>☐ <strong>Asigurările</strong> pe care trebuie să le aveți</li><li>☐ <strong>Îngrijirea copiilor</strong></li><li>☐ Impozitul pe care îl veți datora</li><li>Vedeți partea 5.</li></ul>
+<p>Adunați-le.</p>
+<p>Aceasta este suma dumneavoastră minimă necesară.</p>
+<p>Este cea mai importantă sumă din acest ghid.</p>
+<h2 id="2-uita-i-v-la-veniturile-din-trecut">2. Uitați-vă la veniturile din trecut</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<p>Adunați <strong>extrasele de cont</strong> sau evidențele plăților.</p>
+<p>Adunați-le pentru ultimele 6 până la 12 luni.</p>
+<ol><li>Notați cât ați încasat în fiecare lună.</li><li>Găsiți luna cu venitul <strong>cel mai mic</strong>.</li><li>Găsiți luna <strong>medie</strong>.</li></ol>
+<p>Planificați-vă cheltuielile în funcție de luna cu venitul cel mai mic.</p>
+<p>Nu planificați în funcție de luna medie.</p>
+<p>Astfel, lunile bune sunt un bonus, nu o capcană.</p>
+<p>Această muncă este nouă pentru dumneavoastră?</p>
+<p>Atunci planificați pornind de la o estimare scăzută.</p>
+<p>O surpriză plăcută este mai bună decât să rămâneți fără bani.</p>
+<h2 id="3-pl-ti-i-v-un-salariu">3. Plătiți-vă un „salariu”</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p>Acesta este trucul principal când plata dumneavoastră se schimbă.</p>
+<ol><li>Deschideți un cont separat doar pentru banii pe care îi câștigați.</li></ol>
+<ul><li>Sau o <strong>pușculiță</strong> de economii.</li><li>Numiți-l <strong>cont de colectare</strong>.</li></ul>
+<ol><li>Fiecare plată din muncă intră mai întâi în contul de colectare.</li><li>O dată pe lună, mutați o sumă fixă în contul dumneavoastră de zi cu zi.</li></ol>
+<ul><li>Acesta este „<strong>salariul</strong>” dumneavoastră.</li></ul>
+<ol><li>La început, stabiliți salariul aproape de suma minimă necesară.</li></ol>
+<p>În lunile bune, banii se adună în contul de colectare.</p>
+<p>În lunile proaste, vă plătiți în continuare.</p>
+<p>Plătiți din ce ați economisit.</p>
+<p>Multe aplicații bancare vă permit să creați gratuit pușculițe sau <strong>subconturi</strong>.</p>
+<p>Întrebați la banca dumneavoastră.</p>
+<h2 id="4-construi-i-o-rezerv-pas-cu-pas">4. Construiți o rezervă, pas cu pas</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<p><strong>Rezerva</strong> este suma de bani care plătește lunile slabe.</p>
+<ul><li><strong>Pasul 1:</strong> Economisiți suma minimă necesară pentru 1 lună.</li><li><strong>Pasul 2:</strong> Ajungeți treptat la 3 luni.</li><li><strong>Pasul 3:</strong> Munca dumneavoastră este sezonieră?</li><li>Atunci economisiți suficient pentru întreaga <strong>perioadă din afara sezonului</strong>.</li></ul>
+<p>Contează chiar și sumele mici.</p>
+<p>Puteți muta un <strong>procent</strong> stabilit din fiecare plată, de exemplu 10%.</p>
+<p>Este mai ușor decât o sumă fixă.</p>
+<h2 id="5-pune-i-deoparte-imediat-banii-pentru-impozit">5. Puneți deoparte imediat banii pentru impozit</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p>Lucrați <strong>pe cont propriu</strong>?</p>
+<p>Atunci impozitul adesea nu este reținut din plata dumneavoastră.</p>
+<p>O factură mare de impozit poate sosi după câteva luni.</p>
+<ul><li>☐ O parte din fiecare plată mutată într-o pușculiță separată pentru impozit.</li><li>☐ Am verificat la <strong>autoritatea fiscală</strong> din țara mea cât trebuie să pun deoparte.</li><li>☐ Am aflat termenele-limită de plată.</li><li>Le-am trecut în calendarul meu.</li><li>☐ <strong>Chitanțele</strong> pentru cheltuielile de muncă păstrate.</li><li>Unele vă pot reduce impozitul.</li></ul>
+<p><strong>Ajutor oficial:</strong></p>
+<ul><li><strong>Regatul Unit:</strong> GOV.UK „Working for yourself”.</li><li><a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li><strong>Regatul Unit:</strong> GOV.UK Self Assessment.</li><li><a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li><strong>SUA:</strong> IRS Gig economy tax center.</li><li><a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li><strong>SUA:</strong> IRS Estimated taxes.</li><li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li></ul>
+<h2 id="6-pl-ti-i-mai-nt-i-lucrurile-cele-mai-importante">6. Plătiți mai întâi lucrurile cele mai importante</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<p>Când intră bani, plătiți lucrurile în această ordine:</p>
+<ol><li>Locuința</li><li>Energia și apa</li><li>Mâncarea</li><li>Impozitele și eventualele <strong>amenzi stabilite de instanță</strong></li><li>Transportul până la locul de muncă</li><li>Alte datorii</li><li>Tot restul</li></ol>
+<p>În unele țări, neplata unor plăți este mai gravă.</p>
+<p>Acestea sunt plățile pentru locuință, energie sau impozite.</p>
+<p>Neplata lor este mai gravă decât neplata altor facturi.</p>
+<h2 id="7-planifica-i-cheltuielile-mari-pe-care-ti-i-c-le-ve-i-avea">7. Planificați cheltuielile mari pe care știți că le veți avea</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Unele cheltuieli apar o dată pe an.</p>
+<p>Vă afectează când uitați de ele.</p>
+<ul><li>☐ Taxa auto, asigurarea și reparațiile mașinii</li><li>☐ Un telefon sau un laptop nou</li><li>Acestea sunt instrumentele dumneavoastră de lucru.</li><li>☐ Zilele de naștere și sărbătorile</li><li>☐ Cheltuielile pentru școală</li><li>☐ <strong>Abonamentele</strong> sau <strong>licențele</strong> pe care le plătiți o dată pe an</li></ul>
+<p>Adunați totalul pe un an.</p>
+<p>Împărțiți-l la 12.</p>
+<p>Economisiți această sumă în fiecare lună.</p>
+<h2 id="8-face-i-venitul-mai-stabil">8. Faceți venitul mai stabil</h2>
+<p><img class="er-icon" src="../easy-read-icons/briefcase.svg" alt="" width="48" height="48"></p>
+<ul><li>Cereți <strong>clienților obișnuiți</strong> un abonament lunar (<strong>retainer</strong>).</li><li>Acesta este în locul lucrărilor ocazionale.</li><li>Trimiteți <strong>facturile</strong> la timp.</li><li>Reveniți politicos.</li><li>Stabiliți în scris <strong>condiții clare de plată</strong> înainte să începeți.</li><li>În lunile slabe, căutați muncă suplimentară de scurtă durată în zona dumneavoastră.</li><li>Verificați dacă puteți primi sprijin între lucrări.</li><li>Unele țări oferă <strong>prestații sociale pentru persoanele care lucrează</strong> sau <strong>credite fiscale</strong>.</li><li>Acestea sunt pentru venituri mici sau inegale.</li></ul>
+<h2 id="9-o-rutin-lunar-simpl-20-de-minute">9. O rutină lunară simplă (20 de minute)</h2>
+<p><img class="er-icon" src="../easy-read-icons/clock.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am adunat ce a intrat luna aceasta.</li><li>☐ Salariul mutat în contul de zi cu zi.</li><li>☐ Partea pentru impozit mutată în pușculița pentru impozit.</li><li>☐ Orice sumă în plus adăugată la rezervă.</li><li>☐ Am verificat facturile care urmează luna viitoare.</li><li>☐ Am actualizat lista persoanelor care încă îmi datorează bani.</li></ul>
+<h2 id="10-ave-i-deja-restan-e-la-pl-i">10. Aveți deja restanțe la plăți?</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>Contactați din timp persoanele cărora le datorați bani.</li><li>Cereți un <strong>plan de plată</strong>.</li><li>Obțineți gratuit <strong>consiliere privind datoriile</strong>.</li><li>Este <strong>confidențială</strong>.</li><li><strong>Regatul Unit:</strong> StepChange.</li><li><a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li><strong>Regatul Unit:</strong> ajutorul Citizens Advice pentru buget.</li><li><a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li><strong>Australia:</strong> instrumentele de buget Moneysmart.</li><li><a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li><strong>SUA:</strong> Sunați sau trimiteți un SMS la <strong>211</strong> pentru ajutor local.</li><li>Sau vizitați <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Evitați <strong>împrumuturile de tip payday loan</strong> și ofertele de „bani rapizi”.</li><li>Costurile sunt de obicei foarte mari.</li></ul>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Suma minimă necesară calculată.</li><li>☐ Luna cu cel mai mic venit găsită.</li><li>☐ Cont de colectare deschis.</li><li>Îmi plătesc un salariu.</li><li>☐ Rezervă începută, chiar și una mică.</li><li>☐ Bani pentru impozit puși deoparte din fiecare plată.</li><li>☐ Rutina lunară de 20 de minute făcută.</li></ul>
+<h2 id="cuvinte-grele">Cuvinte grele</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Munca prin platforme:</strong> muncă formată din multe lucrări scurte.</li><li><strong>Munca sezonieră:</strong> muncă doar în anumite perioade ale anului.</li><li><strong>Munca freelance:</strong> lucrați pe cont propriu pentru diferiți clienți.</li><li><strong>Buget:</strong> un plan pentru banii dumneavoastră.</li><li><strong>Suma minimă necesară:</strong> cea mai mică sumă de bani de care aveți nevoie pentru 1 lună.</li><li><strong>Credit ipotecar:</strong> un împrumut pentru a cumpăra o locuință.</li><li><strong>Mâncare la pachet:</strong> mâncare gata făcută pe care o cumpărați de la un magazin sau restaurant.</li><li><strong>Asigurare:</strong> plătiți o companie.</li><li>Asigurarea ajută la plată dacă ceva nu merge bine.</li><li><strong>Îngrijirea copiilor:</strong> altcineva are grijă de copiii dumneavoastră.</li><li><strong>Extras de cont:</strong> o listă cu banii intrați și ieșiți.</li><li><strong>Cel mai mic:</strong> mai mic decât toate celelalte.</li><li><strong>Medie:</strong> adunați toate lunile.</li><li>Apoi împărțiți la numărul de luni.</li><li><strong>Pușculiță</strong> sau <strong>subcont:</strong> o parte separată a contului dumneavoastră bancar.</li><li><strong>Cont de colectare:</strong> unde ajung mai întâi banii pe care îi câștigați.</li><li><strong>Salariu:</strong> o sumă fixă de plată în fiecare lună.</li><li><strong>Rezervă:</strong> bani economisiți pentru lunile slabe.</li><li><strong>Perioada din afara sezonului:</strong> partea din an fără muncă sezonieră.</li><li><strong>Procent (%):</strong> o parte din suma întreagă.</li><li><strong>Pe cont propriu:</strong> lucrați pentru dumneavoastră, nu pentru un șef.</li><li><strong>Autoritatea fiscală:</strong> biroul pentru impozite.</li><li><strong>Chitanță:</strong> o hârtie care arată ce ați plătit.</li><li><strong>Amendă stabilită de instanță:</strong> bani pe care o instanță spune că trebuie să îi plătiți.</li><li><strong>Abonament:</strong> o plată regulată pentru un serviciu.</li><li><strong>Licență:</strong> o permisiune oficială de a face sau de a folosi ceva.</li><li><strong>Client obișnuit:</strong> o persoană sau o firmă care vă dă adesea de lucru.</li><li><strong>Retainer (abonament lunar):</strong> o sumă fixă pe care un client v-o plătește în fiecare lună.</li><li><strong>Factură:</strong> o hârtie prin care cereți unui client să vă plătească.</li><li><strong>Condiții de plată:</strong> când și cum vă va plăti un client.</li><li><strong>Prestații sociale pentru persoanele care lucrează</strong> sau <strong>credite fiscale:</strong> bani pe care îi dau unele țări.</li><li>Sunt pentru persoanele cu venituri mici sau inegale.</li><li><strong>Plan de plată:</strong> plătiți ce datorați în sume mici, de-a lungul timpului.</li><li><strong>Consiliere privind datoriile:</strong> ajutor cu banii pe care îi datorați.</li><li><strong>Confidențial:</strong> privat. Ei nu spun altor persoane.</li><li><strong>Împrumut de tip payday loan:</strong> un împrumut scurt până la următoarea plată.</li></ul>
+<h2 id="linkuri">Linkuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Working for yourself: <a href="https://www.gov.uk/working-for-yourself" rel="noopener noreferrer">https://www.gov.uk/working-for-yourself</a></li><li>GOV.UK, Self Assessment tax returns: <a href="https://www.gov.uk/self-assessment-tax-returns" rel="noopener noreferrer">https://www.gov.uk/self-assessment-tax-returns</a></li><li>IRS, Gig economy tax center (SUA): <a href="https://www.irs.gov/businesses/gig-economy-tax-center" rel="noopener noreferrer">https://www.irs.gov/businesses/gig-economy-tax-center</a></li><li>IRS, Estimated taxes (SUA): <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" rel="noopener noreferrer">https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes</a></li><li>StepChange Debt Charity (Regatul Unit): <a href="https://www.stepchange.org/" rel="noopener noreferrer">https://www.stepchange.org/</a></li><li>Citizens Advice, Budgeting (Regatul Unit): <a href="https://www.citizensadvice.org.uk/debt-and-money/budgeting1/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/budgeting1/</a></li><li>Moneysmart, Budgeting (Australia): <a href="https://moneysmart.gov.au/budgeting" rel="noopener noreferrer">https://moneysmart.gov.au/budgeting</a></li><li>211 (United Way, SUA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<h2 id="de-unde-provin-aceste-informa-ii">De unde provin aceste informații</h2>
+<p>Acest ghid Easy Read folosește doar informații din ghidul complet.</p>
+<p>Respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile lor se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Aceasta este versiunea ușor de citit a ghidului: „Bugetul când aveți venituri neregulate (muncă prin platforme, sezonieră și freelance)”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Budgeting With Irregular Income (Gig, Seasonal and Freelance Work) English version: free-help/guides/easy-read-budgeting-with-irregular-income.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-budgeting-with-irregular-income.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

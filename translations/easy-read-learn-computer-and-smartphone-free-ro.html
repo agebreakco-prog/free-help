@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Cum învățați gratuit să folosiți un computer și un smartphone</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Cum învățați gratuit să folosiți un computer și un smartphone">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Cum învățați gratuit să folosiți un computer și un smartphone">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-learn-computer-and-smartphone-free-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-learn-computer-and-smartphone-free.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-cum-nv-a-i-gratuit-s-folosi-i-un-computer-i-un">Ușor de citit: Cum învățați gratuit să folosiți un computer și un smartphone</h1>
+<p><strong>Notă:</strong> serviciile din diferite țări prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Nu este niciodată prea târziu să învățați.</p>
+<p>Nu este obligatoriu să vă „pricepeți la tehnologie”.</p>
+<p>Aveți nevoie doar de <strong>răbdare</strong> și de câteva lecții gratuite.</p>
+<p>Acest ghid se adresează:</p>
+<ul><li>persoanelor care abia încep</li><li>persoanelor în vârstă</li><li>oricui le oferă ajutor</li></ul>
+<h2 id="ce-ve-i-putea-face">Ce veți putea face</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<p>Exersați puțin câte puțin, timp de câteva săptămâni.</p>
+<p>După aceea, majoritatea oamenilor pot:</p>
+<ul><li>Să trimită e-mailuri și mesaje.</li><li>Să facă <strong>apeluri video</strong>.</li><li>Să caute pe internet și să citească știri.</li><li>Să completeze formulare online.</li><li>De exemplu: pentru <strong>prestații sociale</strong>, programări și cereri de angajare.</li><li>Să folosească în siguranță <strong>serviciile bancare online</strong> și cumpărăturile online.</li><li>Să recunoască <strong>înșelătoriile</strong>.</li><li>Să își păstreze <strong>conturile</strong> în siguranță.</li></ul>
+<h2 id="pasul-1-ncepe-i-cu-lec-ii-online-gratuite">Pasul 1: Începeți cu lecții online gratuite</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<p>Aceste site-uri sunt gratuite.</p>
+<p>Sunt create pentru persoanele care abia încep.</p>
+<ul><li><strong>LearnFree</strong></li><li>Numele său vechi era GCFGlobal sau GCF LearnFree.</li><li>Lecții gratuite cu imagini și videoclipuri.</li><li>Învățați în ritmul dumneavoastră.</li><li>Puncte de pornire bune:</li><li>Computers 101.</li><li>Componentele unui computer.</li><li>Folosirea <strong>mouse-ului</strong>.</li><li>Computer Basics.</li><li>Android Basics. Este pentru telefoanele <strong>Android</strong>.</li><li>Internet Safety.</li><li>Există și Windows Basics, o lecție de tastare, Word și Excel.</li><li><strong>DigitalLearn.org</strong></li><li>Cursuri gratuite.</li><li>Învățați în ritmul dumneavoastră.</li><li>Vă dezvoltă abilitățile și <strong>încrederea</strong> online.</li><li><strong>Learn My Way (Regatul Unit)</strong></li><li>Învățare online gratuită pentru persoanele care abia încep.</li><li>Include cum să folosiți internetul.</li><li><strong>Digital Unite</strong></li><li>Ghiduri gratuite despre tehnologie.</li><li>Cursuri scurte gratuite, cum ar fi „Stay Safe Online”.</li><li><strong>Applied Digital Skills (Google)</strong></li><li>Lecții video gratuite despre abilități utile de computer.</li><li>De exemplu: documente și căutarea unui loc de muncă.</li></ul>
+<p><strong>Sfat:</strong></p>
+<p>Faceți 1 lecție scurtă pe zi.</p>
+<p>Faceți-o timp de 15 până la 20 de minute.</p>
+<p>Exersați imediat ce ați învățat.</p>
+<h2 id="pasul-2-cere-i-ajutor-gratuit-de-la-o-persoan-real">Pasul 2: Cereți ajutor gratuit de la o persoană reală</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="" width="48" height="48"></p>
+<p>Mulți oameni învață mai repede cu cineva alături.</p>
+<ul><li><strong>Bibliotecile publice:</strong></li><li>Multe organizează cursuri gratuite de computer.</li><li>Sau organizează sesiuni gratuite de ajutor.</li><li>Există 1 persoană care ajută pentru 1 persoană care învață.</li><li>Întrebați la recepție.</li><li><strong>Regatul Unit, persoanele în vârstă:</strong></li><li><strong>Age UK</strong> are ghiduri online gratuite.</li><li>Ghidurile sunt despre e-mail, WhatsApp, apeluri video și servicii bancare online.</li><li>Multe filiale locale Age UK oferă ajutor cu computerele.</li><li>Age UK Advice Line: <strong>0800 678 1602</strong>.</li><li>Este gratuit.</li><li>Este deschisă de la 8 dimineața la 7 seara, în fiecare zi.</li><li><strong>Regatul Unit, toată lumea:</strong></li><li><strong>Good Things Foundation</strong> are o hartă numită „Find support near you”.</li><li>Harta arată <strong>centrele comunitare</strong> locale.</li><li>Acestea ajută cu abilitățile de computer.</li><li><strong>SUA, persoanele de 60 de ani sau mai mult:</strong></li><li><strong>Senior Planet from AARP</strong> are cursuri gratuite de tehnologie, live.</li><li>Sunt online, prin video sau prin telefon.</li><li>Unele sunt cu prezență fizică.</li><li>Linie telefonică: <strong>888-713-3495</strong>.</li><li><strong>SUA, toată lumea:</strong></li><li><strong>EveryoneOn</strong> vă ajută să găsiți cursuri de abilități de computer.</li><li>Căutați după <strong>codul ZIP</strong>.</li><li><strong>Oriunde:</strong></li><li>Întrebați la centrele comunitare.</li><li>Întrebați la colegiile de <strong>educație pentru adulți</strong>.</li><li>Întrebați la <strong>lăcașurile de cult</strong>.</li><li>Întrebați la centrele pentru ocuparea forței de muncă.</li><li>Căutați „[orașul dumneavoastră] free computer class”.</li><li><strong>Familie și prieteni:</strong></li><li>Rugați o rudă mai tânără să stea cu dumneavoastră.</li><li>Faceți asta 1 oră pe săptămână.</li><li>Rugați-o să vă lase să apăsați butoanele chiar dumneavoastră.</li></ul>
+<h2 id="pasul-3-exersa-i-no-iunile-de-baz-n-aceast-ordine">Pasul 3: Exersați noțiunile de bază în această ordine</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<p>Mergeți încet.</p>
+<p>Bifați fiecare pas atunci când îl puteți face fără ajutor.</p>
+<p><strong>Computer</strong></p>
+<ul><li>☐ Pornirea și oprirea în siguranță.</li><li>☐ Folosirea mouse-ului sau a <strong>touchpadului</strong>.</li><li>Clic, dublu clic și <strong>derulare</strong>.</li><li>☐ Tastarea unei propoziții scurte și corectarea unei greșeli.</li><li>☐ Deschiderea unui <strong>browser web</strong> și căutarea a ceva.</li><li>☐ Crearea unui cont de e-mail gratuit și trimiterea unui e-mail.</li><li>☐ <strong>Atașarea</strong> unei fotografii sau a unui document la un e-mail.</li><li>☐ Salvarea unui fișier și găsirea lui din nou.</li></ul>
+<p><strong>Smartphone</strong></p>
+<ul><li>☐ Deblocarea telefonului.</li><li>☐ Mărirea textului.</li><li>Căutați în Setări, Afișaj sau Accesibilitate.</li><li>☐ Efectuarea și preluarea apelurilor.</li><li>☐ Adăugarea unui contact.</li><li>☐ Trimiterea unui mesaj text și a unei fotografii.</li><li>☐ Conectarea la <strong>Wi-Fi</strong>.</li><li>☐ Instalarea unei <strong>aplicații</strong> gratuite pe telefon.</li><li>Descărcați-o din magazinul oficial de aplicații.</li><li>☐ Efectuarea unui apel video.</li><li>☐ <strong>Actualizarea</strong> telefonului atunci când vi se cere.</li></ul>
+<h2 id="pasul-4-face-i-tehnologia-mai-u-or-de-folosit">Pasul 4: Faceți tehnologia mai ușor de folosit</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<ul><li>Măriți textul și <strong>pictogramele</strong> din Setări.</li><li>Vă este greu să tastați?</li><li>Atunci activați <strong>tastarea vocală</strong>.</li><li>Este <strong>microfonul</strong> de pe tastatură.</li><li>Degetele dumneavoastră nu sunt precise pe un <strong>ecran tactil</strong>?</li><li>Atunci folosiți un <strong>stylus</strong>.</li><li>Aveți vederea slabă?</li><li>Atunci activați <strong>citirea ecranului</strong> sau <strong>mărirea</strong>.</li><li>Notați pașii pe hârtie, cu propriile cuvinte.</li></ul>
+<h2 id="pasul-5-fi-i-n-siguran-din-ziua-1">Pasul 5: Fiți în siguranță din ziua 1</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Nu dați niciodată nimănui parole sau coduri primite prin SMS.</strong></li><li>Nici măcar cuiva care spune că este de la banca dumneavoastră.</li><li>Băncile nu cer așa ceva.</li><li><strong>Nu aveți încredere imediat în mesajele urgente.</strong></li><li>De exemplu: „Contul dumneavoastră este blocat”.</li><li>Sau „Ați câștigat un premiu”.</li><li>Sau „Plătiți acum”.</li><li>Închideți-le.</li><li>Contactați compania folosind un număr în care aveți încredere.</li><li><strong>Folosiți parole diferite</strong> pentru e-mail și pentru serviciile bancare.</li><li>Vă ajută acest lucru?</li><li>Atunci scrieți-le într-un caiet pe care îl păstrați acasă.</li><li><strong>Activați verificarea în doi pași</strong> pentru e-mail.</li><li><strong>Instalați actualizările.</strong></li><li>Acestea repară problemele de securitate.</li></ul>
+<p>Pentru mai multe informații, consultați ghidul nostru „Siguranța online: un ghid pentru rudele în vârstă (și pentru cei care le ajută)”.</p>
+<h2 id="unde-pute-i-exersa-dac-nu-ave-i-computer">Unde puteți exersa dacă nu aveți computer</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li>Bibliotecile publice au computere și Wi-Fi gratuite.</li><li>Centrele comunitare.</li><li>Centrele de educație pentru adulți.</li><li>Unele <strong>organizații caritabile</strong> oferă dispozitive gratuite sau <strong>recondiționate</strong>.</li><li>Consultați ghidul nostru „Cum să păstrați telefonul și accesul la internet când rămâneți fără bani”.</li></ul>
+<h2 id="sfaturi-pentru-cei-care-ajut">Sfaturi pentru cei care ajută</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<ul><li>Lăsați persoana care învață să țină mouse-ul sau telefonul.</li><li>Explicați 1 singur lucru o dată.</li><li>Repetați fără să oftați.</li><li>Evitați <strong>jargonul</strong>.</li><li>Spuneți „butonul cu săgeata”.</li><li>Nu spuneți „pictograma back”.</li><li>Sărbătoriți micile reușite.</li></ul>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am ales 1 curs gratuit: LearnFree, DigitalLearn sau Learn My Way.</li><li>☐ Am găsit un curs local sau o persoană care ajută.</li><li>☐ Am stabilit un moment pentru exersare de 15 minute în fiecare zi.</li><li>☐ Am mărit textul pe telefon sau pe computer.</li><li>☐ Am creat un cont de e-mail.</li><li>☐ Am învățat regulile de siguranță.</li></ul>
+<h2 id="cuvinte-grele">Cuvinte grele</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Răbdare:</strong> a păstra liniștea atunci când ceva durează.</li><li><strong>Apel video:</strong> un apel în care vă puteți vedea reciproc.</li><li><strong>Prestații sociale:</strong> bani sau ajutor pe care îl puteți cere.</li><li><strong>Servicii bancare online:</strong> folosirea băncii dumneavoastră pe internet.</li><li><strong>Înșelătorie:</strong> un truc pentru a vă lua banii sau datele.</li><li><strong>Cont:</strong> spațiul dumneavoastră pe un site sau într-o aplicație. Vă conectați la el.</li><li><strong>Mouse:</strong> un mic dispozitiv pe care îl mișcați ca să arătați ceva pe ecran.</li><li><strong>Android:</strong> un tip de sistem pentru telefoane.</li><li><strong>Încredere:</strong> sentimentul că puteți reuși.</li><li><strong>Centru comunitar:</strong> un loc local unde oamenii pot primi ajutor.</li><li><strong>Cod ZIP:</strong> codul poștal din SUA.</li><li><strong>Educație pentru adulți:</strong> cursuri pentru adulți.</li><li><strong>Lăcaș de cult:</strong> o biserică, o moschee, un templu sau altă clădire religioasă.</li><li><strong>Touchpad:</strong> partea plată de pe un laptop care mișcă cursorul.</li><li><strong>Derulare:</strong> mișcarea în sus sau în jos pe ecran.</li><li><strong>Browser web:</strong> programul pe care îl folosiți pentru a vedea site-uri.</li><li><strong>Atașare:</strong> adăugarea unui fișier la un e-mail.</li><li><strong>Wi-Fi:</strong> internet fără cablu.</li><li><strong>Aplicație:</strong> un program pe un telefon sau pe o tabletă.</li><li><strong>Actualizare:</strong> instalarea celei mai noi versiuni.</li><li><strong>Pictogramă:</strong> o imagine mică pe ecran.</li><li><strong>Tastare vocală:</strong> vorbiți, iar telefonul scrie.</li><li><strong>Microfon:</strong> partea care preia vocea dumneavoastră.</li><li><strong>Ecran tactil:</strong> un ecran pe care îl atingeți ca să îl folosiți.</li><li><strong>Stylus:</strong> un creion pentru ecranul tactil.</li><li><strong>Citirea ecranului:</strong> dispozitivul citește cu voce tare ce este pe ecran.</li><li><strong>Mărire:</strong> afișarea mai mare a lucrurilor de pe ecran.</li><li><strong>Verificare în doi pași:</strong> o verificare în plus când vă conectați.</li><li><strong>Organizație caritabilă:</strong> o organizație care ajută oamenii.</li><li><strong>Recondiționat:</strong> folosit, apoi reparat.</li><li><strong>Jargon:</strong> cuvinte grele folosite de experți.</li></ul>
+<h2 id="linkuri">Linkuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>LearnFree (fostul GCFGlobal): <a href="https://www.learnfree.org/en/" rel="noopener noreferrer">https://www.learnfree.org/en/</a></li><li>LearnFree, Computers 101: <a href="https://www.learnfree.org/explore/computers-101" rel="noopener noreferrer">https://www.learnfree.org/explore/computers-101</a></li><li>LearnFree, Computer Basics: <a href="https://www.learnfree.org/series/computer-basics" rel="noopener noreferrer">https://www.learnfree.org/series/computer-basics</a></li><li>LearnFree, Android Basics: <a href="https://www.learnfree.org/series/android-basics" rel="noopener noreferrer">https://www.learnfree.org/series/android-basics</a></li><li>LearnFree, Internet Safety: <a href="https://www.learnfree.org/series/internet-safety" rel="noopener noreferrer">https://www.learnfree.org/series/internet-safety</a></li><li>DigitalLearn.org: <a href="https://www.digitallearn.org/" rel="noopener noreferrer">https://www.digitallearn.org/</a></li><li>Learn My Way (Regatul Unit): <a href="https://www.learnmyway.com/" rel="noopener noreferrer">https://www.learnmyway.com/</a></li><li>Digital Unite, Free technology guides: <a href="https://www.digitalunite.com/technology-guides" rel="noopener noreferrer">https://www.digitalunite.com/technology-guides</a></li><li>Applied Digital Skills (Google): <a href="https://applieddigitalskills.withgoogle.com/" rel="noopener noreferrer">https://applieddigitalskills.withgoogle.com/</a></li><li>Age UK, Technology and internet: <a href="https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/" rel="noopener noreferrer">https://www.ageuk.org.uk/information-advice/work-learning/technology-internet/</a></li><li>Good Things Foundation, Find support near you: <a href="https://www.goodthingsfoundation.org/find-support/map" rel="noopener noreferrer">https://www.goodthingsfoundation.org/find-support/map</a></li><li>Senior Planet from AARP (SUA): <a href="https://seniorplanet.org/" rel="noopener noreferrer">https://seniorplanet.org/</a></li><li>EveryoneOn (SUA): <a href="https://www.everyoneon.org/" rel="noopener noreferrer">https://www.everyoneon.org/</a></li></ul>
+<h2 id="de-unde-provin-aceste-informa-ii">De unde provin aceste informații</h2>
+<p>Acest ghid Easy Read folosește doar informații din ghidul complet.</p>
+<p>Respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile lor se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Aceasta este versiunea ușor de citit a ghidului: „Cum să învățați gratuit să folosiți un computer și un smartphone”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Learning to Use a Computer and Smartphone for Free English version: free-help/guides/easy-read-learn-computer-and-smartphone-free.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-learn-computer-and-smartphone-free.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

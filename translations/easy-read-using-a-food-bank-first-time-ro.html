@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Prima vizită la o bancă de alimente</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Prima vizită la o bancă de alimente">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Prima vizită la o bancă de alimente">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-using-a-food-bank-first-time.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-using-a-food-bank-first-time-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-using-a-food-bank-first-time.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-prima-vizit-la-o-banc-de-alimente">Ușor de citit: Prima vizită la o bancă de alimente</h1>
+<p><strong>Notă:</strong> serviciile din diferite țări prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="sunte-i-n-criz">Sunteți în criză?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>În caz de urgență, sunați la numărul local de urgență.</strong></p>
+<p>Nu aveți mâncare?</p>
+<p>Simțiți că nu mai faceți față?</p>
+<p>Nu este obligatoriu să treceți prin asta fără ajutor.</p>
+<p>Găsiți aici o linie de asistență telefonică gratuită în țara dumneavoastră:</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Oricui i se poate întâmpla să nu mai aibă bani de mâncare.</p>
+<p>De exemplu, după pierderea locului de muncă sau în timpul unei boli.</p>
+<p>Sau când o plată întârzie ori după o factură mare.</p>
+<p><strong>Băncile de alimente</strong> și <strong>punctele de distribuire a alimentelor</strong> există pentru asta.</p>
+<p>Nu este nimic rușinos în a apela la ele.</p>
+<p>Acest ghid explică:</p>
+<ol><li>Cum găsiți una.</li><li>Ce se întâmplă de obicei la prima vizită.</li><li>Ce să aveți la dumneavoastră.</li></ol>
+<h2 id="1-banc-de-alimente-punct-de-distribuire-sau-altceva">1. Bancă de alimente, punct de distribuire sau altceva?</h2>
+<p><img class="er-icon" src="../easy-read-icons/food.svg" alt="" width="48" height="48"></p>
+<p>Denumirile diferă de la o țară la alta.</p>
+<ul><li><strong>Bancă de alimente (food bank):</strong></li><li>În SUA și Canada, este adesea un <strong>depozit</strong> mare.</li><li>Ea dă alimente unor grupuri locale mai mici.</li><li>În Regatul Unit și Irlanda: de obicei, locul în care mergeți.</li><li><strong>Punct de distribuire a alimentelor (food pantry):</strong></li><li>Un loc local de unde ridicați alimente.</li><li>Adesea îl administrează o biserică, o școală sau un grup comunitar.</li><li><strong>Frigider comunitar sau cămară comunitară (community fridge or larder):</strong></li><li>Alimente gratuite pe care le poate lua oricine.</li><li>Adesea nu vă pune nimeni întrebări.</li><li><strong>Cantină socială sau masă comunitară (soup kitchen or community meal):</strong></li><li>O masă caldă gratuită.</li><li>O serviți pe loc.</li><li><strong>Aplicații de împărțire a alimentelor:</strong></li><li>Vecinii și magazinele oferă gratuit alimentele care le prisosesc.</li></ul>
+<h2 id="2-cum-g-si-i-una-n-apropiere">2. Cum găsiți una în apropiere</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Folosiți aceste site-uri oficiale pentru căutare:</p>
+<ul><li><strong>La nivel mondial:</strong></li><li>The Global FoodBanking Network lucrează în peste 50 de țări.</li><li>Site-ul său listează băncile sale de alimente.</li><li><a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>Europa:</strong></li><li>European Food Banks Federation (<strong>FEBA</strong>) leagă între ele rețelele naționale de bănci de alimente.</li><li><a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>SUA:</strong></li><li>Feeding America are o căutare după codul ZIP.</li><li><a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>SUA:</strong></li><li>Sunați sau trimiteți un SMS la <strong>211</strong> pentru ajutor local cu alimente.</li><li>Sau vizitați <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li><strong>Canada:</strong></li><li>Food Banks Canada are un motor de căutare pentru bănci de alimente.</li><li><a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li><strong>Regatul Unit:</strong></li><li>Trussell are o căutare „find a food bank”.</li><li><a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li><strong>Regatul Unit:</strong></li><li>The Independent Food Aid Network (<strong>IFAN</strong>) listează băncile de alimente independente.</li><li><a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li><strong>Australia:</strong></li><li>Foodbank Australia are o căutare „find food”.</li><li><a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li></ul>
+<p>Alte modalități de a găsi ajutor:</p>
+<ul><li>☐ Întrebați la consiliul local (council) sau la primărie.</li><li>☐ Întrebați la o bibliotecă sau la secretariatul unei școli.</li><li>☐ Întrebați la un lăcaș de cult sau la un centru comunitar.</li><li>☐ Căutați „food pantry” sau „food bank” împreună cu numele localității dumneavoastră.</li></ul>
+<h2 id="3-ave-i-nevoie-de-o-trimitere">3. Aveți nevoie de o trimitere?</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p>Depinde de banca de alimente.</p>
+<ul><li>Multe bănci de alimente din Regatul Unit fac parte din rețeaua <strong>Trussell</strong>.</li><li>Ele folosesc un <strong>voucher pentru alimente</strong>.</li><li>Îl primiți de la o <strong>agenție de trimitere</strong> (referral agency).</li><li>Aceasta poate fi Citizens Advice, un medic sau o școală.</li><li>Poate fi un asistent social sau un funcționar pentru locuințe.</li><li>Unele bănci de alimente independente <strong>nu</strong> cer o trimitere.</li><li>Multe puncte de distribuire <strong>nu</strong> cer o trimitere.</li><li>Unele puncte de distribuire din SUA și Canada întreabă unde locuiți.</li><li>Este posibil să trebuiască să locuiți în zona lor.</li><li>Unele întreabă despre venituri.</li></ul>
+<p>Înainte să mergeți, verificați site-ul băncii de alimente.</p>
+<p>Sau sunați-i.</p>
+<p>Întrebați:</p>
+<ul><li>☐ „Am nevoie de o trimitere sau de un voucher?”</li><li>☐ „Care este programul dumneavoastră?”</li><li>☐ „Trebuie să aduc ceva?”</li><li>☐ „Puteți livra la domiciliu dacă nu mă pot deplasa?”</li></ul>
+<h2 id="4-ce-s-ave-i-la-dumneavoastr">4. Ce să aveți la dumneavoastră</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="" width="48" height="48"></p>
+<p>Fiecare loc cere lucruri diferite.</p>
+<p>Așa că verificați mai întâi.</p>
+<p>Aceste lucruri sunt adesea utile:</p>
+<ul><li>☐ Voucherul sau codul de trimitere, dacă este necesar.</li><li>☐ Un act de identitate sau o scrisoare cu adresa dumneavoastră, dacă vi se cere. Multe locuri vă ajută chiar și fără acestea.</li><li>☐ Sacoșe rezistente, un rucsac sau un cărucior de cumpărături.</li><li>☐ O listă cu <strong>alergii</strong> sau nevoi alimentare. De exemplu: halal, vegetarian, pentru diabetici sau mâncare pentru bebeluși.</li><li>☐ Telefonul, încărcat, în cazul în care vă trimit un SMS.</li></ul>
+<h2 id="5-ce-se-nt-mpl-de-obicei-la-prima-vizit">5. Ce se întâmplă de obicei la prima vizită</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="" width="48" height="48"></p>
+<p>Fiecare loc este diferit.</p>
+<p>O primă vizită arată adesea așa:</p>
+<ol><li>Un <strong>voluntar</strong> vă întâmpină. Este posibil să așteptați puțin.</li><li>Vi se pun câteva întrebări simple. De exemplu, câte persoane locuiesc cu dumneavoastră.</li><li>Unele locuri vă oferă o băutură caldă și o discuție. Le primiți cât timp așteptați.</li><li>Primiți o sacoșă sau o cutie cu alimente. Sau alegeți produse de pe rafturi, ca într-un magazin mic.</li><li>Este posibil să vi se spună despre alte forme de ajutor. De exemplu, consiliere pentru datorii sau verificarea prestațiilor sociale.</li></ol>
+<p>Alimentele sunt adesea:</p>
+<ul><li>conserve</li><li>paste și orez</li><li>cereale</li><li>ceai</li><li>lapte UHT</li></ul>
+<p>Unele locuri au și:</p>
+<ul><li>fructe proaspete și pâine</li><li>produse de igienă</li><li>scutece</li><li>hrană pentru animale de companie</li></ul>
+<p>Puteți refuza alimentele pe care nu le puteți folosi.</p>
+<p>Nu aveți aragaz sau frigider?</p>
+<p>Cereți alte alimente la schimb.</p>
+<p>Multe locuri au <strong>pachete pentru fierbător</strong> (kettle packs).</p>
+<p>Acestea au nevoie doar de apă fierbinte.</p>
+<h2 id="6-c-t-de-des-pute-i-merge">6. Cât de des puteți merge?</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Unele bănci de alimente vă lasă să veniți doar de câteva ori.</p>
+<p>De exemplu, de câteva ori în 6 luni.</p>
+<p>Altele vă lasă să veniți în fiecare săptămână.</p>
+<p>Întrebați voluntarii.</p>
+<p>Ei vor să vă ajute să vă planificați.</p>
+<p>Ei nu vor să vă judece.</p>
+<h2 id="7-o-banc-de-alimente-este-un-ajutor-pe-termen-scurt">7. O bancă de alimente este un ajutor pe termen scurt</h2>
+<p><img class="er-icon" src="../easy-read-icons/clock.svg" alt="" width="48" height="48"></p>
+<p>O bancă de alimente vă poate ajuta să treceți de o săptămână grea.</p>
+<p>Nu poate rezolva singură problema veniturilor mici.</p>
+<p>Cât timp sunteți acolo, întrebați despre:</p>
+<ul><li>☐ prestații sociale pe care s-ar putea să nu le primiți</li><li>☐ consiliere gratuită pentru datorii sau bani</li><li>☐ mese gratuite la școală pentru copii</li><li>☐ ajutor pentru facturile la energie sau apă</li></ul>
+<h2 id="8-alte-alimente-gratuite">8. Alte alimente gratuite</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Olio</strong> este o aplicație gratuită.</li><li>Prin ea, vecinii și magazinele împart alimentele care le prisosesc.</li><li><a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>Multe orașe au frigidere comunitare.</li><li>Multe orașe au <strong>cafenele de tip „pay as you feel”</strong> (plătiți cât considerați).</li><li>Magazinele reduc adesea prețurile aproape de ora închiderii.</li></ul>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am găsit o bancă de alimente sau un punct de distribuire în apropiere.</li><li>☐ Am sunat sau am verificat site-ul despre trimiteri.</li><li>☐ Am verificat programul.</li><li>☐ Am sacoșe la mine.</li><li>☐ Îmi cunosc nevoile alimentare.</li><li>☐ Am întrebat despre alte forme de ajutor cât timp am fost acolo.</li><li>☐ M-am uitat la aplicațiile de împărțire a alimentelor și la frigiderele comunitare.</li></ul>
+<h2 id="cuvinte-grele">Cuvinte grele</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Bancă de alimente:</strong> un loc care dă alimente.</li><li><strong>Punct de distribuire a alimentelor:</strong> un loc local de unde ridicați alimente.</li><li><strong>Depozit:</strong> o clădire mare în care se păstrează lucruri.</li><li><strong>Trimitere:</strong> un document care vă trimite la un serviciu.</li><li><strong>Voucher pentru alimente:</strong> o hârtie cu care puteți primi alimente.</li><li><strong>Agenție de trimitere:</strong> un serviciu care vă dă un voucher pentru alimente.</li><li><strong>Alergie:</strong> când unele alimente vă îmbolnăvesc.</li><li><strong>Voluntar:</strong> o persoană care ajută fără bani.</li><li><strong>Pachet pentru fierbător:</strong> alimente pentru care aveți nevoie doar de apă fierbinte.</li><li><strong>Cafenea „pay as you feel”:</strong> plătiți cât puteți.</li><li><strong>Linie de asistență:</strong> un număr de telefon la care puteți suna pentru ajutor.</li></ul>
+<h2 id="linkuri">Linkuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>The Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>European Food Banks Federation (FEBA): <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America, Find your local food bank (SUA): <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>211 (SUA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li><li>Food Banks Canada: <a href="https://foodbankscanada.ca/find-a-food-bank/" rel="noopener noreferrer">https://foodbankscanada.ca/find-a-food-bank/</a></li><li>Trussell, Find a food bank (Regatul Unit): <a href="https://www.trussell.org.uk/emergency-food/find-a-foodbank" rel="noopener noreferrer">https://www.trussell.org.uk/emergency-food/find-a-foodbank</a></li><li>Independent Food Aid Network (Regatul Unit): <a href="https://www.foodaidnetwork.org.uk/" rel="noopener noreferrer">https://www.foodaidnetwork.org.uk/</a></li><li>Foodbank Australia, Find food: <a href="https://findfood.foodbank.org.au/" rel="noopener noreferrer">https://findfood.foodbank.org.au/</a></li><li>Olio: <a href="https://olioapp.com/en/" rel="noopener noreferrer">https://olioapp.com/en/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="de-unde-provin-aceste-informa-ii">De unde provin aceste informații</h2>
+<p>Acest ghid Easy Read folosește doar informații din ghidul complet.</p>
+<p>Respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile lor se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. În caz de urgență, sunați la numărul local de urgență. Aceasta este versiunea ușor de citit a ghidului: „Prima vizită la o bancă de alimente (food bank) sau la un punct de distribuire a alimentelor (food pantry)”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. In an emergency, call your local emergency number. This is an Easy Read version of: Using a Food Bank or Food Pantry for the First Time English version: free-help/guides/easy-read-using-a-food-bank-first-time.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-using-a-food-bank-first-time.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
