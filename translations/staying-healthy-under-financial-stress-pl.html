@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak dbać o zdrowie fizyczne i psychiczne pod presją problemów finansowych</title>
+<meta name="description" content="Zmartwienia finansowe mogą wpływać na twój sen, nastrój, ciało i relacje. To normalna ludzka reakcja na trudną sytuację. Nie jest to oznaka słabości.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak dbać o zdrowie fizyczne i psychiczne pod presją problemów finansowych">
+<meta property="og:description" content="Zmartwienia finansowe mogą wpływać na twój sen, nastrój, ciało i relacje. To normalna ludzka reakcja na trudną sytuację. Nie jest to oznaka słabości.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak dbać o zdrowie fizyczne i psychiczne pod presją problemów finansowych">
+<meta name="twitter:description" content="Zmartwienia finansowe mogą wpływać na twój sen, nastrój, ciało i relacje. To normalna ludzka reakcja na trudną sytuację. Nie jest to oznaka słabości.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/staying-healthy-under-financial-stress.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/staying-healthy-under-financial-stress-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/staying-healthy-under-financial-stress.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-dba-o-zdrowie-fizyczne-i-psychiczne-pod-presj-problem-w-">Jak dbać o zdrowie fizyczne i psychiczne pod presją problemów finansowych</h1>
+<p>Zmartwienia finansowe mogą wpływać na twój sen, nastrój, ciało i relacje. To normalna ludzka reakcja na trudną sytuację. Nie jest to oznaka słabości.</p>
+<p>Ten poradnik opisuje proste, bezpłatne rzeczy, które mogą pomóc, w oparciu o zalecenia Światowej Organizacji Zdrowia (WHO) i brytyjskiej publicznej służby zdrowia (NHS). To informacje ogólne, nie porada medyczna. Jeśli źle się czujesz, porozmawiaj z lekarzem lub pracownikiem służby zdrowia.</p>
+<h2 id="je-li-jeste-teraz-w-kryzysie">Jeśli jesteś teraz w kryzysie</h2>
+<p>Jeśli myślisz o samobójstwie albo o zrobieniu sobie krzywdy, poproś o pomoc teraz:</p>
+<ul><li><strong>Dowolny kraj:</strong> znajdź bezpłatną, poufną infolinię na <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a> (175+ krajów, telefon, czat lub SMS)</li><li><strong>USA:</strong> zadzwoń lub wyślij SMS pod <strong>988</strong></li><li><strong>Wielka Brytania i Irlandia:</strong> Samaritans, zadzwoń pod <strong>116 123</strong> (bezpłatnie)</li><li><strong>Bezpośrednie zagrożenie:</strong> zadzwoń pod lokalny numer alarmowy (112 w UE, 911 w USA i Kanadzie, 999 w Wielkiej Brytanii)</li></ul>
+<p>Twoja sytuacja nie musi być „wystarczająco zła”, żeby zadzwonić. Infolinie są dla każdego, kto przeżywa trudności.</p>
+<h2 id="dlaczego-stres-zwi-zany-z-pieni-dzmi-tak-mocno-uderza">Dlaczego stres związany z pieniędzmi tak mocno uderza</h2>
+<p>Stres to reakcja organizmu na zagrożenie. Ciągłe problemy finansowe mogą sprawiać, że ta reakcja pozostaje włączona. WHO podaje, że jeśli objawy stresu utrzymują się i wpływają na codzienne życie, w pracy, w szkole lub w domu, mogą być oznaką takiego zaburzenia jak zaburzenia lękowe lub depresja. To powód, żeby szukać pomocy, a nie powód do wstydu.</p>
+<h2 id="7-bezp-atnych-rzeczy-kt-re-pomagaj-zalecenia-who">7 bezpłatnych rzeczy, które pomagają (zalecenia WHO)</h2>
+<p>WHO proponuje te kroki samopomocy w radzeniu sobie ze stresem:</p>
+<ol><li><strong>Trzymaj się codziennego rytmu dnia.</strong> Stałe pory posiłków, obowiązków domowych, odpoczynku i aktywności pomagają mieć większe poczucie kontroli.</li><li><strong>Dbaj o sen.</strong> Kładź się spać i wstawaj o tych samych porach. Zadbaj, żeby miejsce do spania było ciche i ciemne. Ogranicz ekrany przed snem. Unikaj obfitych posiłków, kofeiny i alkoholu na noc.</li><li><strong>Utrzymuj kontakt z ludźmi.</strong> Dziel się swoimi zmartwieniami z osobami, którym ufasz.</li><li><strong>Jedz regularnie.</strong> Jedz o stałych porach, pij wystarczająco dużo wody i jedz owoce i warzywa, kiedy możesz.</li><li><strong>Ruszaj się codziennie.</strong> Spacer też się liczy. WHO podaje, że regularna aktywność zmniejsza objawy depresji i lęku. Dorośli powinni dążyć do co najmniej 150 minut umiarkowanej aktywności tygodniowo (na przykład 30 minut przez 5 dni).</li><li><strong>Ogranicz wiadomości i media społecznościowe</strong>, jeśli pogarszają twoje samopoczucie.</li><li><strong>Ćwicz umiejętności radzenia sobie ze stresem przez kilka minut dziennie.</strong> Bezpłatny ilustrowany poradnik WHO <em>Doing What Matters in Times of Stress</em> uczy prostych umiejętności. Jest dostępny w wielu językach: <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li></ol>
+<h2 id="5-krok-w-do-dobrostanu-psychicznego-nhs">5 kroków do dobrostanu psychicznego (NHS)</h2>
+<p>NHS zaleca pięć kroków:</p>
+<ol><li><strong>Utrzymuj kontakty z innymi ludźmi</strong></li><li><strong>Dbaj o aktywność fizyczną</strong></li><li><strong>Ucz się nowych umiejętności</strong></li><li><strong>Pomagaj innym ludziom</strong></li><li><strong>Skup uwagę na chwili obecnej</strong> (uważność, mindfulness)</li></ol>
+<p>Wiele z tych rzeczy jest bezpłatnych: spacer z przyjacielem lub przyjaciółką, bezpłatny kurs online, wolontariat w banku żywności albo kilka powolnych oddechów.</p>
+<h2 id="5-minutowe-wiczenie-uspokajaj-ce">5-minutowe ćwiczenie uspokajające</h2>
+<p>Kiedy zmartwienie nagle narasta, wypróbuj ćwiczenie oddechowe NHS na stres:</p>
+<ol><li>Usiądź, stań lub połóż się wygodnie. Poluzuj ciasne ubranie.</li><li>Delikatnie wdychaj powietrze przez nos, licząc równo od 1 do 5.</li><li>Delikatnie wydychaj powietrze przez usta, znów licząc od 1 do 5.</li><li>Kontynuuj przez co najmniej 5 minut.</li></ol>
+<h2 id="zdrowe-jedzenie-za-bardzo-ma-e-pieni-dze">Zdrowe jedzenie za bardzo małe pieniądze</h2>
+<ul><li>Tanie, sycące podstawowe produkty: płatki owsiane, ryż, makaron, soczewica, fasola, jajka, ziemniaki, mrożone warzywa, banany.</li><li>Mrożone i konserwowe (z puszki) warzywa i owoce są tańsze i dłużej wytrzymują.</li><li>Gotuj w większych ilościach i zamrażaj porcje.</li><li>Jeśli nie stać cię na jedzenie, skorzystaj z banku żywności. Zobacz nasz poradnik o tym, jak znaleźć awaryjną pomoc żywnościową i schronisko.</li></ul>
+<p>Zalecenia WHO dotyczące zdrowej diety dla dorosłych: co najmniej 400 g owoców i warzyw dziennie, mniej niż 5 g soli dziennie oraz ograniczanie cukrów wolnych i tłuszczów nasyconych.</p>
+<h2 id="zmierz-si-ze-zmartwieniami-krok-po-kroku">Zmierz się ze zmartwieniami, krok po kroku</h2>
+<p>Stres związany z pieniędzmi wydaje się ogromny, gdy zostaje tylko w twojej głowie. Pomóc może sprawienie, żeby wydawał się mniejszy:</p>
+<ul><li>☐ <strong>Zapisz to.</strong> Wypisz na kartce każde zmartwienie związane z pieniędzmi.</li><li>☐ <strong>Wybierz jedno małe działanie</strong> na dziś (na przykład otwórz jeden list albo wykonaj jeden telefon).</li><li>☐ <strong>Skorzystaj z bezpłatnych porad w sprawie długów.</strong> Doradca z organizacji non-profit może zdjąć z ciebie duży ciężar. Zobacz nasz poradnik o rozmowach z wierzycielami.</li><li>☐ <strong>Wyznacz „czas na zamartwianie się”.</strong> 15 minut dziennie na zajmowanie się pieniędzmi. Poza tym czasem łagodnie kieruj myśli na coś innego.</li><li>☐ <strong>Doceniaj małe sukcesy.</strong> Jeden wykonany telefon to postęp.</li></ul>
+<h2 id="uwa-aj-na-to-co-pogarsza-sytuacj">Uważaj na to, co pogarsza sytuację</h2>
+<ul><li><strong>Alkohol i narkotyki</strong> mogą wydawać się krótkotrwałą ucieczką, ale często pogarszają sen, nastrój i sytuację finansową.</li><li><strong>Hazard</strong> w celu „odzyskania” pieniędzy zwykle prowadzi do większych strat.</li><li><strong>Izolacja.</strong> To naturalne, że ze wstydu chce się ukryć, ale kontakt z innymi pomaga.</li><li><strong>Drogie pożyczki i oszustwa.</strong> Stres sprawia, że oferty szybkich pieniędzy wydają się kuszące. Zobacz nasz poradnik o rozpoznawaniu oszustw.</li></ul>
+<h2 id="kiedy-szuka-profesjonalnej-pomocy">Kiedy szukać profesjonalnej pomocy</h2>
+<p>Porozmawiaj z lekarzem, pielęgniarką lub innym pracownikiem służby zdrowia, jeśli:</p>
+<ul><li>Masz obniżony nastrój albo tracisz zainteresowanie różnymi rzeczami przez większość dnia, prawie codziennie, przez dwa tygodnie lub dłużej (tak WHO opisuje depresję)</li><li>Nie możesz spać, jeść albo funkcjonować w ciągu dnia</li><li>Używasz alkoholu lub narkotyków, żeby sobie radzić</li><li>Masz myśli o zrobieniu sobie krzywdy (skontaktuj się teraz z telefonem kryzysowym)</li></ul>
+<p>Wiele krajów ma bezpłatne lub tanie usługi zdrowia psychicznego. Zapytaj lokalnego lekarza, środowiskowe centrum zdrowia albo infolinię z findahelpline.com, od czego zacząć.</p>
+<h2 id="dla-os-b-z-twojego-otoczenia">Dla osób z twojego otoczenia</h2>
+<p>Jeśli ktoś, kogo znasz, zmaga się ze stresem związanym z pieniędzmi:</p>
+<ul><li>Odezwij się. Zapytaj: „Jak się naprawdę czujesz?”</li><li>Słuchaj, nie oceniając i nie próbując niczego naprawiać.</li><li>Udostępnij ten poradnik albo numer infolinii.</li><li>Jeśli martwisz się o bezpieczeństwo tej osoby, pomóż jej skontaktować się z telefonem kryzysowym lub służbami ratunkowymi.</li></ul>
+<h2 id="lista-kontrolna">Lista kontrolna</h2>
+<ul><li>☐ Numer telefonu kryzysowego zapisany</li><li>☐ Stałe pory snu i wstawania ustalone</li><li>☐ Mam dziś za sobą trochę ruchu (choćby krótki spacer)</li><li>☐ Regularny posiłek zjedzony i woda wypita</li><li>☐ Mam za sobą rozmowę z jedną osobą, której ufam</li><li>☐ Mam za sobą jeden mały krok w sprawie mojego problemu z pieniędzmi</li><li>☐ Wiadomości i media społecznościowe ograniczone</li><li>☐ Wiem, kiedy i gdzie szukać profesjonalnej pomocy</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>World Health Organization, Stres (pytania i odpowiedzi): <a href="https://www.who.int/news-room/questions-and-answers/item/stress" rel="noopener noreferrer">https://www.who.int/news-room/questions-and-answers/item/stress</a></li><li>World Health Organization, Doing What Matters in Times of Stress: <a href="https://www.who.int/publications/i/item/9789240003927" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240003927</a></li><li>World Health Organization, Aktywność fizyczna, arkusz informacyjny: <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a></li><li>World Health Organization, Zdrowa dieta, arkusz informacyjny: <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/healthy-diet</a></li><li>World Health Organization, Depresja, arkusz informacyjny: <a href="https://www.who.int/news-room/fact-sheets/detail/depression" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/depression</a></li><li>NHS, Pięć kroków do dobrostanu psychicznego: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/</a></li><li>NHS, Ćwiczenia oddechowe na stres: <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer">https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>988 Lifeline (USA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Wielka Brytania i Irlandia): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/staying-healthy-under-financial-stress.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/staying-healthy-under-financial-stress.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

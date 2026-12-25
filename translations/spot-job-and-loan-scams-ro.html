@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cum să recunoașteți înșelătoriile cu locuri de muncă și cu împrumuturi</title>
+<meta name="description" content="Când banii sunt puțini, ofertele de „muncă ușoară” sau de „împrumuturi garantate” pot părea o salvare. Escrocii știu asta. Ei vizează persoanele care își caută…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Cum să recunoașteți înșelătoriile cu locuri de muncă și cu împrumuturi">
+<meta property="og:description" content="Când banii sunt puțini, ofertele de „muncă ușoară” sau de „împrumuturi garantate” pot părea o salvare. Escrocii știu asta. Ei vizează persoanele care își caută…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cum să recunoașteți înșelătoriile cu locuri de muncă și cu împrumuturi">
+<meta name="twitter:description" content="Când banii sunt puțini, ofertele de „muncă ușoară” sau de „împrumuturi garantate” pot părea o salvare. Escrocii știu asta. Ei vizează persoanele care își caută…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/spot-job-and-loan-scams.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/spot-job-and-loan-scams-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/spot-job-and-loan-scams.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="cum-s-recunoa-te-i-n-el-toriile-cu-locuri-de-munc-i-cu-mprum">Cum să recunoașteți înșelătoriile cu locuri de muncă și cu împrumuturi</h1>
+<p>Când banii sunt puțini, ofertele de „muncă ușoară” sau de „împrumuturi garantate” pot părea o salvare. Escrocii știu asta. Ei vizează persoanele care își caută un loc de muncă sau care au datorii. Acest ghid arată semnele de avertizare și ce trebuie făcut.</p>
+<h2 id="regula-de-aur">Regula de aur</h2>
+<p><strong>Nu ar trebui niciodată să fie nevoie să plătiți bani pentru a obține un loc de muncă, sau pentru a obține un împrumut înainte de a-l primi.</strong></p>
+<p>Comisia Federală pentru Comerț din SUA (US Federal Trade Commission, FTC) spune că angajatorii cinstiți nu vă cer niciodată bani pentru a obține un loc de muncă. Autoritatea de Conduită Financiară din Regatul Unit (UK Financial Conduct Authority, FCA) avertizează cu privire la „loan fee fraud” (frauda cu taxa de împrumut), în care plătiți o taxă pentru un împrumut care nu mai sosește niciodată.</p>
+<h2 id="semne-de-avertizare-pentru-n-el-toriile-cu-locuri-de-munc">Semne de avertizare pentru înșelătoriile cu locuri de muncă</h2>
+<ul><li>☐ <strong>Vă cer bani.</strong> Pentru instruire, un „kit de început”, echipament, o verificare a antecedentelor sau o taxă de viză.</li><li>☐ <strong>Plată mare pentru puțină muncă.</strong> FTC spune că o ofertă de mulți bani într-un timp scurt, cu puțină muncă, este aproape sigur o înșelătorie.</li><li>☐ <strong>Vă trimit un cec și vă cer să trimiteți înapoi o parte din bani,</strong> sau să cumpărați carduri cadou cu ei. Cecul va fi respins mai târziu și veți datora băncii întreaga sumă.</li><li>☐ <strong>Contact neașteptat.</strong> Un SMS, un mesaj pe WhatsApp sau pe rețelele sociale care vă oferă un loc de muncă pentru care nu ați aplicat niciodată.</li><li>☐ <strong>Joburi cu „sarcini”.</strong> Sunteți plătiți să dați like la videoclipuri, să evaluați produse sau să „promovați” aplicații, apoi vi se cere să depuneți banii proprii pentru a vă debloca câștigurile. FTC le numește înșelătorii cu sarcini (task scams).</li><li>☐ <strong>Reexpedierea coletelor.</strong> Primiți colete și le trimiteți mai departe. FTC spune că reexpedierea mărfurilor nu este niciodată un loc de muncă real.</li><li>☐ <strong>Date personale cerute prea devreme.</strong> Vă cer numărul actului de identitate, datele bancare sau o copie a pașaportului înainte de orice interviu.</li><li>☐ <strong>Adresă de e-mail gratuită.</strong> Recrutorii companiilor reale scriu de obicei de pe o adresă a companiei, nu de pe un cont gratuit de webmail.</li><li>☐ <strong>Metode de plată ciudate.</strong> Carduri cadou, criptomonede, aplicații de plată sau servicii de transfer de bani.</li><li>☐ <strong>Presiune.</strong> „Răspundeți astăzi sau pierdeți locul de muncă.”</li><li>☐ <strong>Interviu doar prin chat,</strong> fără apel video, apel telefonic sau întâlnire.</li></ul>
+<h2 id="semne-de-avertizare-pentru-n-el-toriile-cu-mprumuturi">Semne de avertizare pentru înșelătoriile cu împrumuturi</h2>
+<ul><li>☐ <strong>Taxă plătită în avans.</strong> Vă cer să plătiți un „depozit”, o „taxă administrativă” sau o „asigurare” înainte de a primi împrumutul (FCA).</li><li>☐ <strong>Aprobare „garantată”,</strong> chiar și cu un istoric de credit prost sau fără verificarea creditului.</li><li>☐ <strong>Promisiune de rambursare.</strong> „Taxa este rambursabilă.” FCA spune că nu veți primi nici împrumutul, nici banii înapoi.</li><li>☐ <strong>Ei v-au contactat primii,</strong> adesea după ce ați aplicat online pentru un împrumut.</li><li>☐ <strong>Plată prin transfer bancar, voucher cadou sau cripto,</strong> cu grabă.</li><li>☐ <strong>Neînregistrați.</strong> Creditorii și brokerii de credit reali trebuie să fie autorizați în majoritatea țărilor.</li></ul>
+<p><strong>Notă:</strong> În unele țări, un broker de credit real și autorizat poate percepe o taxă. În Regatul Unit, FCA spune că acesta trebuie mai întâi să vă dea o notificare scrisă clară cu numele său, taxa și modul în care este încasată, iar dumneavoastră trebuie să fiți de acord. O taxă fără acest proces este un semn de avertizare.</p>
+<h2 id="fi-i-aten-i-i-la-n-el-toriile-cu-scutirea-de-datorii-i-cu-aj">Fiți atenți și la înșelătoriile cu „scutirea de datorii” și cu „ajutoare nerambursabile”</h2>
+<ul><li>Oferte de a vă „șterge” datoria în schimbul unei taxe plătite în avans.</li><li>Apeluri care vă spun că ați câștigat un ajutor nerambursabil (grant) de la guvern, dar că trebuie să plătiți o taxă pentru a-l primi.</li><li>Mesaje care pretind că vin de la banca dumneavoastră, de la fisc sau de la un birou de prestații sociale.</li></ul>
+<h2 id="cum-s-verifica-i-un-angajator-sau-un-creditor">Cum să verificați un angajator sau un creditor</h2>
+<ol><li><strong>Căutați numele</strong> împreună cu „scam”, „review” sau „complaint” (înșelătorie, recenzie, reclamație).</li><li><strong>Contactați chiar dumneavoastră compania</strong> folosind un număr de telefon sau un site web găsit independent, nu pe cel din mesaj.</li><li><strong>Verificați licența creditorului.</strong> Folosiți registrul autorității de reglementare financiară din țara dumneavoastră. Exemple:</li></ol>
+<ul><li>Regatul Unit: FCA Firm Checker (prin <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a>)</li><li>Alte țări: căutați „[țara dumneavoastră] registrul creditorilor autorizați al autorității de reglementare financiară”.</li></ul>
+<ol><li><strong>Verificați dacă firma există.</strong> Folosiți registrul oficial al firmelor din țara dumneavoastră. Exemplu: UK Companies House: <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li><li><strong>Vorbiți cu cineva în care aveți încredere</strong> înainte de a plăti sau de a împărtăși ceva.</li></ol>
+<h2 id="dac-crede-i-c-a-i-fost-victima-unei-n-el-torii">Dacă credeți că ați fost victima unei înșelătorii</h2>
+<p><strong>Acționați rapid:</strong></p>
+<ol><li><strong>Opriți plățile.</strong> Nu mai trimiteți bani, chiar dacă vă promit că vă vor returna ce ați plătit.</li><li><strong>Sunați imediat la bancă sau la emitentul cardului.</strong> Cereți-le să oprească sau să anuleze plățile. Folosiți numărul de pe card.</li><li><strong>Schimbați parolele</strong> dacă le-ați comunicat cuiva. Activați autentificarea în doi pași.</li><li><strong>Păstrați dovezile:</strong> capturi de ecran, mesaje, e-mailuri, chitanțe, numere de telefon.</li><li><strong>Raportați</strong> (vedeți mai jos).</li><li><strong>Fiți atenți la înșelătoriile cu „recuperarea banilor”.</strong> Cineva s-ar putea să vă contacteze oferindu-se să vă recupereze banii în schimbul unei taxe. Aceasta este adesea o a doua înșelătorie.</li></ol>
+<p>Faptul că ați fost victima unei înșelătorii nu este vina dumneavoastră. Escrocii sunt profesioniști pricepuți. Vorbiți cu cineva. Citizens Advice (Regatul Unit) are o pagină despre sprijinul emoțional după o înșelătorie.</p>
+<h2 id="unde-s-raporta-i">Unde să raportați</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Unde să raportați"><table><thead><tr><th scope="col">Țara</th><th scope="col">Unde</th></tr></thead><tbody><tr><td>Orice țară (înșelătorii transfrontaliere)</td><td>econsumer.gov, susținut de agențiile de protecție a consumatorilor din multe țări: <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></td></tr><tr><td>SUA</td><td>ReportFraud.ftc.gov: <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a> și instrumentul de găsire a locului de raportare de pe USA.gov: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></td></tr><tr><td>Regatul Unit</td><td>Anglia, Țara Galilor și Irlanda de Nord: Report Fraud (fostul Action Fraud): <a href="https://www.reportfraud.police.uk/" rel="noopener noreferrer">https://www.reportfraud.police.uk/</a> sau 0300 123 2040. Scoția: Police Scotland la 101. FCA pentru înșelătoriile financiare</td></tr><tr><td>Canada</td><td>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></td></tr><tr><td>Alte țări</td><td>Poliția locală și agenția națională de protecție a consumatorilor</td></tr></tbody></table></div>
+<h2 id="test-rapid-nainte-de-a-spune-da">Test rapid înainte de a spune da</h2>
+<p>Întrebați-vă:</p>
+<ol><li>Mi-au cerut să plătesc ceva mai întâi? <strong>(Semn de înșelătorie)</strong></li><li>Mi-au promis ceva garantat? <strong>(Semn de înșelătorie)</strong></li><li>Mă presează să mă grăbesc? <strong>(Semn de înșelătorie)</strong></li><li>I-am verificat folosind date găsite chiar de mine? <strong>(Dacă nu, verificați mai întâi)</strong></li></ol>
+<p>Dacă vreun răspuns vă îngrijorează, opriți-vă și verificați.</p>
+<h2 id="surse">Surse</h2>
+<ul><li>US Federal Trade Commission, Job Scams: <a href="https://consumer.ftc.gov/articles/job-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/job-scams</a> ; „What To Know About Advance-Fee Loans” (consumer.ftc.gov); site de raportare: <a href="https://reportfraud.ftc.gov/" rel="noopener noreferrer">https://reportfraud.ftc.gov/</a></li><li>UK Financial Conduct Authority, Protect yourself from scams: <a href="https://www.fca.org.uk/consumers/protect-yourself-scams" rel="noopener noreferrer">https://www.fca.org.uk/consumers/protect-yourself-scams</a></li><li>UK Financial Conduct Authority, Loan fee fraud: <a href="https://www.fca.org.uk/consumers/loan-fee-fraud" rel="noopener noreferrer">https://www.fca.org.uk/consumers/loan-fee-fraud</a></li><li>Citizens Advice (UK), Check if something might be a scam: <a href="https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/check-if-something-might-be-a-scam/</a></li><li>Citizens Advice (UK), Scams: <a href="https://www.citizensadvice.org.uk/consumer/scams/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/consumer/scams/</a></li><li>econsumer.gov, About: <a href="https://econsumer.gov/en/Home/About" rel="noopener noreferrer">https://econsumer.gov/en/Home/About</a></li><li>USA.gov, Where to report a scam: <a href="https://www.usa.gov/where-report-scams" rel="noopener noreferrer">https://www.usa.gov/where-report-scams</a></li><li>Canadian Anti-Fraud Centre: <a href="https://www.antifraudcentre-centreantifraude.ca/" rel="noopener noreferrer">https://www.antifraudcentre-centreantifraude.ca/</a></li><li>UK Companies House: <a href="https://find-and-update.company-information.service.gov.uk/" rel="noopener noreferrer">https://find-and-update.company-information.service.gov.uk/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/spot-job-and-loan-scams.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/spot-job-and-loan-scams.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

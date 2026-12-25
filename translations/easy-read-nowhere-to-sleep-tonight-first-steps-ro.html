@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Nu aveți unde dormi în noaptea aceasta</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Nu aveți unde dormi în noaptea aceasta">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Nu aveți unde dormi în noaptea aceasta">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-nowhere-to-sleep-tonight-first-steps.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-nowhere-to-sleep-tonight-first-steps-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-nowhere-to-sleep-tonight-first-steps.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-nu-ave-i-unde-dormi-n-noaptea-aceasta">Ușor de citit: Nu aveți unde dormi în noaptea aceasta</h1>
+<p><strong>Notă:</strong> serviciile din diferite țări prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="sunte-i-n-pericol-acum">Sunteți în pericol acum?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Dacă sunteți în pericol, sunați acum la numărul local de urgență.</strong></p>
+<ul><li>Europa: sunați la <strong>112</strong>. Este gratuit de pe orice telefon din UE.</li><li>SUA și Canada: sunați la <strong>911</strong>.</li><li>Regatul Unit: sunați la <strong>999</strong> sau <strong>112</strong>.</li><li>Australia: sunați la <strong>000</strong>.</li></ul>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Acest ghid este pentru persoanele care <strong>nu au un loc sigur unde să doarmă</strong>.</p>
+<p>Faceți câte 1 pas pe rând.</p>
+<p>Ajutorul diferă de la o țară la alta.</p>
+<p>Serviciile locale știu ce ajutor există în apropierea dumneavoastră.</p>
+<h2 id="1-sunte-i-n-siguran-acum">1. Sunteți în siguranță acum?</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<ul><li>Vă face cineva rău sau vă amenință? Sunați la numărul de urgență.</li><li>Vă face cineva rău acasă? Spuneți acest lucru persoanelor care vă ajută.</li><li>Multe locuri au <strong>adăposturi sigure</strong>. Un adăpost este un loc sigur unde puteți dormi.</li><li>Aveți <strong>sub 18 ani</strong>? Sunați la o <strong>linie de asistență pentru copii</strong>.</li></ul>
+<p>O linie de asistență este un număr de telefon la care puteți suna pentru ajutor.</p>
+<p>Găsiți aici o linie de asistență pentru copii:</p>
+<p><a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></p>
+<h2 id="2-suna-i-la-consiliul-local-council">2. Sunați la consiliul local (council)</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Un <strong>consiliu local (council)</strong> este biroul local pentru orașul sau localitatea dumneavoastră.</p>
+<p><strong>Serviciile sociale</strong> vă pot ajuta și ele.</p>
+<p>Serviciile sociale sunt un birou local care vă poate ajuta.</p>
+<p>Spuneți așa:</p>
+<blockquote><p>„Nu am unde dormi în noaptea aceasta. Mă aflu în [orașul dumneavoastră]. Mă puteți ajuta să găsesc un pat?”</p></blockquote>
+<p>Spuneți-le dacă:</p>
+<ul><li>Aveți <strong>copii</strong> cu dumneavoastră.</li><li>Sunteți <strong>însărcinată</strong>.</li><li>Aveți <strong>sub 18 ani</strong> sau faceți parte din categoria tinerilor adulți.</li><li>Aveți o <strong>problemă de sănătate</strong> sau o <strong>dizabilitate</strong>.</li><li>Cineva <strong>vă face rău</strong>.</li></ul>
+<p>Acest lucru poate schimba ajutorul pe care îl primiți.</p>
+<p>Nu este obligatoriu să spuneți mai mult decât doriți.</p>
+<p><strong>Întrebați:</strong> „Pe cine pot suna când biroul dumneavoastră este închis?”</p>
+<h2 id="3-g-si-i-ajutor-n-apropiere">3. Găsiți ajutor în apropiere</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Aceste servicii vă pot găsi un adăpost.</p>
+<p>Fiecare este pentru 1 țară.</p>
+<ul><li><strong>SUA:</strong> formați <strong>211</strong>. Este confidențial. <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li><strong>SUA, tineri:</strong> sunați la <strong>1-800-786-2929</strong>. Este deschis zi și noapte. <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li><strong>Canada:</strong> formați <strong>211</strong>. Puteți folosi și chatul sau mesajele text. Este gratuit și confidențial.</li><li>În majoritatea zonelor, 211 Canada este deschis zi și noapte. <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li><strong>Anglia:</strong> GOV.UK explică ce trebuie să facă consiliul local. <a href="https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness" rel="noopener noreferrer">https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness</a></li><li><strong>Anglia:</strong> sunați la Shelter la <strong>0808 800 4444</strong>. Este gratuit.</li><li>Shelter este deschis de luni până vineri, de la 8 dimineața la 5 după-amiaza.</li><li>Program de sărbători 2026-27: Shelter este închis în weekend și în zilele de sărbătoare legală (bank holidays). Deci este închis pe 25, 26 și 28 decembrie și pe 1 ianuarie. Dacă sunteți în pericol sau în suferință, sunați la Samaritans la 116 123. Este deschis zi și noapte. (verificat la 24 dec. 2026)</li><li>S-ar putea să așteptați mai mult de 1 oră. <a href="https://england.shelter.org.uk/get_help/helpline" rel="noopener noreferrer">https://england.shelter.org.uk/get_help/helpline</a></li><li><strong>Anglia, vârsta între 16 și 25 de ani:</strong> sunați la Centrepoint la <strong>0808 800 0661</strong>.</li><li>Centrepoint este deschis de luni până vineri, de la 9 dimineața la 5 după-amiaza. <a href="https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone" rel="noopener noreferrer">https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone</a></li><li>Program de sărbători 2026-27: Centrepoint este închis pe 25 decembrie, 28 decembrie și 1 ianuarie. (verificat la 24 dec. 2026)</li><li><strong>Australia:</strong> Ask Izzy. Este gratuit. <a href="https://askizzy.org.au/" rel="noopener noreferrer">https://askizzy.org.au/</a></li><li><strong>Europa:</strong> FEANTSA este un grup de organizații caritabile pentru persoanele fără adăpost. <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li><strong>Alte țări:</strong> căutați „[orașul dumneavoastră] emergency shelter” și „council”.</li></ul>
+<p><strong>The Salvation Army</strong> ajută cu paturi și mese în multe țări.</p>
+<p><a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></p>
+<h2 id="4-ce-s-ave-i-la-dumneavoastr">4. Ce să aveți la dumneavoastră</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="" width="48" height="48"></p>
+<p><strong>Nu vă întoarceți într-un loc nesigur pentru lucrurile dumneavoastră.</strong></p>
+<p>Siguranța dumneavoastră este mai importantă.</p>
+<p>Luați aceste lucruri, dacă puteți:</p>
+<ul><li><strong>Act de identitate.</strong> De exemplu, un pașaport sau o carte de identitate.</li><li><strong>Telefonul și încărcătorul.</strong></li><li><strong>Medicamentele.</strong></li><li><strong>Cardul bancar</strong> și numerar.</li><li><strong>Documente importante.</strong> De exemplu, scrisori despre bani.</li><li><strong>Haine călduroase</strong> și șosete de schimb.</li><li><strong>Săpun și o periuță de dinți.</strong></li><li><strong>Lucruri pentru copiii dumneavoastră.</strong> De exemplu, medicamente și o jucărie.</li></ul>
+<p><strong>Nu aveți act de identitate?</strong> Cereți ajutor oricum.</p>
+<p>Multe servicii vă pot ajuta totuși.</p>
+<h2 id="5-r-m-ne-i-n-siguran-n-noaptea-aceasta">5. Rămâneți în siguranță în noaptea aceasta</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<p>Este posibil să nu primiți un pat într-un adăpost în noaptea aceasta.</p>
+<p>Atunci faceți aceste lucruri:</p>
+<ul><li>Rămâneți în <strong>locuri publice bine luminate</strong>, unde sunt și alți oameni.</li><li>Anunțați <strong>1 persoană în care aveți încredere</strong> unde vă aflați.</li><li>Păstrați <strong>telefonul încărcat</strong>. Bibliotecile și cafenelele s-ar putea să vă lase să îl încărcați.</li><li>Țineți <strong>actul de identitate și telefonul</strong> pe corp.</li><li><strong>Stați la cald și la uscat.</strong> Frigul poate fi periculos.</li><li>Un loc nu vi se pare în regulă? <strong>Plecați</strong> dacă puteți.</li><li>Aveți grijă dacă un <strong>străin</strong> vă oferă un pat gratuit.</li><li>Întrebați mai întâi un serviciu, dacă puteți.</li></ul>
+<p>Vă este foarte frig, vă simțiți rău sau sunteți în pericol?</p>
+<p>Sunați la numărul de urgență.</p>
+<h2 id="6-g-si-i-un-centru-de-zi">6. Găsiți un centru de zi</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<p>Un <strong>centru de zi</strong> este un loc pentru persoanele care nu au o locuință.</p>
+<p>Puteți merge acolo în timpul zilei.</p>
+<p>Multe centre de zi au:</p>
+<ul><li>Băuturi calde și mâncare.</li><li>Dușuri și mașini de spălat.</li><li>Încărcarea telefonului și internet.</li><li>Angajați care vă pot ajuta să găsiți un pat.</li></ul>
+<p>Cum găsiți un centru de zi:</p>
+<ul><li>Întrebați la consiliul local sau la 211.</li><li><strong>Anglia:</strong> Homeless England are o listă. <a href="https://homeless.org.uk/homeless-england/" rel="noopener noreferrer">https://homeless.org.uk/homeless-england/</a></li><li>Întrebați la biblioteci, lăcașuri de cult sau bănci de alimente.</li></ul>
+<h2 id="7-ave-i-grij-de-sentimentele-dumneavoastr">7. Aveți grijă de sentimentele dumneavoastră</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Pierderea locuinței este foarte grea.</p>
+<p>Este normal să simțiți frică, furie sau un gol interior.</p>
+<p>Puteți vorbi gratuit cu cineva.</p>
+<p><strong>Find A Helpline</strong> prezintă linii de asistență gratuite în peste 175 de țări.</p>
+<p><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></p>
+<p><strong>Vă gândiți să vă luați viața? Vă rugăm să cereți ajutor acum.</strong></p>
+<p>Sunați la o linie de asistență sau la numărul de urgență.</p>
+<p><strong>Contați.</strong></p>
+<h2 id="8-n-urm-toarele-zile">8. În următoarele zile</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<ul><li>Întoarceți-vă la consiliul local.</li><li>Întrebați ce ajutor puteți primi pe termen mai lung.</li><li>Întrebați despre <strong>prestații sociale</strong>. Prestațiile sociale sunt bani sau ajutor pe care îi puteți primi.</li><li>Întrebați despre <strong>ajutoare nerambursabile (grant) de urgență</strong>. Un ajutor nerambursabil este o sumă de bani pe care nu o dați înapoi.</li><li>Întrebați despre alimente gratuite.</li><li>Păstrați toate scrisorile.</li><li>Notați cu cine ați vorbit și când.</li></ul>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Sunt în siguranță sau am sunat la numărul de urgență.</li><li>☐ Am sunat la consiliul local sau la serviciile sociale.</li><li>☐ Am încercat un serviciu de tip „help finder”. De exemplu, 211 sau Shelter.</li><li>☐ Am actul de identitate, telefonul și medicamentele.</li><li>☐ Știu unde este un centru de zi.</li><li>☐ 1 persoană în care am încredere știe unde sunt.</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>Comisia Europeană, numărul de urgență 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>Child Helpline International, Find a Child Helpline: <a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li><li>211 (SUA): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>1-800-RUNAWAY, National Runaway Safeline (SUA): <a href="https://www.1800runaway.org/" rel="noopener noreferrer">https://www.1800runaway.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>GOV.UK, Help if you're homeless or about to become homeless: <a href="https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness" rel="noopener noreferrer">https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness</a></li><li>Shelter England (Anglia), Free helpline: <a href="https://england.shelter.org.uk/get_help/helpline" rel="noopener noreferrer">https://england.shelter.org.uk/get_help/helpline</a></li><li>Centrepoint (Regatul Unit), Speak to someone: <a href="https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone" rel="noopener noreferrer">https://centrepoint.org.uk/do-you-need-help/i-need-help-now/speak-someone</a></li><li>Ask Izzy (Australia, de la Infoxchange): <a href="https://askizzy.org.au/" rel="noopener noreferrer">https://askizzy.org.au/</a></li><li>FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li>The Salvation Army International: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Homeless Link, Homeless England (Anglia): <a href="https://homeless.org.uk/homeless-england/" rel="noopener noreferrer">https://homeless.org.uk/homeless-england/</a></li><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Dacă sunteți în pericol, sunați acum la numărul local de urgență. Aceasta este versiunea ușor de citit a ghidului: „Nu aveți unde dormi în noaptea aceasta: primii pași”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. If you are in danger, call your local emergency number now. This is an Easy Read version of: Nowhere to Sleep Tonight: First Steps English version: free-help/guides/easy-read-nowhere-to-sleep-tonight-first-steps.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-nowhere-to-sleep-tonight-first-steps.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

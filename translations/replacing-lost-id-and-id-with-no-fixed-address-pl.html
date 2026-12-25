@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak odzyskać zgubiony dokument tożsamości i jak zdobyć dokument bez stałego adresu</title>
+<meta name="description" content="Utrata dokumentu tożsamości może wyglądać jak utrata dostępu do wszystkiego. Może być potrzebny do pracy, konta bankowego, świadczeń, mieszkania albo wizyty u…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak odzyskać zgubiony dokument tożsamości i jak zdobyć dokument bez stałego adresu">
+<meta property="og:description" content="Utrata dokumentu tożsamości może wyglądać jak utrata dostępu do wszystkiego. Może być potrzebny do pracy, konta bankowego, świadczeń, mieszkania albo wizyty u…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak odzyskać zgubiony dokument tożsamości i jak zdobyć dokument bez stałego adresu">
+<meta name="twitter:description" content="Utrata dokumentu tożsamości może wyglądać jak utrata dostępu do wszystkiego. Może być potrzebny do pracy, konta bankowego, świadczeń, mieszkania albo wizyty u…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-odzyska-zgubiony-dokument-to-samo-ci-i-jak-zdoby-dokumen">Jak odzyskać zgubiony dokument tożsamości i jak zdobyć dokument bez stałego adresu</h1>
+<p>Utrata dokumentu tożsamości może wyglądać jak utrata dostępu do wszystkiego. Może być potrzebny do pracy, konta bankowego, świadczeń, mieszkania albo wizyty u lekarza. Dobra wiadomość: prawie zawsze da się go odzyskać. Może to potrwać, więc zacznij wcześnie.</p>
+<p>Zasady różnią się w każdym kraju, a często też w każdym stanie lub regionie. Ten poradnik podaje ogólne kroki i wskazuje oficjalne źródła. Nie może obiecać żadnego wyniku.</p>
+<h2 id="1-je-li-kto-ukrad-tw-j-dokument-to-samo-ci-dzia-aj-szybko">1. Jeśli ktoś ukradł twój dokument tożsamości, działaj szybko</h2>
+<ul><li>☐ Zgłoś kradzież paszportu lub dowodu osobistego w urzędzie, który go wydał. Dzięki temu nikt inny nie będzie mógł go użyć.</li><li>☐ Zgłoś kradzież na policję, jeśli w twoim kraju tego się oczekuje. Poproś o numer referencyjny zgłoszenia.</li><li>☐ Powiadom swój bank, jeśli skradziono też karty bankowe.</li><li>☐ Uważaj na oszukańcze telefony lub wiadomości, które wykorzystują twoje dane.</li></ul>
+<p>Jeśli ktoś użył twojej tożsamości, zobacz nasz poradnik „Po oszustwie lub kradzieży tożsamości”.</p>
+<h2 id="2-ustal-kt-ry-dokument-odzyska-najpierw">2. Ustal, który dokument odzyskać najpierw</h2>
+<p>Niektóre dokumenty pomagają zdobyć inne. Częsta kolejność to:</p>
+<ol><li><strong>Akt urodzenia</strong> (albo wpis w rejestrze stanu cywilnego w twoim kraju). Często jest to dokument „startowy”.</li><li><strong>Dowód osobisty, stanowy dokument tożsamości (state ID) lub prawo jazdy.</strong></li><li><strong>Paszport.</strong></li><li><strong>Numery ubezpieczenia społecznego, podatkowe lub z karty ubezpieczenia zdrowotnego.</strong></li></ol>
+<p>Zapytaj w urzędzie: „Jakie dokumenty przyjmujecie jako potwierdzenie mojej tożsamości?” Zapisz odpowiedź.</p>
+<h2 id="3-zbierz-wszystko-co-potwierdza-kim-jeste">3. Zbierz wszystko, co potwierdza, kim jesteś</h2>
+<p>Nawet stare lub nieważne dokumenty mogą pomóc. Poszukaj:</p>
+<ul><li>☐ Nieważny paszport lub dowód osobisty</li><li>☐ Kopia lub zdjęcie starego dokumentu tożsamości (sprawdź telefon i e-mail)</li><li>☐ Akt urodzenia lub świadectwo chrztu</li><li>☐ Listy z urzędu, szkoły, od lekarza lub z banku</li><li>☐ Odcinki wypłaty (payslips), formularze podatkowe lub pisma w sprawie świadczeń</li><li>☐ Legitymacja studencka, identyfikator z pracy lub karta ubezpieczenia zdrowotnego</li><li>☐ Osoba, która cię zna i może podpisać się jako świadek, jeśli jest to dozwolone</li></ul>
+<h2 id="4-oficjalne-miejsca-od-kt-rych-warto-zacz">4. Oficjalne miejsca, od których warto zacząć</h2>
+<p><strong>Stany Zjednoczone</strong></p>
+<ul><li>USAGov wyjaśnia, jak odzyskać zgubione lub skradzione dokumenty tożsamości. Dotyczy to stanowego dokumentu tożsamości (state ID), kart Social Security, aktów urodzenia i paszportów: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>Odpisy aktu urodzenia wydaje urząd stanu cywilnego (vital records office) w stanie, w którym nastąpiło twoje urodzenie: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>Karta Social Security: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>Zgubiony lub skradziony paszport: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>Prawa jazdy i stanowe dokumenty tożsamości wydaje twój <strong>stanowy urząd ds. pojazdów (state motor vehicle agency)</strong>.</li></ul>
+<p><strong>Wielka Brytania</strong></p>
+<ul><li>Unieważnienie zgubionego lub skradzionego paszportu: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>Wymiana zgubionego prawa jazdy: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>Zamówienie odpisu aktu urodzenia: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<p><strong>Unia Europejska</strong></p>
+<ul><li>Your Europe wyjaśnia, jakie dokumenty podróży mają obywatele UE: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Jeśli zgubisz paszport poza UE, a twój kraj nie ma tam ambasady, może pomóc ambasada innego kraju UE: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<p><strong>Inne kraje</strong></p>
+<ul><li>Wyszukaj oficjalną stronę internetową swojego rządu. Szukaj haseł takich jak „replace lost ID” (wymiana zgubionego dokumentu tożsamości) albo „civil registry” (rejestr stanu cywilnego).</li><li>Dokładnie sprawdź adres strony. Unikaj płatnych stron „pośredników” (helper sites), które pobierają dodatkowe opłaty.</li></ul>
+<p><strong>Przebywasz za granicą albo masz status uchodźcy?</strong></p>
+<ul><li>Skontaktuj się z ambasadą lub konsulatem swojego kraju.</li><li>Uchodźcy i osoby ubiegające się o azyl mogą znaleźć pomoc dla poszczególnych krajów na UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<h2 id="5-jak-zdoby-dokument-to-samo-ci-bez-sta-ego-adresu">5. Jak zdobyć dokument tożsamości bez stałego adresu</h2>
+<p>Wiele formularzy dotyczących dokumentów tożsamości prosi o podanie adresu. Jeśli doświadczasz bezdomności, nocujesz kątem u znajomych (sofa-surfing) albo przebywasz w schronisku, to prawdziwa przeszkoda. Warto zapytać o te możliwości:</p>
+<ul><li><strong>Użyj adresu korespondencyjnego (care-of address).</strong> Niektóre schroniska, ośrodki dziennego pobytu (day centres), organizacje charytatywne lub punkty porad pozwalają odbierać u siebie pocztę. Najpierw zapytaj.</li><li><strong>Poproś o pomoc pracownika wsparcia.</strong> Pracownicy socjalni, urzędnicy ds. mieszkaniowych (housing officers) i pracownicy organizacji charytatywnych często znają lokalne zasady. Mogą napisać list potwierdzający, kim jesteś lub gdzie się zatrzymujesz.</li><li><strong>Zapytaj o zwolnienie z opłat (fee waiver).</strong> W niektórych miejscach opłaty za dokumenty tożsamości są obniżane lub znoszone dla osób bezdomnych lub o niskich dochodach. Zapytaj bezpośrednio w urzędzie.</li><li><strong>Zapytaj w urzędzie, co przyjmuje.</strong> Niektóre urzędy przyjmują list ze schroniska lub z organizacji wsparcia zamiast rachunku za media.</li><li><strong>Przechowuj kopie w bezpiecznym miejscu.</strong> Gdy już masz dokumenty, zrób im zdjęcia. Zapisz je na bezpiecznym koncie e-mail lub w chmurze.</li></ul>
+<p>W Wielkiej Brytanii bezpłatnych porad udzielają organizacje charytatywne pomagające osobom bezdomnym, takie jak Crisis (<a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a>) i Shelter w Anglii (<a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a>). W USA zadzwoń lub wyślij SMS pod <strong>211</strong> albo wejdź na <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a>, żeby znaleźć lokalne usługi.</p>
+<h2 id="6-cz-sto-mo-esz-dosta-cz-pomocy-bez-dokumentu-to-samo-ci">6. Często możesz dostać część pomocy bez dokumentu tożsamości</h2>
+<p>Nie czekaj na dokument tożsamości, zanim poprosisz o pomoc. Na przykład:</p>
+<ul><li>W Anglii NHS podaje, że nie potrzebujesz dokumentu tożsamości, potwierdzenia adresu ani potwierdzenia statusu imigracyjnego, żeby zapisać się do przychodni lekarza rodzinnego (GP surgery): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Wiele banków żywności, schronisk i punktów porad najpierw ci pomoże, a formalnościami zajmie się później.</li></ul>
+<h2 id="7-wskaz-wki-kt-re-oszcz-dzaj-czas">7. Wskazówki, które oszczędzają czas</h2>
+<ul><li>☐ Prowadź teczkę (papierową lub cyfrową) na każdy list i każde potwierdzenie.</li><li>☐ Przy każdej rozmowie telefonicznej zapisuj datę, nazwisko rozmówcy i numer referencyjny.</li><li>☐ Proś o informacje na piśmie.</li><li>☐ Przynoś kopie, a nie jedyny oryginał, chyba że oryginał jest wymagany.</li><li>☐ Zachowuj uprzejmość, ale działaj wytrwale. Jeśli sprawa utknęła, poproś o rozmowę z przełożonym.</li></ul>
+<h2 id="szybka-lista-kontrolna">Szybka lista kontrolna</h2>
+<ul><li>☐ Zgłoś skradzione dokumenty</li><li>☐ Znajdź swój dokument „startowy” (często akt urodzenia)</li><li>☐ Zbierz wszelkie dokumenty potwierdzające, kim jesteś</li><li>☐ Korzystaj tylko z oficjalnych stron rządowych</li><li>☐ Zapytaj o adres korespondencyjny i zwolnienie z opłat</li><li>☐ Szukaj pomocy już teraz, nawet zanim dotrze twój dokument tożsamości</li></ul>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>USAGov, Jak wymienić zgubione lub skradzione dokumenty tożsamości: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Akty urodzenia: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Karta Social Security: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Zgubione lub skradzione paszporty: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Unieważnienie zgubionego lub skradzionego paszportu: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Wymiana prawa jazdy: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Zamówienie aktu urodzenia: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Dokumenty podróży dla obywateli UE: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Ochrona konsularna poza UE: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Zapisanie się do przychodni lekarza rodzinnego (Anglia): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (Wielka Brytania): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (Anglia): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (United Way, USA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

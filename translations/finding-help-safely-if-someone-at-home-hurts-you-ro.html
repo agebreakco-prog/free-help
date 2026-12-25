@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cum găsiți ajutor în siguranță dacă cineva de acasă vă face rău</title>
+<meta name="description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Cum găsiți ajutor în siguranță dacă cineva de acasă vă face rău">
+<meta property="og:description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cum găsiți ajutor în siguranță dacă cineva de acasă vă face rău">
+<meta name="twitter:description" content="Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați 55 când vi se cere.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/finding-help-safely-if-someone-at-home-hurts-you-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="cum-g-si-i-ajutor-n-siguran-dac-cineva-de-acas-v-face-r-u">Cum găsiți ajutor în siguranță dacă cineva de acasă vă face rău</h1>
+<p><strong>Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență.</strong></p>
+<ul><li>Europa: <strong>112</strong> (gratuit de pe orice telefon din UE)</li><li>SUA și Canada: <strong>911</strong></li><li>Regatul Unit: <strong>999</strong> sau <strong>112</strong></li><li>Australia: <strong>000</strong></li></ul>
+<p>Regatul Unit: dacă sunați la 999 de pe un telefon mobil și nu puteți vorbi, tușiți sau bateți ușor în telefon, apoi apăsați <strong>55</strong> când vi se cere.</p>
+<p>Acest ghid este pentru adulți. Este pentru oricine este rănit de un partener, de un membru al familiei sau de cineva cu care locuiește. Nu contează cine sunteți. Femeile, bărbații și persoanele non-binare pot fi, cu toții, victime ale abuzului. Dacă aveți sub 18 ani, consultați ghidul nostru „Pentru tineri: când acasă nu vă simțiți în siguranță”.</p>
+<h2 id="1-nu-este-vina-dumneavoastr">1. Nu este vina dumneavoastră</h2>
+<p>Nimeni nu merită să fie rănit sau speriat acasă. Persoana care face rău este responsabilă pentru asta. Nu dumneavoastră.</p>
+<p>Abuzul nu înseamnă doar lovituri. Poate fi și:</p>
+<ul><li>Amenințări, insulte sau umilințe constante</li><li>Controlul asupra banilor, telefonului dumneavoastră sau asupra persoanelor pe care le vedeți</li><li>Supravegherea locurilor în care mergeți sau citirea mesajelor dumneavoastră</li><li>Forțarea sau presiunea de a întreține relații sexuale</li><li>Rănirea sau amenințarea copiilor ori a animalelor de companie</li></ul>
+<p>Dacă vă este frică de cineva cu care locuiți, meritați sprijin.</p>
+<h2 id="2-verifica-i-mai-nt-i-dispozitivul">2. Verificați mai întâi dispozitivul</h2>
+<p>Este posibil ca cineva de acasă să vă poată vedea telefonul sau calculatorul. Înainte să căutați ajutor, gândiți-vă la siguranță:</p>
+<ul><li><strong>Folosiți un dispozitiv mai sigur, dacă puteți.</strong> Un calculator de la bibliotecă, un calculator de la serviciu sau telefonul unui prieten de încredere poate fi mai sigur.</li><li><strong>Navigarea privată ajută, dar nu complet.</strong> Modul incognito sau privat nu salvează istoricul pe acel dispozitiv. Nu ascunde totul, iar unele aplicații pot urmări în continuare.</li><li><strong>Folosiți butonul de ieșire rapidă.</strong> Multe site-uri de ajutor au unul. Închide pagina rapid.</li><li><strong>Ștergeți istoricul doar dacă este sigur.</strong> Un istoric gol dintr-odată poate ridica întrebări. Gândiți-vă la ce este normal pentru dumneavoastră.</li><li><strong>Citiți un ghid de siguranță digitală.</strong> National Domestic Violence Hotline din SUA are sfaturi de siguranță pe internet: <a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li><strong>Siguranță digitală în Regatul Unit:</strong> Refuge Tech Safety explică modul în care agresorii folosesc abuziv tehnologia și cum puteți rămâne mai în siguranță: <a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li></ul>
+<h2 id="3-g-si-i-o-linie-de-asisten-n-ara-dumneavoastr">3. Găsiți o linie de asistență în țara dumneavoastră</h2>
+<p>Liniile de asistență sunt gratuite. Persoane instruite vă ascultă și vă ajută să vă gândiți la opțiuni. Nu este obligatoriu să plecați ca să sunați.</p>
+<p><strong>Directoare internaționale:</strong></p>
+<ul><li><strong>Find A Helpline</strong> listează linii de asistență gratuite în 175+ de țări. Alegeți țara și un subiect, cum ar fi abuzul sau violența domestică. <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li><strong>WAVE (Women Against Violence Europe)</strong> are o listă a liniilor naționale de asistență pentru femei din Europa. Folosiți căutarea „Find Help” după țară. <a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li></ul>
+<p><strong>Câteva linii de asistență pe țări (fiecare este doar pentru țara respectivă):</strong></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="3. Găsiți o linie de asistență în țara dumneavoastră"><table><thead><tr><th scope="col">Țară</th><th scope="col">Linie de asistență</th></tr></thead><tbody><tr><td>SUA</td><td><strong>National Domestic Violence Hotline</strong>: sunați la <strong>1-800-799-7233</strong> sau trimiteți prin SMS <strong>START</strong> la <strong>88788</strong>. <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></td></tr><tr><td>Regatul Unit</td><td><strong>National Domestic Abuse Helpline</strong> (Refuge): sunați la <strong>0808 2000 247</strong>, gratuit, 24 de ore. <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></td></tr><tr><td>Regatul Unit</td><td><strong>Men's Advice Line</strong>, pentru bărbați: sunați la <strong>0808 8010327</strong> (luni-vineri, 10am-5pm). <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></td></tr><tr><td>Irlanda</td><td><strong>Women's Aid</strong>: sunați la <strong>1800 341 900</strong>, linie gratuită 24 de ore. <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></td></tr><tr><td>Australia</td><td><strong>1800RESPECT</strong>: sunați la <strong>1800 737 732</strong>, 24/7. <a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></td></tr><tr><td>Canada</td><td><strong>211 Canada</strong> vă poate pune în legătură cu servicii locale. Formați <strong>2-1-1</strong>. <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr></tbody></table></div>
+<p><strong>Sfat:</strong> Dacă cineva s-ar putea să vă verifice telefonul, scrieți numărul liniei de asistență pe hârtie și ascundeți-l într-un loc sigur sau învățați-l pe de rost. Contactele salvate și listele de apeluri pot fi văzute.</p>
+<h2 id="4-face-i-un-plan-de-siguran">4. Faceți un plan de siguranță</h2>
+<p>Un plan de siguranță este un plan personal pentru a rămâne mai în siguranță. Puteți face unul chiar dacă plănuiți să rămâneți. O linie de asistență vă poate ajuta să faceți unul. US Hotline are un ghid: <a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></p>
+<p><strong>Idei pentru planul dumneavoastră:</strong></p>
+<ul><li><strong>Un loc sigur în care să mergeți.</strong> Gândiți-vă unde ați putea merge repede, de exemplu la un vecin sau la un prieten.</li><li><strong>Un cuvânt-cod sau un semnal.</strong> Stabiliți un cuvânt sau un semnal cu un prieten sau un vecin. Când îl văd, cheamă ajutor.</li><li><strong>Numere știute pe de rost.</strong> Învățați unul sau două numere importante. S-ar putea să nu aveți telefonul la dumneavoastră.</li><li><strong>O geantă la cineva de încredere.</strong> Dacă este sigur, lăsați câteva lucruri la o persoană de încredere. Idei:</li><li>Act de identitate, pașaport sau copii</li><li>Card bancar și niște bani în numerar</li><li>Medicamente și rețete</li><li>Încărcător de telefon</li><li>Chei</li><li>Documentele copiilor și o jucărie care îi liniștește</li><li><strong>Planificați un traseu.</strong> Știți unde ați putea merge, de exemplu la un prieten, la un membru al familiei sau la un adăpost.</li><li><strong>Copiii.</strong> Alegeți un loc sigur pentru ei. Spuneți-le că treaba lor este să rămână în siguranță, nu să vă protejeze pe dumneavoastră.</li></ul>
+<h2 id="5-dac-decide-i-s-pleca-i">5. Dacă decideți să plecați</h2>
+<p>Momentul plecării și perioada imediat următoare pot fi cele mai riscante. Vă rugăm să vorbiți mai întâi cu o linie de asistență, dacă puteți. Vă pot ajuta să:</p>
+<ul><li>Găsiți un adăpost sigur (numit uneori refugiu)</li><li>Planificați cel mai sigur moment pentru a pleca</li><li>Vă gândiți la copii și la animalele de companie</li><li>Aflați unde puteți obține consultanță juridică locală</li></ul>
+<p>Regulile privind locuința, banii și copiii diferă de la o țară la alta. Un serviciu local vi le poate explica pe cele din țara dumneavoastră.</p>
+<h2 id="6-dac-nu-pute-i-pleca-acum">6. Dacă nu puteți pleca acum</h2>
+<p>Este în regulă. Mulți oameni rămân o vreme, din multe motive. Puteți primi totuși sprijin:</p>
+<ul><li>Sunați la o linie de asistență doar ca să vorbiți</li><li>Spuneți unei persoane de încredere</li><li>Țineți planul de siguranță la zi</li><li>Mergeți la medic pentru orice răni și cereți să fie consemnate în scris</li></ul>
+<p>Dumneavoastră decideți ce este potrivit pentru dumneavoastră. Sprijinul există atunci când vă simțiți gata.</p>
+<h2 id="7-dac-v-ngrijoreaz-altcineva">7. Dacă vă îngrijorează altcineva</h2>
+<ul><li>Ascultați fără să judecați.</li><li>Spuneți: „Te cred. Nu este vina ta.”</li><li>Nu insistați să plece. Decizia este a persoanei respective.</li><li>Transmiteți un număr de linie de asistență într-un mod sigur.</li><li>Dacă persoana este în pericol imediat, sunați la numărul de urgență.</li></ul>
+<p>Women's Aid (Regatul Unit) are un Friends and Family Handbook pentru persoanele îngrijorate pentru altcineva: <a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></p>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ Numărul de urgență cunoscut</li><li>☐ Linie de asistență din țara mea găsită</li><li>☐ Dispozitivul mai sigur de folosit identificat</li><li>☐ Cuvânt-cod stabilit cu o persoană de încredere</li><li>☐ Plan de siguranță început</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>WAVE, baza de date Find Help: <a href="https://wave-network.org/find-help/" rel="noopener noreferrer">https://wave-network.org/find-help/</a></li><li>Comisia Europeană, numărul de urgență 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>IOPC (Regatul Unit), Silent Solution (apăsați 55): <a href="https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution" rel="noopener noreferrer">https://www.policeconduct.gov.uk/our-work/key-areas-of-work/silent-solution</a></li><li>National Domestic Violence Hotline (SUA): <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>National Domestic Violence Hotline, planificarea siguranței: <a href="https://www.thehotline.org/plan-for-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/</a></li><li>National Domestic Violence Hotline, siguranța pe internet: <a href="https://www.thehotline.org/plan-for-safety/internet-safety/" rel="noopener noreferrer">https://www.thehotline.org/plan-for-safety/internet-safety/</a></li><li>Commonwealth of Pennsylvania, Office of Victim Services (SUA), Safety Planning: <a href="https://www.pa.gov/agencies/pcv/resources/safety-planning.html" rel="noopener noreferrer">https://www.pa.gov/agencies/pcv/resources/safety-planning.html</a></li><li>National Domestic Abuse Helpline (Regatul Unit): <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>National Domestic Abuse Helpline (Regatul Unit), Use our chatbot (sfaturi de confidențialitate pentru dispozitive): <a href="https://www.nationaldahelpline.org.uk/Chat-to-us-online/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/Chat-to-us-online/</a></li><li>Refuge Tech Safety (Regatul Unit): <a href="https://refugetechsafety.org/" rel="noopener noreferrer">https://refugetechsafety.org/</a></li><li>Men's Advice Line (Regatul Unit): <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>Women's Aid (Regatul Unit), Friends and Family Handbook: <a href="https://womensaid.org.uk/information-support/friends-and-family/" rel="noopener noreferrer">https://womensaid.org.uk/information-support/friends-and-family/</a></li><li>Women's Aid (Irlanda): <a href="https://www.womensaid.ie/" rel="noopener noreferrer">https://www.womensaid.ie/</a></li><li>1800RESPECT (Australia): <a href="https://1800respect.org.au/" rel="noopener noreferrer">https://1800respect.org.au/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>UN Women, tipuri de violență împotriva femeilor și fetelor: <a href="https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls" rel="noopener noreferrer">https://www.unwomen.org/en/articles/faqs/faqs-types-of-violence-against-women-and-girls</a></li><li>WHO, fișă informativă despre violența împotriva femeilor: <a href="https://www.who.int/news-room/fact-sheets/detail/violence-against-women" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/violence-against-women</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Dacă sunteți în pericol, sunați acum la numărul local de urgență.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/finding-help-safely-if-someone-at-home-hurts-you.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/finding-help-safely-if-someone-at-home-hurts-you.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

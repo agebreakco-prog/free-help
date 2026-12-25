@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cum înlocuiți actele de identitate pierdute și cum obțineți acte fără o adresă fixă</title>
+<meta name="description" content="Pierderea actului de identitate poate da senzația că ați pierdut accesul la tot. S-ar putea să aveți nevoie de el pentru un loc de muncă, un cont bancar…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Cum înlocuiți actele de identitate pierdute și cum obțineți acte fără o adresă fixă">
+<meta property="og:description" content="Pierderea actului de identitate poate da senzația că ați pierdut accesul la tot. S-ar putea să aveți nevoie de el pentru un loc de muncă, un cont bancar…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cum înlocuiți actele de identitate pierdute și cum obțineți acte fără o adresă fixă">
+<meta name="twitter:description" content="Pierderea actului de identitate poate da senzația că ați pierdut accesul la tot. S-ar putea să aveți nevoie de el pentru un loc de muncă, un cont bancar…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/replacing-lost-id-and-id-with-no-fixed-address-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="cum-nlocui-i-actele-de-identitate-pierdute-i-cum-ob-ine-i-ac">Cum înlocuiți actele de identitate pierdute și cum obțineți acte fără o adresă fixă</h1>
+<p>Pierderea actului de identitate poate da senzația că ați pierdut accesul la tot. S-ar putea să aveți nevoie de el pentru un loc de muncă, un cont bancar, prestații sociale, locuință sau un medic. Vestea bună: aproape întotdeauna există o cale de a-l recupera. Poate dura, așa că începeți din timp.</p>
+<p>Regulile diferă în fiecare țară și adesea în fiecare stat sau regiune. Acest ghid oferă pași generali și vă îndrumă către surse oficiale. Nu poate garanta niciun rezultat.</p>
+<h2 id="1-dac-v-a-fost-furat-actul-de-identitate-ac-iona-i-repede">1. Dacă v-a fost furat actul de identitate, acționați repede</h2>
+<ul><li>☐ Furtul pașaportului sau al cărții de identitate raportat la autoritatea emitentă. Astfel, alții nu îl mai pot folosi.</li><li>☐ Furtul raportat la poliție, dacă așa se cere în țara dumneavoastră. Cereți un număr de referință.</li><li>☐ Banca anunțată, dacă v-au fost luate și cardurile bancare.</li><li>☐ Atenție la apelurile sau mesajele de tip înșelătorie care folosesc datele dumneavoastră.</li></ul>
+<p>Dacă cineva v-a folosit identitatea, consultați ghidul nostru „După o înșelătorie sau un furt de identitate”.</p>
+<h2 id="2-stabili-i-ce-document-s-nlocui-i-mai-nt-i">2. Stabiliți ce document să înlocuiți mai întâi</h2>
+<p>Unele documente vă ajută să le obțineți pe altele. O ordine obișnuită este:</p>
+<ol><li><strong>Certificatul de naștere</strong> (sau înregistrarea de stare civilă din țara dumneavoastră). Adesea este documentul „de pornire”.</li><li><strong>Cartea de identitate națională, actul de identitate emis de stat (state ID) sau permisul de conducere.</strong></li><li><strong>Pașaportul.</strong></li><li><strong>Numerele de asigurări sociale (social security), fiscale sau de card de sănătate.</strong></li></ol>
+<p>Întrebați la ghișeu: „Ce documente acceptați ca dovadă a identității mele?” Notați răspunsul.</p>
+<h2 id="3-str-nge-i-tot-ce-v-dovede-te-identitatea">3. Strângeți tot ce vă dovedește identitatea</h2>
+<p>Chiar și actele vechi sau expirate pot ajuta. Căutați:</p>
+<ul><li>☐ Pașaport sau carte de identitate expirată</li><li>☐ Copie sau fotografie a vechiului act de identitate (verificați telefonul și e-mailul)</li><li>☐ Certificat de naștere sau certificat de botez</li><li>☐ Scrisori de la o instituție de stat, școală, medic sau bancă</li><li>☐ Fluturași de salariu, formulare fiscale sau scrisori privind prestațiile sociale</li><li>☐ Carnet de student, legitimație de serviciu sau card de asigurare de sănătate</li><li>☐ O persoană care vă cunoaște și poate semna ca martor, dacă este permis</li></ul>
+<h2 id="4-locuri-oficiale-de-unde-pute-i-ncepe">4. Locuri oficiale de unde puteți începe</h2>
+<p><strong>Statele Unite</strong></p>
+<ul><li>USAGov explică cum se înlocuiesc actele de identitate pierdute sau furate. Printre acestea se numără state ID, cardurile Social Security, certificatele de naștere și pașapoartele: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>Copiile certificatelor de naștere se obțin de la oficiul de stare civilă (vital records office) din statul în care v-ați născut: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>Cardul Social Security: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>Pașaport pierdut sau furat: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>Permisele de conducere și cărțile state ID se obțin de la <strong>agenția de autovehicule a statului dumneavoastră (state motor vehicle agency)</strong>.</li></ul>
+<p><strong>Regatul Unit</strong></p>
+<ul><li>Anulați un pașaport pierdut sau furat: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>Înlocuiți un permis de conducere pierdut: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>Comandați o copie a certificatului de naștere: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li></ul>
+<p><strong>Uniunea Europeană</strong></p>
+<ul><li>Your Europe explică documentele de călătorie pentru cetățenii UE: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Dacă vă pierdeți pașaportul în afara UE și țara dumneavoastră nu are ambasadă acolo, vă poate ajuta ambasada unei alte țări din UE: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li></ul>
+<p><strong>Alte țări</strong></p>
+<ul><li>Căutați site-ul oficial al guvernului țării dumneavoastră. Căutați „înlocuire act de identitate pierdut” sau „stare civilă”.</li><li>Verificați cu atenție adresa web. Evitați site-urile de „ajutor” contra cost care percep taxe suplimentare.</li></ul>
+<p><strong>Vă aflați în străinătate sau aveți statut de refugiat?</strong></p>
+<ul><li>Contactați ambasada sau consulatul țării dumneavoastră.</li><li>Refugiații și solicitanții de azil pot găsi ajutor pentru fiecare țară pe UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li></ul>
+<h2 id="5-cum-ob-ine-i-acte-de-identitate-f-r-o-adres-fix">5. Cum obțineți acte de identitate fără o adresă fixă</h2>
+<p>Multe formulare pentru acte de identitate cer o adresă. Dacă sunteți fără adăpost, dormiți pe la cunoscuți sau stați într-un adăpost, acesta este un obstacol real. Merită să întrebați despre aceste opțiuni:</p>
+<ul><li><strong>Folosiți o adresă de corespondență (care-of).</strong> Unele adăposturi, centre de zi, organizații caritabile sau centre de consiliere vă permit să primiți corespondența acolo. Întrebați mai întâi.</li><li><strong>Cereți ajutorul unui lucrător de sprijin.</strong> Asistenții sociali, funcționarii din domeniul locuințelor și personalul organizațiilor caritabile cunosc adesea regulile locale. Este posibil să scrie o scrisoare care confirmă cine sunteți sau unde stați.</li><li><strong>Întrebați despre scutirea de taxe.</strong> Unele instituții reduc sau anulează taxele pentru actele de identitate în cazul persoanelor fără adăpost sau cu venituri mici. Întrebați direct la ghișeu.</li><li><strong>Întrebați la ghișeu ce acceptă.</strong> Unele instituții acceptă o scrisoare de la un adăpost sau de la un serviciu de sprijin în locul unei facturi de utilități.</li><li><strong>Păstrați copiile în siguranță.</strong> După ce aveți documentele, fotografiați-le. Păstrați-le într-un cont de e-mail sau de cloud securizat.</li></ul>
+<p>În Regatul Unit, organizații caritabile pentru persoanele fără adăpost, precum Crisis (<a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a>) și Shelter în Anglia (<a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a>), oferă consiliere gratuită. În SUA, sunați sau trimiteți un SMS la <strong>211</strong> sau vizitați <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a> pentru a găsi servicii locale.</p>
+<h2 id="6-adesea-pute-i-primi-o-parte-din-ajutor-i-f-r-act-de-identi">6. Adesea puteți primi o parte din ajutor și fără act de identitate</h2>
+<p>Nu așteptați să aveți act de identitate înainte de a cere ajutor. De exemplu:</p>
+<ul><li>În Anglia, NHS spune că nu aveți nevoie de act de identitate, dovadă a adresei sau dovadă a statutului de imigrare pentru a vă înregistra la un cabinet de medic de familie (GP): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Multe bănci de alimente, adăposturi și servicii de consiliere vă vor ajuta mai întâi și se vor ocupa de acte mai târziu.</li></ul>
+<h2 id="7-sfaturi-care-economisesc-timp">7. Sfaturi care economisesc timp</h2>
+<ul><li>☐ Un dosar (pe hârtie sau digital) păstrat pentru toate scrisorile și chitanțele.</li><li>☐ Data, numele și numărul de referință notate pentru fiecare apel.</li><li>☐ Cereți ca lucrurile să vă fie date în scris.</li><li>☐ Copii aduse cu dumneavoastră, nu singurul original, cu excepția cazului în care se cere un original.</li><li>☐ Politețe, dar insistență. Cereți să vorbiți cu un superior dacă v-ați blocat.</li></ul>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<ul><li>☐ Documentele furate raportate</li><li>☐ Documentul „de pornire” găsit (adesea un act de naștere)</li><li>☐ Toate actele care vă dovedesc identitatea strânse</li><li>☐ Doar site-uri oficiale ale guvernului folosite</li><li>☐ Întrebări puse despre adresele de corespondență (care-of) și scutirile de taxe</li><li>☐ Ajutor cerut acum, chiar înainte să vă sosească actul de identitate</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>USAGov, How to replace lost or stolen ID cards: <a href="https://www.usa.gov/replace-vital-documents" rel="noopener noreferrer">https://www.usa.gov/replace-vital-documents</a></li><li>USAGov, Birth certificates: <a href="https://www.usa.gov/birth-certificate" rel="noopener noreferrer">https://www.usa.gov/birth-certificate</a></li><li>USAGov, Social Security card: <a href="https://www.usa.gov/social-security-card" rel="noopener noreferrer">https://www.usa.gov/social-security-card</a></li><li>USAGov, Lost or stolen passports: <a href="https://www.usa.gov/lost-stolen-passport" rel="noopener noreferrer">https://www.usa.gov/lost-stolen-passport</a></li><li>GOV.UK, Cancel a lost or stolen passport: <a href="https://www.gov.uk/report-a-lost-or-stolen-passport" rel="noopener noreferrer">https://www.gov.uk/report-a-lost-or-stolen-passport</a></li><li>GOV.UK, Replace a driving licence: <a href="https://www.gov.uk/replace-a-driving-licence" rel="noopener noreferrer">https://www.gov.uk/replace-a-driving-licence</a></li><li>GOV.UK, Order a birth certificate: <a href="https://www.gov.uk/order-copy-birth-death-marriage-certificate" rel="noopener noreferrer">https://www.gov.uk/order-copy-birth-death-marriage-certificate</a></li><li>Your Europe, Travel documents for EU nationals: <a href="https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm</a></li><li>Your Europe, Consular protection outside the EU: <a href="https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm" rel="noopener noreferrer">https://europa.eu/youreurope/citizens/travel/security-and-emergencies/consular-protection/index_en.htm</a></li><li>UNHCR Help: <a href="https://help.unhcr.org/" rel="noopener noreferrer">https://help.unhcr.org/</a></li><li>NHS, Register with a GP surgery (Anglia): <a href="https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/</a></li><li>Crisis (Regatul Unit): <a href="https://www.crisis.org.uk/" rel="noopener noreferrer">https://www.crisis.org.uk/</a></li><li>Shelter (Anglia): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>211 (United Way, SUA): <a href="https://211.org/" rel="noopener noreferrer">https://211.org/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/replacing-lost-id-and-id-with-no-fixed-address.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/replacing-lost-id-and-id-with-no-fixed-address.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

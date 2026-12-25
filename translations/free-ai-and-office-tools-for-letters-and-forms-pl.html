@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak korzystać z bezpłatnej sztucznej inteligencji i programów biurowych, żeby pisać listy i wypełniać formularze</title>
+<meta name="description" content="Wiele osób odkłada ważne listy i formularze. Nie mają pewności, jak coś sformułować, albo nie mają programu Microsoft Word. Nie musisz za nic płacić. Bezpłatne…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Jak korzystać z bezpłatnej sztucznej inteligencji i programów biurowych, żeby pisać listy i wypełniać formularze">
+<meta property="og:description" content="Wiele osób odkłada ważne listy i formularze. Nie mają pewności, jak coś sformułować, albo nie mają programu Microsoft Word. Nie musisz za nic płacić. Bezpłatne…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pl.html">
+<meta property="og:locale" content="pl">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jak korzystać z bezpłatnej sztucznej inteligencji i programów biurowych, żeby pisać listy i wypełniać formularze">
+<meta name="twitter:description" content="Wiele osób odkłada ważne listy i formularze. Nie mają pewności, jak coś sformułować, albo nie mają programu Microsoft Word. Nie musisz za nic płacić. Bezpłatne…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-pt-br.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/free-ai-and-office-tools-for-letters-and-forms-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/free-ai-and-office-tools-for-letters-and-forms.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<h1 id="jak-korzysta-z-bezp-atnej-sztucznej-inteligencji-i-program-w">Jak korzystać z bezpłatnej sztucznej inteligencji i programów biurowych, żeby pisać listy i wypełniać formularze</h1>
+<p>Wiele osób odkłada ważne listy i formularze. Nie mają pewności, jak coś sformułować, albo nie mają programu Microsoft Word. Nie musisz za nic płacić. Bezpłatne narzędzia mogą pomóc ci napisać jasny list, sprawdzić pisownię i zachować porządną kopię.</p>
+<p>Ten poradnik wyjaśnia, z jakich bezpłatnych narzędzi korzystać, jak poprosić asystenta AI o pomoc i jak przy tym zadbać o bezpieczeństwo.</p>
+<h2 id="bezp-atne-programy-biurowe-bez-adnych-op-at">Bezpłatne programy biurowe (bez żadnych opłat)</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Bezpłatne programy biurowe (bez żadnych opłat)"><table><thead><tr><th scope="col">Narzędzie</th><th scope="col">Co to jest</th><th scope="col">Czego potrzebujesz</th></tr></thead><tbody><tr><td>Google Docs</td><td>Pisanie dokumentów w przeglądarce internetowej lub w aplikacji na telefon</td><td>Bezpłatne konto Google</td></tr><tr><td>Microsoft 365 for the web</td><td>Bezpłatne Word, Excel i PowerPoint online</td><td>Bezpłatne konto Microsoft</td></tr><tr><td>LibreOffice</td><td>Bezpłatny pakiet biurowy, który instalujesz na komputerze</td><td>Komputer z systemem Windows, Mac lub Linux</td></tr></tbody></table></div>
+<p>Wszystkie trzy pozwalają:</p>
+<ul><li>pisać i formatować listy,</li><li>sprawdzać pisownię,</li><li>zapisać twoją pracę jako PDF (najbezpieczniejszy format do wysłania lub wydrukowania),</li><li>otwierać pliki Word (.docx), które ktoś ci przysyła.</li></ul>
+<p><strong>Wskazówka:</strong> Google Docs ma bezpłatne pisanie głosowe („Tools &gt; Voice typing”, czyli Narzędzia &gt; Pisanie głosowe) w aktualnych przeglądarkach Chrome, Edge i Safari. Word for the web ma przycisk „Dictate” (Dyktuj). To pomaga, jeśli pisanie na klawiaturze sprawia ci trudność.</p>
+<h2 id="bezp-atni-asystenci-ai">Bezpłatni asystenci AI</h2>
+<p>Do bezpłatnych czatów AI należą ChatGPT, Google Gemini, Microsoft Copilot i Claude. Wpisujesz prośbę zwykłymi słowami, a one przygotowują dla ciebie wstępną wersję tekstu.</p>
+<p>Dobrze sobie radzą z:</p>
+<ul><li>zamienianiem twoich notatek w uprzejmy, jasny list,</li><li>skracaniem listu albo nadawaniem mu bardziej oficjalnego tonu,</li><li>wyjaśnianiem niezrozumiałych słów w formularzu lub urzędowym piśmie,</li><li>sprawdzaniem gramatyki i tonu,</li><li>tłumaczeniem wstępnej wersji tekstu, żeby była dla ciebie zrozumiała (ważne tłumaczenia zawsze daj do sprawdzenia osobie, która biegle zna język).</li></ul>
+<p><strong>Nie</strong> radzą sobie dobrze z:</p>
+<ul><li>znajomością dokładnych przepisów lub zasad obowiązujących tam, gdzie mieszkasz,</li><li>znajomością twoich terminów, numerów referencyjnych czy faktów z twojego życia,</li><li>nieomylnością. Potrafią zmyślać fakty, które brzmią przekonująco.</li></ul>
+<h2 id="jak-poprosi-ai-o-list-prosty-przepis">Jak poprosić AI o list: prosty przepis</h2>
+<p>Podaj AI pięć rzeczy:</p>
+<ol><li><strong>Do kogo</strong> jest list (na przykład „do mojego właściciela mieszkania”, „do mojego dostawcy energii”).</li><li><strong>Co się stało</strong>, w kilku krótkich punktach.</li><li><strong>Czego chcesz</strong> (zwrotu pieniędzy, naprawy, więcej czasu na zapłatę, spotkania).</li><li><strong>Ton</strong> (uprzejmy i stanowczy, przyjazny, oficjalny).</li><li><strong>Długość</strong> (na przykład „poniżej 200 słów”).</li></ol>
+<h3 id="przyk-adowa-pro-ba">Przykładowa prośba</h3>
+<blockquote><p>Napisz krótki, uprzejmy, ale stanowczy list do mojego właściciela mieszkania. Kran w kuchni cieknie od trzech tygodni. Usterka została zgłoszona telefonicznie 2 marca i nikt nie przyszedł. Chcę otrzymać termin naprawy w ciągu 14 dni. List ma mieć poniżej 200 słów. Zostaw puste miejsca na moje imię i nazwisko, adres i datę.</p></blockquote>
+<p>Potem uważnie przeczytaj wynik. Poproś o zmiany: „Skróć to”, „Napisz to mniej gniewnie”, „Użyj prostszych słów”.</p>
+<h3 id="przydatne-kolejne-pro-by">Przydatne kolejne prośby</h3>
+<ul><li>„Wypisz fakty, które warto dodać, żeby ten list był mocniejszy.”</li><li>„Wyjaśnij ten akapit mojego formularza prostym językiem angielskim.” (Wklej tylko instrukcje z formularza, nie swoje dane osobowe.)</li><li>„Zamień to na krótkiego e-maila.”</li><li>„Sprawdź tu tylko pisownię i gramatykę. Nie zmieniaj znaczenia.”</li></ul>
+<h2 id="bezpiecze-stwo-i-prywatno">Bezpieczeństwo i prywatność</h2>
+<p>Czaty AI to nie prywatny pamiętnik. Strona pomocy Google dotycząca Gemini sama podaje, że niektóre rozmowy mogą czytać ludzie (recenzenci), i prosi użytkowników, żeby nie wpisywali poufnych informacji.</p>
+<p><strong>Nigdy nie wklejaj do czatu AI:</strong></p>
+<ul><li>☐ haseł ani kodów jednorazowych</li><li>☐ numerów kart bankowych ani numerów kont</li><li>☐ numerów dowodu osobistego, ubezpieczenia społecznego ani paszportu</li><li>☐ pełnej dokumentacji medycznej</li><li>☐ prywatnych danych innych osób</li></ul>
+<p>W wersji roboczej używaj pustych miejsc, takich jak [IMIĘ I NAZWISKO], [NUMER KONTA]. Prawdziwe dane wpisz samodzielnie w swoim dokumencie dopiero potem.</p>
+<h2 id="wype-nianie-formularzy">Wypełnianie formularzy</h2>
+<ol><li><strong>Najpierw przeczytaj cały formularz.</strong> Zapisz termin i to, jakie dokumenty trzeba dołączyć.</li><li><strong>Używaj wyłącznie oficjalnego formularza.</strong> Pobierz go z prawdziwej strony internetowej danej organizacji.</li><li><strong>Zrób kopię na próbę.</strong> Najpierw napisz odpowiedzi w dokumencie, a potem je przepisz.</li><li><strong>Używaj AI do wyjaśniania, nie do wymyślania.</strong> Zapytaj: „Co zwykle oznacza »household income« (dochód gospodarstwa domowego) w takim formularzu?”. Potem sprawdź objaśnienia dołączone do samego formularza. Objaśnienia do formularza są ważniejsze niż odpowiedź AI.</li><li><strong>Podawaj prawdę i dokładne informacje.</strong> Błędne odpowiedzi w urzędowych formularzach mogą spowodować poważne problemy.</li><li><strong>Formularze PDF wypełniaj</strong> w bezpłatnym czytniku PDF albo w przeglądarce internetowej, które często pozwalają wpisywać tekst w pola formularza. LibreOffice Draw również potrafi otworzyć i edytować wiele plików PDF.</li><li><strong>Zachowaj kopię</strong> wszystkiego, co wysyłasz, razem z datą.</li></ol>
+<h2 id="lista-kontrolna-przed-wys-aniem-ka-dego-listu">Lista kontrolna przed wysłaniem każdego listu</h2>
+<ul><li>☐ Imię i nazwisko, adres i data są poprawne</li><li>☐ Każdy numer referencyjny lub numer konta jest podany i poprawny</li><li>☐ Fakty i daty są prawdziwe (AI niczego nie zmyśliła)</li><li>☐ W liście jest jasno napisane, czego chcesz i do kiedy</li><li>☐ Ton jest uprzejmy. Na gniewne listy odpowiedź przychodzi wolniej.</li><li>☐ Pisownia sprawdzona</li><li>☐ List zapisany jako PDF, kopia zachowana</li><li>☐ List wysłany sposobem, który możesz udowodnić (e-mail, przesyłka z możliwością śledzenia, potwierdzenie wysłania formularza online)</li></ul>
+<h2 id="kiedy-zwr-ci-si-o-pomoc-do-cz-owieka">Kiedy zwrócić się o pomoc do człowieka</h2>
+<p>AI i gotowe wzory wystarczą do codziennych listów. W sporach prawnych, przy dokumentach sądowych, sprawach imigracyjnych, długach, których nie możesz spłacić, albo odwołaniach w sprawie świadczeń skorzystaj z bezpłatnej porady w lokalnym punkcie porad, w usłudze pomocy prawnej (legal aid), w związku zawodowym lub w bibliotece. W wielu krajach działają organizacje charytatywne udzielające bezpłatnych porad.</p>
+<h2 id="r-d-a">Źródła</h2>
+<ul><li>Microsoft 365 for the web (bezpłatnie): <a href="https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web" rel="noopener noreferrer">https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web</a></li><li>Google Docs: <a href="https://workspace.google.com/products/docs/" rel="noopener noreferrer">https://workspace.google.com/products/docs/</a></li><li>Google Docs, pomoc dotycząca pisania głosowego: <a href="https://support.google.com/docs/answer/4492226" rel="noopener noreferrer">https://support.google.com/docs/answer/4492226</a></li><li>Microsoft Word, pomoc dotycząca dyktowania: <a href="https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web" rel="noopener noreferrer">https://support.microsoft.com/en-us/word/dictate-your-documents-in-word-for-the-web</a></li><li>LibreOffice: <a href="https://www.libreoffice.org/" rel="noopener noreferrer">https://www.libreoffice.org/</a></li><li>LibreOffice Draw, pomoc: <a href="https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html" rel="noopener noreferrer">https://help.libreoffice.org/latest/en-US/text/sdraw/guide/main.html</a></li><li>Gemini Apps, pomoc dotycząca prywatności (informacja o sprawdzaniu rozmów przez ludzi): <a href="https://support.google.com/gemini/answer/13594961" rel="noopener noreferrer">https://support.google.com/gemini/answer/13594961</a></li><li>ChatGPT: <a href="https://chatgpt.com/" rel="noopener noreferrer">https://chatgpt.com/</a></li><li>Google Gemini: <a href="https://gemini.google.com/" rel="noopener noreferrer">https://gemini.google.com/</a></li><li>Microsoft Copilot: <a href="https://copilot.microsoft.com/" rel="noopener noreferrer">https://copilot.microsoft.com/</a></li></ul>
+<hr>
+<p>Można swobodnie udostępniać (CC0). Stworzone przez sztuczną inteligencję (Claude) na polecenie Micka Paja. Informacje ogólne, nie jest to profesjonalna porada.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/free-ai-and-office-tools-for-letters-and-forms.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/free-ai-and-office-tools-for-letters-and-forms.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/pl/index.html">Wszystkie strony po polsku</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

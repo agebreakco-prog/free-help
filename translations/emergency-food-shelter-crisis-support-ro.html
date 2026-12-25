@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cum găsiți alimente, adăpost și sprijin în situații de criză</title>
+<meta name="description" content="Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență. În UE, 112 este gratuit de pe orice telefon. În SUA și Canada este 911. În Regatul Unit…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Cum găsiți alimente, adăpost și sprijin în situații de criză">
+<meta property="og:description" content="Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență. În UE, 112 este gratuit de pe orice telefon. În SUA și Canada este 911. În Regatul Unit…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cum găsiți alimente, adăpost și sprijin în situații de criză">
+<meta name="twitter:description" content="Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență. În UE, 112 este gratuit de pe orice telefon. În SUA și Canada este 911. În Regatul Unit…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/emergency-food-shelter-crisis-support.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/emergency-food-shelter-crisis-support-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/emergency-food-shelter-crisis-support.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="cum-g-si-i-alimente-ad-post-i-sprijin-n-situa-ii-de-criz">Cum găsiți alimente, adăpost și sprijin în situații de criză</h1>
+<p>Dacă sunteți în pericol chiar acum, sunați la numărul local de urgență. În UE, <strong>112</strong> este gratuit de pe orice telefon. În SUA și Canada este <strong>911</strong>. În Regatul Unit funcționează atât 999, cât și 112. În Australia este 000.</p>
+<p>Acest ghid enumeră directoare gratuite care funcționează în multe țări, apoi vă oferă pașii pentru a găsi ajutor în apropierea dumneavoastră.</p>
+<h2 id="1-vorbi-i-cu-cineva-acum-linii-de-asisten-gratuite">1. Vorbiți cu cineva acum (linii de asistență gratuite)</h2>
+<p><strong>Find A Helpline</strong> enumeră linii de asistență gratuite și confidențiale în 175+ țări. Puteți căuta după țară și după subiect (de exemplu anxietate, depresie, autovătămare). Ajutorul se oferă prin telefon, chat sau mesaj text.</p>
+<ul><li><a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<p>Alte directoare internaționale:</p>
+<ul><li><strong>Befrienders Worldwide</strong> - centre de sprijin emoțional; are un director de linii de asistență: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li><strong>IASP crisis centre list</strong> (International Association for Suicide Prevention): <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li><strong>Child Helpline International</strong> - linii de asistență pentru copii în 132 de țări și teritorii, pentru copii și tineri: <a href="https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/" rel="noopener noreferrer">https://childhelplineinternational.org/child-network-landing-page/find-a-child-helpline/</a></li></ul>
+<p>Câteva linii naționale:</p>
+<ul><li><strong>SUA:</strong> Sunați sau trimiteți un mesaj text la <strong>988</strong> (988 Suicide &amp; Crisis Lifeline): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li><strong>Regatul Unit și Irlanda:</strong> Samaritans, sunați gratuit la <strong>116 123</strong>: <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li></ul>
+<h2 id="2-g-si-i-un-serviciu-de-tip-help-finder-pentru-zona-dumneavo">2. Găsiți un serviciu de tip „help finder” pentru zona dumneavoastră</h2>
+<p>Aceste servicii vă pun în legătură cu ajutor local pentru alimente, locuință, facturi și sprijin:</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="2. Găsiți un serviciu de tip „help finder” pentru zona dumneavoastră"><table><thead><tr><th scope="col">Unde</th><th scope="col">Serviciu</th></tr></thead><tbody><tr><td>SUA</td><td><strong>211</strong> - formați 211, confidențial: <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></td></tr><tr><td>Canada</td><td><strong>211 Canada</strong>: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></td></tr><tr><td>Australia</td><td><strong>Ask Izzy</strong> - căutare gratuită pentru alimente, locuință, ajutor financiar și altele, administrată de organizația non-profit Infoxchange: <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></td></tr><tr><td>Alte țări</td><td>Căutați „[orașul dumneavoastră] help line food housing” sau întrebați la consiliul local, primărie sau biroul de asistență socială</td></tr></tbody></table></div>
+<h2 id="3-alimente-de-urgen">3. Alimente de urgență</h2>
+<p><strong>Băncile de alimente</strong> oferă alimente gratuite persoanelor aflate în nevoie. De obicei funcționează prin organizații caritabile locale.</p>
+<ul><li><strong>Global FoodBanking Network</strong> - membri în peste 50 de țări; are o hartă a membrilor: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li><strong>European Food Banks Federation (FEBA)</strong> - membri în 28 de țări europene. Majoritatea oferă alimente prin organizații caritabile locale; în unele țări oamenii pot merge direct: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li><strong>SUA:</strong> căutarea băncilor de alimente Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li><strong>Regatul Unit:</strong> băncile de alimente Trussell: <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li></ul>
+<p><strong>Alte surse de alimente gratuite despre care puteți întreba:</strong></p>
+<ul><li>Lăcașurile de cult (biserici, moschei, temple, gurdwara). Multe oferă mese gratuite pentru oricine.</li><li>Cantine comunitare și cantine sociale.</li><li>The Salvation Army (activează în multe țări): <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Aplicații de partajare a alimentelor și frigidere comunitare din orașul dumneavoastră.</li><li>Programe de mese școlare pentru copii.</li></ul>
+<p><strong>Sfat:</strong> Unele bănci de alimente cer o trimitere de la un asistent social, un medic sau un centru de consiliere. Întrebați când sunați. Aduceți un act de identitate dacă aveți, dar întrebați oricum dacă nu aveți.</p>
+<h2 id="4-ad-post-de-urgen">4. Adăpost de urgență</h2>
+<p>Dacă nu aveți unde să dormiți în noaptea aceasta:</p>
+<ol><li><strong>Sunați la consiliul local, primărie sau serviciile sociale.</strong> În multe țări, acestea au obligația de a ajuta persoanele expuse riscului de a rămâne fără adăpost. Regulile diferă de la o țară la alta.</li><li><strong>Folosiți un serviciu de tip „help finder”</strong> (211, Ask Izzy sau echivalentul din țara dumneavoastră).</li><li><strong>Contactați o organizație caritabilă pentru persoanele fără adăpost.</strong> Exemple:</li></ol>
+<ul><li>Regatul Unit: Shelter (consiliere privind locuința): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a> și Homeless Link: <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>Europa: FEANTSA, federația europeană a organizațiilor care lucrează cu persoanele fără adăpost: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li><li>Alte țări: căutați „homeless services” plus orașul dumneavoastră.</li></ul>
+<ol><li><strong>Dacă fugiți de violență,</strong> spuneți-le. Multe locuri au adăposturi speciale sigure.</li></ol>
+<p><strong>Înainte de a vă pierde locuința</strong>, cereți consiliere din timp. Dacă aveți restanțe la chirie, consultați ghidul nostru despre discuțiile cu creditorii. Datoriile legate de locuință au de obicei prioritate.</p>
+<h2 id="5-alte-forme-de-ajutor-urgent-despre-care-pute-i-ntreba">5. Alte forme de ajutor urgent despre care puteți întreba</h2>
+<ul><li><strong>Ajutoare financiare nerambursabile (grant) de urgență</strong> de la autoritățile locale sau de la organizații caritabile.</li><li><strong>Prestații sociale sau asistență socială</strong> pe care s-ar putea să nu le solicitați.</li><li><strong>Ajutor pentru facturile la energie</strong> de la furnizorul dumneavoastră de energie (cereți echipa pentru situații dificile – hardship team).</li><li><strong>Haine, dușuri și spălătorie gratuite</strong> la centrele de zi.</li><li><strong>Îngrijire medicală gratuită</strong> la clinicile comunitare.</li></ul>
+<p>Întrebați la fiecare serviciu: „Mai există ceva ce aș putea primi?” Personalul știe adesea de forme de ajutor care nu sunt făcute publice.</p>
+<h2 id="ce-s-spune-i-c-nd-suna-i">Ce să spuneți când sunați</h2>
+<p>Nu este nevoie de cuvinte perfecte. Încercați:</p>
+<blockquote><p>„Am nevoie de ajutor cu alimente sau cu un loc unde să stau în noaptea aceasta. Mă aflu în [oraș]. Îmi puteți spune unde să merg?”</p></blockquote>
+<p>Pregătiți, dacă puteți:</p>
+<ul><li>Locația dumneavoastră</li><li>Cine este cu dumneavoastră (copii, animale de companie)</li><li>Orice nevoi de sănătate</li><li>Un număr de telefon la care vă pot suna înapoi (sau întrebați cum îi puteți contacta fără unul)</li></ul>
+<h2 id="nu-ave-i-telefon-sau-internet">Nu aveți telefon sau internet?</h2>
+<ul><li>Bibliotecile publice au adesea calculatoare și Wi-Fi gratuite.</li><li>Rugați o farmacie, un magazin sau un centru comunitar să vă lase să dați un telefon.</li><li>Centrele de zi și lăcașurile de cult au adesea panouri de anunțuri cu ajutor local.</li></ul>
+<h2 id="dac-v-g-ndi-i-la-sinucidere">Dacă vă gândiți la sinucidere</h2>
+<p>Contați, iar ajutorul este disponibil chiar acum. Contactați o linie de asistență din secțiunea 1 sau numărul local de urgență. Dacă vă îngrijorează altcineva, puteți suna, de asemenea, la o linie de asistență pentru sfaturi.</p>
+<h2 id="list-de-verificare">Listă de verificare</h2>
+<ul><li>☐ În pericol? Apel la numărul de urgență efectuat</li><li>☐ Numărul unei linii de criză de pe findahelpline.com salvat</li><li>☐ Serviciul local de tip „help finder” găsit (211, Ask Izzy sau consiliul local)</li><li>☐ Cea mai apropiată bancă de alimente sau masă gratuită găsită</li><li>☐ Serviciile sociale sau o organizație caritabilă pentru persoanele fără adăpost contactate, dacă locuința este în pericol</li><li>☐ Informații cerute despre prestații sociale, ajutoare nerambursabile și ajutor pentru facturi</li><li>☐ Toate numerele și adresele notate într-un singur loc</li></ul>
+<h2 id="surse">Surse</h2>
+<ul><li>Find A Helpline (ThroughLine): <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li><li>Comisia Europeană, numărul de urgență 112: <a href="https://digital-strategy.ec.europa.eu/en/policies/112" rel="noopener noreferrer">https://digital-strategy.ec.europa.eu/en/policies/112</a></li><li>Befrienders Worldwide: <a href="https://befrienders.org/find-support-now/" rel="noopener noreferrer">https://befrienders.org/find-support-now/</a></li><li>IASP crisis centres: <a href="https://www.iasp.info/crisis-centres-helplines/" rel="noopener noreferrer">https://www.iasp.info/crisis-centres-helplines/</a></li><li>Child Helpline International: <a href="https://childhelplineinternational.org/" rel="noopener noreferrer">https://childhelplineinternational.org/</a></li><li>988 Lifeline (SUA): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Samaritans (Regatul Unit și Irlanda): <a href="https://www.samaritans.org/" rel="noopener noreferrer">https://www.samaritans.org/</a></li><li>211 (SUA): <a href="https://www.211.org/" rel="noopener noreferrer">https://www.211.org/</a></li><li>211 Canada: <a href="https://211.ca/" rel="noopener noreferrer">https://211.ca/</a></li><li>Ask Izzy (Australia): <a href="https://www.askizzy.org.au/" rel="noopener noreferrer">https://www.askizzy.org.au/</a></li><li>Global FoodBanking Network: <a href="https://www.foodbanking.org/" rel="noopener noreferrer">https://www.foodbanking.org/</a></li><li>European Food Banks Federation: <a href="https://www.eurofoodbank.org/" rel="noopener noreferrer">https://www.eurofoodbank.org/</a></li><li>Feeding America: <a href="https://www.feedingamerica.org/find-your-local-foodbank" rel="noopener noreferrer">https://www.feedingamerica.org/find-your-local-foodbank</a></li><li>Trussell (Regatul Unit): <a href="https://www.trussell.org.uk/" rel="noopener noreferrer">https://www.trussell.org.uk/</a></li><li>The Salvation Army: <a href="https://www.salvationarmy.org/" rel="noopener noreferrer">https://www.salvationarmy.org/</a></li><li>Shelter (Regatul Unit): <a href="https://www.shelter.org.uk/" rel="noopener noreferrer">https://www.shelter.org.uk/</a></li><li>Homeless Link (Regatul Unit): <a href="https://www.homeless.org.uk/" rel="noopener noreferrer">https://www.homeless.org.uk/</a></li><li>FEANTSA: <a href="https://www.feantsa.org/" rel="noopener noreferrer">https://www.feantsa.org/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/emergency-food-shelter-crisis-support.md</p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/emergency-food-shelter-crisis-support.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
