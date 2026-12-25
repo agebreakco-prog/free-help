@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Vous ne pouvez pas payer votre impôt local (council tax) ou votre impôt foncier (property tax) ?</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Vous ne pouvez pas payer votre impôt local (council tax) ou votre impôt foncier (property tax) ?">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Vous ne pouvez pas payer votre impôt local (council tax) ou votre impôt foncier (property tax) ?">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-vous-ne-pouvez-pas-payer-votre-imp-t-local-council-tax-">FALC : Vous ne pouvez pas payer votre impôt local (council tax) ou votre impôt foncier (property tax) ?</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Des agents d'exécution (bailiffs) sont à votre porte ?</strong></p>
+<ul><li>Lisez notre guide sur les agents d'exécution.</li><li>Ce guide s'appelle « Agents de recouvrement et huissiers : ce qu'ils peuvent et ne peuvent pas faire ».</li></ul>
+<p><strong>Vous avez reçu une lettre d'un tribunal ?</strong></p>
+<ul><li>N'ignorez pas cette lettre.</li><li>Obtenez des conseils gratuits sur vos dettes <strong>aujourd'hui</strong>.</li></ul>
+<h2 id="vous-vous-sentez-sans-espoir">Vous vous sentez sans espoir ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Les soucis d'argent peuvent peser très lourd.</p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans.</li><li>Appelez le <strong>116 123</strong>.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est gratuit et confidentiel.</li><li>C'est ouvert 24 h/24 et 7 j/7.</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Ce guide est pour les personnes qui ne peuvent pas payer :</p>
+<ul><li>l'<strong>impôt local (council tax)</strong> (Royaume-Uni)</li><li>ou l'<strong>impôt foncier (property tax)</strong> (États-Unis)</li></ul>
+<p><strong>L'étape la plus importante :</strong></p>
+<ul><li>Contactez l'autorité locale (council) ou le service des impôts <strong>maintenant</strong>.</li><li>N'arrêtez pas simplement de payer.</li></ul>
+<p>Les règles changent.</p>
+<p><strong>Vérifiez toujours la page officielle ou consultez un conseiller gratuit.</strong></p>
+<h2 id="royaume-uni-payer-moins-d-imp-t-local">Royaume-Uni : payer moins d'impôt local</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Council Tax Reduction</strong> (réduction de l'impôt local)</p>
+<ul><li>Pour les personnes qui ont de faibles revenus ou reçoivent des prestations.</li><li>Votre facture pourrait baisser <strong>jusqu'à 100%</strong>.</li><li>Demandez à votre autorité locale.</li></ul>
+<p><strong>Vous vivez sans autre adulte ?</strong></p>
+<ul><li>En Angleterre, vous obtenez <strong>25% de réduction</strong>.</li></ul>
+<p><strong>Vous faites des études ?</strong></p>
+<ul><li>Tout le monde dans votre logement est étudiant à temps plein ?</li><li>Alors vous n'avez pas à payer.</li></ul>
+<p><strong>Autres aides :</strong></p>
+<ul><li>Il existe une aide si une personne de votre logement a un handicap.</li><li>Il existe une aide pour certaines personnes ayant une déficience mentale grave.</li></ul>
+<p><strong>Vous devez faire la demande.</strong></p>
+<p>La réduction n'est pas automatique.</p>
+<h2 id="royaume-uni-demander-payer-petit-petit">Royaume-Uni : demander à payer petit à petit</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Habituellement, vous payez en <strong>10</strong> paiements.</p>
+<p><strong>Demandez à l'autorité locale :</strong></p>
+<ul><li>Puis-je payer en <strong>12</strong> paiements à la place ?</li><li>Puis-je payer des sommes plus petites ?</li></ul>
+<p>L'impôt local est une <strong>dette importante</strong>.</p>
+<p>Payez-le avant les cartes de crédit.</p>
+<h2 id="royaume-uni-ce-qui-se-passe-si-vous-ne-payez-pas-angleterre">Royaume-Uni : ce qui se passe si vous ne payez pas (Angleterre)</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ol><li>Vous recevez une lettre de <strong>rappel</strong>.</li></ol>
+<ul><li>Payez dans les <strong>7 jours</strong>.</li></ul>
+<ol><li>Si vous ne payez pas, vous devez payer <strong>toute l'année</strong>.</li><li>L'autorité locale peut aller au <strong>tribunal</strong>.</li></ol>
+<ul><li>D'abord, vous recevez une lettre du tribunal.</li><li>Cette lettre s'appelle une <strong>assignation</strong> (summons).</li><li>Le tribunal peut ensuite prendre une <strong>liability order</strong> (décision constatant la dette).</li></ul>
+<ol><li>Ensuite, l'autorité locale peut :</li></ol>
+<ul><li>prendre de l'argent sur votre <strong>salaire</strong></li><li>prendre de l'argent sur vos <strong>prestations</strong></li><li>envoyer des <strong>agents d'exécution</strong> (bailiffs)</li></ul>
+<p><strong>Parlez à l'autorité locale avant que cela arrive.</strong></p>
+<p><strong>Au pays de Galles</strong>, les étapes sont un peu différentes.</p>
+<ul><li>Un rappel ne vous empêche pas de payer petit à petit.</li><li>Un avis final vous donne <strong>21 jours</strong> pour payer.</li></ul>
+<p><strong>En Écosse</strong>, les étapes sont un peu différentes.</p>
+<ul><li>Vous pouvez demander au tribunal un <strong>délai de paiement</strong> (time to pay).</li><li>Vous avez <strong>14 jours</strong> pour le faire.</li></ul>
+<h2 id="royaume-uni-conseils-gratuits">Royaume-Uni : conseils gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>National Debtline :</strong> <strong>0808 808 4000</strong></li><li><strong>StepChange :</strong> <strong>0800 138 1111</strong></li><li><strong>Citizens Advice Scotland :</strong> <strong>0800 028 1456</strong></li></ul>
+<p>Ces services sont gratuits.</p>
+<h2 id="tats-unis-payer-moins-d-imp-t-foncier">États-Unis : payer moins d'impôt foncier</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p>Les règles sont différentes dans chaque État.</p>
+<p><strong>Demandez au service des impôts de votre comté s'il existe :</strong></p>
+<ul><li>une <strong>exonération de résidence principale (homestead exemption)</strong></li><li>Cette exonération réduit l'impôt sur le logement où vous vivez.</li><li>une aide pour les personnes de <strong>65 ans ou plus</strong></li><li>une aide pour les personnes <strong>handicapées</strong></li><li>une aide pour les <strong>anciens combattants</strong> ayant un handicap</li></ul>
+<p><strong>Vous devez faire la demande.</strong></p>
+<p>Il y a peut-être une date limite.</p>
+<h2 id="tats-unis-demander-payer-petit-petit">États-Unis : demander à payer petit à petit</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Demandez au service des impôts un <strong>plan de paiement</strong>.</p>
+<p>Au Texas, par exemple, vous pouvez demander un plan de <strong>12 à 36 mois</strong>.</p>
+<ul><li>Cela s'applique si vous avez une exonération de résidence principale (homestead exemption).</li><li>Il y a aussi d'autres règles.</li></ul>
+<h2 id="tats-unis-vous-pourriez-perdre-votre-logement">États-Unis : vous pourriez perdre votre logement</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p>Si vous ne payez pas, vous pourriez <strong>perdre votre logement</strong>.</p>
+<ul><li>À certains endroits, vous avez un délai pour racheter votre logement.</li><li>Les règles sont différentes dans chaque État.</li></ul>
+<p><strong>Obtenez de l'aide tôt.</strong></p>
+<h2 id="tats-unis-aide-gratuite">États-Unis : aide gratuite</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Conseiller en logement (housing counselor) :</strong></li><li>Allez sur consumerfinance.gov/find-a-housing-counselor.</li><li>L'aide est souvent gratuite ou peu chère.</li><li><strong>Aide juridique gratuite :</strong></li><li>Utilisez le site de la Legal Services Corporation.</li></ul>
+<h2 id="autres-endroits">Autres endroits</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Contactez le service des impôts maintenant.</li><li>Demandez si vous pouvez payer moins.</li><li>Demandez à payer petit à petit.</li><li>Obtenez des conseils gratuits sur vos dettes.</li></ul>
+<h2 id="attention-aux-arnaques">Attention aux arnaques</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p><strong>Royaume-Uni :</strong></p>
+<ul><li>Méfiez-vous des appels, SMS ou e-mails sur la tranche (band) de votre impôt local.</li><li>Ce pourrait être une arnaque si le message :</li><li>vous propose un <strong>remboursement</strong></li><li>demande vos <strong>coordonnées bancaires</strong></li><li>dit que vous devez agir <strong>vite</strong></li><li>Pas de <strong>.gov.uk</strong> dans l'adresse e-mail ou le lien ?</li><li>Alors cela ne vient pas de la Valuation Office.</li><li>Appelez vous-même votre autorité locale.</li><li>Utilisez le numéro indiqué sur son site officiel.</li></ul>
+<p><strong>États-Unis :</strong></p>
+<ul><li><strong>Ne payez pas</strong> une entreprise avant qu'elle vous aide.</li><li><strong>Ne signez jamais le transfert de votre logement</strong> à une personne qui dit qu'elle va le sauver.</li></ul>
+<h2 id="liste-cocher-rapide">Liste à cocher rapide</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai contacté l'autorité locale ou le service des impôts.</li><li>☐ J'ai demandé comment payer moins.</li><li>☐ J'ai demandé à payer petit à petit.</li><li>☐ J'ai répondu à chaque courrier dans les délais.</li><li>☐ J'ai obtenu des conseils gratuits.</li><li>☐ J'ai vérifié s'il y avait des arnaques.</li></ul>
+<h2 id="autres-guides">Autres guides</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>« Agents de recouvrement et huissiers : ce qu'ils peuvent et ne peuvent pas faire »</li><li>« Comment parler à vos créanciers et mettre en place un plan de paiement »</li><li>« Comment trouver une aide juridique gratuite »</li><li>« Victime d'une arnaque ou d'une usurpation d'identité ? Votre première heure et votre première journée »</li></ul>
+<h2 id="sources">Sources</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Demander la Council Tax Reduction : <a href="https://www.gov.uk/council-tax-reduction" rel="noopener noreferrer">https://www.gov.uk/council-tax-reduction</a></li><li>GOV.UK, Comment fonctionne la Council Tax : <a href="https://www.gov.uk/council-tax/print" rel="noopener noreferrer">https://www.gov.uk/council-tax/print</a></li><li>GOV.UK, Comment fonctionne la Council Tax : réductions pour les personnes handicapées : <a href="https://www.gov.uk/council-tax/discounts-for-disabled-people" rel="noopener noreferrer">https://www.gov.uk/council-tax/discounts-for-disabled-people</a></li><li>GOV.UK, Payer des arriérés de Council Tax : <a href="https://www.gov.uk/council-tax-arrears" rel="noopener noreferrer">https://www.gov.uk/council-tax-arrears</a></li><li>GOV.UK, Arnaques liées à la Council Tax et aux business rates : <a href="https://www.gov.uk/guidance/council-tax-and-business-rates-scams" rel="noopener noreferrer">https://www.gov.uk/guidance/council-tax-and-business-rates-scams</a></li><li>Citizens Advice (England), Faire face aux arriérés de Council Tax : <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/</a></li><li>mygov.scot, Si vous ne pouvez pas payer votre Council Tax : <a href="https://www.mygov.scot/council-tax/if-you-cannot-pay" rel="noopener noreferrer">https://www.mygov.scot/council-tax/if-you-cannot-pay</a></li><li>mygov.scot, Summary warrants et arriérés de council tax : <a href="https://www.mygov.scot/summary-warrants" rel="noopener noreferrer">https://www.mygov.scot/summary-warrants</a></li><li>National Debtline, Arriérés de council tax (Angleterre et pays de Galles) : <a href="https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/" rel="noopener noreferrer">https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/</a></li><li>legislation.gov.uk, Council Tax (Administration and Enforcement) Regulations 1992, règlement 35 : <a href="https://www.legislation.gov.uk/uksi/1992/613/regulation/35" rel="noopener noreferrer">https://www.legislation.gov.uk/uksi/1992/613/regulation/35</a></li><li>National Debtline, Nous contacter : <a href="https://www.nationaldebtline.org/contact-us/" rel="noopener noreferrer">https://www.nationaldebtline.org/contact-us/</a></li><li>StepChange, Nous contacter : <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>Texas Law Help, Impôts fonciers et homestead exemptions : <a href="https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions" rel="noopener noreferrer">https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions</a></li><li>Colorado Division of Property Taxation, Exonération pour les seniors et les anciens combattants ayant un handicap : <a href="https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability" rel="noopener noreferrer">https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability</a></li><li>CFPB, Trouver un conseiller en logement : <a href="https://www.consumerfinance.gov/find-a-housing-counselor/" rel="noopener noreferrer">https://www.consumerfinance.gov/find-a-housing-counselor/</a></li><li>Legal Services Corporation, Obtenir une aide juridique : <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>FTC, Arnaques à l'allègement de crédit immobilier : <a href="https://consumer.ftc.gov/articles/mortgage-relief-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/mortgage-relief-scams</a></li><li>Samaritans (UK and Ireland) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline : <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Vous ne pouvez pas payer votre impôt local (council tax) ou votre impôt foncier (property tax) ? Que faire</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Can't Pay Your Council Tax or Property Tax? What to Do English version: free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.md</p>
+<p class="print-link"><strong>Fiche d&#x27;une page à imprimer:</strong> <a href="../printables/easy-read-cant-pay-council-tax-or-property-tax.html" lang="en" hreflang="en" dir="ltr">Council Tax Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-cant-pay-council-tax-or-property-tax.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

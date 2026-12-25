@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Aide gratuite en cas de perte de la vue ou de l&#x27;audition</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Aide gratuite en cas de perte de la vue ou de l&#x27;audition">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Aide gratuite en cas de perte de la vue ou de l&#x27;audition">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-aide-gratuite-en-cas-de-perte-de-la-vue-ou-de-l-auditio">FALC : Aide gratuite en cas de perte de la vue ou de l'audition</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Vous avez perdu la vue d'un coup ?</strong></p>
+<p><strong>Ou vous avez une douleur très forte à l'œil ?</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> allez aux urgences (A&amp;E) ou appelez le numéro d'urgence <strong>999</strong>.</li><li>Ne conduisez pas vous-même.</li></ul>
+<p><strong>Vous avez perdu l'audition d'un coup ?</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> demandez à votre médecin généraliste (GP) un rendez-vous urgent.</li><li>Ou appelez le <strong>NHS 111</strong>.</li><li><strong>États-Unis :</strong> consultez un médecin immédiatement.</li></ul>
+<h2 id="appeler-le-num-ro-d-urgence-999-pour-les-personnes-sourdes-r">Appeler le numéro d'urgence 999 pour les personnes sourdes (Royaume-Uni)</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<ul><li>Appelez le <strong>18000</strong> depuis l'appli Relay UK.</li><li>Ou appelez le <strong>18000</strong> depuis un téléphone à texte (textphone).</li></ul>
+<p><strong>Vous pouvez aussi envoyer un SMS au 999.</strong></p>
+<ul><li>D'abord, vous devez <strong>enregistrer</strong> votre téléphone.</li><li>Envoyez le mot <strong>register</strong> (s'inscrire) par SMS au <strong>999</strong>.</li><li>Ensuite, suivez la réponse.</li><li><strong>Faites-le maintenant.</strong> N'attendez pas d'avoir une urgence.</li></ul>
+<h2 id="vous-vous-sentez-sans-espoir">Vous vous sentez sans espoir ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement.</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans.</li><li>Appelez le <strong>116 123</strong>.</li><li>De jour comme de nuit.</li><li><strong>Royaume-Uni, par SMS :</strong> envoyez <strong>SHOUT</strong> par SMS au <strong>85258</strong>.</li><li>C'est gratuit.</li><li>C'est ouvert tout le temps.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>C'est gratuit et confidentiel.</li><li>Les personnes sourdes peuvent utiliser <strong>988 Videophone</strong>.</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Ce guide est pour les personnes qui :</p>
+<ul><li>ne voient pas bien</li><li>ou n'entendent pas bien</li></ul>
+<p>Il présente de l'<strong>aide gratuite</strong>.</p>
+<p>Les règles changent.</p>
+<p><strong>Vérifiez toujours la page officielle.</strong></p>
+<h2 id="royaume-uni-examens-de-la-vue-gratuits">Royaume-Uni : examens de la vue gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>En Angleterre, les examens de la vue sont <strong>gratuits</strong> pour certaines personnes.</p>
+<p>Par exemple, les personnes qui :</p>
+<ul><li>ont <strong>moins de 16 ans</strong></li><li>ont <strong>60 ans ou plus</strong></li><li>figurent sur le registre des personnes <strong>aveugles</strong> ou <strong>malvoyantes</strong></li><li>ont du <strong>diabète</strong> ou un <strong>glaucome</strong></li><li>reçoivent certaines prestations</li></ul>
+<p><strong>Vous ne pouvez pas sortir de chez vous sans aide ?</strong></p>
+<ul><li>Vous pourrez peut-être obtenir un examen de la vue <strong>à domicile</strong>.</li></ul>
+<p><strong>En Écosse :</strong></p>
+<ul><li>Les examens de la vue sont <strong>gratuits</strong> si vous vivez habituellement au Royaume-Uni.</li></ul>
+<h2 id="royaume-uni-inscrire-votre-perte-de-la-vue-sur-un-registre">Royaume-Uni : inscrire votre perte de la vue sur un registre</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p>Un médecin spécialiste des yeux peut vous donner un <strong>certificat</strong>.</p>
+<p>Ce certificat indique que vous avez :</p>
+<ul><li>une <strong>déficience visuelle</strong> (sight impaired, partially sighted)</li><li>ou une <strong>déficience visuelle sévère</strong> (severely sight impaired, blind)</li></ul>
+<p><strong>Ensuite, vous pouvez vous inscrire sur le registre de l'autorité locale (council).</strong></p>
+<ul><li>L'inscription est votre choix.</li><li>C'est confidentiel.</li></ul>
+<p><strong>L'inscription peut vous aider à obtenir :</strong></p>
+<ul><li>une réduction sur votre TV Licence (redevance télévision)</li><li>de l'aide pour les frais de santé</li><li>de l'aide pour l'impôt local (Council Tax)</li><li>les transports publics gratuits</li></ul>
+<h2 id="royaume-uni-r-ductions">Royaume-Uni : réductions</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>TV Licence</strong></p>
+<ul><li>Elle n'est <strong>pas gratuite</strong>.</li><li>Sur le registre des personnes aveugles ? Vous obtenez une <strong>réduction de moitié</strong>.</li></ul>
+<p><strong>Blue Badge</strong> (pour le stationnement)</p>
+<ul><li>Sur le registre des personnes aveugles ? Vous en obtenez un <strong>automatiquement</strong>.</li><li>Vous devez avoir 3 ans ou plus.</li></ul>
+<p><strong>Carte de bus</strong> (Angleterre)</p>
+<ul><li>Demandez à votre autorité locale.</li></ul>
+<h2 id="royaume-uni-ligne-d-aide-du-rnib-perte-de-la-vue">Royaume-Uni : ligne d'aide du RNIB (perte de la vue)</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Appelez le <strong>0303 123 9999</strong>.</p>
+<ul><li>Du lundi au vendredi.</li><li>De 9am à 6pm.</li><li>Les horaires d'ouverture peuvent changer les jours fériés.</li><li>Consultez le site web.</li></ul>
+<h2 id="royaume-uni-appareils-auditifs-gratuits">Royaume-Uni : appareils auditifs gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/ear.svg" alt="" width="48" height="48"></p>
+<p><strong>Consultez votre médecin généraliste (GP).</strong></p>
+<p>Le NHS fournit les appareils auditifs <strong>gratuitement</strong>.</p>
+<ul><li>Vous <strong>empruntez</strong> les appareils.</li><li>Les <strong>piles</strong> sont gratuites.</li><li>Les <strong>réparations</strong> sont gratuites.</li></ul>
+<p>Il se peut que vous deviez payer si vous perdez un appareil.</p>
+<p><strong>Vérifiez votre audition gratuitement :</strong></p>
+<ul><li>Faites le test auditif en ligne du RNID.</li><li>Le test prend environ <strong>3 minutes</strong>.</li></ul>
+<h2 id="royaume-uni-rnid-perte-auditive">Royaume-Uni : RNID (perte auditive)</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Téléphone :</strong> <strong>0808 808 0123</strong></li><li><strong>SMS :</strong> <strong>07360 268 988</strong></li><li>Le RNID propose aussi des appels vidéo gratuits en langue des signes (BSL).</li></ul>
+<p>Ouvert du lundi au vendredi, de 8:30am à 5pm.</p>
+<p>Les horaires d'ouverture peuvent changer les jours fériés.</p>
+<p>Consultez le site web.</p>
+<h2 id="royaume-uni-t-l-phoner-en-tapant-du-texte">Royaume-Uni : téléphoner en tapant du texte</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p><strong>Relay UK</strong> vous aide à passer des appels téléphoniques.</p>
+<ul><li>Vous <strong>tapez</strong> ce que vous voulez dire.</li><li>Un assistant de relais le <strong>dit</strong> à voix haute.</li><li>Vous <strong>lisez</strong> la réponse.</li></ul>
+<p><strong>C'est gratuit.</strong></p>
+<p>Vous payez seulement le coût normal de vos appels.</p>
+<h2 id="royaume-uni-aide-au-travail">Royaume-Uni : aide au travail</h2>
+<p><img class="er-icon" src="../easy-read-icons/briefcase.svg" alt="" width="48" height="48"></p>
+<p><strong>Access to Work</strong> peut payer :</p>
+<ul><li>du matériel spécialisé</li><li>un interprète en langue des signes</li></ul>
+<p><strong>Vous n'avez pas à rembourser cette aide.</strong></p>
+<p>Cette aide ne change pas vos autres prestations.</p>
+<h2 id="tats-unis-medicare">États-Unis : Medicare</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p><strong>Medicare NE paie PAS :</strong></p>
+<ul><li>les appareils auditifs</li><li>les examens de la vue de routine pour des lunettes</li></ul>
+<p><strong>Medicare PEUT payer :</strong></p>
+<ul><li>certains examens de l'audition que votre médecin demande</li><li>1 paire de lunettes <strong>après une opération de la cataracte</strong></li><li>les examens de la vue si vous avez du <strong>diabète</strong></li></ul>
+<p><strong>Demandez à votre plan.</strong> Certains plans Medicare Advantage paient plus de choses.</p>
+<h2 id="tats-unis-medicaid">États-Unis : Medicaid</h2>
+<p><img class="er-icon" src="../easy-read-icons/child.svg" alt="" width="48" height="48"></p>
+<p><strong>Enfants de moins de 21 ans :</strong></p>
+<ul><li>Medicaid paie les <strong>lunettes</strong> et les <strong>appareils auditifs</strong>.</li></ul>
+<p><strong>Adultes :</strong></p>
+<ul><li>La prise en charge dépend de votre État.</li><li>Demandez au bureau Medicaid de votre État.</li></ul>
+<h2 id="tats-unis-appareils-auditifs-en-magasin">États-Unis : appareils auditifs en magasin</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="" width="48" height="48"></p>
+<p>Les adultes peuvent acheter des appareils auditifs <strong>en magasin ou en ligne</strong>.</p>
+<ul><li>Vous devez avoir <strong>18 ans ou plus</strong>.</li><li>Ces appareils sont pour une perte auditive <strong>légère à modérée</strong>.</li><li>Cela veut dire une perte auditive, mais pas très importante.</li><li>Ces appareils ne sont <strong>pas</strong> pour une perte auditive très importante.</li></ul>
+<h2 id="tats-unis-livres-audio-gratuits">États-Unis : livres audio gratuits</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p>Le <strong>NLS</strong> est une bibliothèque gratuite.</p>
+<ul><li>Des livres audio.</li><li>Des livres en braille.</li><li>Les livres arrivent par la poste <strong>gratuitement</strong>.</li><li>Vous pouvez emprunter le lecteur <strong>gratuitement</strong>.</li></ul>
+<p>Appelez le <strong>888-657-7323</strong>.</p>
+<h2 id="tats-unis-t-l-phones-sous-titr-s">États-Unis : téléphones sous-titrés</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Les <strong>téléphones sous-titrés</strong> affichent des mots sur un écran.</p>
+<ul><li>Vous pouvez <strong>lire</strong> ce que dit l'autre personne.</li><li>Ce service est <strong>gratuit</strong> si vous avez une perte auditive.</li><li>Il est seulement pour les personnes qui ont besoin de sous-titres à cause d'une perte auditive.</li></ul>
+<p><strong>Relais :</strong> composez le <strong>711</strong>.</p>
+<h2 id="tats-unis-plus-d-aide">États-Unis : plus d'aide</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Aide pour le travail :</strong> cherchez « vocational rehabilitation » (réadaptation professionnelle) et le nom de votre État.</li><li><strong>Lions Clubs :</strong> un club local pourra peut-être aider à payer des lunettes ou des appareils auditifs.</li></ul>
+<h2 id="r-glages-gratuits-sur-votre-t-l-phone">Réglages gratuits sur votre téléphone</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p><strong>iPhone :</strong></p>
+<ul><li><strong>Texte plus grand :</strong> Réglages &gt; Accessibilité &gt; Affichage et taille du texte (Settings &gt; Accessibility &gt; Display &amp; Text Size).</li><li><strong>Live Captions</strong> (Sous-titres en direct) : affiche par écrit ce que disent les gens.</li></ul>
+<p><strong>Android :</strong></p>
+<ul><li><strong>Live Transcribe</strong> (Transcription instantanée) : affiche par écrit ce que disent les gens.</li><li><strong>Sound Amplifier</strong> (Amplificateur de son) : rend les sons plus forts dans vos écouteurs.</li></ul>
+<h2 id="autres-endroits">Autres endroits</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Demandez à votre médecin s'il existe des appareils auditifs ou des examens de la vue gratuits.</li><li>Cherchez une association caritative pour les personnes aveugles ou sourdes.</li><li>Demandez s'il existe un service de relais téléphonique.</li></ul>
+<h2 id="liste-cocher-rapide">Liste à cocher rapide</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai obtenu vite de l'aide pour tout changement soudain.</li><li>☐ J'ai pris rendez-vous pour un examen de la vue ou un test auditif gratuit.</li><li>☐ J'ai demandé comment inscrire ma perte de la vue sur un registre (Royaume-Uni).</li><li>☐ J'ai vérifié les réductions sur mes factures.</li><li>☐ J'ai configuré une aide pour le téléphone (Relay UK, 711 ou sous-titres).</li><li>☐ J'ai activé le texte plus grand ou les sous-titres.</li></ul>
+<h2 id="autres-guides">Autres guides</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>« Vivre avec un handicap : trouver du soutien et des aides techniques gratuites »</li><li>« Lunettes, soins dentaires et médicaments gratuits ou à bas prix »</li><li>« Apprendre gratuitement à utiliser un ordinateur et un smartphone »</li></ul>
+<h2 id="sources">Sources</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>NHS, Perte de la vue : <a href="https://www.nhs.uk/conditions/vision-loss/" rel="noopener noreferrer">https://www.nhs.uk/conditions/vision-loss/</a></li><li>NHS, Perte auditive : <a href="https://www.nhs.uk/conditions/hearing-loss/" rel="noopener noreferrer">https://www.nhs.uk/conditions/hearing-loss/</a></li><li>NHS, Appareils auditifs et implants : <a href="https://www.nhs.uk/conditions/hearing-aids-and-implants/" rel="noopener noreferrer">https://www.nhs.uk/conditions/hearing-aids-and-implants/</a></li><li>NHS, Examens de la vue gratuits du NHS et bons optiques : <a href="https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/</a></li><li>NHS inform, Soins oculaires de proximité du NHS (Écosse) : <a href="https://www.nhsinform.scot/care-support-and-rights/nhs-services/eyecare/nhs-community-eyecare/" rel="noopener noreferrer">https://www.nhsinform.scot/care-support-and-rights/nhs-services/eyecare/nhs-community-eyecare/</a></li><li>NIDCD, Surdité soudaine : <a href="https://www.nidcd.nih.gov/health/sudden-deafness" rel="noopener noreferrer">https://www.nidcd.nih.gov/health/sudden-deafness</a></li><li>RNIB, S'inscrire comme personne ayant une déficience visuelle : <a href="https://www.rnib.org.uk/your-eyes/navigating-sight-loss/registering-as-sight-impaired/" rel="noopener noreferrer">https://www.rnib.org.uk/your-eyes/navigating-sight-loss/registering-as-sight-impaired/</a></li><li>RNIB, Ligne d'aide : <a href="https://www.rnib.org.uk/living-with-sight-loss/community-connection-and-wellbeing/rnib-helpline/" rel="noopener noreferrer">https://www.rnib.org.uk/living-with-sight-loss/community-connection-and-wellbeing/rnib-helpline/</a></li><li>RNID, Nous contacter : <a href="https://rnid.org.uk/contact-us/" rel="noopener noreferrer">https://rnid.org.uk/contact-us/</a></li><li>RNID, Test auditif en ligne : <a href="https://rnid.org.uk/information-and-support/take-online-hearing-check/" rel="noopener noreferrer">https://rnid.org.uk/information-and-support/take-online-hearing-check/</a></li><li>Relay UK, Accueil : <a href="https://www.relayuk.bt.com/" rel="noopener noreferrer">https://www.relayuk.bt.com/</a></li><li>Relay UK, Contacter le 999 avec Relay UK : <a href="https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html" rel="noopener noreferrer">https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html</a></li><li>GOV.UK, Obtenir une TV licence gratuite ou à prix réduit : <a href="https://www.gov.uk/free-discount-tv-licence" rel="noopener noreferrer">https://www.gov.uk/free-discount-tv-licence</a></li><li>GOV.UK, Puis-je obtenir un Blue Badge ? : <a href="https://www.gov.uk/government/publications/blue-badge-can-i-get-one/can-i-get-a-blue-badge" rel="noopener noreferrer">https://www.gov.uk/government/publications/blue-badge-can-i-get-one/can-i-get-a-blue-badge</a></li><li>GOV.UK, Demander une carte de bus pour personnes handicapées : <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li>GOV.UK, Access to Work : <a href="https://www.gov.uk/access-to-work" rel="noopener noreferrer">https://www.gov.uk/access-to-work</a></li><li>Medicare.gov, Appareils auditifs : <a href="https://www.medicare.gov/coverage/hearing-aids" rel="noopener noreferrer">https://www.medicare.gov/coverage/hearing-aids</a></li><li>Medicare.gov, Examens de l'audition et de l'équilibre : <a href="https://www.medicare.gov/coverage/hearing-balance-exams" rel="noopener noreferrer">https://www.medicare.gov/coverage/hearing-balance-exams</a></li><li>Medicare.gov, Examens de la vue (de routine) : <a href="https://www.medicare.gov/coverage/eye-exams-routine" rel="noopener noreferrer">https://www.medicare.gov/coverage/eye-exams-routine</a></li><li>Medicare.gov, Lunettes et lentilles de contact : <a href="https://www.medicare.gov/coverage/eyeglasses-contact-lenses" rel="noopener noreferrer">https://www.medicare.gov/coverage/eyeglasses-contact-lenses</a></li><li>Medicare.gov, Examens de la vue (pour le diabète) : <a href="https://www.medicare.gov/coverage/eye-exams-for-diabetes" rel="noopener noreferrer">https://www.medicare.gov/coverage/eye-exams-for-diabetes</a></li><li>Medicaid.gov, Early and Periodic Screening, Diagnostic, and Treatment (dépistage, diagnostic et traitement précoces et périodiques) : <a href="https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment" rel="noopener noreferrer">https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment</a></li><li>Medicaid.gov, Prestations Medicaid obligatoires et facultatives : <a href="https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits" rel="noopener noreferrer">https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits</a></li><li>FDA, Appareils auditifs OTC : ce qu'il faut savoir : <a href="https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know" rel="noopener noreferrer">https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know</a></li><li>Rehabilitation Services Administration, Programme public de services de réadaptation professionnelle (State Vocational Rehabilitation Services Program) : <a href="https://rsa.ed.gov/about/programs/vocational-rehabilitation-state-grants" rel="noopener noreferrer">https://rsa.ed.gov/about/programs/vocational-rehabilitation-state-grants</a></li><li>Library of Congress, Demander les services du NLS : <a href="https://www.loc.gov/nls/about/eligibility-for-nls-services/" rel="noopener noreferrer">https://www.loc.gov/nls/about/eligibility-for-nls-services/</a></li><li>Library of Congress, Accueil du NLS : <a href="https://www.loc.gov/nls/" rel="noopener noreferrer">https://www.loc.gov/nls/</a></li><li>VA News, Service de téléphone sous-titré gratuit pour les personnes ayant une perte auditive : <a href="https://news.va.gov/86214/free-captioned-telephone-service-veterans-loved-ones-hearing-loss/" rel="noopener noreferrer">https://news.va.gov/86214/free-captioned-telephone-service-veterans-loved-ones-hearing-loss/</a></li><li>NIDCD, Dispositifs d'assistance pour les personnes ayant des troubles de l'audition, de la voix, de la parole ou du langage : <a href="https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders" rel="noopener noreferrer">https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders</a></li><li>Washington State Office of the Insurance Commissioner, Programmes pour la vue et l'audition : <a href="https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/vision-and-hearing-programs" rel="noopener noreferrer">https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/vision-and-hearing-programs</a></li><li>Apple, Modifier la taille de la police sur votre iPhone : <a href="https://support.apple.com/en-us/102453" rel="noopener noreferrer">https://support.apple.com/en-us/102453</a></li><li>Apple, Obtenir des sous-titres en direct de l'audio parlé sur l'iPhone : <a href="https://support.apple.com/guide/iphone/get-live-captions-of-spoken-audio-iphe0990f7bb/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/get-live-captions-of-spoken-audio-iphe0990f7bb/ios</a></li><li>Google, Utiliser Live Transcribe : <a href="https://support.google.com/accessibility/android/answer/9158064" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/9158064</a></li><li>Google, Sound Amplifier : <a href="https://support.google.com/accessibility/android/answer/9157755" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/9157755</a></li><li>Samaritans (UK and Ireland) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>Shout 85258 : <a href="https://giveusashout.org/get-help/" rel="noopener noreferrer">https://giveusashout.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline : <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Lifeline, Personnes sourdes et malentendantes : <a href="https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/" rel="noopener noreferrer">https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Aide gratuite et à bas prix en cas de perte de la vue ou de l'audition</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free and Low-Cost Help With Sight Loss or Hearing Loss English version: free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.md</p>
+<p class="print-link"><strong>Fiche d&#x27;une page à imprimer:</strong> <a href="../printables/easy-read-free-help-with-sight-or-hearing-loss.html" lang="en" hreflang="en" dir="ltr">Sight and Hearing Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-with-sight-or-hearing-loss.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Belediye Vergisini (Council Tax) veya Mülk Vergisini (Property Tax) Ödeyemiyor musunuz?</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Belediye Vergisini (Council Tax) veya Mülk Vergisini (Property Tax) Ödeyemiyor musunuz?">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Belediye Vergisini (Council Tax) veya Mülk Vergisini (Property Tax) Ödeyemiyor musunuz?">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-cant-pay-council-tax-or-property-tax-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-belediye-vergisini-council-tax-veya-m-lk-vergis">Kolay Okunur: Belediye Vergisini (Council Tax) veya Mülk Vergisini (Property Tax) Ödeyemiyor musunuz?</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Kapınızda icra memurları (bailiffs) mı var?</strong></p>
+<ul><li>İcra memurları hakkındaki rehberimizi okuyun.</li><li>Rehberin adı "Borç Tahsildarları ve İcra Memurları: Neler Yapabilirler, Neler Yapamazlar".</li></ul>
+<p><strong>Bir mahkemeden mektup mu aldınız?</strong></p>
+<ul><li>Bunu görmezden gelmeyin.</li><li><strong>Bugün</strong> ücretsiz borç danışmanlığı alın.</li></ul>
+<h2 id="umutsuz-mu-hissediyorsunuz">Umutsuz mu hissediyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Para endişeleri insana çok ağır gelebilir.</p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans.</li><li><strong>116 123</strong>'ü arayın.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>Ücretsiz ve gizlidir.</li><li>7/24 açıktır.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bu rehber, şunları ödeyemeyen kişiler içindir:</p>
+<ul><li><strong>belediye vergisi</strong> (council tax) (Birleşik Krallık)</li><li>veya <strong>mülk vergisi</strong> (property tax) (ABD)</li></ul>
+<p><strong>En önemli adım:</strong></p>
+<ul><li>Belediyeyle veya vergi ofisiyle <strong>hemen</strong> iletişime geçin.</li><li>Ödemeyi öylece bırakmayın.</li></ul>
+<p>Kurallar değişir.</p>
+<p><strong>Her zaman resmî sayfayı kontrol edin veya ücretsiz bir danışmana sorun.</strong></p>
+<h2 id="birle-ik-krall-k-daha-az-belediye-vergisi-deyin">Birleşik Krallık: daha az belediye vergisi ödeyin</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Council Tax Reduction</strong> (belediye vergisi indirimi)</p>
+<ul><li>Düşük geliri olan veya sosyal yardım alan kişiler içindir.</li><li>Faturanız <strong>%100'e kadar</strong> azaltılabilir.</li><li>Yerel belediyenize sorun.</li></ul>
+<p><strong>Yalnız mı yaşıyorsunuz?</strong></p>
+<ul><li>İngiltere'de (England) <strong>%25 indirim</strong> alırsınız.</li></ul>
+<p><strong>Öğrenci misiniz?</strong></p>
+<ul><li>Evinizdeki herkes tam zamanlı öğrenci mi?</li><li>O zaman belediye vergisi ödemezsiniz.</li></ul>
+<p><strong>Başka yardımlar:</strong></p>
+<ul><li>Evinizde engelli biri varsa yardım vardır.</li><li>Ağır zihinsel yetersizliği (severe mental impairment) olan bazı kişiler için yardım vardır.</li></ul>
+<p><strong>Bu yardımı istemek zorundasınız.</strong></p>
+<p>İndirim kendiliğinden uygulanmaz.</p>
+<h2 id="birle-ik-krall-k-taksitle-demeyi-isteyin">Birleşik Krallık: taksitle ödemeyi isteyin</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Genellikle <strong>10</strong> taksitte ödersiniz.</p>
+<p><strong>Belediyeye sorun:</strong></p>
+<ul><li>Bunun yerine <strong>12</strong> taksitte ödeyebilir miyim?</li><li>Daha küçük tutarlarla ödeyebilir miyim?</li></ul>
+<p>Belediye vergisi <strong>önemli bir borçtur</strong>.</p>
+<p>Bunu kredi kartlarından önce ödeyin.</p>
+<h2 id="birle-ik-krall-k-demezseniz-ne-olur-i-ngiltere-england">Birleşik Krallık: ödemezseniz ne olur (İngiltere [England])</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ol><li>Bir <strong>hatırlatma</strong> mektubu alırsınız.</li></ol>
+<ul><li><strong>7 gün</strong> içinde ödeyin.</li></ul>
+<ol><li>Ödemezseniz, <strong>tüm yılın</strong> vergisini ödemek zorunda kalırsınız.</li><li>Belediye <strong>mahkemeye</strong> başvurabilir.</li></ol>
+<ul><li>Önce mahkemeden bir mektup alırsınız.</li><li>Bu mektuba <strong>celp</strong> (summons) denir.</li><li>Mahkeme ardından bir <strong>liability order</strong> (ödeme yükümlülüğü kararı) verebilir.</li></ul>
+<ol><li>Ardından belediye şunları yapabilir:</li></ol>
+<ul><li><strong>maaşınızdan</strong> para kesmek</li><li><strong>sosyal yardımlarınızdan</strong> para kesmek</li><li><strong>icra memurları</strong> (bailiffs) göndermek</li></ul>
+<p><strong>Bu olmadan önce belediyeyle konuşun.</strong></p>
+<p><strong>Galler'de</strong> adımlar biraz farklıdır.</p>
+<ul><li>Bir hatırlatma, taksitle ödeme hakkınızı sona erdirmez.</li><li>Bir son bildirim, ödemeniz için size <strong>21 gün</strong> verir.</li></ul>
+<p><strong>İskoçya'da</strong> adımlar biraz farklıdır.</p>
+<ul><li>Mahkemeden <strong>ödeme için süre</strong> isteyebilirsiniz.</li><li>Bunu yapmak için <strong>14 gününüz</strong> var.</li></ul>
+<h2 id="birle-ik-krall-k-cretsiz-dan-manl-k">Birleşik Krallık: ücretsiz danışmanlık</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>National Debtline:</strong> <strong>0808 808 4000</strong></li><li><strong>StepChange:</strong> <strong>0800 138 1111</strong></li><li><strong>Citizens Advice Scotland:</strong> <strong>0800 028 1456</strong></li></ul>
+<p>Bu hatlar ücretsizdir.</p>
+<h2 id="abd-daha-az-m-lk-vergisi-deyin">ABD: daha az mülk vergisi ödeyin</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p>Kurallar her eyalette farklıdır.</p>
+<p><strong>İlçe vergi ofisinize şunları sorun:</strong></p>
+<ul><li><strong>ikamet edilen ev muafiyeti</strong> (homestead exemption)</li><li>Bu muafiyet, içinde yaşadığınız evin vergisini düşürür.</li><li><strong>65 yaş ve üzeri</strong> kişiler için yardım</li><li><strong>engelli</strong> kişiler için yardım</li><li>engelli <strong>gaziler</strong> için yardım</li></ul>
+<p><strong>Başvurmak zorundasınız.</strong></p>
+<p>Belki bir son başvuru tarihi olabilir.</p>
+<h2 id="abd-taksitle-demeyi-isteyin">ABD: taksitle ödemeyi isteyin</h2>
+<p><img class="er-icon" src="../easy-read-icons/calendar.svg" alt="" width="48" height="48"></p>
+<p>Vergi ofisinden bir <strong>ödeme planı</strong> isteyin.</p>
+<p>Örneğin Teksas'ta <strong>12 ile 36 ay</strong> arasında bir plan isteyebilirsiniz.</p>
+<ul><li>Bu, ikamet edilen ev muafiyetiniz (homestead exemption) varsa geçerlidir.</li><li>Başka kurallar da vardır.</li></ul>
+<h2 id="abd-evinizi-kaybedebilirsiniz">ABD: evinizi kaybedebilirsiniz</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p>Ödemezseniz <strong>evinizi kaybedebilirsiniz</strong>.</p>
+<ul><li>Bazı yerlerde, evinizi geri satın almanız için size süre tanınır.</li><li>Kurallar her eyalette farklıdır.</li></ul>
+<p><strong>Erken yardım alın.</strong></p>
+<h2 id="abd-cretsiz-yard-m">ABD: ücretsiz yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Konut danışmanı (housing counselor):</strong></li><li>consumerfinance.gov/find-a-housing-counselor adresine gidin.</li><li>Yardım çoğu zaman ücretsiz veya ucuzdur.</li><li><strong>Ücretsiz hukuki yardım:</strong></li><li>Legal Services Corporation web sitesini kullanın.</li></ul>
+<h2 id="ba-ka-yerler">Başka yerler</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Vergi ofisiyle hemen iletişime geçin.</li><li>Daha az ödeyip ödeyemeyeceğinizi sorun.</li><li>Taksitle ödemeyi isteyin.</li><li>Ücretsiz borç danışmanlığı alın.</li></ul>
+<h2 id="doland-r-c-l-a-dikkat-edin">Dolandırıcılığa dikkat edin</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<p><strong>Birleşik Krallık:</strong></p>
+<ul><li>Belediye vergisi bandınızla ilgili aramalara, mesajlara veya e-postalara dikkat edin.</li><li>Arama, mesaj veya e-posta şöyleyse dolandırıcılık olabilir:</li><li>size bir <strong>para iadesi</strong> teklif ediyor</li><li><strong>banka bilgilerinizi</strong> istiyor</li><li><strong>hızlı</strong> davranmanız gerektiğini söylüyor</li><li>E-posta adresinde veya bağlantıda <strong>.gov.uk</strong> yok mu?</li><li>O zaman bu e-posta Valuation Office'ten gelmemiştir.</li><li>Belediyenizi kendiniz arayın.</li><li>Belediyenin resmî web sitesindeki numarayı kullanın.</li></ul>
+<p><strong>ABD:</strong></p>
+<ul><li>Bir şirkete, şirket size yardım etmeden önce <strong>para ödemeyin</strong>.</li><li>Evinizi kurtaracağını söyleyen birine <strong>evinizin tapusunu asla devretmeyin</strong>.</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Belediyemle veya vergi ofisimle iletişime geçtim.</li><li>☐ Nasıl daha az ödeyebileceğimi sordum.</li><li>☐ Taksitle ödemeyi istedim.</li><li>☐ Her mektubu son tarihi geçmeden yanıtladım.</li><li>☐ Ücretsiz danışmanlık aldım.</li><li>☐ Dolandırıcılık olup olmadığını kontrol ettim.</li></ul>
+<h2 id="daha-fazla-rehber">Daha fazla rehber</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>"Borç Tahsildarları ve İcra Memurları: Neler Yapabilirler, Neler Yapamazlar"</li><li>"Alacaklılarla Nasıl Konuşulur ve Ödeme Planı Nasıl Yapılır"</li><li>"Ücretsiz Hukuki Yardım Nasıl Bulunur"</li><li>"Dolandırıldınız mı veya Kimliğiniz mi Çalındı? İlk Saatiniz ve İlk Gününüz"</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Council Tax Reduction için başvurun: <a href="https://www.gov.uk/council-tax-reduction" rel="noopener noreferrer">https://www.gov.uk/council-tax-reduction</a></li><li>GOV.UK, Belediye vergisi (Council Tax) nasıl işler: <a href="https://www.gov.uk/council-tax/print" rel="noopener noreferrer">https://www.gov.uk/council-tax/print</a></li><li>GOV.UK, Belediye vergisi (Council Tax) nasıl işler: engelli kişiler için indirimler: <a href="https://www.gov.uk/council-tax/discounts-for-disabled-people" rel="noopener noreferrer">https://www.gov.uk/council-tax/discounts-for-disabled-people</a></li><li>GOV.UK, Birikmiş belediye vergisi (Council Tax) borçlarını ödeyin: <a href="https://www.gov.uk/council-tax-arrears" rel="noopener noreferrer">https://www.gov.uk/council-tax-arrears</a></li><li>GOV.UK, Belediye vergisi (Council Tax) ve işyeri vergisi (business rates) dolandırıcılıkları: <a href="https://www.gov.uk/guidance/council-tax-and-business-rates-scams" rel="noopener noreferrer">https://www.gov.uk/guidance/council-tax-and-business-rates-scams</a></li><li>Citizens Advice (England), Birikmiş belediye vergisi (Council Tax) borçlarıyla başa çıkmak: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/</a></li><li>mygov.scot, Belediye verginizi (Council Tax) ödeyemiyorsanız: <a href="https://www.mygov.scot/council-tax/if-you-cannot-pay" rel="noopener noreferrer">https://www.mygov.scot/council-tax/if-you-cannot-pay</a></li><li>mygov.scot, Summary warrant'lar ve birikmiş belediye vergisi borçları: <a href="https://www.mygov.scot/summary-warrants" rel="noopener noreferrer">https://www.mygov.scot/summary-warrants</a></li><li>National Debtline, Birikmiş belediye vergisi borçları (İngiltere [England] ve Galler): <a href="https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/" rel="noopener noreferrer">https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/</a></li><li>legislation.gov.uk, Council Tax (Administration and Enforcement) Regulations 1992, 35. madde (regulation 35): <a href="https://www.legislation.gov.uk/uksi/1992/613/regulation/35" rel="noopener noreferrer">https://www.legislation.gov.uk/uksi/1992/613/regulation/35</a></li><li>National Debtline, Bize ulaşın: <a href="https://www.nationaldebtline.org/contact-us/" rel="noopener noreferrer">https://www.nationaldebtline.org/contact-us/</a></li><li>StepChange, Bize ulaşın: <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>Texas Law Help, Mülk vergileri ve ikamet edilen ev muafiyetleri (homestead exemptions): <a href="https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions" rel="noopener noreferrer">https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions</a></li><li>Colorado Division of Property Taxation, Yaşlılar ve engelli gaziler için muafiyet: <a href="https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability" rel="noopener noreferrer">https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability</a></li><li>CFPB, Bir konut danışmanı bulun: <a href="https://www.consumerfinance.gov/find-a-housing-counselor/" rel="noopener noreferrer">https://www.consumerfinance.gov/find-a-housing-counselor/</a></li><li>Legal Services Corporation, Hukuki yardım alın: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>FTC, İpotek yardımı dolandırıcılıkları: <a href="https://consumer.ftc.gov/articles/mortgage-relief-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/mortgage-relief-scams</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Belediye Vergisini (Council Tax) veya Mülk Vergisini (Property Tax) Ödeyemiyor musunuz? Ne Yapmalısınız</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Can't Pay Your Council Tax or Property Tax? What to Do English version: free-help/guides/easy-read-cant-pay-council-tax-or-property-tax.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/easy-read-cant-pay-council-tax-or-property-tax.html" lang="en" hreflang="en" dir="ltr">Council Tax Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-cant-pay-council-tax-or-property-tax.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Не можете заплатить муниципальный налог или налог на недвижимость? Что делать</title>
+<meta name="description" content="Задолженность по муниципальному налогу (council tax, Великобритания) или налогу на недвижимость (property tax, США) — это серьёзно, потому что у…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ru.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Не можете заплатить муниципальный налог или налог на недвижимость? Что делать">
+<meta property="og:description" content="Задолженность по муниципальному налогу (council tax, Великобритания) или налогу на недвижимость (property tax, США) — это серьёзно, потому что у…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ru.html">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Не можете заплатить муниципальный налог или налог на недвижимость? Что делать">
+<meta name="twitter:description" content="Задолженность по муниципальному налогу (council tax, Великобритания) или налогу на недвижимость (property tax, США) — это серьёзно, потому что у…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/cant-pay-council-tax-or-property-tax.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/cant-pay-council-tax-or-property-tax-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/cant-pay-council-tax-or-property-tax.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ru/index.html">Все страницы на русском</a></p>
+<h1 id="">Не можете заплатить муниципальный налог или налог на недвижимость? Что делать</h1>
+<p>Задолженность по муниципальному налогу (council tax, Великобритания) или налогу на недвижимость (property tax, США) — это серьёзно, потому что у муниципалитетов и округов есть широкие полномочия по его взысканию. Но помощи часто больше, чем думают люди: скидки, снижения налога, планы платежей и бесплатные консультации. В этом руководстве рассказывается об Англии, Шотландии, Уэльсе и Северной Ирландии, о США, о том, что делать в любой другой стране, и о мошенничестве, которого стоит остерегаться.</p>
+<p>Самый важный шаг везде один и тот же: <strong>сразу свяжитесь с муниципалитетом (council) или налоговой службой. Не ждите, пока с вами свяжутся. Просто перестать платить — не выход.</strong></p>
+<p>Правила меняются и различаются в зависимости от района. Всегда проверяйте официальную страницу или обращайтесь к бесплатному консультанту, прежде чем что-то решать.</p>
+<h2 id="">Если помощь нужна прямо сейчас</h2>
+<ul><li><strong>У двери судебные приставы или судебные исполнители (sheriff officers)?</strong> См. наше руководство «Коллекторы и судебные приставы: что они могут и чего не могут делать».</li><li><strong>Получили судебные документы или liability order (решение суда о задолженности)?</strong> Получите бесплатную консультацию по долгам сегодня (см. ниже). Не игнорируйте это.</li><li><strong>Боитесь, что, возможно, потеряете свой дом в США?</strong> Прямо сейчас свяжитесь с налоговой службой своего округа (county tax office) и с бесплатным консультантом по жилищным вопросам (housing counselor) или бюро бесплатной юридической помощи (см. ниже).</li></ul>
+<h2 id="">Если вы чувствуете безнадёжность</h2>
+<p>Денежные заботы могут казаться невыносимыми. Если у вас появляются мысли о том, чтобы покончить с собой, вы можете бесплатно поговорить с кем-то:</p>
+<ul><li><strong>Великобритания и Ирландия:</strong> Samaritans, звоните на <strong>116 123</strong>, бесплатно, в любое время, днём и ночью.</li><li><strong>США:</strong> звоните или пишите SMS на <strong>988</strong> или пишите в чат на chat.988lifeline.org. Бесплатно и конфиденциально, 24/7.</li></ul>
+<h2 id="council-tax">Великобритания: муниципальный налог (council tax)</h2>
+<h3 id="1">Шаг 1: проверьте, правильную ли сумму вы платите</h3>
+<p><strong>Council Tax Reduction — снижение муниципального налога (иногда называется Council Tax Support)</strong></p>
+<ul><li>Если у вас низкий доход или вы получаете пособия, ваш счёт <strong>может быть снижен вплоть до 100%</strong>.</li><li>Подать заявление можно, если вы владеете жильём или снимаете его, и независимо от того, работаете вы или нет.</li><li>У каждого муниципалитета своя схема. Что вы получите, зависит от вашего дохода, сбережений, состава домохозяйства и других обстоятельств. Подайте заявление в свой местный муниципалитет.</li></ul>
+<p><strong>Скидки и освобождения (Англия)</strong></p>
+<ul><li><strong>Если вы живёте одни:</strong> вы получаете <strong>скидку 25%</strong>, если, кроме вас, в вашем доме нет других взрослых. Вы также получаете скидку 25%, если все остальные в вашем доме «не учитываются» (disregarded, not counted).</li><li><strong>Кто не учитывается:</strong> например, студенты очной формы обучения, молодые люди 18 или 19 лет, которые учатся очно, люди в определённых программах ученичества, люди с тяжёлым психическим нарушением (severely mentally impaired) и некоторые люди, которые живут в доме и ухаживают за кем-то (live-in carers).</li><li><strong>Студенты:</strong> если все жильцы дома — студенты очной формы обучения, они не обязаны платить. Если вам пришёл счёт, подайте заявление об освобождении.</li><li><strong>Тяжёлое психическое нарушение (severe mental impairment):</strong> возможно, вы получите скидку, если у вас или у кого-то, кто живёт с вами, тяжёлое психическое нарушение. Вам нужна справка от медицинского специалиста, например от вашего GP (семейного врача), и нужно иметь право на определённые пособия (уточните в своём муниципалитете). Если вы имеете право и живёте одни, вы получаете <strong>скидку 100%</strong>.</li><li><strong>Disabled Band Reduction Scheme:</strong> если в вашем доме есть дополнительное пространство или комната, необходимые человеку с инвалидностью, ваш счёт могут рассчитать по следующей, более низкой категории (band). Если ваш дом уже в Band A, вы получаете <strong>скидку 17%</strong>.</li><li><strong>Вы должны подать заявление</strong> на скидку или освобождение, даже если имеете на них право. Обратитесь в свой муниципалитет.</li></ul>
+<p><strong>Шотландия</strong></p>
+<ul><li>Возможно, вы получите <strong>скидку для одного взрослого (single adult discount)</strong>, если, кроме вас, в вашем доме нет других взрослых.</li><li>Если все жильцы дома — студенты очной формы обучения, они не платят.</li><li>Схема <strong>Council Tax Reduction</strong> может снизить ваш счёт <strong>вплоть до 100%</strong>. Спросите в своём муниципалитете.</li><li>Есть также скидка или освобождение при <strong>тяжёлом психическом нарушении</strong> (ваш врач подписывает форму) и скидка, если ваш дом приспособлен для человека с инвалидностью.</li></ul>
+<p><strong>Уэльс</strong></p>
+<ul><li>Citizens Advice говорит, что вы получаете <strong>скидку 25%</strong>, если в жилье живёт только один человек, и что есть схема Council Tax Reduction и схема снижения налога для людей с инвалидностью.</li><li>Вы также можете попросить свой муниципалитет о <strong>снижении на его усмотрение (discretionary reduction)</strong>. Когда будете просить, объясните свою ситуацию.</li></ul>
+<p><strong>Северная Ирландия</strong></p>
+<ul><li>В Северной Ирландии платят <strong>rates</strong> (местные сборы), а не council tax. Там другая схема помощи. Если вы трудоспособного возраста и получаете Universal Credit, подайте заявление на <strong>Rate Rebate</strong>. Пенсионеры, возможно, получат <strong>Housing Benefit and Rate Relief</strong> от Housing Executive.</li></ul>
+<p><strong>Думаете, что ваш дом отнесён не к той категории (band)?</strong> Вы можете сами оспорить категорию муниципального налога на GOV.UK.</p>
+<h3 id="2">Шаг 2: попросите распределить платежи</h3>
+<ul><li>Счёт обычно делится на <strong>10 ежемесячных платежей</strong>. GOV.UK говорит, что нужно связаться с муниципалитетом <strong>как можно скорее</strong>, если вам трудно платить. Муниципалитет может помочь, например, распределив платежи на <strong>12 месяцев вместо 10</strong>.</li><li>Если вы всё равно не можете платить, муниципалитет, <strong>возможно, даст вам разовую скидку</strong>.</li><li>Citizens Advice говорит, что нужно попросить разрешения платить <strong>меньшими суммами</strong>. Если из-за платежей вы не можете позволить себе самое необходимое, например аренду или ипотеку, сообщите об этом муниципалитету.</li><li>Муниципальный налог — это <strong>приоритетный долг</strong>. Citizens Advice говорит, что его нужно платить раньше таких долгов, как кредитные карты. См. наше руководство «Как говорить с кредиторами и договориться о плане погашения».</li></ul>
+<h3 id="3">Шаг 3: знайте, что будет, если вы просрочите платежи (Англия)</h3>
+<ol><li><strong>Напоминание:</strong> если вы пропустите платёж, муниципалитет пришлёт напоминание. Заплатите в течение <strong>7 дней</strong>, и вы сможете продолжать платить частями.</li><li><strong>К оплате весь год:</strong> если вы не заплатите в течение 7 дней, вам придётся вместо этого заплатить муниципальный налог <strong>за весь год</strong>. Вы получаете максимум <strong>2 напоминания</strong> в год. Если пропустите платёж в третий раз, вы получите <strong>окончательное уведомление (final notice)</strong> об уплате налога за весь год.</li><li><strong>Повестка и liability order:</strong> если вы не заплатите в течение 7 дней после окончательного уведомления, муниципалитет может обратиться в магистратский суд (magistrates' court) за <strong>liability order</strong> (решением суда о задолженности). Сначала вам направят судебную <strong>повестку (summons)</strong>. Закон говорит, что решение не может быть вынесено, пока не пройдёт <strong>14 дней</strong> после вручения повестки. Могут добавиться судебные расходы. Вы можете прийти в суд и объяснить свои причины. Citizens Advice говорит, что муниципалитету следует сначала рассмотреть другие варианты, например посильный план погашения или время на подачу заявления на Council Tax Reduction.</li><li><strong>После liability order</strong> муниципалитет может забирать деньги из вашей <strong>зарплаты</strong> или из <strong>пособий</strong>, например Universal Credit, или направить <strong>судебных приставов</strong> (enforcement agents). Расходы приставов могут быть добавлены к вашему долгу. Citizens Advice говорит, что муниципалитет также может обеспечить долг залогом на ваш дом (a charging order) или подать заявление о признании вас банкротом, если вы должны больше <strong>£5,000</strong>.</li><li><strong>Тюрьма</strong> — крайняя мера, и только в Англии. Citizens Advice говорит, что это может произойти (на срок до <strong>3 месяцев</strong>) только если суд решит, что вы намеренно не платите, и приставам не удалось взыскать долг.</li></ol>
+<p><strong>Breathing Space</strong> («передышка»): Citizens Advice говорит, что, возможно, вы получите <strong>60 дней</strong>, в течение которых кредиторы не могут принимать меры или начислять проценты и сборы. Поговорите с консультантом, чтобы узнать, подходит ли это вам.</p>
+<p><strong>В уязвимом положении?</strong> Если у вас инвалидность, серьёзная болезнь, проблемы с психическим здоровьем или вы растите детей в одиночку, сообщите об этом муниципалитету и спросите о других вариантах.</p>
+<p><strong>Деньги удерживают из зарплаты?</strong> Citizens Advice говорит, что муниципалитету следует сначала попытаться согласовать план платежей. Если он этого не сделал или вы соблюдали план, вы можете пожаловаться в <strong>Local Government and Social Care Ombudsman</strong> (омбудсмен по местному самоуправлению и социальной помощи).</p>
+<p><strong>Судебные приставы:</strong> см. наше руководство «Коллекторы и судебные приставы: что они могут и чего не могут делать».</p>
+<p><strong>В Уэльсе по-другому.</strong> National Debtline говорит, что начиная с <strong>1 апреля 2026 года</strong> напоминание в Уэльсе <strong>не</strong> лишает вас права платить частями. Если долг всё ещё не оплачен как минимум через 41 день после срока оплаты и как минимум через 14 дней после последнего напоминания, муниципалитет может направить <strong>окончательное уведомление (final notice)</strong>, которое даёт вам <strong>21 день</strong> на оплату. Если вы не заплатите, к оплате становится весь год. Муниципалитеты в Уэльсе не могут просить суд отправить вас в тюрьму за неуплату муниципального налога.</p>
+<p><strong>В Шотландии по-другому.</strong> После окончательного уведомления муниципалитет может получить <strong>summary warrant</strong> (упрощённый исполнительный документ). С ним к вашему долгу добавляется сбор в размере <strong>10%</strong> от суммы, которую вы должны, плюс сборы судебных исполнителей (sheriff officers). Вы получаете <strong>Charge for Payment</strong> (требование об оплате) со сроком <strong>14 дней</strong> на оплату. До того как пройдут эти 14 дней, вы можете попросить суд о <strong>«Time to Pay» direction</strong> (решение «время на оплату»).</p>
+<h3 id="">Бесплатные консультации (Великобритания)</h3>
+<ul><li><strong>National Debtline:</strong> <strong>0808 808 4000</strong> (с понедельника по пятницу с 9 утра до 8 вечера, в субботу с 9:30 утра до 1 часа дня).</li><li><strong>StepChange:</strong> <strong>0800 138 1111</strong> (с понедельника по пятницу с 8 утра до 8 вечера, в субботу с 9 утра до 2 часов дня).</li><li><strong>Линия помощи Citizens Advice Scotland:</strong> <strong>0800 028 1456</strong> (с понедельника по пятницу, с 9 утра до 5 вечера).</li><li>Все они бесплатны. В праздники часы работы могут отличаться, поэтому проверяйте их сайты.</li></ul>
+<h2 id="property-tax">США: налог на недвижимость (property tax)</h2>
+<p>Правила налога на недвижимость <strong>различаются в зависимости от штата</strong> и даже округа. Выполните шаги ниже, а затем уточните в налоговой службе своего округа (например, в Техасе — в оценочном округе (appraisal district) или у сборщика налогов (tax collector)).</p>
+<h3 id="1">Шаг 1: проверьте освобождения и льготы</h3>
+<ul><li>Во многих местах есть <strong>освобождения (exemptions)</strong>, которые снижают налог на ваш дом. В примерах ниже <strong>нужно подать заявление</strong>, и в Техасе есть срок (заявление, поданное не позднее <strong>30 апреля</strong>, может быть обработано вовремя для счёта за этот год).</li><li><strong>Homestead exemption (освобождение для основного жилья):</strong> снижает налог на дом, в котором вы живёте. Например, в Техасе заявление подаётся в оценочный округ вашего округа (county appraisal district).</li><li><strong>Пожилые люди, люди с инвалидностью и ветераны</strong> часто получают дополнительную помощь. Например:</li><li>В <strong>Техасе</strong> есть освобождения для владельцев жилья <strong>65 лет и старше</strong>, владельцев жилья с <strong>инвалидностью</strong> и <strong>ветеранов с инвалидностью</strong> (а также их супругов и членов семьи, переживших их). Эти владельцы жилья также могут <strong>отсрочить</strong> (defer — отложить) уплату налога на недвижимость.</li><li>В <strong>Колорадо</strong> есть освобождение для пожилых людей и освобождение для ветеранов с инвалидностью, связанной со службой. Для тех, кто имеет право и подаёт заявление, <strong>50% от первых $200,000</strong> стоимости дома освобождаются от налога.</li><li>Ищите "[your state] property tax exemption" («[ваш штат] освобождение от налога на недвижимость») на сайте своего штата или округа (ищите <strong>.gov</strong>).</li></ul>
+<h3 id="2">Шаг 2: спросите о плане платежей</h3>
+<ul><li>Спросите в налоговой службе, можно ли платить <strong>частями</strong>. Например, в Техасе, если у вас есть homestead exemption и вы просрочили налоги, сборщик налогов обязан согласиться на план на срок от <strong>12 до 36 месяцев</strong>, если вы попросите, при условии что у вас не было плана за последние 24 месяца.</li><li>В Техасе люди с освобождением для лиц старше 65 лет, для людей с инвалидностью или для ветеранов с инвалидностью могут платить <strong>четырьмя частями</strong> в течение года без штрафов и процентов.</li></ul>
+<h3 id="3-tax-liens-tax-sales">Шаг 3: знайте о риске: налоговые залоги (tax liens) и налоговые распродажи (tax sales)</h3>
+<ul><li>Неоплаченный налог на недвижимость может стоить вам дома. Например, Texas Law Help говорит, что округ может наложить на ваш дом <strong>залог (lien)</strong> и <strong>обратить на него взыскание (foreclose)</strong>.</li><li>В некоторых местах после обращения взыскания или налоговой распродажи у вас есть время, чтобы выкупить свой дом обратно (это часто называют <strong>redemption</strong> — выкуп). Например, для основного жилья (homestead) в Техасе, как говорит Texas Law Help, у вас есть <strong>два года</strong> после обращения взыскания. Правила различаются в зависимости от штата, поэтому спросите в своём округе или в бюро бесплатной юридической помощи, что действует в вашем случае.</li><li><strong>Действуйте рано,</strong> до любого судебного иска или продажи.</li></ul>
+<h3 id="">Бесплатная помощь (США)</h3>
+<ul><li><strong>Консультант по жилищным вопросам (housing counselor):</strong> найдите одобренное HUD агентство жилищного консультирования на consumerfinance.gov/find-a-housing-counselor. CFPB говорит, что такие агентства часто помогают бесплатно или за небольшую плату.</li><li><strong>Бесплатная юридическая помощь:</strong> воспользуйтесь инструментом Legal Services Corporation (LSC), чтобы найти бюро бесплатной юридической помощи. См. наше руководство «Как найти бесплатную юридическую помощь».</li><li><strong>Ветераны:</strong> см. наше руководство «Бесплатная помощь для ветеранов и их семей».</li></ul>
+<h2 id="">В любой другой стране</h2>
+<ul><li><strong>Сразу свяжитесь с налоговой службой</strong> и объясните свою ситуацию.</li><li><strong>Спросите о снижении налога</strong> при низком доходе, проживании в одиночку, пожилом возрасте, инвалидности, для студентов или для людей, которые ухаживают за близкими.</li><li><strong>Попросите план платежей</strong>, который вы действительно сможете выполнять.</li><li><strong>Проверьте стоимость или категорию</strong>, на основе которой рассчитан ваш счёт. Если вы считаете, что она неверна, спросите, как её оспорить.</li><li><strong>Получите бесплатную консультацию по долгам.</strong> Ищите «бесплатная консультация по долгам» ("free debt advice") и название своей страны. Отдавайте предпочтение государственным, благотворительным и некоммерческим службам.</li><li><strong>Сначала платите приоритетные долги.</strong> В нашем руководстве «Как говорить с кредиторами и договориться о плане погашения» объясняется, какие долги идут первыми.</li></ul>
+<h2 id="">Мошенничество и чего следует избегать</h2>
+<ul><li><strong>Мошенничество с категориями муниципального налога в Великобритании:</strong> GOV.UK предупреждает о звонках, SMS и электронных письмах, авторы которых выдают себя за Valuation Office Agency (VOA). Это может быть мошенничество, если на вас давят, ставят короткий срок, угрожают или связываются неожиданно, просят банковские реквизиты или предлагают возврат денег, возврат переплаты или скидку. VOA никогда не оставит голосовое сообщение с угрозой судебных мер и никогда не будет просить личную или финансовую информацию в SMS.</li><li><strong>Проверьте адрес.</strong> GOV.UK говорит, что если адрес электронной почты или ссылка не содержат ".gov.uk", это не от VOA. Сообщайте о подозрительных звонках в <strong>Report Fraud</strong> по номеру <strong>0300 123 2040</strong>.</li><li><strong>Ваш счёт приходит от вашего муниципалитета.</strong> VOA говорит, что никогда не сообщает вам, сколько вы должны по муниципальному налогу. Если сомневаетесь, свяжитесь со своим муниципалитетом по номеру, указанному на его официальном сайте.</li><li><strong>Мошенничество со «спасением» в США:</strong> FTC говорит, что компания не имеет права по закону брать с вас плату вперёд за обещания помочь с ипотекой. Мошенники, возможно, будут пытаться добиться, чтобы вы <strong>передали им документ о праве собственности (deed)</strong> на свой дом. Если вы это сделаете, возможно, вы не сможете его вернуть. Они также, возможно, попросят вас платить только кассирским чеком (cashier's check), банковским переводом или через платёжное приложение. Сообщайте о мошенничестве на ReportFraud.ftc.gov и генеральному прокурору своего штата (state attorney general).</li><li><strong>Вас уже обманули?</strong> См. наше руководство «Вас обманули или украли ваши личные данные? Ваш первый час и первый день».</li></ul>
+<h2 id="">Краткий чек-лист</h2>
+<ul><li>☐ Сделано обращение в муниципалитет или налоговую службу</li><li>☐ Подано заявление на Council Tax Reduction или проверены льготы по налогу на недвижимость</li><li>☐ Проверены скидки и освобождения (проживание в одиночку, студенты, инвалидность, возраст, ветераны)</li><li>☐ Подана просьба распределить платежи или составить план платежей</li><li>☐ На каждое письмо дан ответ в указанный в нём срок</li><li>☐ Получена бесплатная консультация по долгам или жилищным вопросам</li><li>☐ Любое предложение «возврата денег» или «спасения» проверено на мошенничество</li></ul>
+<h2 id="">Источники</h2>
+<ul><li>GOV.UK, Подать заявление на Council Tax Reduction: <a href="https://www.gov.uk/council-tax-reduction" rel="noopener noreferrer">https://www.gov.uk/council-tax-reduction</a></li><li>GOV.UK, Как работает Council Tax: <a href="https://www.gov.uk/council-tax/print" rel="noopener noreferrer">https://www.gov.uk/council-tax/print</a></li><li>GOV.UK, Как работает Council Tax: скидки для людей с инвалидностью: <a href="https://www.gov.uk/council-tax/discounts-for-disabled-people" rel="noopener noreferrer">https://www.gov.uk/council-tax/discounts-for-disabled-people</a></li><li>GOV.UK, Погашение задолженности по Council Tax: <a href="https://www.gov.uk/council-tax-arrears" rel="noopener noreferrer">https://www.gov.uk/council-tax-arrears</a></li><li>GOV.UK, Оспорить категорию Council Tax: <a href="https://www.gov.uk/challenge-council-tax-band" rel="noopener noreferrer">https://www.gov.uk/challenge-council-tax-band</a></li><li>GOV.UK, Мошенничество с Council Tax и business rates: <a href="https://www.gov.uk/guidance/council-tax-and-business-rates-scams" rel="noopener noreferrer">https://www.gov.uk/guidance/council-tax-and-business-rates-scams</a></li><li>Citizens Advice (England), Как справиться с задолженностью по Council Tax: <a href="https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/help-with-debt/dealing-with-urgent-debts/dealing-with-council-tax-arrears/</a></li><li>Citizens Advice (Wales), Council tax: <a href="https://www.citizensadvice.org.uk/wales/housing/council-tax/council-tax/council-tax/council-tax-w" rel="noopener noreferrer">https://www.citizensadvice.org.uk/wales/housing/council-tax/council-tax/council-tax/council-tax-w</a></li><li>mygov.scot, Скидки, освобождения и снижения Council Tax: <a href="https://www.mygov.scot/council-tax/discounts-exemptions-and-reductions" rel="noopener noreferrer">https://www.mygov.scot/council-tax/discounts-exemptions-and-reductions</a></li><li>mygov.scot, Если вы не можете заплатить Council Tax: <a href="https://www.mygov.scot/council-tax/if-you-cannot-pay" rel="noopener noreferrer">https://www.mygov.scot/council-tax/if-you-cannot-pay</a></li><li>mygov.scot, Summary warrants и задолженность по council tax: <a href="https://www.mygov.scot/summary-warrants" rel="noopener noreferrer">https://www.mygov.scot/summary-warrants</a></li><li>nidirect, Housing Benefit and Rate Relief для владельцев жилья: <a href="https://www.nidirect.gov.uk/articles/housing-benefit-and-rate-relief-homeowners" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/housing-benefit-and-rate-relief-homeowners</a></li><li>National Debtline, Задолженность по council tax (Англия и Уэльс): <a href="https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/" rel="noopener noreferrer">https://nationaldebtline.org/fact-sheet-library/council-tax-arrears-ew/</a></li><li>legislation.gov.uk, Council Tax (Administration and Enforcement) Regulations 1992, regulation 35: <a href="https://www.legislation.gov.uk/uksi/1992/613/regulation/35" rel="noopener noreferrer">https://www.legislation.gov.uk/uksi/1992/613/regulation/35</a></li><li>National Debtline, Связаться с нами: <a href="https://www.nationaldebtline.org/contact-us/" rel="noopener noreferrer">https://www.nationaldebtline.org/contact-us/</a></li><li>StepChange, Связаться с нами: <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>Texas Law Help, Налоги на недвижимость и homestead exemptions: <a href="https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions" rel="noopener noreferrer">https://texaslawhelp.org/article/property-taxes-and-homestead-exemptions</a></li><li>Colorado Division of Property Taxation, Освобождение для пожилых граждан и ветеранов с инвалидностью: <a href="https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability" rel="noopener noreferrer">https://dpt.colorado.gov/property-tax-exemption-for-senior-citizens-and-veterans-with-a-disability</a></li><li>CFPB, Найти консультанта по жилищным вопросам: <a href="https://www.consumerfinance.gov/find-a-housing-counselor/" rel="noopener noreferrer">https://www.consumerfinance.gov/find-a-housing-counselor/</a></li><li>Legal Services Corporation, Получить юридическую помощь: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>FTC, Мошенничество с «помощью» по ипотеке: <a href="https://consumer.ftc.gov/articles/mortgage-relief-scams" rel="noopener noreferrer">https://consumer.ftc.gov/articles/mortgage-relief-scams</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li></ul>
+<hr>
+<p>Можно свободно распространять (CC0). Создано ИИ (Claude) по поручению Mick Paja. Общая информация, а не профессиональная консультация.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/cant-pay-council-tax-or-property-tax.md</p>
+<p class="print-link"><strong>Одностраничный лист для печати:</strong> <a href="../printables/council-tax-property-tax-checklist.html" lang="en" hreflang="en" dir="ltr">Council Tax Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/cant-pay-council-tax-or-property-tax.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ru/index.html">Все страницы на русском</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

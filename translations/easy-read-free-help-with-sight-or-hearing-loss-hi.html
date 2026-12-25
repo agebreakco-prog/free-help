@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>आसान भाषा: देखने या सुनने की क्षमता कम होने पर मुफ़्त मदद</title>
+<meta name="description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-hi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="आसान भाषा: देखने या सुनने की क्षमता कम होने पर मुफ़्त मदद">
+<meta property="og:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-hi.html">
+<meta property="og:locale" content="hi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="आसान भाषा: देखने या सुनने की क्षमता कम होने पर मुफ़्त मदद">
+<meta name="twitter:description" content="अपने देश की आधिकारिक सेवा ढूँढें।">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-with-sight-or-hearing-loss-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/hi/index.html">हिन्दी में सभी पन्ने</a></p>
+<h1 id="">आसान भाषा: देखने या सुनने की क्षमता कम होने पर मुफ़्त मदद</h1>
+<p><strong>नोट:</strong> इस गाइड में ब्रिटेन, आयरलैंड, अमेरिका, कनाडा और ऑस्ट्रेलिया की सेवाएँ सिर्फ़ उदाहरण हैं।</p>
+<p>अपने देश की आधिकारिक सेवा ढूँढें।</p>
+<h2 id="">क्या आपको अभी मदद चाहिए?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>क्या अचानक आपको दिखना बंद हो गया है?</strong></p>
+<p><strong>या आपकी आँख में बहुत तेज़ दर्द है?</strong></p>
+<ul><li><strong>ब्रिटेन:</strong> A&amp;E (अस्पताल का इमरजेंसी विभाग) जाएँ या <strong>999</strong> पर कॉल करें।</li><li>ख़ुद गाड़ी चलाकर न जाएँ।</li></ul>
+<p><strong>क्या अचानक आपको सुनाई देना बंद हो गया है?</strong></p>
+<ul><li><strong>ब्रिटेन:</strong> अपने GP से तुरंत (urgent) अपॉइंटमेंट माँगें।</li><li>या <strong>NHS 111</strong> पर कॉल करें।</li><li><strong>अमेरिका:</strong> तुरंत डॉक्टर को दिखाएँ।</li></ul>
+<h2 id="999">अगर आप बधिर हैं, तो 999 पर कॉल करना (ब्रिटेन)</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<ul><li>Relay UK ऐप से <strong>18000</strong> पर कॉल करें।</li><li>या टेक्स्टफ़ोन से <strong>18000</strong> पर कॉल करें।</li></ul>
+<p><strong>आप 999 पर टेक्स्ट भी कर सकते हैं।</strong></p>
+<ul><li>पहले आपको अपना फ़ोन <strong>रजिस्टर (register)</strong> करना ज़रूरी है।</li><li><strong>999</strong> पर <strong>register</strong> शब्द टेक्स्ट करें।</li><li>फिर जवाब में मिले निर्देशों का पालन करें।</li><li><strong>यह अभी कर लें।</strong> आपात स्थिति आने का इंतज़ार न करें।</li></ul>
+<h2 id="">क्या आपको कोई उम्मीद नहीं दिखती?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p><strong>क्या आपको अपनी जान लेने के विचार आ रहे हैं?</strong></p>
+<p>आप मुफ़्त में किसी से बात कर सकते हैं।</p>
+<ul><li><strong>ब्रिटेन और आयरलैंड:</strong> Samaritans.</li><li><strong>116 123</strong> पर कॉल करें।</li><li>दिन हो या रात।</li><li><strong>ब्रिटेन, टेक्स्ट से:</strong> <strong>85258</strong> पर <strong>SHOUT</strong> टेक्स्ट करें।</li><li>यह मुफ़्त है।</li><li>यह सेवा हर समय खुली रहती है।</li><li><strong>अमेरिका:</strong> <strong>988</strong> पर कॉल या टेक्स्ट करें।</li><li>यह मुफ़्त और गोपनीय है।</li><li>बधिर लोग <strong>988 Videophone</strong> इस्तेमाल कर सकते हैं।</li></ul>
+<h2 id="">यह गाइड किसलिए है</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>यह गाइड उन लोगों के लिए है जो:</p>
+<ul><li>ठीक से देख नहीं पाते</li><li>या ठीक से सुन नहीं पाते</li></ul>
+<p>यह <strong>मुफ़्त मदद</strong> के बारे में बताती है।</p>
+<p>नियम बदलते रहते हैं।</p>
+<p><strong>हमेशा आधिकारिक पेज देखें।</strong></p>
+<h2 id="">ब्रिटेन: मुफ़्त आँखों की जाँच</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>इंग्लैंड में कुछ लोगों के लिए आँखों की जाँच <strong>मुफ़्त</strong> है।</p>
+<p>उदाहरण के लिए, ऐसे लोग:</p>
+<ul><li>जिनकी उम्र <strong>16 साल से कम</strong> है</li><li>जिनकी उम्र <strong>60 साल या उससे ज़्यादा</strong> है</li><li>जो <strong>दृष्टिहीन</strong> या <strong>आंशिक रूप से दृष्टिबाधित</strong> (partially sighted) के रूप में रजिस्टर्ड हैं</li><li>जिन्हें <strong>डायबिटीज़</strong> या <strong>ग्लूकोमा</strong> है</li><li>जिन्हें कुछ सरकारी लाभ मिलते हैं</li></ul>
+<p><strong>अकेले घर से बाहर नहीं जा सकते?</strong></p>
+<ul><li>शायद आपको <strong>घर पर</strong> आँखों की जाँच मिल सके।</li></ul>
+<p><strong>स्कॉटलैंड में:</strong></p>
+<ul><li>अगर आप आम तौर पर ब्रिटेन में रहते हैं, तो आँखों की जाँचें <strong>मुफ़्त</strong> हैं।</li></ul>
+<h2 id="">ब्रिटेन: अपनी देखने की क्षमता में कमी रजिस्टर करवाएँ</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p>आँखों का डॉक्टर आपको एक <strong>सर्टिफ़िकेट</strong> दे सकता है।</p>
+<p>सर्टिफ़िकेट में लिखा होता है कि आप:</p>
+<ul><li><strong>दृष्टिबाधित (sight impaired)</strong> हैं (आंशिक रूप से देख पाने वाले, partially sighted)</li><li>या <strong>गंभीर रूप से दृष्टिबाधित (severely sight impaired)</strong> हैं (दृष्टिहीन, blind)</li></ul>
+<p><strong>तब आप काउंसिल के रजिस्टर में शामिल हो सकते हैं।</strong></p>
+<ul><li>रजिस्टर होना आपकी मर्ज़ी है।</li><li>यह गोपनीय है।</li></ul>
+<p><strong>रजिस्टर होने से आपको ये चीज़ें पाने में मदद मिल सकती है:</strong></p>
+<ul><li>TV Licence पर छूट</li><li>स्वास्थ्य ख़र्चों में मदद</li><li>काउंसिल टैक्स (Council Tax) में मदद</li><li>मुफ़्त सार्वजनिक परिवहन</li></ul>
+<h2 id="">ब्रिटेन: ख़र्च में छूट</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>TV Licence</strong></p>
+<ul><li>यह <strong>मुफ़्त नहीं</strong> है।</li><li>दृष्टिहीन के रूप में रजिस्टर्ड हैं? आपको यह <strong>आधी कीमत पर</strong> मिलता है।</li></ul>
+<p><strong>Blue Badge</strong> (पार्किंग के लिए)</p>
+<ul><li>दृष्टिहीन के रूप में रजिस्टर्ड हैं? आपको यह <strong>अपने-आप</strong> मिलता है।</li><li>आपकी उम्र 3 साल या उससे ज़्यादा होना ज़रूरी है।</li></ul>
+<p><strong>बस पास</strong> (इंग्लैंड)</p>
+<ul><li>अपनी स्थानीय काउंसिल से पूछें।</li></ul>
+<h2 id="rnib">ब्रिटेन: RNIB हेल्पलाइन (देखने की क्षमता में कमी)</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>0303 123 9999</strong> पर कॉल करें।</p>
+<ul><li>सोमवार से शुक्रवार।</li><li>9am से 6pm।</li><li>सार्वजनिक छुट्टियों पर खुलने का समय बदल सकता है।</li><li>वेबसाइट देखें।</li></ul>
+<h2 id="">ब्रिटेन: मुफ़्त सुनने की मशीनें</h2>
+<p><img class="er-icon" src="../easy-read-icons/ear.svg" alt="" width="48" height="48"></p>
+<p><strong>अपने GP को दिखाएँ।</strong></p>
+<p>NHS सुनने की मशीनें <strong>मुफ़्त</strong> देता है।</p>
+<ul><li>आप ये मशीनें <strong>उधार</strong> लेते हैं।</li><li><strong>बैटरियाँ</strong> मुफ़्त हैं।</li><li><strong>मरम्मत</strong> मुफ़्त है।</li></ul>
+<p>अगर आपसे कोई मशीन खो जाए, तो शायद आपको पैसे देने पड़ें।</p>
+<p><strong>अपनी सुनने की क्षमता मुफ़्त में जाँचें:</strong></p>
+<ul><li>RNID की ऑनलाइन सुनने की जाँच इस्तेमाल करें।</li><li>इसमें लगभग <strong>3 मिनट</strong> लगते हैं।</li></ul>
+<h2 id="rnid">ब्रिटेन: RNID (सुनने की क्षमता में कमी)</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>फ़ोन:</strong> <strong>0808 808 0123</strong></li><li><strong>टेक्स्ट:</strong> <strong>07360 268 988</strong></li><li>RNID मुफ़्त सांकेतिक भाषा (BSL) वीडियो कॉल की सुविधा भी देता है।</li></ul>
+<p>सोमवार से शुक्रवार, 8:30am से 5pm तक खुला रहता है।</p>
+<p>सार्वजनिक छुट्टियों पर खुलने का समय बदल सकता है।</p>
+<p>वेबसाइट देखें।</p>
+<h2 id="">ब्रिटेन: टाइप करके फ़ोन कॉल</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p><strong>Relay UK</strong> फ़ोन कॉल करने में आपकी मदद करता है।</p>
+<ul><li>आप जो कहना चाहते हैं, उसे <strong>टाइप</strong> करते हैं।</li><li>एक सहायक उसे <strong>बोलकर</strong> सुनाता है।</li><li>आप जवाब <strong>पढ़ते</strong> हैं।</li></ul>
+<p><strong>यह सेवा मुफ़्त है।</strong></p>
+<p>आप सिर्फ़ अपने सामान्य कॉल शुल्क देते हैं।</p>
+<h2 id="">ब्रिटेन: काम पर मदद</h2>
+<p><img class="er-icon" src="../easy-read-icons/briefcase.svg" alt="" width="48" height="48"></p>
+<p><strong>Access to Work</strong> इन चीज़ों का ख़र्च उठा सकता है:</p>
+<ul><li>ख़ास उपकरण</li><li>सांकेतिक भाषा का दुभाषिया</li></ul>
+<p><strong>आपको यह पैसा वापस नहीं चुकाना पड़ता।</strong></p>
+<p>Access to Work से आपके दूसरे सरकारी लाभ नहीं बदलते।</p>
+<h2 id="medicare">अमेरिका: Medicare</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p><strong>Medicare इन चीज़ों का ख़र्च नहीं उठाता:</strong></p>
+<ul><li>सुनने की मशीनें</li><li>चश्मे के लिए सामान्य आँखों की जाँच</li></ul>
+<p><strong>Medicare इन चीज़ों का ख़र्च उठा सकता है:</strong></p>
+<ul><li>सुनने की कुछ जाँचें, जिनका ऑर्डर आपका डॉक्टर दे</li><li><strong>मोतियाबिंद (cataract) सर्जरी के बाद</strong> 1 जोड़ी चश्मा</li><li>आँखों की जाँच, अगर आपको <strong>डायबिटीज़</strong> है</li></ul>
+<p><strong>अपनी योजना से पूछें।</strong> कुछ Medicare Advantage योजनाएँ ज़्यादा चीज़ों का ख़र्च उठाती हैं।</p>
+<h2 id="medicaid">अमेरिका: Medicaid</h2>
+<p><img class="er-icon" src="../easy-read-icons/child.svg" alt="" width="48" height="48"></p>
+<p><strong>21 साल से कम उम्र के बच्चे:</strong></p>
+<ul><li>Medicaid <strong>चश्मे</strong> और <strong>सुनने की मशीनों</strong> का ख़र्च उठाता है।</li></ul>
+<p><strong>वयस्क:</strong></p>
+<ul><li>Medicaid ख़र्च उठाएगा या नहीं, यह आपके राज्य पर निर्भर करता है।</li><li>अपने राज्य के Medicaid ऑफ़िस से पूछें।</li></ul>
+<h2 id="">अमेरिका: दुकान से सुनने की मशीनें</h2>
+<p><img class="er-icon" src="../easy-read-icons/bag.svg" alt="" width="48" height="48"></p>
+<p>वयस्क सुनने की मशीनें <strong>दुकान से या ऑनलाइन</strong> ख़रीद सकते हैं।</p>
+<ul><li>आपकी उम्र <strong>18 साल या उससे ज़्यादा</strong> होना ज़रूरी है।</li><li>ये मशीनें <strong>हल्की से मध्यम</strong> सुनने की कमी के लिए हैं।</li><li>इसका मतलब है कि सुनने में कुछ कमी है, लेकिन बहुत ज़्यादा नहीं।</li><li>ये मशीनें बहुत गंभीर सुनने की कमी के लिए <strong>नहीं</strong> हैं।</li></ul>
+<h2 id="">अमेरिका: मुफ़्त टॉकिंग बुक्स</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p><strong>NLS</strong> एक मुफ़्त लाइब्रेरी है।</p>
+<ul><li>टॉकिंग बुक्स (बोलने वाली किताबें)।</li><li>ब्रेल किताबें।</li><li>ये किताबें डाक से <strong>मुफ़्त</strong> आती हैं।</li><li>प्लेयर <strong>मुफ़्त</strong> में उधार मिलता है।</li></ul>
+<p><strong>888-657-7323</strong> पर कॉल करें।</p>
+<h2 id="">अमेरिका: कैप्शन वाले फ़ोन</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p><strong>कैप्शन वाले फ़ोन</strong> स्क्रीन पर शब्द दिखाते हैं।</p>
+<ul><li>दूसरा व्यक्ति जो कहता है, उसे आप <strong>पढ़</strong> सकते हैं।</li><li>अगर आपकी सुनने की क्षमता में कमी है, तो यह सेवा <strong>मुफ़्त</strong> है।</li><li>यह सेवा सिर्फ़ उन लोगों के लिए है जिन्हें सुनने की कमी की वजह से कैप्शन की ज़रूरत है।</li></ul>
+<p><strong>रिले:</strong> <strong>711</strong> मिलाएँ।</p>
+<h2 id="">अमेरिका: और मदद</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>काम में मदद:</strong> "vocational rehabilitation" ("व्यावसायिक पुनर्वास") और अपने राज्य का नाम खोजें।</li><li><strong>Lions Clubs:</strong> शायद कोई स्थानीय क्लब चश्मे या सुनने की मशीन का ख़र्च उठाने में मदद करे।</li></ul>
+<h2 id="">आपके फ़ोन की मुफ़्त सेटिंग्स</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p><strong>iPhone:</strong></p>
+<ul><li><strong>बड़े अक्षर:</strong> सेटिंग्स &gt; एक्सेसिबिलिटी &gt; डिस्प्ले और टेक्स्ट का आकार (Settings &gt; Accessibility &gt; Display &amp; Text Size)।</li><li><strong>Live Captions:</strong> लोग जो कहते हैं, उसे शब्दों में दिखाता है।</li></ul>
+<p><strong>Android:</strong></p>
+<ul><li><strong>Live Transcribe:</strong> लोग जो कहते हैं, उसे शब्दों में दिखाता है।</li><li><strong>Sound Amplifier:</strong> आपके हेडफ़ोन में आवाज़ों को ज़्यादा तेज़ करता है।</li></ul>
+<h2 id="">दूसरी जगहें</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>मुफ़्त सुनने की मशीनों या आँखों की जाँच के बारे में अपने डॉक्टर से पूछें।</li><li>दृष्टिहीन या बधिर लोगों के लिए कोई चैरिटी खोजें।</li><li>फ़ोन रिले सेवा के बारे में पूछें।</li></ul>
+<h2 id="">छोटी चेकलिस्ट</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ अचानक हुए किसी भी बदलाव के लिए मुझे तुरंत मदद मिली।</li><li>☐ मैंने मुफ़्त आँखों की जाँच या सुनने की जाँच बुक की।</li><li>☐ मैंने अपनी देखने की क्षमता में कमी रजिस्टर करवाने के बारे में पूछा (ब्रिटेन)।</li><li>☐ मैंने अपने बिलों पर छूट जाँची।</li><li>☐ मैंने फ़ोन से जुड़ी मदद सेट अप की (Relay UK, 711 या कैप्शन)।</li><li>☐ मैंने बड़े अक्षर या कैप्शन चालू किए।</li></ul>
+<h2 id="">और गाइड</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>"विकलांगता के साथ जीवन: सहायता और मुफ़्त सहायक तकनीक कैसे पाएँ"</li><li>"मुफ़्त या कम ख़र्च में चश्मा, दाँतों का इलाज और पर्चे वाली दवाइयाँ"</li><li>"कंप्यूटर और स्मार्टफ़ोन चलाना मुफ़्त में सीखें"</li></ul>
+<h2 id="">स्रोत</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>NHS, दृष्टि हानि: <a href="https://www.nhs.uk/conditions/vision-loss/" rel="noopener noreferrer">https://www.nhs.uk/conditions/vision-loss/</a></li><li>NHS, सुनने की क्षमता में कमी: <a href="https://www.nhs.uk/conditions/hearing-loss/" rel="noopener noreferrer">https://www.nhs.uk/conditions/hearing-loss/</a></li><li>NHS, सुनने की मशीनें और इम्प्लांट: <a href="https://www.nhs.uk/conditions/hearing-aids-and-implants/" rel="noopener noreferrer">https://www.nhs.uk/conditions/hearing-aids-and-implants/</a></li><li>NHS, NHS की मुफ़्त आँखों की जाँच और ऑप्टिकल वाउचर: <a href="https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/" rel="noopener noreferrer">https://www.nhs.uk/nhs-services/opticians/free-nhs-eye-tests-and-optical-vouchers/</a></li><li>NHS inform, NHS कम्युनिटी आई-केयर (स्कॉटलैंड): <a href="https://www.nhsinform.scot/care-support-and-rights/nhs-services/eyecare/nhs-community-eyecare/" rel="noopener noreferrer">https://www.nhsinform.scot/care-support-and-rights/nhs-services/eyecare/nhs-community-eyecare/</a></li><li>NIDCD, अचानक सुनाई देना बंद होना (sudden deafness): <a href="https://www.nidcd.nih.gov/health/sudden-deafness" rel="noopener noreferrer">https://www.nidcd.nih.gov/health/sudden-deafness</a></li><li>RNIB, दृष्टिबाधित के रूप में रजिस्टर होना: <a href="https://www.rnib.org.uk/your-eyes/navigating-sight-loss/registering-as-sight-impaired/" rel="noopener noreferrer">https://www.rnib.org.uk/your-eyes/navigating-sight-loss/registering-as-sight-impaired/</a></li><li>RNIB, हेल्पलाइन: <a href="https://www.rnib.org.uk/living-with-sight-loss/community-connection-and-wellbeing/rnib-helpline/" rel="noopener noreferrer">https://www.rnib.org.uk/living-with-sight-loss/community-connection-and-wellbeing/rnib-helpline/</a></li><li>RNID, हमसे संपर्क करें: <a href="https://rnid.org.uk/contact-us/" rel="noopener noreferrer">https://rnid.org.uk/contact-us/</a></li><li>RNID, ऑनलाइन सुनने की जाँच: <a href="https://rnid.org.uk/information-and-support/take-online-hearing-check/" rel="noopener noreferrer">https://rnid.org.uk/information-and-support/take-online-hearing-check/</a></li><li>Relay UK, होम पेज: <a href="https://www.relayuk.bt.com/" rel="noopener noreferrer">https://www.relayuk.bt.com/</a></li><li>Relay UK, Relay UK से 999 पर संपर्क करें: <a href="https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html" rel="noopener noreferrer">https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html</a></li><li>GOV.UK, मुफ़्त या रियायती TV licence पाएँ: <a href="https://www.gov.uk/free-discount-tv-licence" rel="noopener noreferrer">https://www.gov.uk/free-discount-tv-licence</a></li><li>GOV.UK, क्या मुझे Blue Badge मिल सकता है?: <a href="https://www.gov.uk/government/publications/blue-badge-can-i-get-one/can-i-get-a-blue-badge" rel="noopener noreferrer">https://www.gov.uk/government/publications/blue-badge-can-i-get-one/can-i-get-a-blue-badge</a></li><li>GOV.UK, विकलांग व्यक्ति के बस पास के लिए आवेदन करें: <a href="https://www.gov.uk/apply-for-disabled-bus-pass" rel="noopener noreferrer">https://www.gov.uk/apply-for-disabled-bus-pass</a></li><li>GOV.UK, Access to Work: <a href="https://www.gov.uk/access-to-work" rel="noopener noreferrer">https://www.gov.uk/access-to-work</a></li><li>Medicare.gov, सुनने की मशीनें: <a href="https://www.medicare.gov/coverage/hearing-aids" rel="noopener noreferrer">https://www.medicare.gov/coverage/hearing-aids</a></li><li>Medicare.gov, सुनने और संतुलन की जाँच: <a href="https://www.medicare.gov/coverage/hearing-balance-exams" rel="noopener noreferrer">https://www.medicare.gov/coverage/hearing-balance-exams</a></li><li>Medicare.gov, आँखों की जाँच (नियमित): <a href="https://www.medicare.gov/coverage/eye-exams-routine" rel="noopener noreferrer">https://www.medicare.gov/coverage/eye-exams-routine</a></li><li>Medicare.gov, चश्मे और कॉन्टैक्ट लेंस: <a href="https://www.medicare.gov/coverage/eyeglasses-contact-lenses" rel="noopener noreferrer">https://www.medicare.gov/coverage/eyeglasses-contact-lenses</a></li><li>Medicare.gov, आँखों की जाँच (डायबिटीज़ के लिए): <a href="https://www.medicare.gov/coverage/eye-exams-for-diabetes" rel="noopener noreferrer">https://www.medicare.gov/coverage/eye-exams-for-diabetes</a></li><li>Medicaid.gov, Early and Periodic Screening, Diagnostic, and Treatment (शुरुआती और नियमित जाँच, निदान और इलाज): <a href="https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment" rel="noopener noreferrer">https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment</a></li><li>Medicaid.gov, Medicaid के अनिवार्य और वैकल्पिक लाभ: <a href="https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits" rel="noopener noreferrer">https://www.medicaid.gov/medicaid/benefits/mandatory-optional-medicaid-benefits</a></li><li>FDA, OTC सुनने की मशीनें: आपको क्या जानना चाहिए: <a href="https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know" rel="noopener noreferrer">https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know</a></li><li>Rehabilitation Services Administration, State Vocational Rehabilitation Services Program (राज्य व्यावसायिक पुनर्वास सेवा कार्यक्रम): <a href="https://rsa.ed.gov/about/programs/vocational-rehabilitation-state-grants" rel="noopener noreferrer">https://rsa.ed.gov/about/programs/vocational-rehabilitation-state-grants</a></li><li>Library of Congress, NLS सेवाओं के लिए आवेदन करें: <a href="https://www.loc.gov/nls/about/eligibility-for-nls-services/" rel="noopener noreferrer">https://www.loc.gov/nls/about/eligibility-for-nls-services/</a></li><li>Library of Congress, NLS होम पेज: <a href="https://www.loc.gov/nls/" rel="noopener noreferrer">https://www.loc.gov/nls/</a></li><li>VA News, सुनने की क्षमता में कमी वाले लोगों के लिए मुफ़्त कैप्शन वाली टेलीफ़ोन सेवा: <a href="https://news.va.gov/86214/free-captioned-telephone-service-veterans-loved-ones-hearing-loss/" rel="noopener noreferrer">https://news.va.gov/86214/free-captioned-telephone-service-veterans-loved-ones-hearing-loss/</a></li><li>NIDCD, सुनने, आवाज़, बोलने या भाषा से जुड़ी समस्याओं वाले लोगों के लिए सहायक उपकरण: <a href="https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders" rel="noopener noreferrer">https://www.nidcd.nih.gov/health/assistive-devices-people-hearing-voice-speech-or-language-disorders</a></li><li>Washington State Office of the Insurance Commissioner, देखने और सुनने से जुड़े कार्यक्रम: <a href="https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/vision-and-hearing-programs" rel="noopener noreferrer">https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/vision-and-hearing-programs</a></li><li>Apple, अपने iPhone पर फ़ॉन्ट का आकार बदलें: <a href="https://support.apple.com/en-us/102453" rel="noopener noreferrer">https://support.apple.com/en-us/102453</a></li><li>Apple, iPhone पर बोले गए ऑडियो के लाइव कैप्शन पाएँ: <a href="https://support.apple.com/guide/iphone/get-live-captions-of-spoken-audio-iphe0990f7bb/ios" rel="noopener noreferrer">https://support.apple.com/guide/iphone/get-live-captions-of-spoken-audio-iphe0990f7bb/ios</a></li><li>Google, Live Transcribe इस्तेमाल करें: <a href="https://support.google.com/accessibility/android/answer/9158064" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/9158064</a></li><li>Google, Sound Amplifier: <a href="https://support.google.com/accessibility/android/answer/9157755" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/9157755</a></li><li>Samaritans (ब्रिटेन और आयरलैंड): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>Shout 85258: <a href="https://giveusashout.org/get-help/" rel="noopener noreferrer">https://giveusashout.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Lifeline, बधिर और कम सुनने वाले लोग: <a href="https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/" rel="noopener noreferrer">https://988lifeline.org/deaf-hard-of-hearing-hearing-loss/</a></li></ul>
+<h2 id="">यह जानकारी कहाँ से आती है</h2>
+<p>यह आसान भाषा गाइड सिर्फ़ पूरी गाइड के तथ्यों का इस्तेमाल करती है।</p>
+<p>यह <strong>Inclusion Europe</strong> के आसान भाषा नियमों का पालन करती है।</p>
+<p>उनके नियमों का नाम "Information for all" (सबके लिए जानकारी) है।</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>साझा करने के लिए स्वतंत्र (CC0)। Mick Paja के निर्देश पर AI (Claude) द्वारा बनाया गया। सामान्य जानकारी, पेशेवर सलाह नहीं। यह इसका आसान भाषा संस्करण है: देखने या सुनने की क्षमता कम होने पर मुफ़्त और कम ख़र्च वाली मदद</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free and Low-Cost Help With Sight Loss or Hearing Loss English version: free-help/guides/easy-read-free-help-with-sight-or-hearing-loss.md</p>
+<p class="print-link"><strong>प्रिंट करने के लिए एक पेज की शीट:</strong> <a href="../printables/easy-read-free-help-with-sight-or-hearing-loss.html" lang="en" hreflang="en" dir="ltr">Sight and Hearing Help</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-with-sight-or-hearing-loss.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/hi/index.html">हिन्दी में सभी पन्ने</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
