@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vous élevez un petit-enfant ou l&#x27;enfant d&#x27;un proche ? Argent et aide gratuite pour la prise en charge par des proches (Kinship Care)</title>
+<meta name="description" content="Quand des parents ne peuvent pas s&#x27;occuper de leur enfant, c&#x27;est souvent un grand-parent, une tante, un oncle, un frère aîné ou une sœur aînée, ou un ami…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Vous élevez un petit-enfant ou l&#x27;enfant d&#x27;un proche ? Argent et aide gratuite pour la prise en charge par des proches (Kinship Care)">
+<meta property="og:description" content="Quand des parents ne peuvent pas s&#x27;occuper de leur enfant, c&#x27;est souvent un grand-parent, une tante, un oncle, un frère aîné ou une sœur aînée, ou un ami…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vous élevez un petit-enfant ou l&#x27;enfant d&#x27;un proche ? Argent et aide gratuite pour la prise en charge par des proches (Kinship Care)">
+<meta name="twitter:description" content="Quand des parents ne peuvent pas s&#x27;occuper de leur enfant, c&#x27;est souvent un grand-parent, une tante, un oncle, un frère aîné ou une sœur aînée, ou un ami…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/raising-a-relatives-child-kinship-care.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/raising-a-relatives-child-kinship-care-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/raising-a-relatives-child-kinship-care.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="vous-levez-un-petit-enfant-ou-l-enfant-d-un-proche-argent-et">Vous élevez un petit-enfant ou l'enfant d'un proche ? Argent et aide gratuite pour la prise en charge par des proches (Kinship Care)</h1>
+<p>Quand des parents ne peuvent pas s'occuper de leur enfant, c'est souvent un grand-parent, une tante, un oncle, un frère aîné ou une sœur aînée, ou un ami proche de la famille qui prend le relais. C'est ce qu'on appelle la <strong>prise en charge d'un enfant par un proche (kinship care)</strong> (aux États-Unis, on parle aussi de « grandfamilies » ou de « kin caregiving »). Cela peut arriver du jour au lendemain, et l'argent peut devenir très juste. Il existe de l'aide, mais une grande partie de cette aide dépend de <strong>l'endroit où vous vivez</strong> et de <strong>l'arrangement légal</strong> que vous avez. Ce guide couvre le Royaume-Uni, les États-Unis, ce qu'il faut faire ailleurs, et les points de vigilance.</p>
+<p>Les étapes les plus importantes sont les mêmes partout : <strong>faites tout de suite la demande des prestations pour enfant que vous pouvez obtenir, demandez ce que votre arrangement légal change pour l'argent, et obtenez tôt des conseils spécialisés gratuits.</strong></p>
+<p>Les règles changent et varient selon la région. Consultez toujours la page officielle ou un conseiller gratuit avant de décider quoi que ce soit.</p>
+<h2 id="si-vous-avez-besoin-d-aide-tout-de-suite">Si vous avez besoin d'aide tout de suite</h2>
+<ul><li><strong>Un enfant est en danger immédiat ?</strong> Appelez le <strong>999</strong> (Royaume-Uni) ou le <strong>911</strong> (États-Unis).</li><li><strong>Vous vous inquiétez pour la sécurité d'un enfant (Royaume-Uni) ?</strong> NSPCC Helpline (ligne d'aide de la NSPCC) pour les adultes : <strong>0808 800 5000</strong>, de 10am à 4pm, du lundi au vendredi (NSPCC).</li><li><strong>Vous vous inquiétez pour un enfant (États-Unis) ?</strong> Childhelp : appelez le <strong>1-800-422-4453</strong>, ou envoyez <strong>GO</strong> par SMS au même numéro (Childhelp).</li><li><strong>Plus d'argent pour la nourriture ou les factures cette semaine ?</strong> Consultez notre guide « Subventions d'urgence et paiements de crise : où demander de l'aide quand l'argent manque ».</li></ul>
+<h2 id="soutien-en-cas-de-crise">Soutien en cas de crise</h2>
+<p>Si tout vous semble trop lourd, vous pouvez parler gratuitement à quelqu'un :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans, appelez le <strong>116 123</strong>, gratuit, à toute heure, de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>, ou discutez par chat sur chat.988lifeline.org. Gratuit et confidentiel, 24/7.</li><li><strong>Enfants et jeunes au Royaume-Uni :</strong> Childline, ligne d'écoute <strong>0800 1111</strong>, gratuite, ouverte 24 heures par jour, 7 jours par semaine (Childline).</li><li><strong>Ailleurs :</strong> trouvez une ligne d'écoute gratuite dans votre pays sur findahelpline.com.</li></ul>
+<h2 id="royaume-uni-l-argent-que-vous-pourriez-obtenir">Royaume-Uni : l'argent que vous pourriez obtenir</h2>
+<p><strong>Commencez par connaître votre arrangement.</strong> Le soutien que vous pouvez demander dépend de votre type d'arrangement de prise en charge par un proche. Par exemple : un arrangement familial informel, un placement en famille d'accueil chez un proche (kinship foster care), une special guardianship order (SGO, ordonnance de tutelle spéciale) ou une child arrangements order (décision de justice sur la résidence de l'enfant) (Kinship). Un conseiller gratuit peut vous expliquer le vôtre.</p>
+<h3 id="child-benefit">Child Benefit</h3>
+<ul><li>Vous pouvez obtenir le Child Benefit (allocation pour enfant) si vous êtes <strong>responsable de l'éducation d'un enfant</strong> de moins de 16 ans, ou de moins de 20 ans s'il poursuit des études ou une formation agréées (GOV.UK).</li><li><strong>Combien (GOV.UK) :</strong> <strong>£27.05</strong> par semaine pour l'enfant le plus âgé ou l'enfant unique, et <strong>£17.90</strong> par semaine pour chaque enfant supplémentaire.</li><li><strong>Une seule personne</strong> peut obtenir le Child Benefit pour un enfant (GOV.UK). Si un parent touche encore le Child Benefit, demandez à un conseiller gratuit ce qu'il faut faire.</li><li><strong>Les proches devenus famille d'accueil (kinship foster carers)</strong> ne peuvent obtenir ni le Child Benefit, ni l'élément enfant de l'Universal Credit (crédit universel), ni le Guardian's Allowance (Kinship).</li></ul>
+<h3 id="guardian-s-allowance">Guardian's Allowance</h3>
+<ul><li>Vous pourriez obtenir le Guardian's Allowance (allocation pour enfant orphelin) si vous élevez un enfant dont <strong>les parents sont décédés</strong>. Vous pourriez aussi l'obtenir si l'un des parents est encore en vie, par exemple si vous ne savez pas où se trouve ce parent et que vous avez essayé de le contacter, ou si ce parent sera en prison pendant au moins 2 ans à compter de la date du décès de l'autre parent (GOV.UK).</li><li><strong>Combien (GOV.UK) :</strong> <strong>£22.95</strong> par semaine et par enfant, non imposable, en plus du Child Benefit. Vous devez avoir droit au Child Benefit.</li><li>Le Guardian's Allowance <strong>ne compte pas comme un revenu</strong> pour l'Universal Credit (GOV.UK).</li><li><strong>Faites la demande dès que l'enfant vient vivre chez vous.</strong> Le Guardian's Allowance ne peut être versé avec effet rétroactif que sur 3 mois au maximum. Utilisez le formulaire de demande BG1 (GOV.UK).</li></ul>
+<h3 id="universal-credit-et-autres-aides">Universal Credit et autres aides</h3>
+<ul><li>L'<strong>Universal Credit</strong> est une prestation soumise à conditions de ressources (means-tested) pour les personnes en âge de travailler qui ont de faibles revenus. Vous pouvez être en emploi, en recherche d'emploi, malade ou avoir un handicap, ou vous occuper d'un enfant (Kinship).</li><li><strong>Si vous ou l'enfant avez un handicap ou une maladie de longue durée</strong>, il peut y avoir davantage d'aide (Kinship).</li><li><strong>Frais de scolarité :</strong> demandez à votre autorité locale (council) quelles aides existent pour l'uniforme scolaire et les repas scolaires gratuits. Consultez notre guide « Repas scolaires gratuits, aides pour l'uniforme et aide pour les frais de scolarité ».</li><li><strong>Vous avez dépassé l'âge légal de la retraite (State Pension age) ?</strong> Consultez notre guide « Vous avez dépassé l'âge légal de la retraite (State Pension age) et l'argent manque ? Prestations et aides que vous ne touchez peut-être pas ».</li></ul>
+<h3 id="l-argent-de-votre-autorit-locale">L'argent de votre autorité locale</h3>
+<ul><li><strong>Angleterre :</strong> le soutien de votre autorité locale dépend de votre arrangement. À partir d'<strong>avril 2026</strong>, le Department for Education (ministère de l'Éducation) teste une <strong>allocation pour la prise en charge par des proches (kinship allowance)</strong> dans <strong>7 autorités locales</strong> d'Angleterre, appelées <strong>Kinship Zones</strong> : Bexley, Bolton, Newcastle, North East Lincolnshire, Medway, Thurrock et Wiltshire. Cette allocation est égale à l'allocation nationale minimale des familles d'accueil (fostering national minimum allowance). Elle s'adresse à certains proches qui élèvent un enfant (kinship carers) et qui ont, ou sont en voie d'obtenir, une special guardianship order ou une child arrangements order de type « lives with » (l'enfant vit avec vous) (Kinship).</li><li><strong>Écosse :</strong> vous pourriez recevoir le <strong>Kinship Care Allowance</strong> (allocation pour la prise en charge par des proches) de l'autorité locale si vous vous occupez d'un enfant <strong>pris en charge par l'autorité locale (looked after)</strong>, ou si vous avez une <strong>Kinship Care Order</strong> (ordonnance de prise en charge par un proche) et que l'enfant a été pris en charge par l'autorité locale dans le passé ou risque de l'être (mygov.scot).</li><li>À partir du <strong>1er avril 2026</strong>, l'autorité locale verse au moins <strong>£177.68</strong> par semaine pour un enfant de 0 à 4 ans, <strong>£206.71</strong> pour les 5 à 15 ans, et <strong>£283.35</strong> pour les 16 ans et plus (mygov.scot).</li><li>Cette allocation est versée par l'autorité locale de la zone où l'enfant vivait au départ (mygov.scot).</li></ul>
+<h2 id="royaume-uni-conseils-sp-cialis-s-gratuits">Royaume-Uni : conseils spécialisés gratuits</h2>
+<ul><li><strong>Angleterre et pays de Galles : ligne de conseil de Kinship</strong>, <strong>0300 123 7015</strong>, gratuite, du lundi au vendredi, de 10:30am à 1pm. Vous pouvez aussi réserver un rendez-vous de conseil gratuit de 30 minutes par téléphone ou par appel vidéo (Kinship).</li><li><strong>Angleterre : ligne de conseil de Family Rights Group</strong>, <strong>0808 801 0366</strong>, gratuite, du lundi au vendredi, de 9.30am à 3pm. Cette ligne s'adresse aux parents et aux proches qui élèvent un enfant et qui sont en contact avec les services de l'enfance (children's services), ou qui ont besoin de l'aide de ces services. Family Rights Group peut organiser la présence d'un interprète (Family Rights Group).</li><li><strong>Écosse : Kinship Care Advice Service for Scotland (KCASS)</strong>, <strong>0808 800 0006</strong>, du lundi au vendredi, de 10am à 2.30pm, ou par e-mail à advice@kinshipscot.org (mygov.scot).</li><li><strong>Irlande du Nord : Kinship Care Helpline</strong>, <strong>0800 022 3129</strong>, du lundi au vendredi, de 9am à 5pm. Cette ligne d'aide donne des conseils gratuits et confidentiels, y compris de l'aide pour obtenir un soutien financier (Family Support NI).</li><li><strong>Problèmes juridiques</strong> (par exemple, obtenir une décision de justice) : consultez notre guide « Comment trouver une aide juridique gratuite ».</li></ul>
+<h2 id="tats-unis-aide-pour-les-proches-qui-l-vent-un-enfant-kin-car">États-Unis : aide pour les proches qui élèvent un enfant (kin caregivers) et les « grandfamilies »</h2>
+<p>Environ <strong>2.5 millions</strong> d'enfants aux États-Unis sont élevés par des proches (Child Welfare Information Gateway, chiffre de 2024).</p>
+<h3 id="argent-et-prestations">Argent et prestations</h3>
+<ul><li><strong>Subventions TANF (aide en espèces) pour l'enfant uniquement (child-only grants) :</strong> dans la plupart des États, ces subventions ne prennent en compte que les besoins et les revenus de l'<strong>enfant</strong>. Comme la plupart des enfants n'ont pas de revenus, presque tous les enfants élevés par un membre de leur famille peuvent en obtenir une. Les subventions TANF <strong>familiales</strong> prennent aussi en compte vos revenus, et sont habituellement plus élevées (Child Welfare Information Gateway).</li><li><strong>Amis de la famille :</strong> la plupart des États ne permettent pas aux enfants élevés par des amis de la famille (« fictive kin », proches sans lien de parenté) d'obtenir des subventions TANF. Grandfamilies.org propose un tableau pour chaque État (Child Welfare Information Gateway).</li><li>Des <strong>paiements pour famille d'accueil</strong> (foster care payments) peuvent être possibles si vous devenez une famille d'accueil pleinement agréée. Dans certains États, les membres de la famille agréés comme famille d'accueil qui deviennent tuteurs permanents peuvent recevoir une <strong>aide à la tutelle</strong> (guardianship assistance) mensuelle (Child Welfare Information Gateway).</li><li><strong>SNAP (food stamps, bons alimentaires) :</strong> les revenus de tout votre foyer comptent, et les enfants dont vous vous occupez peuvent être comptés dans la taille de votre foyer (Child Welfare Information Gateway).</li><li>La <strong>SSI</strong> (Supplemental Security Income, revenu de sécurité complémentaire) peut être accessible aux enfants ou aux personnes qui s'en occupent lorsqu'ils ont un handicap, ainsi qu'aux personnes de 65 ans et plus (Child Welfare Information Gateway).</li></ul>
+<h3 id="assurance-sant-pour-l-enfant">Assurance santé pour l'enfant</h3>
+<ul><li>Beaucoup d'enfants élevés par des proches peuvent obtenir <strong>Medicaid</strong> ou <strong>CHIP</strong> (assurance santé publique). Dans la plupart des cas, <strong>seuls les revenus de l'enfant</strong> comptent, pas les vôtres (Child Welfare Information Gateway).</li><li>Chaque État permet aux proches qui élèvent un enfant de faire la demande au nom des enfants dont ils s'occupent. Il n'y a <strong>pas de période d'inscription limitée</strong> (open enrollment period), vous pouvez donc faire la demande à tout moment de l'année (Child Welfare Information Gateway).</li></ul>
+<h3 id="aide-gratuite-pour-trouver-du-soutien">Aide gratuite pour trouver du soutien</h3>
+<ul><li>Les <strong>programmes d'accompagnement pour les proches (kinship navigator)</strong>, disponibles dans certaines régions, aident les proches qui élèvent un enfant à trouver des soins de santé, un soutien financier, une aide juridique et des services d'aide urgente, et à travailler avec les systèmes de protection de l'enfance et de justice (Child Welfare Information Gateway). Child Welfare Information Gateway propose une liste des programmes connus par État.</li><li>Les <strong>fiches d'information GrandFacts par État</strong> de Generations United (grandfamilies.org) présentent les principales ressources pour la prise en charge par des proches dans chaque État (Grandfamilies.org).</li><li><strong>Groupes de soutien et services de répit</strong> (courtes pauses) : demandez à votre agence locale de protection de l'enfance (Child Welfare Information Gateway).</li></ul>
+<h2 id="ailleurs">Ailleurs</h2>
+<ul><li><strong>Irlande :</strong> si vous vous occupez d'un enfant <strong>orphelin</strong> au sens du droit irlandais de la protection sociale (cela peut inclure un enfant dont les parents sont décédés, inconnus ou l'ont abandonné, et qui ne vit pas avec un parent), vous pourriez recevoir le <strong>Guardian's Payment</strong> (paiement pour la personne qui élève un orphelin) jusqu'à <strong>€237 par semaine</strong>. Ce paiement non contributif est soumis à conditions de ressources, celles de l'<strong>enfant</strong>, pas les vôtres. Vous ne pouvez faire la demande que par courrier (gov.ie).</li><li><strong>Dans la plupart des pays</strong>, posez ces questions :</li></ul>
+<ol><li><strong>Puis-je obtenir une allocation pour enfant ou des prestations familiales</strong> pour un enfant qui vit avec moi mais qui n'est pas le mien ?</li><li><strong>Existe-t-il une allocation pour les proches ou les amis qui élèvent un enfant ?</strong> Demandez à l'autorité locale ou aux services de l'enfance.</li><li><strong>Une décision de justice change-t-elle l'aide que je reçois ?</strong> Demandez à un service de conseil juridique gratuit avant d'en demander une.</li></ol>
+<ul><li><strong>Cherchez le site officiel des prestations familiales de votre gouvernement.</strong> Repérez les pages qui se terminent par .gov ou par le domaine officiel de votre pays.</li><li><strong>Gardez une trace :</strong> notez la date à laquelle l'enfant est venu vivre chez vous, et gardez une copie des lettres, des formulaires et des documents judiciaires.</li></ul>
+<h2 id="points-de-vigilance">Points de vigilance</h2>
+<ul><li><strong>N'attendez pas pour faire la demande.</strong> Certains paiements ne peuvent être versés avec effet rétroactif que sur une courte période, comme le Guardian's Allowance (3 mois au Royaume-Uni) (GOV.UK).</li><li><strong>Obtenez des conseils avant d'accepter une décision de justice.</strong> Votre arrangement légal peut changer l'argent et le soutien que vous recevez (Kinship).</li><li><strong>Ne payez jamais personne pour demander une prestation à votre place.</strong> Les lignes de conseil de ce guide sont gratuites.</li><li><strong>Prenez aussi soin de vous.</strong> Consultez notre guide « S'occuper d'un proche : répit, soutien et signes d'épuisement ».</li></ul>
+<h2 id="liste-de-v-rification-rapide">Liste de vérification rapide</h2>
+<ul><li>☐ J'ai vérifié que l'enfant est en sécurité, et j'ai appelé à l'aide si ce n'est pas le cas</li><li>☐ J'ai fait une demande de Child Benefit (Royaume-Uni), ou j'ai vérifié TANF, SNAP et Medicaid ou CHIP pour l'enfant (États-Unis)</li><li>☐ J'ai vérifié si le Guardian's Allowance (Royaume-Uni) ou le Guardian's Payment (Irlande) s'applique</li><li>☐ J'ai demandé à l'autorité locale ou à l'agence de protection de l'enfance quel soutien mon arrangement me donne</li><li>☐ J'ai obtenu des conseils gratuits auprès d'une ligne de conseil pour les proches qui élèvent un enfant ou d'un programme kinship navigator</li><li>☐ J'ai obtenu des conseils avant d'accepter toute décision de justice</li><li>☐ J'ai gardé une copie de toutes les lettres, de tous les formulaires et de tous les documents judiciaires</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>GOV.UK, Child Benefit : <a href="https://www.gov.uk/child-benefit/print" rel="noopener noreferrer">https://www.gov.uk/child-benefit/print</a></li><li>GOV.UK, Guardian's Allowance : <a href="https://www.gov.uk/guardians-allowance/print" rel="noopener noreferrer">https://www.gov.uk/guardians-allowance/print</a></li><li>Kinship, Soutien financier et prestations pour les proches qui élèvent un enfant (kinship carers) : <a href="https://kinship.org.uk/support-and-advice/advice-and-information/financial-support-and-benefits-for-kinship-carers/" rel="noopener noreferrer">https://kinship.org.uk/support-and-advice/advice-and-information/financial-support-and-benefits-for-kinship-carers/</a></li><li>Kinship, Contacter l'équipe de conseil de Kinship : <a href="https://kinship.org.uk/support-and-advice/talk-to-someone/contact-the-kinship-advice-team/" rel="noopener noreferrer">https://kinship.org.uk/support-and-advice/talk-to-someone/contact-the-kinship-advice-team/</a></li><li>Family Rights Group, Obtenir de l'aide et des conseils : <a href="https://frg.org.uk/get-help-and-advice/" rel="noopener noreferrer">https://frg.org.uk/get-help-and-advice/</a></li><li>mygov.scot, Prise en charge par des proches (Kinship care) : <a href="https://www.mygov.scot/kinship-care" rel="noopener noreferrer">https://www.mygov.scot/kinship-care</a></li><li>mygov.scot, Soutien financier pour les proches qui élèvent un enfant : <a href="https://www.mygov.scot/kinship-care/financial-support" rel="noopener noreferrer">https://www.mygov.scot/kinship-care/financial-support</a></li><li>mygov.scot, Aide pour les proches qui élèvent un enfant : <a href="https://www.mygov.scot/kinship-care/help" rel="noopener noreferrer">https://www.mygov.scot/kinship-care/help</a></li><li>Family Support NI, Kinship Care Helpline : <a href="https://www.familysupportni.gov.uk/Service/6404" rel="noopener noreferrer">https://www.familysupportni.gov.uk/Service/6404</a></li><li>NSPCC, NSPCC Helpline : <a href="https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/" rel="noopener noreferrer">https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/</a></li><li>Childline, Contacter Childline : <a href="https://www.childline.org.uk/get-support/contacting-childline/" rel="noopener noreferrer">https://www.childline.org.uk/get-support/contacting-childline/</a></li><li>Childhelp National Child Abuse Hotline : <a href="https://www.childhelphotline.org/" rel="noopener noreferrer">https://www.childhelphotline.org/</a></li><li>Child Welfare Information Gateway, Mois national de la prise en charge par des proches (National Kinship Care Month) : <a href="https://www.childwelfare.gov/find-resources/resource-collections/national-kinship-care-month/" rel="noopener noreferrer">https://www.childwelfare.gov/find-resources/resource-collections/national-kinship-care-month/</a></li><li>Child Welfare Information Gateway, La prise en charge par des proches (Kinship Care) et le système de protection de l'enfance (fiche d'information) : <a href="https://www.childwelfare.gov/pubPDFs/f_kinshi.pdf" rel="noopener noreferrer">https://www.childwelfare.gov/pubPDFs/f_kinshi.pdf</a></li><li>Generations United, Grandfamilies et prise en charge par des proches (Kinship Care) : <a href="https://www.gu.org/explore-our-topics/grandfamilies/" rel="noopener noreferrer">https://www.gu.org/explore-our-topics/grandfamilies/</a></li><li>Grandfamilies.org : <a href="https://www.grandfamilies.org/" rel="noopener noreferrer">https://www.grandfamilies.org/</a></li><li>gov.ie, Guardian's Payment : <a href="https://www.gov.ie/guardians" rel="noopener noreferrer">https://www.gov.ie/guardians</a></li><li>Samaritans (UK and Ireland) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline : <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/raising-a-relatives-child-kinship-care.md</p>
+<p class="print-link"><strong>Fiche d&#x27;une page à imprimer:</strong> <a href="../printables/kinship-care-checklist.html" lang="en" hreflang="en" dir="ltr">Kinship Care Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/raising-a-relatives-child-kinship-care.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
