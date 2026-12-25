@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Su empleador no le paga? Salarios impagados, vacaciones pagadas y su último sueldo</title>
+<meta name="description" content="Que un empleador le deba dinero es estresante, sobre todo cuando vencen el alquiler y las facturas. La buena noticia: en el Reino Unido y en EE. UU. hay…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-es.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="¿Su empleador no le paga? Salarios impagados, vacaciones pagadas y su último sueldo">
+<meta property="og:description" content="Que un empleador le deba dinero es estresante, sobre todo cuando vencen el alquiler y las facturas. La buena noticia: en el Reino Unido y en EE. UU. hay…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Su empleador no le paga? Salarios impagados, vacaciones pagadas y su último sueldo">
+<meta name="twitter:description" content="Que un empleador le deba dinero es estresante, sobre todo cuando vencen el alquiler y las facturas. La buena noticia: en el Reino Unido y en EE. UU. hay…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<h1 id="su-empleador-no-le-paga-salarios-impagados-vacaciones-pagada">¿Su empleador no le paga? Salarios impagados, vacaciones pagadas y su último sueldo</h1>
+<p>Que un empleador le deba dinero es estresante, sobre todo cuando vencen el alquiler y las facturas. La buena noticia: en el Reino Unido y en EE. UU. hay <strong>servicios oficiales gratuitos</strong> que pueden ayudarle a cobrar, y no necesita un abogado para empezar. Esta guía trata sobre el Reino Unido, EE. UU. y qué hacer en cualquier otro lugar.</p>
+<p>El paso más importante es el mismo en todas partes: <strong>anote lo que le deben, guarde todas sus nóminas y mensajes, y actúe rápido. Algunos plazos son cortos.</strong></p>
+<p>Las normas cambian. Consulte siempre la página oficial o a un asesor gratuito antes de decidir nada.</p>
+<h2 id="si-necesita-ayuda-ahora-mismo">Si necesita ayuda ahora mismo</h2>
+<ul><li><strong>¿No tiene dinero para comida o facturas esta semana?</strong> Consulte nuestras guías "Subvenciones urgentes en efectivo y pagos de crisis: dónde pedir ayuda cuando se acaba el dinero" y "Usar un banco de alimentos o una despensa de alimentos por primera vez".</li><li><strong>Reino Unido, asesoramiento gratuito sobre el sueldo y los derechos laborales:</strong> línea de ayuda de Acas <strong>0300 123 1100</strong>, de lunes a viernes, de 8am a 6pm. Acas da asesoramiento gratuito y confidencial y tiene un servicio de traducción gratuito en más de 100 idiomas (GOV.UK).</li><li><strong>EE. UU., salarios impagados u horas extra:</strong> Wage and Hour Division, <strong>1-866-487-9243</strong> (U.S. Department of Labor).</li></ul>
+<h2 id="apoyo-en-caso-de-crisis">Apoyo en caso de crisis</h2>
+<p>Si siente que todo es demasiado, puede hablar con alguien de forma gratuita:</p>
+<ul><li><strong>Reino Unido e Irlanda:</strong> Samaritans, llame al <strong>116 123</strong>, gratis, a cualquier hora, de día o de noche.</li><li><strong>EE. UU.:</strong> llame o envíe un mensaje de texto al <strong>988</strong>, o chatee en chat.988lifeline.org. Gratuito y confidencial, 24/7.</li><li><strong>En cualquier otro lugar:</strong> encuentre una línea de ayuda gratuita en su país en findahelpline.com.</li></ul>
+<h2 id="primeros-pasos-en-cualquier-lugar">Primeros pasos (en cualquier lugar)</h2>
+<ol><li><strong>Calcule exactamente qué falta.</strong> Horas no pagadas, horas extra, vacaciones pagadas, paga por enfermedad, o dinero descontado de su sueldo con el que no está de acuerdo.</li><li><strong>Reúna pruebas.</strong> Nóminas, su contrato, cuadrantes de turnos, hojas de horas, registros de fichaje, extractos bancarios, y mensajes de texto o correos electrónicos sobre el sueldo.</li><li><strong>Pregunte a su empleador, por escrito.</strong> Diga lo que cree que le deben y pídale que se lo pague. Guarde una copia.</li><li><strong>Anote las fechas.</strong> Escriba cuándo deberían haberle pagado. Los plazos normalmente se cuentan desde esa fecha.</li></ol>
+<h2 id="reino-unido-a-qu-tiene-derecho">Reino Unido: a qué tiene derecho</h2>
+<ul><li><strong>Una nómina:</strong> su empleador debe darle una nómina el día de cobro o antes. Si le pagan por horas, la nómina debe mostrar las horas que trabajó (GOV.UK; Citizens Advice). Si no tiene nómina, pídala.</li><li><strong>Al menos el salario mínimo:</strong> desde abril de 2026, el salario mínimo es de <strong>£12.71</strong> la hora si tiene 21 años o más, <strong>£10.85</strong> si tiene de 18 a 20 años, y <strong>£8</strong> si tiene menos de 18 años, o si es aprendiz y tiene menos de 19 años o está en el primer año del aprendizaje (GOV.UK). Estas tarifas suben el 1 de abril de 2027, a <strong>£13.21</strong>, <strong>£11.27</strong> y <strong>£8.31</strong> (GOV.UK). Algunas normas son complicadas, por ejemplo el tiempo de desplazamiento no pagado entre citas de trabajo, el tiempo de formación o el dinero descontado por el alojamiento. Consiga asesoramiento si estas normas le afectan (Citizens Advice).</li><li><strong>Vacaciones pagadas:</strong> casi todos los trabajadores tienen derecho por ley a <strong>5.6 semanas</strong> de vacaciones pagadas al año. Una persona que trabaja 5 días a la semana tiene al menos 28 días (GOV.UK).</li><li><strong>Cuando deja un trabajo:</strong> su empleador tiene que pagarle las vacaciones legales a las que tenía derecho pero que no disfrutó. Ese pago se llama <strong>pago en lugar de vacaciones (pay in lieu of holiday)</strong> (Citizens Advice). Normalmente recibirá su último sueldo en su día de cobro habitual (Citizens Advice).</li><li><strong>Descuentos:</strong> normalmente su empleador solo puede descontarle dinero por cosas como daños, faltantes en la caja registradora o un uniforme si su contrato lo dice o usted lo aceptó por escrito (Citizens Advice).</li></ul>
+<h2 id="reino-unido-c-mo-conseguir-el-dinero">Reino Unido: cómo conseguir el dinero</h2>
+<p><strong>Paso 1: hable con su empleador.</strong> Si su empleador cometió un error, pídale que le pague de inmediato. No debería tener que esperar hasta su próximo día de cobro (Citizens Advice). Citizens Advice dice que, si el problema es reciente, normalmente es mejor seguir trabajando mientras resuelve el problema del sueldo. Negarse a trabajar podría suponer incumplir su contrato.</p>
+<p><strong>Paso 2: llame a Acas para recibir asesoramiento gratuito</strong> al <strong>0300 123 1100</strong> (Relay UK, servicio de retransmisión telefónica: 18001 y después 0300 123 1100) (GOV.UK; Citizens Advice).</p>
+<p><strong>Paso 3: presente una queja formal (grievance).</strong> Es una queja formal por escrito a su empleador. Puede presentarla aunque su empleador no tenga un procedimiento de quejas, por ejemplo escribiendo una carta (Citizens Advice).</p>
+<p><strong>Paso 4: early conciliation de Acas.</strong> Antes de poder presentar una reclamación ante el employment tribunal (tribunal laboral del Reino Unido), debe avisar a Acas. Después, Acas ofrece <strong>early conciliation gratuita</strong> (mediación previa), en la que un conciliador intenta ayudarles a usted y a su empleador a llegar a un acuerdo. La early conciliation es voluntaria. Si no funciona, Acas le da un número de certificado que usted necesita para presentar una reclamación ante el tribunal (GOV.UK; Acas). Puede empezar en línea o llamar al equipo de early conciliation de Acas al <strong>0300 123 1122</strong> (Citizens Advice).</p>
+<p><strong>Paso 5: employment tribunal.</strong> <strong>No hay que pagar ninguna tasa</strong> para presentar una reclamación (GOV.UK).</p>
+<p><strong>Vigile el plazo (Inglaterra, Escocia y Gales).</strong> En las reclamaciones por el sueldo, el plazo empieza a contar desde la fecha en que no le pagaron correctamente (GOV.UK). El plazo es de <strong>6 meses menos 1 día</strong> si el problema ocurrió el 1 de octubre de 2026 o después. Normalmente es de <strong>3 meses menos 1 día</strong> si el problema ocurrió antes de esa fecha (Acas). En Irlanda del Norte, la mayoría de las reclamaciones deben presentarse en un plazo de <strong>tres meses</strong> (nidirect). Contacte con Acas dentro de su plazo. Plantear primero el problema a su empleador <strong>no</strong> detiene el plazo (Acas). Si se le pasa el plazo del tribunal, normalmente puede reclamar los salarios impagados ante el tribunal de reclamaciones de menor cuantía en su lugar (Citizens Advice).</p>
+<p><strong>¿No le pagan el salario mínimo?</strong> También puede denunciar a su empleador ante <strong>HMRC</strong>, aunque no presente una queja formal. HMRC decide si investiga o no. Si le preocupa, puede pedir a Acas que no dé su nombre cuando HMRC contacte con su empleador (Citizens Advice). Si HMRC comprueba que le pagaron de menos, su empleador debe pagarle los atrasos y se le puede multar (GOV.UK). La ley le protege frente al despido improcedente por denunciar, pero Citizens Advice advierte que esa protección puede no impedir siempre un trato injusto en la práctica.</p>
+<p><strong>¿No le pagan una paga legal (statutory pay)</strong> (por ejemplo la paga por maternidad o paternidad)? Contacte con el HMRC Statutory Payments Disputes Team (equipo de HMRC para disputas sobre pagos legales) al <strong>0300 322 9422</strong> en un plazo de <strong>6 meses</strong> desde la fecha en que debería haber empezado a recibirla (Citizens Advice).</p>
+<p><strong>¿Su empleador ha quebrado (es insolvente)?</strong> Puede reclamar parte del dinero que le deben al <strong>Redundancy Payments Service</strong> del gobierno:</p>
+<ul><li>hasta <strong>8 semanas</strong> de salarios impagados, y hasta <strong>6 semanas</strong> de vacaciones pagadas de los 12 meses anteriores a la insolvencia (GOV.UK)</li><li>los pagos tienen un límite de <strong>£751 a la semana</strong> (£719 si le despidieron por falta de trabajo (redundancy) antes del 6 de abril de 2026) (GOV.UK)</li><li>necesita un número de expediente (un <strong>CN number</strong>) del administrador concursal (insolvency practitioner) o del síndico oficial (official receiver). Solicítelo en un plazo de <strong>6 meses</strong> desde su despido (GOV.UK). En Irlanda del Norte, las reclamaciones se presentan al NI Redundancy Payments Service, y el límite semanal es diferente (para la indemnización por despido es de £783) (nidirect)</li><li>Citizens Advice explica cómo comprobar en Companies House (el registro mercantil del Reino Unido) si su empleador es insolvente (Citizens Advice).</li></ul>
+<p><strong>Irlanda del Norte:</strong> el sistema es diferente. Contacte con la <strong>Labour Relations Agency</strong> al <strong>03300 552 220</strong> para recibir asesoramiento gratuito y confidencial y early conciliation. Puede denunciar en línea ante HMRC los problemas con el salario mínimo, y puede mantenerse en el anonimato frente a su empleador (nidirect; Labour Relations Agency). Las reclamaciones se presentan ante un <strong>Industrial Tribunal</strong> (tribunal laboral de Irlanda del Norte) (nidirect).</p>
+<p><strong>Asesoramiento gratuito:</strong> Citizens Advice puede ayudarle a calcular lo que le deben y qué hacer después (Citizens Advice).</p>
+<h2 id="ee-uu-salarios-impagados-horas-extra-y-ltimo-sueldo">EE. UU.: salarios impagados, horas extra y último sueldo</h2>
+<ul><li><strong>Wage and Hour Division (WHD):</strong> llame al <strong>1-866-487-9243</strong> para hacer preguntas o presentar una denuncia. La WHD trabajará con usted para decidir si una investigación es la mejor opción. Las denuncias son <strong>confidenciales</strong>, y la ley prohíbe que su empleador tome represalias contra usted por presentar una denuncia (U.S. Department of Labor).</li><li><strong>Todos los servicios de la WHD son gratuitos y confidenciales, sea cual sea su situación migratoria (tenga papeles o no)</strong> (U.S. Department of Labor).</li><li><strong>Tenga a mano:</strong> dónde está la empresa, cómo y cuándo le pagaban (por ejemplo en efectivo o con cheque, cada viernes), y cualquier recibo de sueldo o sus propios registros de las horas trabajadas (U.S. Department of Labor).</li><li><strong>Salario mínimo federal:</strong> <strong>$7.25</strong> la hora. Muchos estados también tienen sus propias leyes de salario mínimo. Algunas leyes estatales dan más protección a los trabajadores, y los empleadores deben cumplir ambas leyes, la federal y la estatal (U.S. Department of Labor).</li><li><strong>Último sueldo:</strong> la ley federal no obliga a su empleador a pagarle de inmediato cuando deja el trabajo, pero <strong>algunos estados sí lo exigen</strong>. Si ya pasó el día de cobro habitual de su último periodo de pago y no le han pagado, contacte con la WHD o con el <strong>departamento de trabajo de su estado</strong> (U.S. Department of Labor).</li><li><strong>Pago de vacaciones:</strong> la ley federal (la Fair Labor Standards Act) no obliga a pagar las vacaciones ni los días festivos. Depende de su acuerdo con su empleador (U.S. Department of Labor). Pregunte a la oficina de trabajo de su estado si su estado tiene sus propias normas.</li><li><strong>Encuentre la oficina de trabajo de su estado:</strong> el Department of Labor tiene una lista de oficinas de trabajo estatales con sus datos de contacto (U.S. Department of Labor).</li><li><strong>Puede que ya haya dinero esperándole:</strong> si la WHD recuperó salarios atrasados pero no pudo encontrarle, los guarda durante <strong>tres años</strong>. Busque en la herramienta <strong>Workers Owed Wages (WOW)</strong> de dol.gov el nombre de su empleador y su nombre (U.S. Department of Labor).</li></ul>
+<h2 id="en-cualquier-otro-lugar">En cualquier otro lugar</h2>
+<ul><li><strong>Irlanda:</strong> las reclamaciones sobre derechos laborales se presentan ante la <strong>Workplace Relations Commission (WRC)</strong>, con el formulario de reclamación en línea de la WRC. La WRC puede ofrecer una mediación si ambas partes están de acuerdo (Citizens Information). Para recibir información gratuita, llame al Citizens Information Phone Service al <strong>0818 07 4000</strong> (Citizens Information).</li><li><strong>En la mayoría de los países</strong>, haga estas preguntas:</li></ul>
+<ol><li><strong>¿Hay una oficina de trabajo del gobierno o una inspección de trabajo?</strong> Muchos países tienen una que revisa los sueldos y atiende reclamaciones de forma gratuita.</li><li><strong>¿Hay un plazo?</strong> Pregunte cuánto tiempo tiene para reclamar. El plazo puede ser corto.</li><li><strong>¿Pueden ayudarme un sindicato, un centro de trabajadores o un servicio gratuito de asesoramiento jurídico?</strong></li></ol>
+<ul><li><strong>Busque el sitio web oficial de su gobierno sobre derechos laborales.</strong> Busque páginas que terminen en .gov o en el dominio oficial de su país.</li></ul>
+<h2 id="qu-debe-evitar">Qué debe evitar</h2>
+<ul><li><strong>No deje pasar el plazo</strong> mientras espera a que su empleador responda.</li><li><strong>No firme nada</strong> que cierre su reclamación por el sueldo sin un asesoramiento gratuito e independiente. Un acuerdo de conciliación puede impedirle presentar una reclamación ante el tribunal, y ese acuerdo solo es válido si usted recibió asesoramiento de un asesor independiente (Acas).</li><li><strong>Tenga cuidado con las empresas de reclamaciones que cobran.</strong> Acas, la WHD, Citizens Advice y la Labour Relations Agency son gratuitos.</li><li><strong>No pague a nadie para que busque por usted en Workers Owed Wages.</strong> Puede buscar usted mismo en esa herramienta, y todos los servicios de la WHD son gratuitos (U.S. Department of Labor).</li></ul>
+<h2 id="lista-r-pida">Lista rápida</h2>
+<ul><li>☐ He anotado lo que me deben y las fechas</li><li>☐ He reunido las nóminas, el contrato, los cuadrantes y los mensajes</li><li>☐ He preguntado a mi empleador por escrito</li><li>☐ He llamado a Acas (Reino Unido), a la Labour Relations Agency (Irlanda del Norte) o a la WHD (EE. UU.)</li><li>☐ He comprobado mi plazo</li><li>☐ Reino Unido: he iniciado la early conciliation de Acas antes de que acabe el plazo</li><li>☐ EE. UU.: he consultado Workers Owed Wages y la oficina de trabajo de mi estado</li><li>☐ He guardado copias de todo</li></ul>
+<h2 id="fuentes">Fuentes</h2>
+<ul><li>GOV.UK, línea de ayuda y reclamaciones sobre el sueldo y los derechos laborales: <a href="https://www.gov.uk/pay-and-work-rights" rel="noopener noreferrer">https://www.gov.uk/pay-and-work-rights</a></li><li>GOV.UK, nóminas: derechos de las personas empleadas: <a href="https://www.gov.uk/payslips" rel="noopener noreferrer">https://www.gov.uk/payslips</a></li><li>GOV.UK, tarifas del National Minimum Wage y del National Living Wage: <a href="https://www.gov.uk/national-minimum-wage-rates" rel="noopener noreferrer">https://www.gov.uk/national-minimum-wage-rates</a></li><li>GOV.UK, el National Minimum Wage y el Living Wage: <a href="https://www.gov.uk/national-minimum-wage/print" rel="noopener noreferrer">https://www.gov.uk/national-minimum-wage/print</a></li><li>GOV.UK, derecho a vacaciones: <a href="https://www.gov.uk/holiday-entitlement-rights/print" rel="noopener noreferrer">https://www.gov.uk/holiday-entitlement-rights/print</a></li><li>GOV.UK, presentar una reclamación ante un employment tribunal: <a href="https://www.gov.uk/employment-tribunals/print" rel="noopener noreferrer">https://www.gov.uk/employment-tribunals/print</a></li><li>GOV.UK, sus derechos si su empleador es insolvente: <a href="https://www.gov.uk/your-rights-if-your-employer-is-insolvent/print" rel="noopener noreferrer">https://www.gov.uk/your-rights-if-your-employer-is-insolvent/print</a></li><li>Acas, early conciliation: <a href="https://www.acas.org.uk/early-conciliation" rel="noopener noreferrer">https://www.acas.org.uk/early-conciliation</a></li><li>Acas, plazos del employment tribunal: <a href="https://www.acas.org.uk/employment-tribunal-time-limits" rel="noopener noreferrer">https://www.acas.org.uk/employment-tribunal-time-limits</a></li><li>Acas, acuerdos de conciliación: <a href="https://www.acas.org.uk/settlement-agreements" rel="noopener noreferrer">https://www.acas.org.uk/settlement-agreements</a></li><li>Citizens Advice, si su empleador no le ha pagado lo que le debe: <a href="https://www.citizensadvice.org.uk/work/pay/problems-getting-paid/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/problems-getting-paid/</a></li><li>Citizens Advice, cobrar cuando deja un trabajo: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-when-you-leave-a-job-rights/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-when-you-leave-a-job-rights/</a></li><li>Citizens Advice, cobrar menos del salario mínimo: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-less-than-minimum-wage-or-living-wage/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-less-than-minimum-wage-or-living-wage/</a></li><li>Citizens Advice, si su empleador cierra o desaparece: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-if-your-employer-goes-out-of-business-or-disappears/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-if-your-employer-goes-out-of-business-or-disappears/</a></li><li>nidirect, National Minimum Wage: <a href="https://www.nidirect.gov.uk/articles/national-minimum-wage" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/national-minimum-wage</a></li><li>nidirect, tribunales relacionados con el empleo: <a href="https://www.nidirect.gov.uk/articles/employment-related-tribunals" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/employment-related-tribunals</a></li><li>nidirect, reclamaciones de pagos por insolvencia: <a href="https://www.nidirect.gov.uk/articles/insolvency-payment-claims" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/insolvency-payment-claims</a></li><li>nidirect, indemnización por despido: <a href="https://www.nidirect.gov.uk/articles/redundancy-pay" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/redundancy-pay</a></li><li>Labour Relations Agency (Northern Ireland): <a href="https://www.lra.org.uk/" rel="noopener noreferrer">https://www.lra.org.uk/</a></li><li>U.S. Department of Labor, cómo presentar una denuncia: <a href="https://www.dol.gov/agencies/whd/contact/complaints" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/contact/complaints</a></li><li>U.S. Department of Labor, información que necesita para presentar una denuncia: <a href="https://www.dol.gov/agencies/whd/contact/complaints/information" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/contact/complaints/information</a></li><li>U.S. Department of Labor, represalias: <a href="https://www.dol.gov/agencies/whd/retaliation" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/retaliation</a></li><li>U.S. Department of Labor, salario mínimo: <a href="https://www.dol.gov/agencies/whd/minimum-wage" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/minimum-wage</a></li><li>U.S. Department of Labor, último sueldo: <a href="https://www.dol.gov/general/topic/wages/lastpaycheck" rel="noopener noreferrer">https://www.dol.gov/general/topic/wages/lastpaycheck</a></li><li>U.S. Department of Labor, vacaciones: <a href="https://www.dol.gov/general/topic/workhours/vacation_leave" rel="noopener noreferrer">https://www.dol.gov/general/topic/workhours/vacation_leave</a></li><li>U.S. Department of Labor, oficinas de trabajo estatales: <a href="https://www.dol.gov/agencies/whd/state/contacts" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/state/contacts</a></li><li>U.S. Department of Labor, Workers Owed Wages: <a href="https://www.dol.gov/agencies/whd/wow" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/wow</a></li><li>Citizens Information (Ireland), Workplace Relations Commission: <a href="https://www.citizensinformation.ie/en/employment/enforcement-and-redress/workplace-relations-commission/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/employment/enforcement-and-redress/workplace-relations-commission/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Libre para compartir (CC0). Creado por IA (Claude) por encargo de Mick Paja. Información general, no es asesoramiento profesional.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.md</p>
+<p class="print-link"><strong>Hoja de una página para imprimir:</strong> <a href="../printables/unpaid-wages-checklist.html" lang="en" hreflang="en" dir="ltr">Unpaid Wages Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/unpaid-wages-holiday-pay-or-final-paycheck.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/es/index.html">Todas las páginas en español</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

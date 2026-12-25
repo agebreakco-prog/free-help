@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İşvereniniz Size Ödeme Yapmıyor mu? Ödenmemiş Ücretler, Yıllık İzin Ücreti ve Son Maaşınız</title>
+<meta name="description" content="İşvereninizden alacaklı olmak, özellikle kira ve faturaların ödeme zamanı geldiğinde, insanı strese sokar. İyi haber şu: Birleşik Krallık&#x27;ta ve ABD&#x27;de paranızı…">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="İşvereniniz Size Ödeme Yapmıyor mu? Ödenmemiş Ücretler, Yıllık İzin Ücreti ve Son Maaşınız">
+<meta property="og:description" content="İşvereninizden alacaklı olmak, özellikle kira ve faturaların ödeme zamanı geldiğinde, insanı strese sokar. İyi haber şu: Birleşik Krallık&#x27;ta ve ABD&#x27;de paranızı…">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="İşvereniniz Size Ödeme Yapmıyor mu? Ödenmemiş Ücretler, Yıllık İzin Ücreti ve Son Maaşınız">
+<meta name="twitter:description" content="İşvereninizden alacaklı olmak, özellikle kira ve faturaların ödeme zamanı geldiğinde, insanı strese sokar. İyi haber şu: Birleşik Krallık&#x27;ta ve ABD&#x27;de paranızı…">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/unpaid-wages-holiday-pay-or-final-paycheck-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="i-vereniniz-size-deme-yapm-yor-mu-denmemi-cretler-y-ll-k-i-z">İşvereniniz Size Ödeme Yapmıyor mu? Ödenmemiş Ücretler, Yıllık İzin Ücreti ve Son Maaşınız</h1>
+<p>İşvereninizden alacaklı olmak, özellikle kira ve faturaların ödeme zamanı geldiğinde, insanı strese sokar. İyi haber şu: Birleşik Krallık'ta ve ABD'de paranızı almanıza yardımcı olabilecek <strong>ücretsiz resmî hizmetler</strong> vardır ve başlamak için bir avukata ihtiyacınız yoktur. Bu rehber Birleşik Krallık'ı, ABD'yi ve başka her yerde ne yapılacağını ele alır.</p>
+<p>En önemli adım her yerde aynıdır: <strong>alacağınız olan parayı yazın, her maaş bordrosunu ve mesajı saklayın ve hızlı davranın. Bazı süreler kısadır.</strong></p>
+<p>Kurallar değişir. Bir karar vermeden önce her zaman resmî sayfaya bakın veya ücretsiz bir danışmana sorun.</p>
+<h2 id="hemen-yard-ma-ihtiyac-n-z-varsa">Hemen yardıma ihtiyacınız varsa</h2>
+<ul><li><strong>Bu hafta yiyecek veya faturalar için paranız yok mu?</strong> "Acil Nakit Hibeleri ve Kriz Ödemeleri: Paranız Bittiğinde Nereye Başvurabilirsiniz" ve "İlk Kez Bir Gıda Bankası veya Gıda Dağıtım Noktası Kullanmak" rehberlerimize bakın.</li><li><strong>Birleşik Krallık, ücret ve çalışma hakları hakkında ücretsiz danışmanlık:</strong> Acas (Birleşik Krallık'ın işyeri danışmanlık hizmeti) yardım hattı <strong>0300 123 1100</strong>, Pazartesiden Cumaya, 8am ile 6pm arası. Acas ücretsiz ve gizli danışmanlık verir ve 100'den fazla dilde ücretsiz bir çeviri hizmeti sunar (GOV.UK).</li><li><strong>ABD, ödenmemiş ücretler veya fazla mesai:</strong> Wage and Hour Division (Ücret ve Çalışma Saatleri Dairesi), <strong>1-866-487-9243</strong> (U.S. Department of Labor).</li></ul>
+<h2 id="kriz-deste-i">Kriz desteği</h2>
+<p>Her şey size çok ağır geliyorsa, ücretsiz olarak biriyle konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans, <strong>116 123</strong>'ü arayın; ücretsiz, her zaman, gece veya gündüz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin ya da chat.988lifeline.org adresinden sohbet edin. Ücretsiz ve gizli, 24/7.</li><li><strong>Başka her yerde:</strong> ülkenizdeki ücretsiz bir yardım hattını findahelpline.com adresinde bulun.</li></ul>
+<h2 id="i-lk-ad-mlar-her-yerde">İlk adımlar (her yerde)</h2>
+<ol><li><strong>Tam olarak neyin eksik olduğunu belirleyin.</strong> Ödenmemiş saatler, fazla mesai, yıllık izin ücreti, hastalık ödemesi veya ücretinizden kesilen ve kabul etmediğiniz para.</li><li><strong>Kanıt toplayın.</strong> Maaş bordroları, iş sözleşmeniz, vardiya çizelgeleri, puantaj kayıtları, işe giriş-çıkış kayıtları, banka hesap dökümleri ve ücretle ilgili kısa mesajlar veya e-postalar.</li><li><strong>İşvereninizden yazılı olarak isteyin.</strong> Alacağınız olduğunu düşündüğünüz tutarı belirtin ve işvereninizden bunu ödemesini isteyin. Bir kopyasını saklayın.</li><li><strong>Tarihleri not edin.</strong> Ücretinizin hangi tarihte ödenmiş olması gerektiğini yazın. Süreler genellikle o tarihten itibaren işler.</li></ol>
+<h2 id="birle-ik-krall-k-haklar-n-z-neler">Birleşik Krallık: haklarınız neler</h2>
+<ul><li><strong>Maaş bordrosu:</strong> işvereniniz size maaş gününde veya daha önce bir maaş bordrosu vermek zorundadır. Saatlik ücret alıyorsanız, bordroda çalıştığınız saatlerin gösterilmesi zorunludur (GOV.UK; Citizens Advice). Bordronuz yoksa isteyin.</li><li><strong>En az asgari ücret:</strong> Nisan 2026'dan itibaren asgari ücret, 21 yaş veya üzerindeyseniz saatte <strong>£12.71</strong>, 18 ile 20 yaş arasındaysanız <strong>£10.85</strong>, 18 yaşından küçükseniz ya da 19 yaşından küçük veya çıraklığının ilk yılında olan bir çıraksanız <strong>£8</strong>'dir (GOV.UK). Bu üç ücret 1 Nisan 2027'de <strong>£13.21</strong>, <strong>£11.27</strong> ve <strong>£8.31</strong>'e yükselir (GOV.UK). Bazı kurallar karmaşıktır; örneğin iş randevuları arasındaki ücretsiz yol süresi, eğitim süresi veya konaklama için kesilen para. Bu kurallar sizin durumunuz için geçerliyse danışmanlık alın (Citizens Advice).</li><li><strong>Ücretli yıllık izin:</strong> neredeyse tüm çalışanların yasal olarak yılda <strong>5.6 haftalık</strong> ücretli izin hakkı vardır. Haftada 5 gün çalışan biri en az 28 gün izin alır (GOV.UK).</li><li><strong>İşten ayrıldığınızda:</strong> işvereniniz, hak ettiğiniz ama kullanmadığınız tüm yasal yıllık izinler için size ödeme yapmak zorundadır. Bu ödemeye <strong>kullanılmayan izin ücreti (pay in lieu of holiday)</strong> denir (Citizens Advice). Son maaşınızı genellikle normal maaş gününüzde alırsınız (Citizens Advice).</li><li><strong>Kesintiler:</strong> işvereniniz hasar, kasa açığı veya üniforma gibi şeyler için ücretinizden genellikle yalnızca sözleşmenizde bu yazıyorsa veya buna yazılı olarak onay verdiyseniz para kesebilir (Citizens Advice).</li></ul>
+<h2 id="birle-ik-krall-k-paran-z-nas-l-al-rs-n-z">Birleşik Krallık: paranızı nasıl alırsınız</h2>
+<p><strong>Adım 1: işvereninizle konuşun.</strong> İşvereniniz bir hata yaptıysa, size hemen ödeme yapmasını isteyin. Bir sonraki maaş gününüze kadar beklemek zorunda kalmamalısınız (Citizens Advice). Citizens Advice'a göre sorun yeniyse, siz ödeme sorununu çözmeye çalışırken çalışmaya devam etmek genellikle en iyisidir. Çalışmayı reddetmek sözleşmenizi ihlal etmek anlamına gelebilir.</p>
+<p><strong>Adım 2: ücretsiz danışmanlık için Acas'ı arayın</strong>: <strong>0300 123 1100</strong> (Relay UK, telefon aktarma hizmeti: 18001, ardından 0300 123 1100) (GOV.UK; Citizens Advice).</p>
+<p><strong>Adım 3: resmî şikâyette bulunun (grievance).</strong> Bu, işvereninize yapılan resmî ve yazılı bir şikâyettir. İşvereninizin bir şikâyet prosedürü olmasa bile resmî şikâyette bulunabilirsiniz; örneğin bir mektup yazarak (Citizens Advice).</p>
+<p><strong>Adım 4: Acas early conciliation (erken uzlaştırma).</strong> Bir employment tribunal (Birleşik Krallık iş mahkemesi) başvurusu yapabilmeniz için önce Acas'a haber vermeniz zorunludur. Acas daha sonra <strong>ücretsiz early conciliation</strong> sunar; bu süreçte bir uzlaştırmacı, sizin ve işvereninizin bir anlaşmaya varmasına yardımcı olmaya çalışır. Early conciliation isteğe bağlıdır. Sonuç vermezse Acas size, tribunal başvurusu için ihtiyacınız olan bir sertifika numarası verir (GOV.UK; Acas). Çevrim içi başlayabilir veya Acas early conciliation ekibini <strong>0300 123 1122</strong> numarasından arayabilirsiniz (Citizens Advice).</p>
+<p><strong>Adım 5: employment tribunal.</strong> Başvuru yapmak için <strong>hiçbir ücret ödenmez</strong> (GOV.UK).</p>
+<p><strong>Süreye dikkat edin (İngiltere [England], İskoçya ve Galler).</strong> Ücret başvurularında süre, size doğru ödeme yapılmadığı tarihten itibaren başlar (GOV.UK). Sorun 1 Ekim 2026'da veya sonrasında yaşandıysa süre <strong>6 ay eksi 1 gündür</strong>. Sorun bu tarihten önce yaşandıysa süre genellikle <strong>3 ay eksi 1 gündür</strong> (Acas). Kuzey İrlanda'da başvuruların çoğu <strong>üç ay</strong> içinde yapılmak zorundadır (nidirect). Süreniz dolmadan Acas ile iletişime geçin. Sorunu önce işvereninize iletmek süreyi <strong>durdurmaz</strong> (Acas). Tribunal süresini kaçırırsanız, ödenmemiş ücretlerinizi genellikle bunun yerine küçük alacaklar mahkemesinde (small claims court) talep edebilirsiniz (Citizens Advice).</p>
+<p><strong>Size asgari ücret ödenmiyor mu?</strong> Resmî şikâyette bulunmasanız bile işvereninizi <strong>HMRC</strong>'ye (Birleşik Krallık vergi idaresi) de bildirebilirsiniz. Soruşturma yapılıp yapılmayacağına HMRC karar verir. Endişeleniyorsanız, HMRC işvereninizle iletişime geçtiğinde adınızı vermemesini Acas'tan isteyebilirsiniz (Citizens Advice). HMRC size eksik ödeme yapıldığını tespit ederse, işvereniniz eksik ödenen tutarı size ödemek zorundadır ve para cezası alabilir (GOV.UK). Bildirimde bulunduğunuz için haksız yere işten çıkarılmaya karşı yasal olarak korunursunuz, ancak Citizens Advice bu korumanın uygulamada haksız muameleyi belki her zaman önleyemeyeceği konusunda uyarır.</p>
+<p><strong>Yasal ödemeniz (statutory pay) ödenmedi mi</strong> (örneğin doğum veya babalık ödemesi)? Bu ödemeyi almaya başlamış olmanız gereken tarihten itibaren <strong>6 ay</strong> içinde HMRC Statutory Payments Disputes Team (HMRC Yasal Ödeme Anlaşmazlıkları Ekibi) ile <strong>0300 322 9422</strong> numarasından iletişime geçin (Citizens Advice).</p>
+<p><strong>İşvereniniz iflas mı etti (insolvent)?</strong> Alacağınızın bir kısmını devletin <strong>Redundancy Payments Service</strong>'inden (İşten Çıkarma Ödemeleri Hizmeti) talep edebilirsiniz:</p>
+<ul><li>en fazla <strong>8 haftalık</strong> ödenmemiş ücret ve iflastan önceki 12 ay içinden en fazla <strong>6 haftalık</strong> yıllık izin ücreti (GOV.UK)</li><li>ödemeler <strong>haftada £751</strong> ile sınırlıdır (6 Nisan 2026'dan önce kadro fazlası olarak işten çıkarıldıysanız £719) (GOV.UK)</li><li>iflas işlemlerini yürüten yetkiliden (insolvency practitioner) veya resmî kayyumdan (official receiver) alacağınız bir dosya numarasına (<strong>CN number</strong>) ihtiyacınız vardır. İşten çıkarıldığınız tarihten itibaren <strong>6 ay</strong> içinde başvurun (GOV.UK). Kuzey İrlanda'da başvurular NI Redundancy Payments Service'e yapılır ve haftalık sınır farklıdır (işten çıkarma tazminatı için £783) (nidirect)</li><li>Citizens Advice, işvereninizin iflas edip etmediğini Companies House (Birleşik Krallık şirketler sicili) üzerinden nasıl kontrol edebileceğinizi açıklar (Citizens Advice).</li></ul>
+<p><strong>Kuzey İrlanda:</strong> sistem farklıdır. Ücretsiz ve gizli danışmanlık ve early conciliation için <strong>Labour Relations Agency</strong> (İş İlişkileri Ajansı) ile <strong>03300 552 220</strong> numarasından iletişime geçin. Asgari ücret sorunlarını HMRC'ye çevrim içi bildirebilir ve kimliğinizi işvereninizden gizli tutabilirsiniz (nidirect; Labour Relations Agency). Başvurular bir <strong>Industrial Tribunal</strong>'a (Kuzey İrlanda iş mahkemesi) yapılır (nidirect).</p>
+<p><strong>Ücretsiz danışmanlık:</strong> Citizens Advice, ne kadar alacağınız olduğunu ve sonra ne yapmanız gerektiğini belirlemenize yardımcı olabilir (Citizens Advice).</p>
+<h2 id="abd-denmemi-cretler-fazla-mesai-ve-son-maa-lar">ABD: ödenmemiş ücretler, fazla mesai ve son maaşlar</h2>
+<ul><li><strong>Wage and Hour Division (WHD):</strong> soru sormak veya şikâyette bulunmak için <strong>1-866-487-9243</strong> numarasını arayın. WHD, bir soruşturmanın en doğru yol olup olmadığına karar vermek için sizinle birlikte çalışır. Şikâyetler <strong>gizlidir</strong> ve işvereniniz şikâyette bulunduğunuz için size karşı yasal olarak misilleme yapamaz (U.S. Department of Labor).</li><li><strong>WHD'nin tüm hizmetleri, yasal belgeleriniz olsun ya da olmasın, ücretsiz ve gizlidir</strong> (U.S. Department of Labor).</li><li><strong>Hazır bulundurun:</strong> şirketin nerede olduğu, size nasıl ve ne zaman ödeme yapıldığı (örneğin nakit veya çekle, her Cuma) ve varsa maaş pusulalarınız (pay stubs) veya çalıştığınız saatlere dair kendi kayıtlarınız (U.S. Department of Labor).</li><li><strong>Federal asgari ücret:</strong> saatte <strong>$7.25</strong>. Birçok eyaletin kendi asgari ücret yasaları da vardır. Bu yasaların bazıları çalışanlara daha fazla koruma sağlar ve işverenler her ikisine de uymak zorundadır (U.S. Department of Labor).</li><li><strong>Son maaş:</strong> federal yasa, işvereninizin işten ayrıldığınızda size hemen ödeme yapmasını zorunlu kılmaz, ancak <strong>bazı eyaletler bunu zorunlu kılar</strong>. Son ödeme döneminizin normal maaş günü geçtiyse ve size ödeme yapılmadıysa, WHD ile veya <strong>eyaletinizin çalışma dairesiyle</strong> iletişime geçin (U.S. Department of Labor).</li><li><strong>İzin ücreti:</strong> federal yasa (Fair Labor Standards Act, Adil Çalışma Standartları Yasası), izin günleri veya resmî tatiller için ödeme yapılmasını zorunlu kılmaz. Bu ödeme, işvereninizle yaptığınız anlaşmaya bağlıdır (U.S. Department of Labor). Eyaletinizin kendi kuralları olup olmadığını eyaletinizin çalışma dairesine sorun.</li><li><strong>Eyaletinizin çalışma dairesini bulun:</strong> Department of Labor'ın, iletişim bilgileriyle birlikte eyalet çalışma dairelerinin bir listesi vardır (U.S. Department of Labor).</li><li><strong>Belki sizi zaten bekleyen para vardır:</strong> WHD birikmiş ücretleri (back wages) tahsil ettiyse ama sizi bulamadıysa, bu parayı <strong>üç yıl</strong> boyunca saklar. dol.gov'daki <strong>Workers Owed Wages (WOW)</strong> aracında işvereninizin adını ve kendi adınızı arayın (U.S. Department of Labor).</li></ul>
+<h2 id="ba-ka-her-yerde">Başka her yerde</h2>
+<ul><li><strong>İrlanda:</strong> iş haklarıyla ilgili şikâyetler, WRC'nin çevrim içi şikâyet formu kullanılarak <strong>Workplace Relations Commission (WRC)</strong>'ye (İşyeri İlişkileri Komisyonu) yapılır. Her iki taraf da kabul ederse WRC belki arabuluculuk önerebilir (Citizens Information). Ücretsiz bilgi için Citizens Information Phone Service'i (Citizens Information telefon hizmeti) <strong>0818 07 4000</strong> numarasından arayın (Citizens Information).</li><li><strong>Çoğu ülkede</strong> şu soruları sorun:</li></ul>
+<ol><li><strong>Resmî bir çalışma dairesi veya iş teftiş kurumu var mı?</strong> Birçok ülkede ücretleri kontrol eden ve şikâyetleri ücretsiz kabul eden böyle bir kurum vardır.</li><li><strong>Bir başvuru süresi var mı?</strong> Şikâyet etmek için ne kadar süreniz olduğunu sorun. Bu süre kısa olabilir.</li><li><strong>Bir sendika, bir işçi merkezi veya ücretsiz bir hukuki danışmanlık hizmeti bana yardımcı olabilir mi?</strong></li></ol>
+<ul><li><strong>Devletinizin resmî çalışma hakları web sitesini arayın.</strong> Adresi .gov veya ülkenizin resmî alan adıyla biten sayfalara bakın.</li></ul>
+<h2 id="ka-n-lmas-gerekenler">Kaçınılması gerekenler</h2>
+<ul><li>İşvereninizin yanıt vermesini beklerken <strong>süreyi kaçırmayın</strong>.</li><li>Ücret talebinizi uzlaşmayla kapatan hiçbir belgeyi ücretsiz ve bağımsız danışmanlık almadan <strong>imzalamayın</strong>. Bir uzlaşma anlaşması (settlement agreement), tribunal başvurusu yapmanızı engelleyebilir ve bu anlaşma ancak bağımsız bir danışmandan danışmanlık aldıysanız geçerlidir (Acas).</li><li><strong>Ücret karşılığında sizin adınıza talepte bulunan şirketlere dikkat edin.</strong> Acas, WHD, Citizens Advice ve Labour Relations Agency ücretsizdir.</li><li><strong>Workers Owed Wages'te sizin yerinize arama yapması için kimseye para ödemeyin.</strong> Aramayı kendiniz yapabilirsiniz ve WHD'nin tüm hizmetleri ücretsizdir (U.S. Department of Labor).</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<ul><li>☐ Alacağımı ve tarihleri yazdım</li><li>☐ Maaş bordrolarını, sözleşmeyi, vardiya çizelgelerini ve mesajları topladım</li><li>☐ İşverenimden yazılı olarak istedim</li><li>☐ Acas'ı (Birleşik Krallık), Labour Relations Agency'yi (Kuzey İrlanda) veya WHD'yi (ABD) aradım</li><li>☐ Süremi kontrol ettim</li><li>☐ Birleşik Krallık: süre dolmadan Acas early conciliation sürecini başlattım</li><li>☐ ABD: Workers Owed Wages'i ve eyaletimin çalışma dairesini kontrol ettim</li><li>☐ Her şeyin kopyasını sakladım</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>GOV.UK, Ücret ve çalışma hakları yardım hattı ve şikâyetler: <a href="https://www.gov.uk/pay-and-work-rights" rel="noopener noreferrer">https://www.gov.uk/pay-and-work-rights</a></li><li>GOV.UK, Maaş bordroları: çalışan hakları: <a href="https://www.gov.uk/payslips" rel="noopener noreferrer">https://www.gov.uk/payslips</a></li><li>GOV.UK, National Minimum Wage ve National Living Wage oranları: <a href="https://www.gov.uk/national-minimum-wage-rates" rel="noopener noreferrer">https://www.gov.uk/national-minimum-wage-rates</a></li><li>GOV.UK, National Minimum Wage ve Living Wage: <a href="https://www.gov.uk/national-minimum-wage/print" rel="noopener noreferrer">https://www.gov.uk/national-minimum-wage/print</a></li><li>GOV.UK, Yıllık izin hakkı: <a href="https://www.gov.uk/holiday-entitlement-rights/print" rel="noopener noreferrer">https://www.gov.uk/holiday-entitlement-rights/print</a></li><li>GOV.UK, Bir employment tribunal'a başvuru yapın: <a href="https://www.gov.uk/employment-tribunals/print" rel="noopener noreferrer">https://www.gov.uk/employment-tribunals/print</a></li><li>GOV.UK, İşvereniniz iflas ederse haklarınız: <a href="https://www.gov.uk/your-rights-if-your-employer-is-insolvent/print" rel="noopener noreferrer">https://www.gov.uk/your-rights-if-your-employer-is-insolvent/print</a></li><li>Acas, Early conciliation: <a href="https://www.acas.org.uk/early-conciliation" rel="noopener noreferrer">https://www.acas.org.uk/early-conciliation</a></li><li>Acas, Employment tribunal süre sınırları: <a href="https://www.acas.org.uk/employment-tribunal-time-limits" rel="noopener noreferrer">https://www.acas.org.uk/employment-tribunal-time-limits</a></li><li>Acas, Uzlaşma anlaşmaları: <a href="https://www.acas.org.uk/settlement-agreements" rel="noopener noreferrer">https://www.acas.org.uk/settlement-agreements</a></li><li>Citizens Advice, İşvereniniz size borçlu olduğu ücreti ödemediyse: <a href="https://www.citizensadvice.org.uk/work/pay/problems-getting-paid/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/problems-getting-paid/</a></li><li>Citizens Advice, Bir işten ayrılırken ücretinizi almak: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-when-you-leave-a-job-rights/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-when-you-leave-a-job-rights/</a></li><li>Citizens Advice, Asgari ücretten daha az ücret almak: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-less-than-minimum-wage-or-living-wage/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-less-than-minimum-wage-or-living-wage/</a></li><li>Citizens Advice, İşvereniniz iflas ederse veya ortadan kaybolursa: <a href="https://www.citizensadvice.org.uk/work/pay/getting-paid-if-your-employer-goes-out-of-business-or-disappears/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/work/pay/getting-paid-if-your-employer-goes-out-of-business-or-disappears/</a></li><li>nidirect, National Minimum Wage: <a href="https://www.nidirect.gov.uk/articles/national-minimum-wage" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/national-minimum-wage</a></li><li>nidirect, İstihdamla ilgili mahkemeler (tribunals): <a href="https://www.nidirect.gov.uk/articles/employment-related-tribunals" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/employment-related-tribunals</a></li><li>nidirect, İflas durumunda ödeme talepleri: <a href="https://www.nidirect.gov.uk/articles/insolvency-payment-claims" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/insolvency-payment-claims</a></li><li>nidirect, İşten çıkarma tazminatı: <a href="https://www.nidirect.gov.uk/articles/redundancy-pay" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/redundancy-pay</a></li><li>Labour Relations Agency (Northern Ireland): <a href="https://www.lra.org.uk/" rel="noopener noreferrer">https://www.lra.org.uk/</a></li><li>U.S. Department of Labor, Nasıl şikâyette bulunulur: <a href="https://www.dol.gov/agencies/whd/contact/complaints" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/contact/complaints</a></li><li>U.S. Department of Labor, Şikâyette bulunmak için gereken bilgiler: <a href="https://www.dol.gov/agencies/whd/contact/complaints/information" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/contact/complaints/information</a></li><li>U.S. Department of Labor, Misilleme: <a href="https://www.dol.gov/agencies/whd/retaliation" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/retaliation</a></li><li>U.S. Department of Labor, Asgari ücret: <a href="https://www.dol.gov/agencies/whd/minimum-wage" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/minimum-wage</a></li><li>U.S. Department of Labor, Son maaş: <a href="https://www.dol.gov/general/topic/wages/lastpaycheck" rel="noopener noreferrer">https://www.dol.gov/general/topic/wages/lastpaycheck</a></li><li>U.S. Department of Labor, Tatil izni: <a href="https://www.dol.gov/general/topic/workhours/vacation_leave" rel="noopener noreferrer">https://www.dol.gov/general/topic/workhours/vacation_leave</a></li><li>U.S. Department of Labor, Eyalet çalışma daireleri: <a href="https://www.dol.gov/agencies/whd/state/contacts" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/state/contacts</a></li><li>U.S. Department of Labor, Workers Owed Wages: <a href="https://www.dol.gov/agencies/whd/wow" rel="noopener noreferrer">https://www.dol.gov/agencies/whd/wow</a></li><li>Citizens Information (Ireland), Workplace Relations Commission: <a href="https://www.citizensinformation.ie/en/employment/enforcement-and-redress/workplace-relations-commission/" rel="noopener noreferrer">https://www.citizensinformation.ie/en/employment/enforcement-and-redress/workplace-relations-commission/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturulmuştur. Genel bilgidir, profesyonel tavsiye değildir.</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. English version: free-help/guides/unpaid-wages-holiday-pay-or-final-paycheck.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/unpaid-wages-checklist.html" lang="en" hreflang="en" dir="ltr">Unpaid Wages Checklist</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/unpaid-wages-holiday-pay-or-final-paycheck.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
