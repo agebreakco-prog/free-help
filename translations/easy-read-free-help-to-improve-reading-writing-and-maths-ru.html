@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лёгкое чтение: Бесплатная помощь, чтобы лучше читать, писать и считать</title>
+<meta name="description" content="Найдите официальную службу в вашей стране.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ru.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Лёгкое чтение: Бесплатная помощь, чтобы лучше читать, писать и считать">
+<meta property="og:description" content="Найдите официальную службу в вашей стране.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ru.html">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Лёгкое чтение: Бесплатная помощь, чтобы лучше читать, писать и считать">
+<meta name="twitter:description" content="Найдите официальную службу в вашей стране.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ru/index.html">Все страницы на русском</a></p>
+<h1 id="">Лёгкое чтение: Бесплатная помощь, чтобы лучше читать, писать и считать</h1>
+<p><strong>Примечание:</strong> службы из Великобритании, Ирландии, США, Канады и Австралии в этом руководстве приведены как примеры.</p>
+<p>Найдите официальную службу в вашей стране.</p>
+<h2 id="">Вам нужна помощь прямо сейчас?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Вы в опасности?</strong></p>
+<p><strong>Или кто-то пострадал?</strong></p>
+<p><strong>Позвоните по номеру экстренной помощи:</strong></p>
+<ul><li><strong>Великобритания:</strong> 999</li><li><strong>США:</strong> 911</li></ul>
+<h2 id="">Вы чувствуете безнадёжность?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p><strong>У вас есть мысли о том, чтобы покончить с собой?</strong></p>
+<p>Вы можете бесплатно поговорить с кем-нибудь:</p>
+<ul><li><strong>Великобритания и Ирландия:</strong> Samaritans. Звоните по номеру <strong>116 123</strong>.</li><li>Это бесплатно.</li><li>Звонить можно днём и ночью.</li><li><strong>США:</strong> звоните или пишите SMS на номер <strong>988</strong>.</li><li>Также можно написать в чат на chat.988lifeline.org.</li><li>Это бесплатно и конфиденциально.</li><li>Линия работает 24/7.</li></ul>
+<h2 id="">Для чего это руководство</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Некоторым взрослым трудно читать.</p>
+<p>Некоторым трудно писать.</p>
+<p>Некоторым трудно считать.</p>
+<p><strong>Это нормально.</strong></p>
+<p><strong>Учиться никогда не поздно.</strong></p>
+<p>В этом руководстве рассказано:</p>
+<ul><li>где найти бесплатные занятия</li><li>с чего начать</li><li>как телефон может читать вам вслух</li><li>как получить помощь с бланками</li></ul>
+<p>В нём рассказано:</p>
+<ul><li>Великобритания</li><li>США</li><li>другие страны</li></ul>
+<p>Правила меняются.</p>
+<p><strong>Всегда проверяйте официальную страницу.</strong></p>
+<h2 id="">Вы не одни</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="" width="48" height="48"></p>
+<p>В Великобритании примерно <strong>1 из 6 взрослых</strong> с большим трудом читает.</p>
+<p>Это примерно <strong>8,5 миллиона человек</strong>.</p>
+<p>Занятия для взрослых — именно для взрослых.</p>
+<p>Преподаватели каждый день помогают таким же взрослым, как вы.</p>
+<p><strong>Вы не обязаны никому рассказывать.</strong></p>
+<ul><li>Ни начальнику.</li><li>Ни родным.</li><li>Ни друзьям.</li></ul>
+<p>Вы можете сами позвонить и спросить.</p>
+<h2 id="">Как спросить</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Можно сказать так:</p>
+<blockquote><p>Я хочу научиться лучше читать и писать. У вас есть бесплатные занятия для взрослых?</p></blockquote>
+<p>Или так:</p>
+<blockquote><p>Я хочу подтянуть математику. Можете проверить, какой уровень мне подходит?</p></blockquote>
+<h2 id="">Начните с того, что вам нравится</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p>Вам не обязательно начинать с большой книги.</p>
+<p>Начните с того, что вы хотите прочитать.</p>
+<p>Например:</p>
+<ul><li>рецепт</li><li>сообщение из школы</li><li>расчётный листок</li><li>расписание автобусов</li></ul>
+<h2 id="">Великобритания: бесплатные занятия в Англии</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p><strong>Занятия по английскому и математике часто бесплатные.</strong></p>
+<p>Вам больше 16 лет?</p>
+<p>И вы уже не учитесь в школе?</p>
+<p>Тогда вы <strong>обычно не платите</strong> за английский и математику до уровня GCSE.</p>
+<p>Вам 19 лет или больше?</p>
+<p>И у вас нет GCSE по английскому или математике с оценкой 4 (C) или выше?</p>
+<p>Тогда закон говорит, что вы можете получить эти занятия <strong>бесплатно</strong>.</p>
+<p>Действуют некоторые правила.</p>
+<p><strong>Спросите в колледже.</strong></p>
+<p><strong>Где можно учиться:</strong></p>
+<ul><li>колледжи</li><li>центры образования для взрослых</li><li>некоторые библиотеки</li><li>общественные центры</li></ul>
+<p><strong>Как найти занятия:</strong></p>
+<ul><li>Зайдите на сайт National Careers Service.</li><li>nationalcareers.service.gov.uk</li><li>Вам 18 лет или больше?</li><li>Вы можете позвонить консультанту по карьере по номеру <strong>0800 072 0288</strong>.</li><li>С понедельника по пятницу, с 8am до 6pm.</li></ul>
+<p><strong>Вы получаете пособие?</strong></p>
+<ul><li>Спросите своего консультанта по трудоустройству (work coach) в Jobcentre о бесплатном обучении.</li></ul>
+<h2 id="">Великобритания: Шотландия, Уэльс и Северная Ирландия</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Шотландия:</strong> посмотрите сайт My World of Work.</li><li><strong>Уэльс:</strong> посмотрите сайт Careers Wales.</li><li><strong>Северная Ирландия:</strong> занятия Essential Skills <strong>бесплатные</strong>.</li><li>Эти занятия — для людей старше 16 лет.</li><li>Эти занятия помогают с чтением, письмом, математикой и компьютером.</li><li>Занятия проходят в небольших группах.</li><li>Спросите в местном колледже.</li></ul>
+<h2 id="">Великобритания: библиотеки и лёгкие книги</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p><strong>Ваша библиотека — бесплатная.</strong></p>
+<p>В ней есть книги и бесплатный интернет.</p>
+<p><strong>Спросите о Reading Ahead.</strong></p>
+<ul><li>Вы выбираете 6 текстов для чтения.</li><li>Можно выбрать книги, журналы, рецепты или письма.</li><li>В конце вы получаете сертификат.</li></ul>
+<p><strong>Спросите о Quick Reads.</strong></p>
+<ul><li>Quick Reads — это короткие книги.</li><li>Их легко читать.</li><li>Некоторые из них — аудиокниги.</li><li>Вы можете взять их в библиотеке.</li></ul>
+<h2 id="">Великобритания: думаете, что у вас дислексия?</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Из-за дислексии читать и писать без ошибок может быть трудно.</p>
+<p>Вы можете позвонить на линию помощи <strong>British Dyslexia Association</strong>.</p>
+<ul><li>Это бесплатно.</li><li>Это конфиденциально.</li><li>Звоните по номеру <strong>0333 405 4567</strong>.</li><li>Линия работает не каждый день.</li><li>Сначала проверьте часы работы на её сайте.</li></ul>
+<h2 id="">США: бесплатные занятия</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<p><strong>Воспользуйтесь National Literacy Directory.</strong></p>
+<ul><li>Зайдите на nationalliteracydirectory.org</li><li>Этот каталог находит бесплатную помощь рядом с вами.</li><li>Вы можете получить помощь по таким темам:</li><li>чтение и письмо</li><li>математика</li><li>английский язык</li><li>экзамен, равноценный окончанию средней школы (high school equivalency)</li><li>Нужна помощь?</li><li>Звоните по номеру <strong>1-877-389-6874</strong>.</li></ul>
+<p><strong>Что такое экзамен, равноценный окончанию средней школы?</strong></p>
+<ul><li>Это экзамен.</li><li>Два из таких экзаменов называются <strong>GED</strong> и <strong>HiSET</strong>.</li><li>National Literacy Directory может помочь найти занятия, чтобы подготовиться.</li><li>Правила и стоимость в каждом штате разные.</li></ul>
+<p><strong>Спросите в своей библиотеке.</strong></p>
+<p>Библиотеки помогают взрослым научиться читать.</p>
+<h2 id="">Пусть телефон читает вам вслух</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p>Ваш телефон может читать слова вслух.</p>
+<p><strong>iPhone:</strong></p>
+<ol><li>Откройте <strong>Настройки (Settings)</strong>.</li><li>Нажмите <strong>Универсальный доступ (Accessibility)</strong>.</li><li>Нажмите <strong>Чтение и озвучивание (Read &amp; Speak)</strong>.</li><li>Включите <strong>Проговаривание экрана (Speak Screen)</strong>.</li><li>Проведите <strong>двумя пальцами</strong> вниз от верхнего края экрана.</li><li>Ваш телефон читает то, что на экране.</li></ol>
+<p><strong>Телефон Android:</strong></p>
+<ol><li>Откройте <strong>Настройки (Settings)</strong>.</li><li>Нажмите <strong>Специальные возможности (Accessibility)</strong>.</li><li>Нажмите <strong>Озвучивание при нажатии (Select to Speak)</strong>.</li><li>Включите <strong>быстрый запуск функции «Озвучивание при нажатии» (Select to Speak shortcut)</strong>.</li><li>Проведите вверх <strong>двумя пальцами</strong>.</li><li>Нажмите на слова, которые хотите услышать.</li></ol>
+<p><strong>Компьютер с Microsoft Edge:</strong></p>
+<ol><li>Откройте веб-страницу.</li><li>Нажмите <strong>F9</strong>. Это работает на некоторых веб-страницах.</li><li>Нажмите <strong>Читать вслух (Read aloud)</strong>.</li></ol>
+<h2 id="">Помощь с бланками</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p><strong>Просить о помощи с бланками — это нормально.</strong></p>
+<p>Многие так делают.</p>
+<p>Можно спросить:</p>
+<ul><li>в библиотеке</li><li>в консультационной службе</li><li>у сотрудника поддержки</li><li>у человека, которому вы доверяете</li></ul>
+<p>Вы можете позвонить в офис, который прислал бланк.</p>
+<p>Скажите:</p>
+<blockquote><p>Мне трудно заполнять бланки. Вы можете мне помочь?</p></blockquote>
+<p><strong>Важно:</strong></p>
+<ul><li><strong>Не подписывайте</strong> то, чего не понимаете.</li><li>Сначала попросите время, чтобы получить помощь.</li><li><strong>Не сообщайте</strong> пароли или банковские коды.</li></ul>
+<h2 id="">Другие места</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Спросите в местной библиотеке.</li><li>Спросите в колледже.</li><li>Спросите в центре занятости.</li><li>Спросите в общественном центре.</li><li>Поищите в интернете:</li><li>«образование для взрослых» и название вашего города</li><li>«грамотность взрослых» и название вашего города</li><li>Учитесь понемногу каждый день.</li></ul>
+<h2 id="">Краткий чек-лист</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Выбрано что-то одно, что я хочу прочитать.</li><li>☐ Задан вопрос о бесплатных занятиях.</li><li>☐ Запрошена проверка уровня.</li><li>☐ На телефоне включено чтение вслух.</li><li>☐ Найден человек, который поможет с бланками.</li><li>☐ В библиотеке взята лёгкая книга.</li></ul>
+<h2 id="">Другие руководства</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>«Как бесплатно научиться пользоваться компьютером и смартфоном»</li><li>«Бесплатные ИИ и офисные программы для писем и заполнения форм»</li><li>«Как попросить о помощи: что сказать благотворительной организации, социальному работнику, родным или врачу»</li><li>«Бесплатные способы освоить профессиональные навыки онлайн»</li></ul>
+<h2 id="">Источники</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Как улучшить навыки английского языка, математики и IT: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, Курсы дополнительного образования и их финансирование: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, Курсы дополнительного образования и их финансирование: финансовая помощь: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult skills fund: правила финансирования и управления результатами на 2026–2027 годы: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Профессиональные навыки и обучение: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Услуги местных библиотек: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Помощь и поддержка: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, Чтение среди взрослых в стране: отчёт за 2024 год: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, Контакты: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, официальный сайт: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Грамотность: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, Как iPhone может проговаривать экран, выделенный текст и вводимый текст: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Как пользоваться функцией «Озвучивание при нажатии» (Select to Speak) (Справка по специальным возможностям Android): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, Как пользоваться режимом чтения в Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Великобритания и Ирландия): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (США): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, главная страница (доступна 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="">Откуда эта информация</h2>
+<p>Это руководство в формате «Лёгкое чтение» использует только факты из полного руководства.</p>
+<p>Оно следует правилам лёгкого чтения от <strong>Inclusion Europe</strong>.</p>
+<p>Их правила называются "Information for all" («Информация для всех»).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Можно свободно распространять (CC0). Создано ИИ (Claude) по поручению Mick Paja. Общая информация, не профессиональная консультация. Это версия для лёгкого чтения: Бесплатная помощь, чтобы лучше читать, писать и считать</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help to Improve Your Reading, Writing and Maths English version: free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Одностраничный лист для печати:</strong> <a href="../printables/ru/easy-read-free-help-to-improve-reading-writing-and-maths.html">Помощь с чтением и математикой</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ru/index.html">Все страницы на русском</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

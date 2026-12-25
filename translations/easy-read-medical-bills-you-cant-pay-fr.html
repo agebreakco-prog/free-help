@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FALC : Factures médicales que vous ne pouvez pas payer : que faire</title>
+<meta name="description" content="Cherchez le service officiel de votre pays.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-fr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="FALC : Factures médicales que vous ne pouvez pas payer : que faire">
+<meta property="og:description" content="Cherchez le service officiel de votre pays.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-fr.html">
+<meta property="og:locale" content="fr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FALC : Factures médicales que vous ne pouvez pas payer : que faire">
+<meta name="twitter:description" content="Cherchez le service officiel de votre pays.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-medical-bills-you-cant-pay.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-medical-bills-you-cant-pay-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-medical-bills-you-cant-pay.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<h1 id="falc-factures-m-dicales-que-vous-ne-pouvez-pas-payer-que-fai">FALC : Factures médicales que vous ne pouvez pas payer : que faire</h1>
+<p><strong>Remarque :</strong> les services du Royaume-Uni, de l'Irlande, des États-Unis, du Canada et de l'Australie dans ce guide sont des exemples.</p>
+<p>Cherchez le service officiel de votre pays.</p>
+<h2 id="avez-vous-besoin-d-aide-maintenant">Avez-vous besoin d'aide maintenant ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Êtes-vous en danger ?</strong></p>
+<p><strong>Ou quelqu'un est très malade ?</strong></p>
+<p><strong>Appelez votre numéro d'urgence :</strong></p>
+<ul><li><strong>Royaume-Uni :</strong> 999</li><li><strong>États-Unis :</strong> 911</li></ul>
+<p>Ne laissez pas une facture vous empêcher de recevoir des soins d'urgence.</p>
+<h2 id="vous-vous-sentez-sans-espoir">Vous vous sentez sans espoir ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Les soucis d'argent et de santé peuvent sembler très lourds.</p>
+<p><strong>Vous pensez à mettre fin à votre vie ?</strong></p>
+<p>Vous pouvez parler à quelqu'un gratuitement :</p>
+<ul><li><strong>Royaume-Uni et Irlande :</strong> Samaritans. Appelez le <strong>116 123</strong>.</li><li>C'est gratuit.</li><li>Vous pouvez appeler de jour comme de nuit.</li><li><strong>États-Unis :</strong> appelez ou envoyez un SMS au <strong>988</strong>.</li><li>Vous pouvez aussi discuter par chat sur chat.988lifeline.org.</li><li>C'est gratuit et confidentiel.</li><li>C'est ouvert 24 h/24 et 7 j/7.</li></ul>
+<h2 id="quoi-sert-ce-guide">À quoi sert ce guide</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Ce guide est pour les personnes qui ont une facture médicale qu'elles ne peuvent pas payer.</p>
+<p>Il parle de la situation :</p>
+<ul><li>aux États-Unis</li><li>au Royaume-Uni</li><li>ailleurs</li></ul>
+<p><strong>Les étapes les plus importantes :</strong></p>
+<ul><li>N'ignorez pas la facture.</li><li>Vérifiez la facture <strong>avant</strong> de payer.</li><li>Demandez de l'aide tôt.</li></ul>
+<p>Les règles changent.</p>
+<p><strong>Vérifiez toujours la page officielle ou consultez un conseiller gratuit.</strong></p>
+<h2 id="tats-unis-tape-1-v-rifiez-la-facture">États-Unis, étape 1 : vérifiez la facture</h2>
+<p><img class="er-icon" src="../easy-read-icons/calculator.svg" alt="" width="48" height="48"></p>
+<p><strong>Demandez une facture détaillée.</strong></p>
+<p>C'est une liste de tous les frais.</p>
+<p>Cherchez les erreurs :</p>
+<ul><li>L'hôpital vous a-t-il facturé deux fois ?</li><li>Une ligne de la facture concerne-t-elle quelqu'un d'autre ?</li><li>Est-ce vraiment votre facture ?</li></ul>
+<p><strong>Vous avez une assurance ?</strong></p>
+<ul><li>Votre assurance aurait-elle dû payer ?</li><li>Vous pouvez demander à votre assureur de vérifier à nouveau.</li></ul>
+<h2 id="tats-unis-tape-2-demandez-une-aide-financi-re">États-Unis, étape 2 : demandez une aide financière</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<p><strong>Les hôpitaux à but non lucratif doivent avoir un plan d'aide.</strong></p>
+<p>Ce plan s'appelle une <strong>politique d'aide financière (financial assistance policy)</strong>.</p>
+<p>Certaines personnes l'appellent <strong>soins gratuits (charity care)</strong>.</p>
+<p>Ce plan peut réduire votre facture.</p>
+<p>Parfois, vous ne payez rien.</p>
+<ul><li>L'hôpital doit vous parler de ce plan.</li><li>Le plan doit être sur le site de l'hôpital.</li><li>Le plan doit être indiqué sur votre facture.</li><li>Vous avez <strong>au moins 240 jours</strong> pour demander de l'aide.</li><li>Les 240 jours commencent à partir de votre première facture après votre sortie de l'hôpital.</li></ul>
+<p><strong>Pendant que vous demandez de l'aide :</strong></p>
+<ul><li>L'hôpital doit attendre avant de prendre de grandes mesures.</li><li>Les grandes mesures, ce sont par exemple :</li><li>informer les bureaux de crédit</li><li>vendre votre dette</li><li>vous poursuivre en justice</li></ul>
+<p><strong>Vous pouvez dire :</strong></p>
+<blockquote><p>« Est-ce que je peux demander une aide financière ? Merci de m'envoyer le formulaire. Merci de mettre ma facture en attente pendant ma demande. »</p></blockquote>
+<h2 id="tats-unis-tape-3-est-ce-une-facture-surprise">États-Unis, étape 3 : est-ce une facture surprise ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<p>Une loi appelée <strong>No Surprises Act</strong> peut vous protéger.</p>
+<p>Cette loi concerne les factures surprises pour :</p>
+<ul><li>les soins d'urgence</li><li>certains soins dans les hôpitaux du réseau de votre assurance</li><li>les ambulances aériennes</li></ul>
+<p>Cette loi ne couvre <strong>pas</strong> les ambulances terrestres.</p>
+<p><strong>Pas d'assurance ?</strong></p>
+<ul><li>Vous pouvez demander une <strong>estimation des coûts</strong> avant vos soins.</li><li>Votre facture dépasse-t-elle l'estimation de <strong>$400 ou plus</strong> ?</li><li>Vous pourrez peut-être contester la facture.</li><li>Vous devez le faire dans un délai de <strong>120 jours</strong> après la facture.</li><li>Cela coûte <strong>$25</strong>.</li></ul>
+<p><strong>Ligne d'aide :</strong> appelez le <strong>1-800-985-3059</strong>.</p>
+<p>Les personnes de cette ligne parlent beaucoup de langues.</p>
+<h2 id="tats-unis-tape-4-vous-devez-encore-de-l-argent">États-Unis, étape 4 : vous devez encore de l'argent ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li>Demandez à l'hôpital de réduire la facture.</li><li>Demandez un plan de paiement <strong>sans intérêts</strong>.</li><li>N'acceptez de payer que ce que vous pouvez vraiment payer.</li><li><strong>Faites attention aux cartes de crédit.</strong></li><li>Les cartes de crédit peuvent coûter beaucoup plus cher.</li><li>Vous avez Medicare ?</li><li>Ou vous êtes vétéran ?</li><li>Vous avez peut-être une protection en plus. Demandez.</li></ul>
+<h2 id="tats-unis-dettes-m-dicales-et-rapport-de-cr-dit">États-Unis : dettes médicales et rapport de crédit</h2>
+<p><img class="er-icon" src="../easy-read-icons/bank-card.svg" alt="" width="48" height="48"></p>
+<p>Un rapport de crédit est un relevé de vos dettes.</p>
+<p><strong>Ces dettes médicales ne devraient pas y figurer :</strong></p>
+<ul><li>les dettes médicales que vous avez <strong>payées</strong></li><li>les dettes médicales <strong>inférieures à $500</strong></li><li>les dettes médicales <strong>de moins de 1 an</strong></li></ul>
+<p><strong>Les dettes médicales plus importantes peuvent encore y figurer.</strong></p>
+<p>Il y avait une nouvelle règle pour retirer la plupart des dettes médicales.</p>
+<p><strong>Un tribunal a annulé cette règle en juillet 2025.</strong></p>
+<p><strong>Vérifiez gratuitement votre rapport de crédit :</strong></p>
+<ul><li>Allez sur AnnualCreditReport.com.</li><li>Quelque chose est faux ?</li><li>Vous pouvez demander au bureau de crédit de le corriger.</li></ul>
+<h2 id="tats-unis-aide-gratuite">États-Unis : aide gratuite</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Dollar For</strong> est une association à but non lucratif.</li><li>Elle vous aide à demander une aide financière aux hôpitaux.</li><li>C'est gratuit.</li><li><strong>Aide juridique gratuite :</strong></li><li>Utilisez le site de la Legal Services Corporation.</li><li>Ce site trouve une aide juridique gratuite près de chez vous.</li><li><strong>Portez plainte auprès du CFPB :</strong></li><li>Allez sur consumerfinance.gov/complaint.</li><li>Ou appelez le <strong>(855) 411-2372</strong>.</li><li>Du lundi au vendredi, de 9 h du matin à 6 h du soir, heure de l'Est.</li></ul>
+<h2 id="royaume-uni-frais-d-ordonnance-et-de-soins-dentaires">Royaume-Uni : frais d'ordonnance et de soins dentaires</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>En Angleterre, une ordonnance coûte <strong>£9.90</strong> par article.</p>
+<p>Nous avons fait cette vérification en décembre 2026.</p>
+<p><strong>Le NHS Low Income Scheme peut aider.</strong></p>
+<p>Ce dispositif peut aider à payer :</p>
+<ul><li>les ordonnances</li><li>les soins dentaires</li><li>les examens de la vue et les lunettes</li><li>les trajets vers l'hôpital</li></ul>
+<p><strong>Qui peut demander :</strong></p>
+<ul><li>Votre épargne ne doit pas dépasser <strong>£16,000</strong>.</li><li>Vous touchez certaines prestations ?</li><li>Alors vous recevez déjà de l'aide. Vous n'avez pas besoin de demander.</li></ul>
+<p><strong>Vous avez déjà payé ?</strong></p>
+<ul><li>Vous pouvez demander un remboursement en même temps.</li></ul>
+<p><strong>Faites votre demande vite.</strong></p>
+<p>L'aide commence le jour où l'organisme reçoit votre formulaire.</p>
+<h2 id="royaume-uni-vous-avez-re-u-une-lettre-de-p-nalit">Royaume-Uni : vous avez reçu une lettre de pénalité ?</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>Parfois, le NHS envoie une lettre.</p>
+<p>La lettre demande si vous aviez droit à des ordonnances ou à des soins dentaires gratuits.</p>
+<p><strong>Répondez à la lettre.</strong></p>
+<ul><li>Vous avez <strong>28 jours</strong>.</li><li>Si vous ne répondez pas, vous recevez une <strong>pénalité</strong>.</li><li>La pénalité peut aller jusqu'à <strong>£100</strong>.</li><li>Vous payez la pénalité <strong>et</strong> les frais normaux.</li></ul>
+<p><strong>Aviez-vous droit à des soins gratuits ?</strong></p>
+<ul><li>Vous pouvez le dire en ligne.</li><li>Cela s'appelle une <strong>contestation (challenge)</strong>.</li></ul>
+<p><strong>Vous ne pouvez pas tout payer en une fois ?</strong></p>
+<ul><li>Vous pourrez peut-être payer un peu à la fois.</li><li>Consultez le site de la NHSBSA.</li></ul>
+<h2 id="royaume-uni-factures-d-h-pital-pour-les-visiteurs-trangers">Royaume-Uni : factures d'hôpital pour les visiteurs étrangers</h2>
+<p><img class="er-icon" src="../easy-read-icons/doctor.svg" alt="" width="48" height="48"></p>
+<p>Certaines personnes venant de l'étranger doivent payer les soins à l'hôpital en Angleterre.</p>
+<p><strong>Ces soins sont gratuits pour tout le monde :</strong></p>
+<ul><li>les consultations chez le médecin généraliste (GP)</li><li>A&amp;E (le service des urgences)</li><li>Mais pas les soins après votre admission à l'hôpital.</li><li>NHS 111</li></ul>
+<p><strong>Les soins urgents sont toujours donnés.</strong></p>
+<p>Vous pouvez payer plus tard.</p>
+<p><strong>Les soins pendant la grossesse sont toujours donnés.</strong></p>
+<p><strong>Important :</strong></p>
+<ul><li>Vous devez <strong>£500 ou plus</strong> au NHS ?</li><li>Et vous n'avez pas payé depuis <strong>2 mois</strong> ?</li><li>Cela peut causer des problèmes de visa plus tard.</li></ul>
+<p><strong>Que faire :</strong></p>
+<ul><li>Parlez vite à l'hôpital.</li><li>Demandez un <strong>plan de paiement</strong>.</li><li>Le plan devrait correspondre à ce que vous pouvez payer.</li></ul>
+<p><strong>Conseils gratuits sur les dettes :</strong></p>
+<ul><li>National Debtline : <strong>0808 808 4000</strong>.</li><li>StepChange : <strong>0800 138 1111</strong>.</li></ul>
+<h2 id="autres-endroits">Autres endroits</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Demandez une liste de tous les frais.</li><li>Vérifiez s'il y a des erreurs.</li><li>Demandez à l'hôpital :</li><li>Avez-vous un fonds d'aide ?</li><li>Est-ce que je peux payer un peu à la fois, sans intérêts ?</li><li>Demandez des conseils gratuits sur vos dettes.</li><li>Payez d'abord le loyer et les factures d'énergie.</li></ul>
+<h2 id="attention-aux-arnaques">Attention aux arnaques</h2>
+<p><img class="er-icon" src="../easy-read-icons/stop.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Ne payez pas</strong> quelqu'un qui dit pouvoir retirer des factures médicales de votre rapport de crédit.</li><li><strong>Ne payez pas</strong> quelqu'un qui veut de l'argent d'abord pour « réparer » votre dette.</li><li>Les <strong>faux agents de recouvrement</strong> pourraient :</li><li>vous demander de payer une dette que vous ne connaissez pas</li><li>refuser de donner une adresse ou un numéro de téléphone</li><li>dire qu'on va vous arrêter</li><li><strong>Appelez vous-même l'hôpital.</strong></li><li>Utilisez le numéro indiqué sur son site officiel.</li><li>Ne prenez pas un prêt cher pour payer la facture.</li></ul>
+<h2 id="liste-cocher-rapide">Liste à cocher rapide</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ J'ai demandé une liste de tous les frais.</li><li>☐ J'ai vérifié s'il y avait des erreurs.</li><li>☐ J'ai demandé une aide financière.</li><li>☐ J'ai demandé à l'hôpital de mettre la facture en attente.</li><li>☐ J'ai répondu dans les délais à toute lettre du NHS.</li><li>☐ J'ai demandé un plan de paiement abordable pour moi.</li><li>☐ J'ai obtenu des conseils gratuits.</li></ul>
+<h2 id="autres-guides">Autres guides</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>« Soins de santé gratuits ou à faible coût sans assurance »</li><li>« Lunettes, soins dentaires et médicaments gratuits ou à bas prix »</li><li>« Comment parler à vos créanciers et mettre en place un plan de paiement »</li><li>« Agents de recouvrement et huissiers : ce qu'ils peuvent et ne peuvent pas faire »</li><li>« Comment trouver une aide juridique gratuite »</li></ul>
+<h2 id="sources">Sources</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>CFPB, Que faire si je ne peux pas payer une facture médicale ? : <a href="https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-a-medical-bill-en-2125/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-cant-pay-a-medical-bill-en-2125/</a></li><li>CFPB, Que dois-je savoir sur le recouvrement de dettes et les rapports de crédit si ma facture médicale a été envoyée en recouvrement ? : <a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-medical-bill-en-2122/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-medical-bill-en-2122/</a></li><li>CFPB (archivé), Connaître vos droits et protections en matière de factures médicales et de recouvrement : <a href="https://www.consumerfinance.gov/about-us/blog/know-your-rights-and-protections-when-it-comes-to-medical-bills-and-collections" rel="noopener noreferrer">https://www.consumerfinance.gov/about-us/blog/know-your-rights-and-protections-when-it-comes-to-medical-bills-and-collections</a></li><li>CFPB, Interdiction concernant les informations médicales pour les créanciers et les agences d'évaluation du crédit (Regulation V), note sur le statut : <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" rel="noopener noreferrer">https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/</a></li><li>CFPB (archivé), Dettes médicales : tout ce qui est déjà payé ou inférieur à $500 ne devrait plus figurer sur votre rapport de crédit : <a href="https://www.consumerfinance.gov/about-us/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report" rel="noopener noreferrer">https://www.consumerfinance.gov/about-us/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report</a></li><li>CFPB, Déposer une plainte : <a href="https://www.consumerfinance.gov/complaint/" rel="noopener noreferrer">https://www.consumerfinance.gov/complaint/</a></li><li>Equifax, Les dettes médicales peuvent-elles avoir un impact sur les scores de crédit ? : <a href="https://www.equifax.com/personal/education/credit/score/articles/-/learn/can-medical-debt-impact-credit-scores/" rel="noopener noreferrer">https://www.equifax.com/personal/education/credit/score/articles/-/learn/can-medical-debt-impact-credit-scores/</a></li><li>IRS, Exigences pour les hôpitaux 501(c)(3) selon l'Affordable Care Act, Section 501(r) : <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" rel="noopener noreferrer">https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r</a></li><li>IRS, Politique d'aide financière et politique de soins médicaux d'urgence, Section 501(r)(4) : <a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" rel="noopener noreferrer">https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4</a></li><li>IRS, Limitation des frais, Section 501(r)(5) : <a href="https://www.irs.gov/charities-non-profits/limitation-on-charges-section-501r5" rel="noopener noreferrer">https://www.irs.gov/charities-non-profits/limitation-on-charges-section-501r5</a></li><li>IRS, Facturation et recouvrement, Section 501(r)(6) : <a href="https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6" rel="noopener noreferrer">https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6</a></li><li>CMS, Droits concernant les factures médicales (No Surprises Act) : <a href="https://www.cms.gov/medical-bill-rights" rel="noopener noreferrer">https://www.cms.gov/medical-bill-rights</a></li><li>CMS, Qu'est-ce qu'une estimation de bonne foi (good faith estimate) ? : <a href="https://www.cms.gov/medical-bill-rights/help/guides/good-faith-estimate" rel="noopener noreferrer">https://www.cms.gov/medical-bill-rights/help/guides/good-faith-estimate</a></li><li>CMS, Contester une facture : <a href="https://www.cms.gov/medical-bill-rights/help/dispute-a-bill" rel="noopener noreferrer">https://www.cms.gov/medical-bill-rights/help/dispute-a-bill</a></li><li>FTC, Faux agents de recouvrement et agents de recouvrement abusifs : <a href="https://consumer.ftc.gov/articles/fake-abusive-debt-collectors" rel="noopener noreferrer">https://consumer.ftc.gov/articles/fake-abusive-debt-collectors</a></li><li>Dollar For : <a href="https://dollarfor.org/" rel="noopener noreferrer">https://dollarfor.org/</a></li><li>Legal Services Corporation, Obtenir de l'aide juridique : <a href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" rel="noopener noreferrer">https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help</a></li><li>NHSBSA, NHS Low Income Scheme : <a href="https://www.nhsbsa.nhs.uk/nhs-low-income-scheme" rel="noopener noreferrer">https://www.nhsbsa.nhs.uk/nhs-low-income-scheme</a></li><li>NHSBSA, NHS Prescription Prepayment Certificate (PPC) : <a href="https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc" rel="noopener noreferrer">https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc</a></li><li>NHSBSA, Pénalités du NHS et lettres de demande de renseignements : <a href="https://www.nhsbsa.nhs.uk/nhs-penalty-charges-and-enquiry-letters" rel="noopener noreferrer">https://www.nhsbsa.nhs.uk/nhs-penalty-charges-and-enquiry-letters</a></li><li>NHSBSA, Comprendre les pénalités : <a href="https://www.nhsbsa.nhs.uk/understanding-penalty-charges" rel="noopener noreferrer">https://www.nhsbsa.nhs.uk/understanding-penalty-charges</a></li><li>NHSBSA, Répondre à votre lettre : <a href="https://www.nhsbsa.nhs.uk/respond-your-letter" rel="noopener noreferrer">https://www.nhsbsa.nhs.uk/respond-your-letter</a></li><li>GOV.UK, Droits aux soins du NHS : guide de santé des migrants : <a href="https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide" rel="noopener noreferrer">https://www.gov.uk/guidance/nhs-entitlements-migrant-health-guide</a></li><li>GOV.UK, Facturation des visiteurs étrangers en Angleterre : recommandations pour les prestataires de services du NHS : <a href="https://www.gov.uk/government/publications/nhs-cost-recovery-overseas-visitors/charging-overseas-visitors-in-england-guidance-for-providers-of-nhs-services" rel="noopener noreferrer">https://www.gov.uk/government/publications/nhs-cost-recovery-overseas-visitors/charging-overseas-visitors-in-england-guidance-for-providers-of-nhs-services</a></li><li>National Debtline, Nous contacter : <a href="https://www.nationaldebtline.org/contact-us/" rel="noopener noreferrer">https://www.nationaldebtline.org/contact-us/</a></li><li>StepChange, Nous contacter : <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>Samaritans (Royaume-Uni et Irlande) : <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (États-Unis) : <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, page d'accueil (disponible 24/7/365) : <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="d-o-viennent-ces-informations">D'où viennent ces informations</h2>
+<p>Ce guide FALC utilise seulement des faits du guide complet.</p>
+<p>Il suit les règles FALC de <strong>Inclusion Europe</strong>.</p>
+<p>Ces règles s'appellent « L'information pour tous ».</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Libre de partage (CC0). Créé par une IA (Claude) à la demande de Mick Paja. Informations générales, pas un avis professionnel. Ceci est une version FALC (facile à lire et à comprendre) de : Factures médicales que vous ne pouvez pas payer : que faire</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Medical Bills You Can't Pay: What to Do English version: free-help/guides/easy-read-medical-bills-you-cant-pay.md</p>
+<p class="print-link"><strong>Fiche d&#x27;une page à imprimer:</strong> <a href="../printables/fr/easy-read-medical-bills-you-cant-pay.html">Aide factures médicales</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-medical-bills-you-cant-pay.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/fr/index.html">Toutes les pages en français</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

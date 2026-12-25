@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Okuma, Yazma ve Matematiğinizi Geliştirmek İçin Ücretsiz Yardım</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Okuma, Yazma ve Matematiğinizi Geliştirmek İçin Ücretsiz Yardım">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Okuma, Yazma ve Matematiğinizi Geliştirmek İçin Ücretsiz Yardım">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-okuma-yazma-ve-matemati-inizi-geli-tirmek-i-in-">Kolay Okunur: Okuma, Yazma ve Matematiğinizi Geliştirmek İçin Ücretsiz Yardım</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-ihtiyac-n-z-var-m">Şu anda yardıma ihtiyacınız var mı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Tehlikede misiniz?</strong></p>
+<p><strong>Ya da biri yaralandı mı?</strong></p>
+<p><strong>Acil durum numaranızı arayın:</strong></p>
+<ul><li><strong>Birleşik Krallık:</strong> 999</li><li><strong>ABD:</strong> 911</li></ul>
+<h2 id="umutsuz-mu-hissediyorsunuz">Umutsuz mu hissediyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p><strong>Yaşamınıza son verme düşünceleriniz mi var?</strong></p>
+<p>Biriyle ücretsiz konuşabilirsiniz:</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans. <strong>116 123</strong>'ü arayın.</li><li>Ücretsizdir.</li><li>Gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong>'i arayın veya mesaj gönderin.</li><li>chat.988lifeline.org adresinden sohbet de edebilirsiniz.</li><li>Ücretsiz ve gizlidir.</li><li>7/24 açıktır.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bazı yetişkinler okumayı zor bulur.</p>
+<p>Bazıları yazmayı zor bulur.</p>
+<p>Bazıları matematiği zor bulur.</p>
+<p><strong>Bunda bir sorun yok.</strong></p>
+<p><strong>Öğrenmek için hiçbir zaman geç değildir.</strong></p>
+<p>Bu rehber size şunları anlatır:</p>
+<ul><li>ücretsiz kursları nerede bulacağınızı</li><li>nasıl başlayacağınızı</li><li>bir telefonun size nasıl sesli okuyabileceğini</li><li>formlar için nasıl yardım alacağınızı</li></ul>
+<p>Şunlar hakkındadır:</p>
+<ul><li>Birleşik Krallık</li><li>ABD</li><li>başka yerler</li></ul>
+<p>Kurallar değişir.</p>
+<p><strong>Her zaman resmî sayfayı kontrol edin.</strong></p>
+<h2 id="yaln-z-de-ilsiniz">Yalnız değilsiniz</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="" width="48" height="48"></p>
+<p>Birleşik Krallık'ta yaklaşık <strong>her 6 yetişkinden 1'i</strong> okumayı çok zor buluyor.</p>
+<p>Bu, yaklaşık <strong>8,5 milyon kişi</strong> demektir.</p>
+<p>Yetişkin kursları yetişkinler içindir.</p>
+<p>Öğretmenler her gün sizin gibi yetişkinlere yardım eder.</p>
+<p><strong>Kimseye söylemek zorunda değilsiniz.</strong></p>
+<ul><li>Patronunuza söylemeniz gerekmez.</li><li>Ailenize söylemeniz gerekmez.</li><li>Arkadaşlarınıza söylemeniz gerekmez.</li></ul>
+<p>Telefonla arayıp kendiniz sorabilirsiniz.</p>
+<h2 id="nas-l-sorulur">Nasıl sorulur</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Şunu söyleyebilirsiniz:</p>
+<blockquote><p>Okuma ve yazmamı geliştirmek istiyorum. Yetişkinler için ücretsiz bir kursunuz var mı?</p></blockquote>
+<p>Ya da şunu:</p>
+<blockquote><p>Matematikte daha iyi olmak istiyorum. Hangi seviyenin bana uygun olduğunu kontrol edebilir misiniz?</p></blockquote>
+<h2 id="sevdi-iniz-bir-eyle-ba-lay-n">Sevdiğiniz bir şeyle başlayın</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p>Büyük bir kitapla başlamak zorunda değilsiniz.</p>
+<p>Okumak istediğiniz bir şeyle başlayın.</p>
+<p>Örneğin:</p>
+<ul><li>bir yemek tarifi</li><li>okuldan gelen bir mesaj</li><li>bir maaş bordrosu</li><li>bir otobüs saatleri tablosu</li></ul>
+<h2 id="birle-ik-krall-k-i-ngiltere-de-england-cretsiz-kurslar">Birleşik Krallık: İngiltere'de (England) ücretsiz kurslar</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p><strong>İngilizce ve matematik kursları çoğu zaman ücretsizdir.</strong></p>
+<p>16 yaşın üzerinde misiniz?</p>
+<p>Ve okuldan ayrıldınız mı?</p>
+<p>O zaman GCSE seviyesine kadar İngilizce ve matematik için <strong>normalde ödeme yapmazsınız</strong>.</p>
+<p>19 yaşında veya daha büyük müsünüz?</p>
+<p>Ve İngilizce veya matematikte 4 (C) ya da daha yüksek notlu bir GCSE'niz yok mu?</p>
+<p>O zaman yasaya göre bu kursu <strong>ücretsiz</strong> alabilirsiniz.</p>
+<p>Bazı kurallar geçerlidir.</p>
+<p><strong>Koleje (college) sorun.</strong></p>
+<p><strong>Nerede öğrenebilirsiniz:</strong></p>
+<ul><li>kolejler</li><li>yetişkin eğitim merkezleri</li><li>bazı kütüphaneler</li><li>toplum merkezleri</li></ul>
+<p><strong>Kurs nasıl bulunur:</strong></p>
+<ul><li>National Careers Service web sitesine gidin.</li><li>nationalcareers.service.gov.uk</li><li>18 yaşında veya daha büyük müsünüz?</li><li><strong>0800 072 0288</strong> numarasından bir kariyer danışmanını arayabilirsiniz.</li><li>Pazartesiden Cumaya, saat 8am ile 6pm arası.</li></ul>
+<p><strong>Sosyal yardım mı alıyorsunuz?</strong></p>
+<ul><li>Jobcentre'daki iş koçunuza (work coach) ücretsiz eğitimi sorun.</li></ul>
+<h2 id="birle-ik-krall-k-i-sko-ya-galler-ve-kuzey-i-rlanda">Birleşik Krallık: İskoçya, Galler ve Kuzey İrlanda</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>İskoçya:</strong> My World of Work web sitesine bakın.</li><li><strong>Galler:</strong> Careers Wales web sitesine bakın.</li><li><strong>Kuzey İrlanda:</strong> Essential Skills kursları <strong>ücretsizdir</strong>.</li><li>Bu kurslar 16 yaşın üzerindeki kişiler içindir.</li><li>Bu kurslar okuma, yazma, matematik ve bilgisayar konusunda yardım eder.</li><li>Sınıflar küçüktür.</li><li>Bölgenizdeki koleje sorun.</li></ul>
+<h2 id="birle-ik-krall-k-k-t-phaneler-ve-kolay-kitaplar">Birleşik Krallık: kütüphaneler ve kolay kitaplar</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p><strong>Kütüphaneniz ücretsizdir.</strong></p>
+<p>Kütüphanede kitaplar ve ücretsiz internet vardır.</p>
+<p><strong>Reading Ahead'i sorun.</strong></p>
+<ul><li>Okumak için 6 şey seçersiniz.</li><li>Kitap, dergi, yemek tarifi veya mektup seçebilirsiniz.</li><li>Sonunda bir sertifika alırsınız.</li></ul>
+<p><strong>Quick Reads'i sorun.</strong></p>
+<ul><li>Quick Reads kısa kitaplardır.</li><li>Bu kitaplar kolay okunur.</li><li>Bazıları sesli kitaptır.</li><li>Bu kitapları kütüphaneden ödünç alabilirsiniz.</li></ul>
+<h2 id="birle-ik-krall-k-disleksiniz-oldu-unu-mu-d-n-yorsunuz">Birleşik Krallık: disleksiniz olduğunu mu düşünüyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Disleksi, okumayı ve kelimeleri doğru yazmayı zorlaştırabilir.</p>
+<p><strong>British Dyslexia Association</strong> yardım hattını arayabilirsiniz.</p>
+<ul><li>Ücretsizdir.</li><li>Gizlidir.</li><li><strong>0333 405 4567</strong>'yi arayın.</li><li>Her gün açık değildir.</li><li>Önce web sitesindeki saatleri kontrol edin.</li></ul>
+<h2 id="abd-cretsiz-kurslar">ABD: ücretsiz kurslar</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<p><strong>National Literacy Directory'yi kullanın.</strong></p>
+<ul><li>nationalliteracydirectory.org adresine gidin</li><li>Bu dizin yakınınızdaki ücretsiz yardımı bulur.</li><li>Şunlar için yardım alabilirsiniz:</li><li>okuma ve yazma</li><li>matematik</li><li>İngilizce</li><li>bir lise denkliği sınavı</li><li>Yardıma mı ihtiyacınız var?</li><li><strong>1-877-389-6874</strong>'ü arayın.</li></ul>
+<p><strong>Lise denkliği sınavı nedir?</strong></p>
+<ul><li>Bir sınavdır.</li><li>Bu sınavlardan ikisinin adı <strong>GED</strong> ve <strong>HiSET</strong>'tir.</li><li>National Literacy Directory, sınava hazırlanmak için bir kurs bulmanıza yardım edebilir.</li><li>Kurallar ve ücretler her eyalette farklıdır.</li></ul>
+<p><strong>Kütüphanenize sorun.</strong></p>
+<p>Kütüphaneler, yetişkinlerin okumayı öğrenmesine yardım eder.</p>
+<h2 id="telefonunuz-size-sesli-okusun">Telefonunuz size sesli okusun</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p>Telefonunuz kelimeleri sesli okuyabilir.</p>
+<p><strong>iPhone:</strong></p>
+<ol><li><strong>Ayarlar (Settings)</strong> uygulamasını açın.</li><li><strong>Erişilebilirlik (Accessibility)</strong> seçeneğine dokunun.</li><li><strong>Okuma ve Konuşma (Read &amp; Speak)</strong> seçeneğine dokunun.</li><li><strong>Ekranı Seslendir (Speak Screen)</strong> özelliğini açın.</li><li>Ekranın üstünden <strong>iki parmakla</strong> aşağı kaydırın.</li><li>Telefonunuz ekranı sesli okur.</li></ol>
+<p><strong>Android telefon:</strong></p>
+<ol><li><strong>Ayarlar (Settings)</strong> uygulamasını açın.</li><li><strong>Erişilebilirlik (Accessibility)</strong> seçeneğine dokunun.</li><li><strong>Seç ve Dinlet (Select to Speak)</strong> seçeneğine dokunun.</li><li><strong>Seç ve Dinlet kısayolu (Select to Speak shortcut)</strong> seçeneğini açın.</li><li><strong>İki parmakla</strong> yukarı kaydırın.</li><li>Duymak istediğiniz kelimelere dokunun.</li></ol>
+<p><strong>Microsoft Edge olan bilgisayar:</strong></p>
+<ol><li>Bir web sayfası açın.</li><li><strong>F9</strong> tuşuna basın. Bu, bazı web sayfalarında çalışır.</li><li><strong>Sesli oku (Read aloud)</strong> seçeneğine tıklayın.</li></ol>
+<h2 id="formlar-i-in-yard-m">Formlar için yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p><strong>Formlar için yardım istemekte bir sorun yok.</strong></p>
+<p>Birçok kişi bunu yapar.</p>
+<p>Şunlara sorabilirsiniz:</p>
+<ul><li>bir kütüphane</li><li>bir danışmanlık hizmeti</li><li>bir destek çalışanı</li><li>güvendiğiniz biri</li></ul>
+<p>Formu gönderen ofisi arayabilirsiniz.</p>
+<p>Şunu söyleyin:</p>
+<blockquote><p>Formları doldurmakta zorlanıyorum. Bana yardım edebilir misiniz?</p></blockquote>
+<p><strong>Önemli:</strong></p>
+<ul><li>Anlamadığınız bir şeyi <strong>imzalamayın</strong>.</li><li>Önce yardım alabilmek için zaman isteyin.</li><li>Şifrelerinizi veya banka kodlarınızı <strong>paylaşmayın</strong>.</li></ul>
+<h2 id="ba-ka-yerler">Başka yerler</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Yerel kütüphanenize sorun.</li><li>Bir koleje sorun.</li><li>Bir iş bulma merkezine (job centre) sorun.</li><li>Bir toplum merkezine sorun.</li><li>İnternette şunları arayın:</li><li>"yetişkin eğitimi" ("adult education") ve şehrinizin adı</li><li>"yetişkin okuryazarlığı" ("adult literacy") ve şehrinizin adı</li><li>Her gün biraz öğrenin.</li></ul>
+<h2 id="h-zl-kontrol-listesi">Hızlı kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Okumak istediğim bir şeyi seçtim.</li><li>☐ Ücretsiz bir kurs hakkında soru sordum.</li><li>☐ Seviye kontrolü istedim.</li><li>☐ Telefonumda sesli okumayı açtım.</li><li>☐ Formlarda yardım edecek birini buldum.</li><li>☐ Kütüphaneden kolay bir kitap ödünç aldım.</li></ul>
+<h2 id="daha-fazla-rehber">Daha fazla rehber</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>"Bilgisayar ve Akıllı Telefon Kullanmayı Ücretsiz Öğrenmek"</li><li>"Mektup Yazmak ve Form Doldurmak İçin Ücretsiz Yapay Zekâ ve Ofis Araçlarını Kullanmak"</li><li>"Nasıl Yardım İstenir: Bir Hayır Kurumuna, Sosyal Hizmet Uzmanına, Ailenize veya Doktora Ne Söylemeli"</li><li>"İnternetten Ücretsiz Meslek Becerisi Öğrenmenin Yolları"</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, İngilizce, matematik ve BT becerilerinizi geliştirin: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, İleri eğitim kursları ve finansmanı: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, İleri eğitim kursları ve finansmanı: maddi yardım: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult Skills Fund: 2026 - 2027 finansman ve performans yönetimi kuralları: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Kariyer becerileri ve eğitim: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Yerel kütüphane hizmetleri: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Yardım ve destek: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, Ülkede yetişkinlerin okuma durumu: 2024 raporu: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, İletişim: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, resmî web sitesi: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Okuryazarlık: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Desteği, iPhone'un ekranı, seçili metni ve yazma geri bildirimini seslendirmesini dinleyin: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Seç ve Dinlet'i kullanın (Android Erişilebilirlik Yardımı): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Desteği, Microsoft Edge'de Okuma modunu kullanın: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Birleşik Krallık ve İrlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (ABD): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, ana sayfa (24/7/365 hizmet verir): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p><strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Okuma, Yazma ve Matematiğinizi Geliştirmek İçin Ücretsiz Yardım</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help to Improve Your Reading, Writing and Maths English version: free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/tr/easy-read-free-help-to-improve-reading-writing-and-maths.html">Okuma ve Matematik Yardımı</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>

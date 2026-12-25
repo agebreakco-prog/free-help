@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ușor de citit: Ajutor gratuit pentru a citi, a scrie și a calcula mai bine</title>
+<meta name="description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ro.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Ușor de citit: Ajutor gratuit pentru a citi, a scrie și a calcula mai bine">
+<meta property="og:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ro.html">
+<meta property="og:locale" content="ro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ușor de citit: Ajutor gratuit pentru a citi, a scrie și a calcula mai bine">
+<meta name="twitter:description" content="Căutați serviciul oficial din țara dumneavoastră.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-free-help-to-improve-reading-writing-and-maths-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<h1 id="u-or-de-citit-ajutor-gratuit-pentru-a-citi-a-scrie-i-a-calcu">Ușor de citit: Ajutor gratuit pentru a citi, a scrie și a calcula mai bine</h1>
+<p><strong>Notă:</strong> serviciile din Regatul Unit, Irlanda, SUA, Canada și Australia prezentate în acest ghid sunt exemple.</p>
+<p>Căutați serviciul oficial din țara dumneavoastră.</p>
+<h2 id="ave-i-nevoie-de-ajutor-chiar-acum">Aveți nevoie de ajutor chiar acum?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Sunteți în pericol?</strong></p>
+<p><strong>Sau este cineva rănit?</strong></p>
+<p><strong>Sunați la numărul de urgență:</strong></p>
+<ul><li><strong>Regatul Unit:</strong> 999</li><li><strong>SUA:</strong> 911</li></ul>
+<h2 id="v-sim-i-i-f-r-speran">Vă simțiți fără speranță?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p><strong>Aveți gânduri de a vă lua viața?</strong></p>
+<p>Puteți vorbi gratuit cu cineva:</p>
+<ul><li><strong>Regatul Unit și Irlanda:</strong> Samaritans. Sunați la <strong>116 123</strong>.</li><li>Este gratuit.</li><li>Puteți suna zi și noapte.</li><li><strong>SUA:</strong> sunați sau trimiteți un SMS la <strong>988</strong>.</li><li>Puteți folosi și chatul de pe chat.988lifeline.org.</li><li>Este gratuit și confidențial.</li><li>Este deschis 24/7.</li></ul>
+<h2 id="pentru-ce-este-acest-ghid">Pentru ce este acest ghid</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Pentru unii adulți, cititul este greu.</p>
+<p>Pentru unii, scrisul este greu.</p>
+<p>Pentru unii, matematica este grea.</p>
+<p><strong>Este în regulă.</strong></p>
+<p><strong>Nu este niciodată prea târziu să învățați.</strong></p>
+<p>Acest ghid vă spune:</p>
+<ul><li>unde găsiți cursuri gratuite</li><li>cum să începeți</li><li>cum vă poate citi un telefon</li><li>cum să obțineți ajutor cu formularele</li></ul>
+<p>Este despre:</p>
+<ul><li>Regatul Unit</li><li>SUA</li><li>alte locuri</li></ul>
+<p>Regulile se schimbă.</p>
+<p><strong>Verificați întotdeauna pagina oficială.</strong></p>
+<h2 id="nu-doar-dumneavoastr-trece-i-prin-asta">Nu doar dumneavoastră treceți prin asta</h2>
+<p><img class="er-icon" src="../easy-read-icons/friend.svg" alt="" width="48" height="48"></p>
+<p>În Regatul Unit, pentru aproximativ <strong>1 din 6 adulți</strong> cititul este foarte greu.</p>
+<p>Asta înseamnă aproximativ <strong>8,5 milioane de oameni</strong>.</p>
+<p>Cursurile pentru adulți sunt făcute pentru adulți.</p>
+<p>Profesorii ajută în fiecare zi adulți ca dumneavoastră.</p>
+<p><strong>Nu este obligatoriu să spuneți cuiva.</strong></p>
+<ul><li>Nici șefului.</li><li>Nici familiei.</li><li>Nici prietenilor.</li></ul>
+<p>Puteți suna și întreba chiar dumneavoastră, discret.</p>
+<h2 id="cum-s-ntreba-i">Cum să întrebați</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<p>Puteți spune așa:</p>
+<blockquote><p>„Aș dori să citesc și să scriu mai bine. Aveți un curs gratuit pentru adulți?”</p></blockquote>
+<p>Sau așa:</p>
+<blockquote><p>„Aș dori să mă descurc mai bine la matematică. Puteți verifica ce nivel mi se potrivește?”</p></blockquote>
+<h2 id="ncepe-i-cu-ceva-ce-v-place">Începeți cu ceva ce vă place</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p>Nu este obligatoriu să începeți cu o carte mare.</p>
+<p>Începeți cu ceva ce vreți să citiți.</p>
+<p>De exemplu:</p>
+<ul><li>o rețetă</li><li>un mesaj de la școală</li><li>un fluturaș de salariu</li><li>un orar de autobuz</li></ul>
+<h2 id="regatul-unit-cursuri-gratuite-n-anglia">Regatul Unit: cursuri gratuite în Anglia</h2>
+<p><img class="er-icon" src="../easy-read-icons/document.svg" alt="" width="48" height="48"></p>
+<p><strong>Cursurile de engleză și matematică sunt adesea gratuite.</strong></p>
+<p>Aveți peste 16 ani?</p>
+<p>Și ați terminat școala?</p>
+<p>Atunci, <strong>în mod normal, nu plătiți</strong> pentru engleză și matematică până la nivelul GCSE.</p>
+<p>Aveți 19 ani sau mai mult?</p>
+<p>Și nu aveți un GCSE la engleză sau la matematică cu nota 4 (C) sau mai mare?</p>
+<p>Atunci legea spune că puteți primi cursul <strong>gratuit</strong>.</p>
+<p>Se aplică unele reguli.</p>
+<p><strong>Întrebați la colegiu.</strong></p>
+<p><strong>Unde puteți învăța:</strong></p>
+<ul><li>colegii</li><li>centre de educație pentru adulți</li><li>unele biblioteci</li><li>centre comunitare</li></ul>
+<p><strong>Cum găsiți un curs:</strong></p>
+<ul><li>Intrați pe site-ul National Careers Service.</li><li>nationalcareers.service.gov.uk</li><li>Aveți 18 ani sau mai mult?</li><li>Puteți suna la un consilier de carieră la <strong>0800 072 0288</strong>.</li><li>De luni până vineri, de la 8 dimineața la 6 seara.</li></ul>
+<p><strong>Primiți prestații sociale?</strong></p>
+<ul><li>Întrebați-l pe consilierul dumneavoastră (work coach) de la Jobcentre despre formare gratuită.</li></ul>
+<h2 id="regatul-unit-sco-ia-ara-galilor-i-irlanda-de-nord">Regatul Unit: Scoția, Țara Galilor și Irlanda de Nord</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Scoția:</strong> consultați site-ul My World of Work.</li><li><strong>Țara Galilor:</strong> consultați site-ul Careers Wales.</li><li><strong>Irlanda de Nord:</strong> cursurile Essential Skills sunt <strong>gratuite</strong>.</li><li>Cursurile sunt pentru persoanele de peste 16 ani.</li><li>Cursurile ajută la citit, scris, matematică și calculator.</li><li>Grupele sunt mici.</li><li>Întrebați la colegiul din zona dumneavoastră.</li></ul>
+<h2 id="regatul-unit-biblioteci-i-c-r-i-u-oare">Regatul Unit: biblioteci și cărți ușoare</h2>
+<p><img class="er-icon" src="../easy-read-icons/book.svg" alt="" width="48" height="48"></p>
+<p><strong>Biblioteca locală este gratuită.</strong></p>
+<p>Biblioteca are cărți și internet gratuit.</p>
+<p><strong>Întrebați despre Reading Ahead.</strong></p>
+<ul><li>Alegeți 6 lucruri de citit.</li><li>Puteți alege cărți, reviste, rețete sau scrisori.</li><li>La final primiți un certificat.</li></ul>
+<p><strong>Întrebați despre Quick Reads.</strong></p>
+<ul><li>Quick Reads sunt cărți scurte.</li><li>Aceste cărți sunt ușor de citit.</li><li>Unele sunt audiobookuri.</li><li>Le puteți împrumuta de la bibliotecă.</li></ul>
+<h2 id="regatul-unit-crede-i-c-ave-i-dislexie">Regatul Unit: credeți că aveți dislexie?</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<p>Dislexia poate face grele cititul și scrierea corectă a cuvintelor.</p>
+<p>Puteți suna la linia de asistență <strong>British Dyslexia Association</strong>.</p>
+<ul><li>Este gratuit.</li><li>Este confidențial.</li><li>Sunați la <strong>0333 405 4567</strong>.</li><li>Linia nu este deschisă în fiecare zi.</li><li>Verificați mai întâi programul pe site-ul său.</li></ul>
+<h2 id="sua-cursuri-gratuite">SUA: cursuri gratuite</h2>
+<p><img class="er-icon" src="../easy-read-icons/search.svg" alt="" width="48" height="48"></p>
+<p><strong>Folosiți National Literacy Directory.</strong></p>
+<ul><li>Intrați pe nationalliteracydirectory.org</li><li>Directorul găsește ajutor gratuit aproape de dumneavoastră.</li><li>Puteți obține ajutor pentru:</li><li>citit și scris</li><li>matematică</li><li>engleză</li><li>un examen echivalent cu liceul</li><li>Aveți nevoie de ajutor?</li><li>Sunați la <strong>1-877-389-6874</strong>.</li></ul>
+<p><strong>Ce este un examen echivalent cu liceul?</strong></p>
+<ul><li>Este un examen.</li><li>Două dintre aceste examene se numesc <strong>GED</strong> și <strong>HiSET</strong>.</li><li>National Literacy Directory vă poate ajuta să găsiți un curs de pregătire.</li><li>Regulile și costurile sunt diferite în fiecare stat.</li></ul>
+<p><strong>Întrebați la bibliotecă.</strong></p>
+<p>Bibliotecile îi ajută pe adulți să învețe să citească.</p>
+<h2 id="l-sa-i-telefonul-s-v-citeasc">Lăsați telefonul să vă citească</h2>
+<p><img class="er-icon" src="../easy-read-icons/mobile.svg" alt="" width="48" height="48"></p>
+<p>Telefonul poate citi cuvintele cu voce tare.</p>
+<p><strong>iPhone:</strong></p>
+<ol><li>Deschideți <strong>Setări (Settings)</strong>.</li><li>Atingeți <strong>Accesibilitate (Accessibility)</strong>.</li><li>Atingeți <strong>Citire și vorbire (Read &amp; Speak)</strong>.</li><li>Activați <strong>Rostire ecran (Speak Screen)</strong>.</li><li>Glisați în jos cu <strong>două degete</strong> din partea de sus a ecranului.</li><li>Telefonul citește ecranul.</li></ol>
+<p><strong>Telefon Android:</strong></p>
+<ol><li>Deschideți <strong>Setări (Settings)</strong>.</li><li>Atingeți <strong>Accesibilitate (Accessibility)</strong>.</li><li>Atingeți <strong>Selectează pentru a rosti (Select to Speak)</strong>.</li><li>Activați <strong>comanda rapidă Selectează pentru a rosti (Select to Speak shortcut)</strong>.</li><li>Glisați în sus cu <strong>două degete</strong>.</li><li>Atingeți cuvintele pe care vreți să le auziți.</li></ol>
+<p><strong>Computer cu Microsoft Edge:</strong></p>
+<ol><li>Deschideți o pagină web.</li><li>Apăsați <strong>F9</strong>. Funcționează pe unele pagini web.</li><li>Faceți clic pe <strong>Citește cu voce tare (Read aloud)</strong>.</li></ol>
+<h2 id="ajutor-cu-formularele">Ajutor cu formularele</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p><strong>Este în regulă să cereți ajutor cu formularele.</strong></p>
+<p>Mulți oameni fac asta.</p>
+<p>Puteți întreba:</p>
+<ul><li>o bibliotecă</li><li>un serviciu de consiliere</li><li>un lucrător de sprijin (support worker)</li><li>o persoană în care aveți încredere</li></ul>
+<p>Puteți suna la biroul care v-a trimis formularul.</p>
+<p>Spuneți:</p>
+<blockquote><p>„Mi-e greu cu formularele. Mă puteți ajuta?”</p></blockquote>
+<p><strong>Important:</strong></p>
+<ul><li><strong>Nu semnați</strong> nimic din ce nu înțelegeți.</li><li>Cereți mai întâi timp ca să primiți ajutor.</li><li><strong>Nu dați nimănui</strong> parolele sau codurile bancare.</li></ul>
+<h2 id="alte-locuri">Alte locuri</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ul><li>Întrebați la biblioteca locală.</li><li>Întrebați la un colegiu.</li><li>Întrebați la un centru de ocupare a forței de muncă (job centre).</li><li>Întrebați la un centru comunitar.</li><li>Căutați pe internet:</li><li>„educația adulților” („adult education”) și numele orașului dumneavoastră</li><li>„alfabetizarea adulților” („adult literacy”) și numele orașului dumneavoastră</li><li>Învățați câte puțin în fiecare zi.</li></ul>
+<h2 id="list-rapid-de-verificare">Listă rapidă de verificare</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Am ales un lucru pe care vreau să îl citesc.</li><li>☐ Am întrebat despre un curs gratuit.</li><li>☐ Am cerut o evaluare a nivelului.</li><li>☐ Am activat citirea cu voce tare pe telefon.</li><li>☐ Am găsit o persoană care să mă ajute cu formularele.</li><li>☐ Am împrumutat o carte ușoară de la bibliotecă.</li></ul>
+<h2 id="mai-multe-ghiduri">Mai multe ghiduri</h2>
+<p><img class="er-icon" src="../easy-read-icons/folder.svg" alt="" width="48" height="48"></p>
+<ul><li>„Cum să învățați gratuit să folosiți un computer și un smartphone”</li><li>„Cum folosiți instrumente gratuite de AI și de birou pentru a scrie scrisori și a completa formulare”</li><li>„Cum să cereți ajutor: ce să spuneți unei organizații caritabile, unui asistent social, familiei sau medicului”</li><li>„Modalități gratuite de a învăța online competențe pentru un loc de muncă”</li></ul>
+<h2 id="surse">Surse</h2>
+<p><img class="er-icon" src="../easy-read-icons/computer.svg" alt="" width="48" height="48"></p>
+<ul><li>GOV.UK, Improve your English, maths and IT skills: <a href="https://www.gov.uk/improve-english-maths-it-skills" rel="noopener noreferrer">https://www.gov.uk/improve-english-maths-it-skills</a></li><li>GOV.UK, Further education courses and funding: <a href="https://www.gov.uk/further-education-courses" rel="noopener noreferrer">https://www.gov.uk/further-education-courses</a></li><li>GOV.UK, Further education courses and funding: financial help: <a href="https://www.gov.uk/further-education-courses/financial-help" rel="noopener noreferrer">https://www.gov.uk/further-education-courses/financial-help</a></li><li>GOV.UK, Adult skills fund: funding and performance management rules 2026 to 2027: <a href="https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027" rel="noopener noreferrer">https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027</a></li><li>GOV.UK, Career skills and training: <a href="https://www.gov.uk/career-skills-and-training" rel="noopener noreferrer">https://www.gov.uk/career-skills-and-training</a></li><li>GOV.UK, Local library services: <a href="https://www.gov.uk/local-library-services" rel="noopener noreferrer">https://www.gov.uk/local-library-services</a></li><li>National Careers Service, Help and support: <a href="https://nationalcareers.service.gov.uk/contact-us" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/contact-us</a></li><li>nidirect, Essential Skills: <a href="https://www.nidirect.gov.uk/articles/essential-skills" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/essential-skills</a></li><li>The Reading Agency, The State of the Nation's Adult Reading: 2024 Report: <a href="https://readingagency.org.uk/adult-reading-research-report-2024/" rel="noopener noreferrer">https://readingagency.org.uk/adult-reading-research-report-2024/</a></li><li>The Reading Agency, Reading Ahead: <a href="https://readingagency.org.uk/reading-ahead/" rel="noopener noreferrer">https://readingagency.org.uk/reading-ahead/</a></li><li>The Reading Agency, Quick Reads: <a href="https://readingagency.org.uk/quick-reads/" rel="noopener noreferrer">https://readingagency.org.uk/quick-reads/</a></li><li>British Dyslexia Association, Contact: <a href="https://www.bdadyslexia.org.uk/contact" rel="noopener noreferrer">https://www.bdadyslexia.org.uk/contact</a></li><li>National Literacy Directory: <a href="https://www.nationalliteracydirectory.org/" rel="noopener noreferrer">https://www.nationalliteracydirectory.org/</a></li><li>HiSET, official website: <a href="https://hiset.org/" rel="noopener noreferrer">https://hiset.org/</a></li><li>GED Testing Service: <a href="https://www.ged.com/" rel="noopener noreferrer">https://www.ged.com/</a></li><li>American Library Association, Literacy: <a href="https://www.ala.org/advocacy/literacy" rel="noopener noreferrer">https://www.ala.org/advocacy/literacy</a></li><li>Apple Support, Hear iPhone speak the screen, selected text, and typing feedback: <a href="https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios" rel="noopener noreferrer">https://support.apple.com/en-gb/guide/iphone/iph96b214f0/ios</a></li><li>Google, Use Select to Speak (Android Accessibility Help): <a href="https://support.google.com/accessibility/android/answer/7349565?hl=en" rel="noopener noreferrer">https://support.google.com/accessibility/android/answer/7349565?hl=en</a></li><li>Microsoft Support, Use Reading mode in Microsoft Edge: <a href="https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1" rel="noopener noreferrer">https://support.microsoft.com/en-us/topic/use-immersive-reader-in-microsoft-edge-78a7a17d-52e1-47ee-b0ac-eff8539015e1</a></li><li>Samaritans (Regatul Unit și Irlanda): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline (SUA): <a href="https://988lifeline.org/get-help/" rel="noopener noreferrer">https://988lifeline.org/get-help/</a></li><li>988 Suicide and Crisis Lifeline, home page (disponibilă 24/7/365): <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li></ul>
+<h2 id="de-unde-provin-aceste-informa-ii">De unde provin aceste informații</h2>
+<p>Acest ghid Easy Read folosește doar informații din ghidul complet.</p>
+<p>Respectă regulile Easy Read ale <strong>Inclusion Europe</strong>.</p>
+<p>Regulile lor se numesc „Information for all” (Informații pentru toți).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Se poate distribui liber (CC0). Creat de inteligența artificială (Claude) la indicația lui Mick Paja. Informații generale, nu reprezintă consultanță de specialitate. Aceasta este versiunea ușor de citit a ghidului: „Ajutor gratuit pentru a citi, a scrie și a calcula mai bine”</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Free Help to Improve Your Reading, Writing and Maths English version: free-help/guides/easy-read-free-help-to-improve-reading-writing-and-maths.md</p>
+<p class="print-link"><strong>Fișă de o pagină pentru tipărit:</strong> <a href="../printables/ro/easy-read-free-help-to-improve-reading-writing-and-maths.html">Ajutor la citit și matematică</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-free-help-to-improve-reading-writing-and-maths.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/ro/index.html">Toate paginile în limba română</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
