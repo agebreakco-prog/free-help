@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolay Okunur: Bir Krediyi Geri Ödeyemiyor musunuz?</title>
+<meta name="description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-tr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Kolay Okunur: Bir Krediyi Geri Ödeyemiyor musunuz?">
+<meta property="og:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-tr.html">
+<meta property="og:locale" content="tr">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kolay Okunur: Bir Krediyi Geri Ödeyemiyor musunuz?">
+<meta name="twitter:description" content="Kendi ülkenizdeki resmî hizmeti bulun.">
+<link rel="alternate" hreflang="en" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay.html">
+<link rel="alternate" hreflang="ar" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-ar.html">
+<link rel="alternate" hreflang="bn" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-bn.html">
+<link rel="alternate" hreflang="de" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-de.html">
+<link rel="alternate" hreflang="es" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-es.html">
+<link rel="alternate" hreflang="fr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-fr.html">
+<link rel="alternate" hreflang="hi" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-hi.html">
+<link rel="alternate" hreflang="id" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-id.html">
+<link rel="alternate" hreflang="pl" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-pt-br.html">
+<link rel="alternate" hreflang="ro" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-ro.html">
+<link rel="alternate" hreflang="ru" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-ru.html">
+<link rel="alternate" hreflang="sw" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-sw.html">
+<link rel="alternate" hreflang="tr" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-tr.html">
+<link rel="alternate" hreflang="ur" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-ur.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://agebreakco-prog.github.io/free-help/translations/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay.html">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<p class="hub-link"><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<h1 id="kolay-okunur-bir-krediyi-geri-deyemiyor-musunuz">Kolay Okunur: Bir Krediyi Geri Ödeyemiyor musunuz?</h1>
+<p><strong>Not:</strong> Bu rehberdeki Birleşik Krallık, İrlanda, ABD, Kanada ve Avustralya hizmetleri örnektir.</p>
+<p>Kendi ülkenizdeki resmî hizmeti bulun.</p>
+<h2 id="u-anda-yard-ma-m-ihtiyac-n-z-var">Şu anda yardıma mı ihtiyacınız var?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Ücretsiz borç danışmanlığına mı ihtiyacınız var? (Birleşik Krallık)</strong></p>
+<ul><li>StepChange'i (ücretsiz borç danışmanlığı veren bir hayır kurumu) <strong>0800 138 1111</strong> numarasından arayın.</li><li>Ya da National Debtline'ı (ücretsiz borç danışmanlığı hattı) <strong>0808 808 4000</strong> numarasından arayın.</li><li>National Debtline, Kuzey İrlanda için değildir.</li><li>Kuzey İrlanda: Advice NI'ı (ücretsiz danışmanlık hizmeti) <strong>0800 915 4604</strong> numarasından arayın.</li></ul>
+<p><strong>Bir borç veren size kötü mü davranıyor? (ABD)</strong></p>
+<ul><li>CFPB'ye (ABD devletinin tüketici finansmanı kurumu) şikâyette bulunun.</li><li>CFPB'yi <strong>(855) 411-2372</strong> numarasından arayın.</li><li>CFPB hattı Pazartesiden Cumaya açıktır.</li><li>CFPB hattının saatleri 9am ile 6pm ET arasıdır.</li></ul>
+<p><strong>Yasa dışı bir tefeci (loan shark) sizi korkutuyor mu? (İngiltere [England])</strong></p>
+<ul><li>Stop Loan Sharks'ı <strong>0300 555 2222</strong> numarasından arayın.</li></ul>
+<h2 id="kendinizi-ok-mutsuz-mu-hissediyorsunuz">Kendinizi çok mutsuz mu hissediyorsunuz?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>Biriyle ücretsiz konuşabilirsiniz.</p>
+<ul><li><strong>Birleşik Krallık ve İrlanda:</strong> Samaritans.</li><li><strong>116 123</strong> numarasını arayın.</li><li>Samaritans'ı gece veya gündüz arayabilirsiniz.</li><li><strong>ABD:</strong> <strong>988</strong> numarasını arayın veya bu numaraya mesaj gönderin.</li><li>988 hattı ücretsiz ve gizlidir.</li><li>988 hattı 24/7 açıktır.</li><li><strong>Diğer ülkeler:</strong> findahelpline.com adresine gidin.</li></ul>
+<h2 id="bu-rehber-ne-i-in">Bu rehber ne için</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>Bu rehber, şunları geri ödeyemeyen kişiler içindir:</p>
+<ul><li>bir <strong>maaş günü kredisi (payday loan)</strong></li><li><strong>şimdi al, sonra öde (buy now pay later)</strong></li><li>maliyeti yüksek başka krediler</li></ul>
+<p>Haklarınız var.</p>
+<p>Ücretsiz yardım var.</p>
+<p><strong>En önemli adım:</strong></p>
+<ul><li>Bir krediyi ödemek için daha fazla borç almayın.</li><li>Önce ücretsiz bir borç danışmanıyla konuşun.</li></ul>
+<p>Kurallar değişir.</p>
+<p><strong>Her zaman resmî sayfadan veya ücretsiz bir danışmandan kontrol edin.</strong></p>
+<h2 id="i-lk-ad-mlar">İlk adımlar</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ol><li>Bütün kredilerinizin bir listesini yapın.</li></ol>
+<ul><li>Her kredinin hangi borç verenden olduğu.</li><li>Ne kadar borçlu olduğunuz.</li><li>Ne zaman ödemek zorunda olduğunuz.</li></ul>
+<ol><li>En önemli faturaları önce ödeyin.</li></ol>
+<ul><li>Kira.</li><li>Enerji.</li><li>Yiyecek.</li></ul>
+<ol><li>Borç verene ödeyemediğinizi söyleyin.</li></ol>
+<ul><li>Borç verenden daha fazla süre isteyin.</li></ul>
+<ol><li>Ücretsiz borç danışmanlığı alın.</li></ol>
+<h2 id="birle-ik-krall-k-maa-g-n-kredisi-kurallar">Birleşik Krallık: maaş günü kredisi kuralları</h2>
+<p><img class="er-icon" src="../easy-read-icons/scales.svg" alt="" width="48" height="48"></p>
+<ul><li>Borç verenler günde en fazla <strong>0.8%</strong> ücret alabilir.</li><li>Gecikme ücreti en fazla <strong>£15</strong> olabilir.</li><li>Ödediğiniz masraflar asla borç aldığınız tutardan fazla olmaz.</li><li>Bir borç verenin bir krediyi en fazla <strong>iki kez</strong> uzatması (rollover) beklenir.</li><li>Uzatma (rollover), kredinizin maliyetini artırır.</li><li>Bir ödeme gerçekleşmedi mi?</li><li>Borç verenin bu ödemeyi en fazla <strong>iki kez</strong> yeniden denemesi beklenir.</li></ul>
+<p><strong>Borç verenin hesabınızdan para almasını durdurun.</strong></p>
+<ul><li>Bankanıza ödemeyi durdurmasını söyleyin.</li><li>Bunu ödeme gününden <strong>önceki</strong> iş gününün sonuna kadar yapın.</li><li>Yine de bu parayı borçlusunuz.</li></ul>
+<h2 id="birle-ik-krall-k-imdi-al-sonra-de">Birleşik Krallık: şimdi al, sonra öde</h2>
+<p><img class="er-icon" src="../easy-read-icons/bank-card.svg" alt="" width="48" height="48"></p>
+<p>Yeni kurallar <strong>15 Temmuz 2026</strong>'da başladı.</p>
+<ul><li>Borç verenler, ödeyebileceğinizi kontrol etmek zorundadır.</li><li>Bir ödemeyi kaçırırsanız borç verenler bunu size bildirmek zorundadır.</li><li>Zorlanıyorsanız borç verenler size yardım etmek zorundadır.</li><li>Yeni kurallar daha eski anlaşmaları kapsamaz.</li><li>Yeni kurallar, alışveriş yaptığınız mağazanın kendi verdiği anlaşmaları kapsamaz.</li></ul>
+<h2 id="birle-ik-krall-k-kredi-deyebilece-inizden-fazla-m-yd">Birleşik Krallık: kredi ödeyebileceğinizden fazla mıydı?</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<p>Şikâyet edebilirsiniz.</p>
+<ol><li>Önce borç verene şikâyette bulunun.</li><li>Borç verenin cevabı için <strong>8 haftaya</strong> kadar bekleyin.</li><li>Memnun değil misiniz?</li></ol>
+<ul><li><strong>Financial Ombudsman Service</strong>'e (Birleşik Krallık'ta ücretsiz şikâyet hizmeti) başvurun.</li><li>Financial Ombudsman Service ücretsizdir.</li><li><strong>0800 023 4567</strong> numarasını arayın.</li><li>Bunu borç verenin cevabından sonraki <strong>6 ay</strong> içinde yapın.</li></ul>
+<p>Belki paranızı geri alabilirsiniz.</p>
+<p>Ücretsiz şikâyet edebilirsiniz.</p>
+<p>Bir şikâyet takip şirketine (claims company) ihtiyacınız yok.</p>
+<h2 id="birle-ik-krall-k-daha-fazla-cretsiz-yard-m">Birleşik Krallık: daha fazla ücretsiz yardım</h2>
+<p><img class="er-icon" src="../easy-read-icons/phone.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>National Debtline:</strong> <strong>0808 808 4000</strong>.</li><li>İngiltere (England), Galler ve İskoçya için.</li><li><strong>Advice NI (Kuzey İrlanda):</strong> <strong>0800 915 4604</strong>.</li><li><strong>StepChange:</strong> <strong>0800 138 1111</strong>.</li><li><strong>Breathing Space (borç işlemlerine yasal bir ara; İngiltere [England] ve Galler):</strong></li><li>Bir borç danışmanı Breathing Space'i sizin için başlatabilir.</li><li>Breathing Space, ek masrafların çoğunu <strong>60 güne</strong> kadar durdurur.</li><li>Borç verenler, sizinle iletişimin çoğunu durdurmak zorundadır.</li><li>Borcunuz yine de devam eder.</li><li>Ödeyebildiğiniz kadarını ödemeye devam edin.</li></ul>
+<h2 id="abd-maa-g-n-kredileri">ABD: maaş günü kredileri</h2>
+<p><img class="er-icon" src="../easy-read-icons/shield.svg" alt="" width="48" height="48"></p>
+<ul><li>Otomatik ödemeleri durdurabilirsiniz.</li><li>Borç verene yazılı olarak bildirin.</li><li>Bankanıza da bildirin.</li><li>Bankanızdan bir sonraki ödemeyi durdurmasını isteyebilirsiniz.</li><li>Bunu o ödemeden en az <strong>üç iş günü</strong> önce isteyin.</li><li>Bankalar ödemeyi durdurmak için çoğu zaman bir ücret alır.</li><li>Kredi borcunuz yine de devam eder.</li><li>Borç verenden daha uzun bir ödeme planı isteyin.</li><li>Bir maaş günü kredisini ödemediğiniz için <strong>tutuklanamazsınız</strong>.</li><li>Ama mahkemeye gelmeniz söylenirse her zaman gidin.</li><li>Borç verenlerin maaşınızı almak için bir mahkeme kararına ihtiyacı vardır.</li><li>Orduda aktif görevde misiniz?</li><li>Kredilerin maliyeti yılda <strong>36%</strong>'yı aşamaz.</li></ul>
+<p><strong>Ücretsiz yardım (ABD):</strong></p>
+<ul><li>Kâr amacı gütmeyen bir kredi danışmanıyla konuşun.</li><li>Bir hukuki yardım (legal aid) ofisiyle konuşun.</li><li>Bir kredi birliğine (credit union) daha ucuz küçük bir kredi hakkında sorun.</li><li><strong>(855) 411-2372</strong> numarasından CFPB'ye şikâyette bulunun.</li></ul>
+<h2 id="di-er-lkeler">Diğer ülkeler</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p><strong>İrlanda:</strong></p>
+<ul><li>Ücretsiz borç yardımı için MABS'i (İrlanda'nın ücretsiz para danışmanlığı hizmeti) arayın.</li><li>MABS'in numarası <strong>0818 07 2000</strong>.</li></ul>
+<p><strong>Diğer ülkeler:</strong> şu soruları sorun.</p>
+<ul><li>Devletin verdiği ücretsiz borç danışmanlığı var mı?</li><li>Borç verenler hakkında ücretsiz şikâyette bulunulabilecek bir yer var mı?</li><li>Kredi maliyetleri için bir sınır var mı?</li></ul>
+<h2 id="ka-n-lmas-gerekenler">Kaçınılması gerekenler</h2>
+<p><img class="er-icon" src="../easy-read-icons/warning.svg" alt="" width="48" height="48"></p>
+<ul><li>Eski bir krediyi ödemek için yeni bir kredi almayın.</li><li>Biri, krediyi almadan önce sizden para mı istiyor?</li><li>Dikkatli olun.</li><li>Bu çoğu zaman bir dolandırıcılıktır.</li><li>Bir borç verenin banka kartınızı veya pasaportunuzu tutmasına asla izin vermeyin.</li><li>Mahkemeden gelen mektupları görmezden gelmeyin.</li></ul>
+<h2 id="kontrol-listesi">Kontrol listesi</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ Kredilerimin bir listesini yaptım.</li><li>☐ En önemli faturalarımı önce ödedim.</li><li>☐ Borç verenlerime zorlandığımı söyledim.</li><li>☐ Ücretsiz bir borç danışmanını aradım.</li><li>☐ Kredi haksızsa şikâyette bulundum.</li><li>☐ Her şeyin kopyasını sakladım.</li></ul>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li>National Debtline, Maaş günü kredileri: <a href="https://www.nationaldebtline.org/fact-sheet-library/payday-loans-ew/" rel="noopener noreferrer">https://www.nationaldebtline.org/fact-sheet-library/payday-loans-ew/</a></li><li>National Debtline: <a href="https://www.nationaldebtline.org/" rel="noopener noreferrer">https://www.nationaldebtline.org/</a></li><li>Citizens Advice, Maaş günü kredisi almak: <a href="https://www.citizensadvice.org.uk/debt-and-money/borrowing-money/types-of-borrowing/loans/payday-loans/taking-out-a-payday-loan/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/borrowing-money/types-of-borrowing/loans/payday-loans/taking-out-a-payday-loan/</a></li><li>Citizens Advice, Banka kartınızdan veya kredi kartınızdan gelecekteki bir ödemeyi durdurmak: <a href="https://www.citizensadvice.org.uk/debt-and-money/banking/stopping-a-future-payment-on-your-debit-or-credit-card/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/debt-and-money/banking/stopping-a-future-payment-on-your-debit-or-credit-card/</a></li><li>StepChange, Bize ulaşın: <a href="https://www.stepchange.org/contact-us.aspx" rel="noopener noreferrer">https://www.stepchange.org/contact-us.aspx</a></li><li>Advice NI, Borç: <a href="https://www.adviceni.net/advice/debt" rel="noopener noreferrer">https://www.adviceni.net/advice/debt</a></li><li>FCA, Buy Now Pay Later: <a href="https://www.fca.org.uk/consumers/buy-now-pay-later" rel="noopener noreferrer">https://www.fca.org.uk/consumers/buy-now-pay-later</a></li><li>FCA, Kredi ücreti dolandırıcılığı: <a href="https://www.fca.org.uk/consumers/loan-fee-fraud" rel="noopener noreferrer">https://www.fca.org.uk/consumers/loan-fee-fraud</a></li><li>Financial Ombudsman Service, Nasıl şikâyet edilir: <a href="https://www.financial-ombudsman.org.uk/consumers/how-to-complain" rel="noopener noreferrer">https://www.financial-ombudsman.org.uk/consumers/how-to-complain</a></li><li>Financial Ombudsman Service, Ödeme gücünü aşan krediler: <a href="https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/unaffordable-lending" rel="noopener noreferrer">https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/unaffordable-lending</a></li><li>Financial Ombudsman Service, Bize ulaşın: <a href="https://www.financial-ombudsman.org.uk/contact-us" rel="noopener noreferrer">https://www.financial-ombudsman.org.uk/contact-us</a></li><li>GOV.UK, Breathing Space kılavuzu: <a href="https://www.gov.uk/government/publications/debt-respite-scheme-breathing-space-guidance/debt-respite-scheme-breathing-space-guidance-for-creditors" rel="noopener noreferrer">https://www.gov.uk/government/publications/debt-respite-scheme-breathing-space-guidance/debt-respite-scheme-breathing-space-guidance-for-creditors</a></li><li>Stop Loan Sharks (England Illegal Money Lending Team): <a href="https://www.stoploansharks.co.uk/" rel="noopener noreferrer">https://www.stoploansharks.co.uk/</a></li><li>CFPB, Bir maaş günü kredisi verenin hesabımdan para çekmesini nasıl durdurabilirim?: <a href="https://www.consumerfinance.gov/ask-cfpb/how-can-i-stop-a-payday-lender-from-electronically-taking-money-out-of-my-bank-or-credit-union-account-en-1605/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/how-can-i-stop-a-payday-lender-from-electronically-taking-money-out-of-my-bank-or-credit-union-account-en-1605/</a></li><li>CFPB, Maaş günü kredimi geri ödemezsem tutuklanabilir miyim?: <a href="https://www.consumerfinance.gov/ask-cfpb/could-i-be-arrested-if-i-dont-pay-back-my-payday-loan-en-1631/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/could-i-be-arrested-if-i-dont-pay-back-my-payday-loan-en-1631/</a></li><li>CFPB, Military Lending Act: <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-under-the-military-lending-act-en-1783/" rel="noopener noreferrer">https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-under-the-military-lending-act-en-1783/</a></li><li>CFPB, Şikâyette bulunun: <a href="https://www.consumerfinance.gov/complaint/" rel="noopener noreferrer">https://www.consumerfinance.gov/complaint/</a></li><li>MABS (Ireland): <a href="https://mabs.ie/" rel="noopener noreferrer">https://mabs.ie/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="bu-bilgiler-nereden-geliyor">Bu bilgiler nereden geliyor</h2>
+<p>Bu Kolay Okunur rehber yalnızca tam rehberdeki bilgileri kullanır.</p>
+<p>Bu rehber, <strong>Inclusion Europe</strong>'un Kolay Okunur kurallarına uyar.</p>
+<p>Inclusion Europe'un kurallarının adı "Information for all" (Herkes için bilgi).</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Paylaşımı serbesttir (CC0). Mick Paja'nın yönlendirmesiyle yapay zekâ (Claude) tarafından oluşturuldu. Genel bilgidir, profesyonel tavsiye değildir. Bu, şunun kolay okunur sürümüdür: Maaş Günü Kredisini (Payday Loan) veya "Şimdi Al, Sonra Öde"yi (Buy Now Pay Later) Geri Ödeyemiyor musunuz? Haklarınız ve Ücretsiz Yardım</p>
+<p>Original (English): Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Can't Repay a Payday Loan or Buy Now Pay Later? Your Rights and Free Help English version: free-help/guides/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay.md</p>
+<p class="print-link"><strong>Yazdırılabilir tek sayfalık kağıt:</strong> <a href="../printables/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay.html" lang="en" hreflang="en" dir="ltr">Can&#x27;t Pay Back a Loan</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../guides/easy-read-payday-loans-bnpl-high-cost-credit-you-cant-repay.html" lang="en" hreflang="en">English</a></p>
+<p><a href="../i18n/tr/index.html">Türkçe tüm sayfalar</a></p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
