@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Easy Read: Splitting Up and Need Somewhere to Live</title>
+<meta name="description" content="You can talk to someone for free.">
+<style>:root{--bg:#fbfaf7;--card:#ffffff;--ink:#1d2329;--muted:#55606b;--line:#d9dde1;--accent:#1f6f5c;--accent-ink:#ffffff;--warn:#9a3b12;--warn-bg:#fdf0e8;--ok-bg:#e8f5ef;--focus:#c25700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}}
+:root[data-theme="dark"]{--bg:#15191d;--card:#1e2328;--ink:#eef1f3;--muted:#a8b2bb;--line:#38414a;--accent:#5cc3a6;--accent-ink:#0d1a16;--warn:#f0a477;--warn-bg:#3a2418;--ok-bg:#183229;--focus:#ffb066}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:8px;top:-200px;background:var(--card);padding:8px 12px;z-index:9}
+.skip:focus{top:8px}
+header.top nav a{display:inline-block;padding:6px 4px}
+.skip{min-height:44px;display:inline-flex;align-items:center}
+.tap{display:inline-flex;align-items:center;min-height:44px}/* a11y-fix-3: 44px phone tap target for lone links */
+@media (max-width:640px){header.top .wrap{padding-top:4px;padding-bottom:4px}header.top nav a,header.top a.home{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}}/* a11y-fix-3: 44px header tap targets on phones; desktop unchanged */
+label.btn:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+input[type=date]:focus,input[type=month]:focus,input[type=time]:focus{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+header.top{border-bottom:1px solid var(--line);background:var(--card)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:10px;padding-bottom:10px}
+header.top a.home{font-weight:700;text-decoration:none;color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+main{padding:20px 0 40px}
+h1{font-size:1.7rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.3rem;margin:1.4em 0 .5em}
+h3{font-size:1.08rem;margin:1em 0 .4em}
+p.lead{color:var(--muted);margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
+label{display:block;font-weight:600;margin:10px 0 4px}
+.hint{font-weight:400;color:var(--muted);font-size:.92rem}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--accent)}
+button.danger{background:transparent;color:var(--warn);border-color:var(--warn)}
+button.small{min-height:36px;padding:5px 10px;font-size:.92rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.row>*{flex:1 1 160px}
+.row>.fit{flex:0 0 auto}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.92rem;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto}
+.tablewrap:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.big{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.stat .lbl{color:var(--muted);font-size:.9rem}
+.note{background:var(--ok-bg);border-radius:8px;padding:10px 12px}
+.alert{background:var(--warn-bg);color:var(--ink);border-left:4px solid var(--warn);border-radius:6px;padding:10px 12px}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;padding:18px 0 28px;background:var(--card)}
+footer.site p{margin:.3em 0}
+@media (max-width:560px){h1{font-size:1.45rem}th,td{padding:7px 4px}}
+@media print{header.top,footer.site,.noprint,.skip{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+main{overflow-wrap:break-word}
+main a{overflow-wrap:anywhere}
+article li a,article p a{padding-block:2px}/* WCAG 2.5.8: lone links in Easy Read lists were 20px tall; vertical padding on inline links adds target height without changing line spacing */
+@media (max-width:640px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+ table.stack tr{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 10px;background:var(--bg)}
+ table.stack td{border:none;padding:4px 0;min-width:0!important}
+ table.stack td[data-label]::before{content:attr(data-label);display:block;font-size:.88rem;font-weight:600;color:var(--muted)}
+}
+
+article{max-width:720px}
+article h1{font-size:1.7rem}
+article li{margin:5px 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--accent);background:var(--card)}
+pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);padding:10px;border-radius:8px}
+code{font-size:.95em}
+hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+</style>
+<link rel="canonical" href="https://agebreakco-prog.github.io/free-help/guides/easy-read-splitting-up-and-need-somewhere-to-live.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Free Money Help">
+<meta property="og:title" content="Easy Read: Splitting Up and Need Somewhere to Live">
+<meta property="og:description" content="You can talk to someone for free.">
+<meta property="og:url" content="https://agebreakco-prog.github.io/free-help/guides/easy-read-splitting-up-and-need-somewhere-to-live.html">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Easy Read: Splitting Up and Need Somewhere to Live">
+<meta name="twitter:description" content="You can talk to someone for free.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="home" href="../index.html">Free Money Help</a><nav aria-label="Main"><a href="../index.html#h-tools">Tools</a> &middot; <a href="../index.html#h-guides">Guides</a></nav></div></header>
+<main id="main" class="wrap"><article>
+<h1 id="easy-read-splitting-up-and-need-somewhere-to-live">Easy Read: Splitting Up and Need Somewhere to Live</h1>
+<p><a href="../guides/splitting-up-and-need-somewhere-to-live.html">Full version of this guide</a></p>
+<h2 id="do-you-need-help-right-now">Do you need help right now?</h2>
+<p><img class="er-icon" src="../easy-read-icons/emergency.svg" alt="" width="48" height="48"></p>
+<p><strong>Are you in danger now?</strong></p>
+<ul><li>UK: call <strong>999</strong>.</li><li>US: call <strong>911</strong>.</li></ul>
+<p><strong>Is someone at home hurting or scaring you?</strong></p>
+<ul><li><strong>England:</strong> National Domestic Abuse Helpline.</li><li>Call <strong>0808 2000 247</strong>.</li><li>It is free.</li><li>It is open 24 hours.</li><li><strong>UK, for men:</strong> Men's Advice Line.</li><li>Call <strong>0808 801 0327</strong>.</li><li>Monday to Friday, 10am to 5pm.</li><li><strong>US:</strong> National Domestic Violence Hotline.</li><li>Call <strong>1-800-799-7233</strong>.</li><li>Or text START to <strong>88788</strong>.</li></ul>
+<p><strong>Do you need free housing advice?</strong></p>
+<ul><li><strong>England:</strong> call Shelter on <strong>0808 800 4444</strong>.</li><li>Monday to Friday, 8am to 5pm.</li><li><strong>Scotland:</strong> call Shelter Scotland on <strong>0808 800 4444</strong>.</li><li>Monday to Friday, 9am to 5pm.</li><li><strong>US:</strong> dial <strong>211</strong> to find emergency housing.</li></ul>
+<h2 id="do-you-feel-very-low">Do you feel very low?</h2>
+<p><img class="er-icon" src="../easy-read-icons/heart.svg" alt="" width="48" height="48"></p>
+<p>You can talk to someone for free.</p>
+<ul><li><strong>UK and Ireland:</strong> Samaritans.</li><li>Call <strong>116 123</strong>.</li><li>You can call day or night.</li><li><strong>US:</strong> call or text <strong>988</strong>.</li><li>It is free and private.</li><li>It is open 24/7.</li><li><strong>Other countries:</strong> go to findahelpline.com.</li></ul>
+<h2 id="what-this-guide-is-for">What this guide is for</h2>
+<p><img class="er-icon" src="../easy-read-icons/info.svg" alt="" width="48" height="48"></p>
+<p>This guide is for people who are splitting up.</p>
+<p>It helps if you might lose your home.</p>
+<p>You may have more rights than you think.</p>
+<p>There is free help.</p>
+<p>Rules change.</p>
+<p><strong>Always check the official page or a free adviser.</strong></p>
+<h2 id="first-steps">First steps</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ol><li>Stay safe.</li></ol>
+<ul><li>If you are not safe, get help first.</li><li>You do not have to stay.</li></ul>
+<ol><li>Find your papers.</li></ol>
+<ul><li>Look at your tenancy or lease.</li><li>Whose names are on it?</li></ul>
+<ol><li><strong>Do not move out in a hurry.</strong></li></ol>
+<ul><li>Get free advice first.</li><li>Leaving can make it harder to get help later.</li><li>But leave if you are not safe.</li></ul>
+<ol><li>Ask the council for help early.</li><li>Tell the benefits office you split up.</li><li>Keep copies of letters.</li></ol>
+<h2 id="can-i-stay-in-my-home-england">Can I stay in my home? (England)</h2>
+<p><img class="er-icon" src="../easy-read-icons/house.svg" alt="" width="48" height="48"></p>
+<p><strong>Is your name on the tenancy?</strong></p>
+<ul><li>You have the right to stay.</li><li>You only have to leave if a court says so.</li><li>Or if the tenancy ends in law.</li></ul>
+<p><strong>Are you married or in a civil partnership?</strong></p>
+<ul><li>You have <strong>home rights</strong>.</li><li>You can stay.</li><li>Your name does not have to be on the tenancy.</li></ul>
+<p><strong>Is your name not on it? Are you not married or in a civil partnership?</strong></p>
+<ul><li>Your ex can usually ask you to leave.</li><li>Ask the council for help.</li></ul>
+<h2 id="if-you-both-rent-the-home-england">If you both rent the home (England)</h2>
+<p><img class="er-icon" src="../easy-read-icons/door.svg" alt="" width="48" height="48"></p>
+<p>This is called a <strong>joint tenancy</strong>.</p>
+<ul><li>You are both still responsible for the rent.</li><li>This is true even if one of you moves out.</li><li>One of you can end the tenancy alone.</li><li>Then it ends for both of you.</li><li>Get advice before you do this.</li><li>Ask the landlord for a new tenancy in one name.</li><li>If they agree, get it in writing.</li></ul>
+<h2 id="asking-the-council-for-help-england">Asking the council for help (England)</h2>
+<p><img class="er-icon" src="../easy-read-icons/letter.svg" alt="" width="48" height="48"></p>
+<ul><li>The council must help if you will lose your home soon.</li><li>Soon means in the next 8 weeks.</li><li>Tell them if it is not safe to stay.</li><li>Tell them if you cannot afford to stay.</li><li>A letter from your doctor can help.</li></ul>
+<p><strong>In England, you may get emergency housing if:</strong></p>
+<ul><li>your children live with you</li><li>you are pregnant</li><li>you left because of abuse</li></ul>
+<p><strong>Do you think the council got it wrong?</strong></p>
+<ul><li>Ask them to look at it again.</li><li>This is called a <strong>review</strong>.</li><li>Ask within 3 weeks of their decision.</li></ul>
+<h2 id="scotland-wales-and-northern-ireland">Scotland, Wales and Northern Ireland</h2>
+<p><img class="er-icon" src="../easy-read-icons/map-pin.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Scotland:</strong> the council must help you.</li><li>Do you need a place to stay?</li><li>The council must give you one.</li><li><strong>Wales:</strong> contact your local council.</li><li><strong>Northern Ireland:</strong> contact the Housing Executive.</li><li>Free advice: Housing Rights on <strong>028 9024 5640</strong>.</li></ul>
+<h2 id="money-after-you-split-up">Money after you split up</h2>
+<p><img class="er-icon" src="../easy-read-icons/money.svg" alt="" width="48" height="48"></p>
+<ul><li><strong>Universal Credit:</strong> tell them you split up.</li><li>Do this straight away.</li><li>You may get more help with rent.</li><li><strong>Council Tax (England and Wales):</strong> do you live alone now?</li><li>You can get 25% off your bill.</li><li>You need to apply.</li><li>Contact your council.</li></ul>
+<h2 id="agreeing-things-with-your-ex">Agreeing things with your ex</h2>
+<p><img class="er-icon" src="../easy-read-icons/talk.svg" alt="" width="48" height="48"></p>
+<ul><li>A <strong>mediator</strong> can help you agree things.</li><li>For example, who lives in the home.</li><li>It can be free if you have a low income.</li><li><strong>Do not do this if you feel unsafe.</strong></li><li>Get help first.</li></ul>
+<h2 id="in-the-us">In the US</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<p>Each state has its own rules.</p>
+<ul><li><strong>Free legal help:</strong> go to LawHelp.org.</li><li><strong>Emergency housing:</strong> dial <strong>211</strong>.</li><li><strong>Do you live in housing that gets help from HUD?</strong></li><li>You cannot be evicted because someone abused you.</li><li>You can ask to move for your safety.</li><li><strong>Veterans:</strong> call <strong>1-877-424-3838</strong>.</li></ul>
+<h2 id="in-other-countries">In other countries</h2>
+<p><img class="er-icon" src="../easy-read-icons/globe.svg" alt="" width="48" height="48"></p>
+<ol><li>Stay safe.</li><li>Find your papers.</li><li>Do not move out in a hurry.</li><li>Look for housing help on your government website.</li><li>Look for free mediation.</li></ol>
+<h2 id="checklist">Checklist</h2>
+<p><img class="er-icon" src="../easy-read-icons/checklist.svg" alt="" width="48" height="48"></p>
+<ul><li>☐ I am safe tonight.</li><li>☐ I found my tenancy or lease.</li><li>☐ I got free advice before moving out.</li><li>☐ I asked the council for help.</li><li>☐ I told the benefits office.</li><li>☐ I kept copies of letters.</li></ul>
+<h2 id="sources">Sources</h2>
+<ul><li>Shelter England, Tenancy rights if you split up: <a href="https://england.shelter.org.uk/housing_advice/homelessness/relationship_breakdown_tenancy_rights" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/homelessness/relationship_breakdown_tenancy_rights</a></li><li>Shelter England, Homeless help from the council after relationship breakdown: <a href="https://england.shelter.org.uk/housing_advice/homelessness/council_help_relationship_breakdown" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/homelessness/council_help_relationship_breakdown</a></li><li>Shelter England, Joint private tenancies and relationship breakdown: <a href="https://england.shelter.org.uk/housing_advice/private_renting/joint_tenancy_relationship_breakdown" rel="noopener noreferrer">https://england.shelter.org.uk/housing_advice/private_renting/joint_tenancy_relationship_breakdown</a></li><li>Shelter England, Our free helpline: <a href="https://england.shelter.org.uk/get_help/helpline" rel="noopener noreferrer">https://england.shelter.org.uk/get_help/helpline</a></li><li>Citizens Advice, What happens to your home when you separate: <a href="https://www.citizensadvice.org.uk/family/if-you-were-living-together/what-happens-to-your-home-when-you-separate/" rel="noopener noreferrer">https://www.citizensadvice.org.uk/family/if-you-were-living-together/what-happens-to-your-home-when-you-separate/</a></li><li>GOV.UK, Help if you're homeless or about to become homeless: <a href="https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness" rel="noopener noreferrer">https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness</a></li><li>GOV.UK, Universal Credit: report a change of circumstances: <a href="https://www.gov.uk/universal-credit/changes-of-circumstances" rel="noopener noreferrer">https://www.gov.uk/universal-credit/changes-of-circumstances</a></li><li>GOV.UK, Council Tax (printable guide): <a href="https://www.gov.uk/council-tax/print" rel="noopener noreferrer">https://www.gov.uk/council-tax/print</a></li><li>mygov.scot, If you're homeless or have nowhere safe to stay: <a href="https://www.mygov.scot/if-youre-homeless" rel="noopener noreferrer">https://www.mygov.scot/if-youre-homeless</a></li><li>Welsh Government, Support if you are homeless or about to become homeless: <a href="https://gov.wales/support-if-you-are-homeless-or-about-become-homeless" rel="noopener noreferrer">https://gov.wales/support-if-you-are-homeless-or-about-become-homeless</a></li><li>nidirect, Homelessness: <a href="https://www.nidirect.gov.uk/articles/homelessness" rel="noopener noreferrer">https://www.nidirect.gov.uk/articles/homelessness</a></li><li>Housing Rights (Northern Ireland): <a href="https://www.housingrights.org.uk/" rel="noopener noreferrer">https://www.housingrights.org.uk/</a></li><li>National Domestic Abuse Helpline: <a href="https://www.nationaldahelpline.org.uk/" rel="noopener noreferrer">https://www.nationaldahelpline.org.uk/</a></li><li>Men's Advice Line: <a href="https://mensadviceline.org.uk/" rel="noopener noreferrer">https://mensadviceline.org.uk/</a></li><li>USAGov, Get emergency housing: <a href="https://www.usa.gov/emergency-housing" rel="noopener noreferrer">https://www.usa.gov/emergency-housing</a></li><li>HUD, Violence Against Women Act (VAWA): <a href="https://www.hud.gov/vawa" rel="noopener noreferrer">https://www.hud.gov/vawa</a></li><li>National Domestic Violence Hotline: <a href="https://www.thehotline.org/" rel="noopener noreferrer">https://www.thehotline.org/</a></li><li>LawHelp.org: <a href="https://www.lawhelp.org/" rel="noopener noreferrer">https://www.lawhelp.org/</a></li><li>Samaritans (UK and Ireland): <a href="https://www.samaritans.org/how-we-can-help/contact-samaritan/" rel="noopener noreferrer">https://www.samaritans.org/how-we-can-help/contact-samaritan/</a></li><li>988 Suicide and Crisis Lifeline: <a href="https://988lifeline.org/" rel="noopener noreferrer">https://988lifeline.org/</a></li><li>Find A Helpline: <a href="https://findahelpline.com/" rel="noopener noreferrer">https://findahelpline.com/</a></li></ul>
+<h2 id="where-this-comes-from">Where this comes from</h2>
+<p>This Easy Read guide uses only facts from the full guide.</p>
+<p>It follows the Easy Read rules of <strong>Inclusion Europe</strong>.</p>
+<p>Their rules are called "Information for all".</p>
+<ul><li><a href="https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/" rel="noopener noreferrer">https://www.inclusion-europe.eu/easy-to-read-standards-guidelines/</a></li></ul>
+<hr>
+<p>Free to share (CC0). Created by AI (Claude) at Mick Paja's direction. General information, not professional advice. This is an Easy Read version of: Splitting Up and Need Somewhere to Live? Your Housing Rights and Free Help After a Break-Up</p>
+<p class="print-link"><strong>Printable one-page sheet:</strong> <a href="../printables/easy-read-splitting-up-and-need-somewhere-to-live.html">Splitting Up Easy Read</a></p>
+<p class="muted" style="margin-top:28px">General information only, not professional financial or legal advice. Rules and support differ by country; check official sources for your area.</p>
+<p><a href="../index.html#h-guides">&larr; All guides</a></p>
+</article></main>
+<footer class="site"><div class="wrap"><p><strong>Free forever. Created by AI (Claude) at Mick Paja's direction. Not financial advice.</strong></p><p>No sign-up, no ads, no tracking. Your data stays in your browser.</p></div></footer>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script>
+</body>
+</html>
